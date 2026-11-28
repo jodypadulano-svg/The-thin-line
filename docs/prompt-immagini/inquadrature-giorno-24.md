@@ -158,6 +158,6 @@ Il menu del 24 riusa le CG del 23 (archivio, commissariato, supermercato) e `d24
 
 | Fatto | File in `game/images/cg/ep2/` | Cosa mostra | Allega, in quest'ordine |
 |---|---|---|---|
-| | `inchiesta_mendicante_01.webp` | Al lampione coi fiori secchi: un uomo sui 60, cappotto troppo grande, un cagnolino arruffato al guinzaglio di spago, si avvicina a Sara con un sorriso speranzoso e sdentato | `d24_c1_lampione.webp`, Sara |
-| | `inchiesta_mendicante_02.webp` | Sara seduta su un muretto accanto al vecchio, accarezza le orecchie del cane che le dorme sui piedi mentre lui racconta gesticolando; dietro, il lampione coi fiori | M1, Sara |
-| | `inchiesta_cronista.webp` | Sara alla scrivania della redazione col telefono all'orecchio, il vecchio trafiletto aperto davanti, la matita sul taccuino | `redazione.webp`, Sara |
+| 🔧 | `inchiesta_mendicante_01.webp` | Al lampione coi fiori secchi: un uomo sui 60, cappotto troppo grande, un cagnolino arruffato al guinzaglio di spago, si avvicina a Sara con un sorriso speranzoso e sdentato | `d24_c1_lampione.webp`, Sara |
+| 🔧 | `inchiesta_mendicante_02.webp` | Sara seduta su un muretto accanto al vecchio, accarezza le orecchie del cane che le dorme sui piedi mentre lui racconta gesticolando; dietro, il lampione coi fiori | M1, Sara |
+| 🔧 | `inchiesta_cronista.webp` | Sara alla scrivania della redazione col telefono all'orecchio, il vecchio trafiletto aperto davanti, la matita sul taccuino | `redazione.webp`, Sara |
