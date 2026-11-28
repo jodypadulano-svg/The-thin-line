@@ -119,29 +119,16 @@ label ep2_d24_darius:
 
 
 ## --- Pomeriggio --------------------------------------------------------------------------
-## Inchiesta pochissimo invasiva (Jody, 27/11): una CG e due o tre righe secondo la pista del 23.
+## Inchiesta a caselle (Jody, 28/11): menu di tre azioni in game/percorsi/inchiesta_caselle.rpy.
 
 label ep2_d24_inchiesta:
     $ vai("redazione", "The newsroom — Wednesday afternoon")
     $ ambiente("redazione")
     $ musica("inchiesta")
-    if fatto("ep2_d23_nadia_luogo_ritrovamento"):
-        $ cg("A lamppost on a quiet street corner with a bunch of dried flowers tied to it with string, a small unsigned card tucked in; Sara's hand not quite touching it", "images/cg/ep2/d24_c1_lampione.webp")
-        n "On the way back from lunch, she takes the long way past the address. Dried flowers on a lamppost, tied with string. A card with no name."
-        sp "Somebody still comes here."
-        $ segna("ep2_d24_nadia_fiori")
-    elif fatto("ep2_d23_nadia_versione_ufficiale"):
-        $ cg("The police statement and the anonymous letter side by side on Sara's desk, her pencil resting between two dates", "images/cg/ep2/d24_c2_date.webp")
-        n "She lays the police statement next to the letter. Line by line. Everything matches, except the day. One of them is a day late."
-        $ segna("ep2_d24_nadia_date")
-    elif fatto("ep2_d23_nadia_supermercato"):
-        $ cg("View from the newsroom window of dark cars parked along the street, the folded receipt in Sara's hand at the bottom of the frame", "images/cg/ep2/d24_c3_finestra.webp")
-        n "From the window she checks the dark cars parked along the street against half a number plate. None of them. She does it twice more before five."
-        $ segna("ep2_d24_nadia_auto")
-    else:
-        $ cg("The anonymous letter on Sara's desk, her pencil resting on it", "images/cg/ep2/d24_c4_lettera.webp")
-        n "She reads the letter again. Four lines. They haven't changed."
+    $ cg("The anonymous letter on Sara's desk, her pencil resting on it", "images/cg/ep2/d24_c4_lettera.webp")
+    n "She reads the letter again. Four lines. They haven't changed, but she has a little more around them now."
     $ via_cg()
+    call inchiesta_sessione
     return
 
 label ep2_d24_lavoro_ordinario:

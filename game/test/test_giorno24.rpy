@@ -19,16 +19,16 @@ init python:
     _D24_RESTA, _D24_TORNA = "«One more…»", "«I should get back.»"
     _D24_SCUSA_J, _D24_SCUSA_P = "«I was at Joanie's.»", "«Just a walk. I couldn't settle.»"
     D24_SCELTE = {
-        ## Resta a casa: pista dell'indirizzo, Howard in casa ma Sara va a casa, tiene le pagine.
-        "romanzo": [_D24_TIENI, "Go home."],
+        ## Resta a casa: al lampione ascolta il mendicante (casella 2), Howard in casa ma Sara va a casa.
+        "romanzo": [_D24_TIENI, "Go to the place where she was found.", "Sit down and listen to him.", "Go home."],
         ## Jacob, serata piena: pagine a Darius, Joanie la copre, Howard la vede e tace,
         ## Lighthouse smitizzato, «One more…» e scusa di Joanie.
         "jacob_pieno": [_D24_DAI, "Text Joanie: «Cover for me tonight?»", "Let herself remember them.",
                         "Give him the point, and laugh it off.", _D24_RESTA, _D24_SCUSA_J],
         ## Jacob, quadro intero: Howard lo dice a Josh e Mark parla; scusa della passeggiata.
         "jacob_breve": [_D24_TIENI, "Keep the whole picture.", _D24_SCUSA_P],
-        ## Jacob rivalutato, Sara s'infastidisce e torna in tempo; Joanie lasciata fuori.
-        "jacob_fastidio": [_D24_TIENI, "Leave Joanie out of it.", "Let herself remember them.",
+        ## Inchiesta: archivio (casella 1). Jacob rivalutato, Sara s'infastidisce e torna in tempo.
+        "jacob_fastidio": [_D24_TIENI, "Trace the newspaper brief in the archive.", "Leave Joanie out of it.", "Let herself remember them.",
                            "Don't. Don't make it a thing.", _D24_TORNA],
         ## Simon: complimento, impegno in palestra, resta di più.
         "simon": [_D24_TIENI, "«It suits you. Really.»", "«Deal. I'll come more often.»", _D24_RESTA, _D24_SCUSA_J],
@@ -54,10 +54,10 @@ init python:
 
     ## Jacob, Darius, Howard, Simon, Daniel, Joanie, Josh, Corruption, Confidence, Suspicion.
     D24_ATTESI = {
-        "romanzo":        (0, 1, 0, 0, 0, 0, 0, 0, 1, 0),
+        "romanzo":        (0, 1, 0, 0, 0, 0, 0, 0, 2, 0),
         "jacob_pieno":    (4, 3, 0, 0, 0, 0, 0, 1, 0, 2),
         "jacob_breve":    (0, 1, 0, 0, 0, 0, 0, 1, 0, 5),
-        "jacob_fastidio": (2, 1, 0, 0, 0, 0, 0, 1, 1, 0),
+        "jacob_fastidio": (2, 1, 0, 0, 0, 0, 0, 1, 2, 0),
         "simon":          (0, 1, 0, 4, 0, 0, 0, 1, 0, 2),
         "daniel_pieno":   (0, 1, 0, 0, 17, 0, 0, 3, 0, 2),
         "daniel_difende": (0, 1, 0, 0, 2, 0, 1, 1, 0, 0),
@@ -122,8 +122,8 @@ testsuite giorno24:
         assert eval bool(fatto("ep2_d24_howard_dice")) == (ramo == "jacob_breve")
         assert eval bool(fatto("ep2_d24_mark_parla")) == (ramo == "jacob_breve")
         assert eval bool(fatto("ep2_d24_tardi")) == (ramo in ("jacob_pieno", "simon", "daniel_pieno", "howard"))
-        assert eval bool(fatto("ep2_d24_nadia_fiori")) == (ramo == "romanzo")
-        assert eval bool(fatto("ep2_d24_nadia_date")) == (ramo == "jacob_fastidio")
+        assert eval bool(fatto("inchiesta_altra_vittima")) == (ramo == "romanzo")
+        assert eval bool(fatto("ep2_d23_nadia_luogo_ritrovamento")) == (ramo in ("romanzo", "jacob_fastidio"))
         assert eval bool(fatto("simon_palestra_frequente")) == (ramo == "simon")
         assert eval bool(fatto("ep2_d24_confessa_daniel")) == (ramo == "daniel_pieno")
         assert eval bool(fatto("ep2_d24_difende_josh")) == (ramo == "daniel_difende")

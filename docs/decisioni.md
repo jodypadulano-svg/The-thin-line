@@ -28,7 +28,7 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ### Inchiesta · Progressione a caselle e lavoro del 24–26 (28/11/2026)
 
-**Stato: decisioni narrative approvate; da applicare.** Supera la scena automatica del 24 e le precedenti ipotesi incompatibili; resta valida la verità dei fatti del 27/11. Giorno 22 invariato. Vita privata e serate del 25–28 ancora da progettare.
+**Stato: approvato; il 24 è applicato (28/11, `game/percorsi/inchiesta_caselle.rpy`: menu a tre azioni, lampione col mendicante Len e il cane Duchess, cronista al telefono come pista secondaria parziale, Confidence +1 per pista; test `giorno24`). Da scrivere: vecchio caso (25), minaccia e Dawn (26).** Supera la scena automatica del 24 e le precedenti ipotesi incompatibili; resta valida la verità dei fatti del 27/11. Giorno 22 invariato. Vita privata e serate del 25–28 ancora da progettare.
 
 - **Sistema modulare:** ogni giornata lavorativa dal 23 offre tre azioni: una risolutiva (avanza di una sola casella), una con informazione parziale insufficiente per avanzare, una infruttuosa. Se non avanza, la casella resta invariata. Le piste risolutive rimangono disponibili e le azioni secondarie già esaurite sono sostituite da altre. Le alternative e i testi rispettano visite e indizi realmente acquisiti. Scene riutilizzabili indipendentemente dalla data; nessuna nuova soglia numerica approvata.
 - **23:** archivio → indirizzo del ritrovamento del corpo di Nadia (avanza); commissariato → comunicato ufficiale, informazione parziale; supermercato → nulla di utile. Le ultime due non fanno avanzare.

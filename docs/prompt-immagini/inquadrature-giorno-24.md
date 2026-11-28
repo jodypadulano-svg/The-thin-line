@@ -1,7 +1,7 @@
 # Inquadrature del giorno 24 — «Dice Night»
 
 Decisioni: [registro](../decisioni.md), «Giorno 24». Codice: `game/episodio2/ep2_giorno24.rpy` e `game/percorsi/jacob_incontri.rpy` (Jacob, incontro #1).
-**58 CG + 3 video: 58 fatte, 12 da ritoccare (🔧):** 19 del giorno, 13 di Jacob #1, 3 di Simon, 11 di Daniel (+ 2 video, li fa Jody), 3 di Joanie, 3 di Darius, 6 di Howard. Ogni giocata ne vede solo una parte: le CG C1-C5 sono alternative (una per pista), H1-H3 pure, e si vede una sola uscita.
+**58 CG + 3 nuove dell'inchiesta + 3 video: 58 fatte, 12 da ritoccare (🔧):** 19 del giorno, 13 di Jacob #1, 3 di Simon, 11 di Daniel (+ 2 video, li fa Jody), 3 di Joanie, 3 di Darius, 6 di Howard. Ogni giocata ne vede solo una parte: le CG C1-C5 sono alternative (una per pista), H1-H3 pure, e si vede una sola uscita.
 **Varianti d'abito con Daniel:** Sara sceglie fra abito verde scuro, vestito grigio e top nero di Joanie. Si genera la base col verde; il grigio e il top si fanno **dalla CG originale cambiando solo l'abito** (stessa posa, luce e inquadratura), con suffisso `_grigio` / `_top`. Per ora il codice usa solo la base: le varianti si agganciano quando ci sono.
 
 Cartella base: `C:\Users\Jody\the-thin-line\`. I riferimenti sono in `C:\Users\Jody\the-thin-line\riferimenti\attori\` e `C:\Users\Jody\the-thin-line\riferimenti\luoghi\`.
@@ -151,3 +151,13 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. I riferimenti sono in `C:\Users\J
 | ✅ | `d24_o4_scivola.webp` | Verso la fine del film Howard accasciato su Sara come addormentato, la testa che scivola giù dalla spalla; Sara lo guarda con tenerezza | O3, Howard, Sara |
 | 🔧 | `d24_o5_finge.webp` | **Primo piano, da far vedere bene:** Howard finge di dormire con la guancia sul seno di Sara, un sorriso beato ben visibile, un occhio appena aperto; Sara sopra di lui guarda il film, ignara | O4, Howard, Sara |
 | ✅ | `d24_o6_saluto.webp` | Howard sulla porta accompagna Sara sul pianerottolo, la coperta scozzese sulle spalle come un mantello | `pianerottolo.webp`, Howard, Sara |
+
+### Inchiesta a caselle (scene senza data, `game/percorsi/inchiesta_caselle.rpy`, 28/11)
+
+Il menu del 24 riusa le CG del 23 (archivio, commissariato, supermercato) e `d24_c1_lampione`. **`d24_c2_date` e `d24_c3_finestra` non sono più usate** dal 28/11 (restano nella cartella). Nuove:
+
+| Fatto | File in `game/images/cg/ep2/` | Cosa mostra | Allega, in quest'ordine |
+|---|---|---|---|
+| | `inchiesta_mendicante_01.webp` | Al lampione coi fiori secchi: un uomo sui 60, cappotto troppo grande, un cagnolino arruffato al guinzaglio di spago, si avvicina a Sara con un sorriso speranzoso e sdentato | `d24_c1_lampione.webp`, Sara |
+| | `inchiesta_mendicante_02.webp` | Sara seduta su un muretto accanto al vecchio, accarezza le orecchie del cane che le dorme sui piedi mentre lui racconta gesticolando; dietro, il lampione coi fiori | M1, Sara |
+| | `inchiesta_cronista.webp` | Sara alla scrivania della redazione col telefono all'orecchio, il vecchio trafiletto aperto davanti, la matita sul taccuino | `redazione.webp`, Sara |
