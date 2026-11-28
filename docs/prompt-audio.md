@@ -37,6 +37,10 @@ Bozza di lavoro | 17 novembre 2026 · Musica generata con **Mureka** (piano con 
 | `magnus` | Giorno 20, la casa editrice: l'incontro con Magnus. | ✅ |
 | `the_wink` | Giorno 19, finale forzato «The Wink»: mesi dopo e cartello finale. | ✅ |
 | `inchiesta` | Tema dell'inchiesta: dal giorno 22, l'incontro con Dawn al fiume; da riusare nelle scene dell'indagine. | ✅ |
+| `jazz_club` | Giorno 24, Daniel al jazz club (prima e dopo lo spettacolo) | ✅ |
+| `jacob_ricordi` | Jacob, incontro #1: il suo locale vuoto e i ricordi in seppia | ✅ |
+| `film_howard` | Giorno 24, il vecchio melodramma in TV da Howard | ✅ |
+| `muretto` | Giorno 24, Simon e gli hamburger sul muretto del fiume | ✅ |
 
 **tema_principale**
 ```
@@ -226,6 +230,10 @@ Instrumental quiet investigation theme for a watercolor drama visual novel, a yo
 | `palestra` | *Gym weight room ambience: weights clanking on racks, a treadmill running, people breathing and exercising, muffled upbeat music far away, a dumbbell set down on rubber floor. No clear words. Seamless loop, 45 seconds.* |
 | `fiume` | *Riverside park path on a sunny autumn afternoon: gentle flowing water, ducks quacking now and then, leaves rustling in a light breeze, distant children playing and a dog barking far away, footsteps on gravel. No clear words, no music. Seamless loop, 45 seconds.* |
 | `tv_howard` | *An old television playing at low volume in a small, stuffy, closed living room: a muffled evening quiz show or news murmur, no clear words, faint canned laughter now and then, the hum of an old fridge, a clock ticking. Heard from across the room, dull and oppressive. No music. Seamless loop, 45 seconds.* (G9, casa di Howard) ✅ |
+| `jazz_club` | Giorno 24: jazz club pieno prima dello spettacolo, brusio e bicchieri, senza musica (30 s) ✅ |
+| `locale_chiuso` | Jacob #1: locale vuoto dopo la chiusura, frigoriferi, neon, jukebox acceso (30 s) ✅ |
+| `caffe` | Giorno 24: caffè di fronte alla redazione, macchina dell'espresso, tazzine, campanello (30 s, picchi limitati) ✅ |
+| `fiume_sera` | Giorno 24: lungofiume di notte, acqua, vento, traffico lontano, niente uccelli (30 s) ✅ |
 
 ## Effetti (`game/audio/suoni/`)
 
@@ -247,3 +255,8 @@ Instrumental quiet investigation theme for a watercolor drama visual novel, a yo
 | `chiavi_ciotola` | G5, Sara prende le chiavi dalla ciotola | *A bunch of house keys picked up from a ceramic bowl on a wooden cabinet, a short jingle, quiet hallway.* |
 | `accendino` | G4, il fumo fuori dal bar | *A lighter flicked twice outdoors at night, the second time it catches, a soft first inhale.* |
 | `citofono` | G7, arriva Darius | *Old apartment intercom buzzer pressed twice, then once more for a long time, heard from inside the flat.* |
+| `dadi` | G24, Josh esce | *Dadi da gioco in un sacchetto di stoffa, lo zaino chiuso con la zip.* ✅ |
+| `jukebox` | Jacob #1 | *Moneta in un vecchio jukebox, il braccio meccanico, il disco che cade, crepitio della puntina.* ✅ |
+| `applausi_jazz` | G24, fine della canzone | *Applauso caldo di una trentina di persone in un piccolo club.* ✅ |
+| `carta_hamburger` | G24, Simon | *Sacchetto di carta e hamburger scartato all'aperto.* ✅ |
+| `serranda` | Jacob #1, uscita | *Serranda metallica abbassata a mano, il colpo finale, il lucchetto.* ✅ |
