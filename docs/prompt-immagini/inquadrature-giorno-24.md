@@ -26,7 +26,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. I riferimenti sono in `C:\Users\J
 
 | Chi | Riferimento (`riferimenti/attori/`) | Frase fissa |
 |---|---|---|
-| Sara | `sara_acquerello_riferimento_v2_capelli_mossi.webp` | Sara, 27, softly wavy dark chestnut-brown hair to the shoulders, mostly brown with only subtle copper highlights, **definitely not red, not auburn, not curly** (se escono rossi, inpaint solo dei capelli), freckles, brown eyes, slim, bust exactly as large as in the reference |
+| Sara | **`Sara_ufficiale/Sara_character_sheet_ufficiale.jpg`** (dal 29/11, da allegare sempre per primo) + `sara_acquerello_riferimento_v2_capelli_mossi.webp` | Sara, 27, softly wavy dark chestnut-brown hair to the shoulders, mostly brown with only subtle copper highlights, **definitely not red, not auburn, not curly** (se escono rossi, inpaint solo dei capelli), freckles, brown eyes, slim, bust exactly as large as in the reference |
 | Josh | `josh_acquerello_candidato.webp` (figura intera: `josh_figura_intera.webp`) | Josh, 25, exactly as in the reference, gentle face |
 | Darius | `darius_acquerello_candidato.webp` | Darius, 25, exactly as in the reference: Black, medium-length frizzy hair, streetwear |
 | Howard | `howard_acquerello_candidato.webp` | Howard, 64, exactly as in the reference, short, in his cardigan |
