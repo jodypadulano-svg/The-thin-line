@@ -33,3 +33,9 @@ Montaggio malinconico; ordine definitivo ancora da stabilire.
 ## Vincoli
 - Il cliffhanger del giorno 42 è già riservato all'incidente d'auto di Josh dopo una lite: non duplicarlo qui.
 - Distinguere queste decisioni dalla vecchia pianificazione del giorno 28 eventualmente presente in altri documenti, ora superata.
+
+## Chiarimento successivo sul mistero (approvato)
+- **Non svelare Howard all'inizio dell'episodio 3**: la rivelazione può essere rimandata a lungo, anche oltre, con piccoli sviluppi periodici che mantengano viva la domanda. Il momento esatto resta aperto.
+- La minaccia di morte recapitata in redazione e la sorveglianza della camera sono **due trame distinte nella progettazione attuale**. Il giocatore è indotto naturalmente a credere che siano collegate, ma la storia non deve confermare esplicitamente il nesso.
+- Howard sorveglia Sara per la propria ossessione, non perché sia automaticamente l'autore della minaccia. Rivelare Howard risolverà solo il mistero della telecamera, non quello della minaccia.
+- Magnus e la foto cerchiata possono rafforzare l'equivoco senza costruire indizi falsi gratuiti. Non definire ancora la soluzione del mistero della minaccia.
