@@ -1,6 +1,6 @@
 # Domenica 28 — decisioni narrative (episodio 2)
 
-Stato: decisioni concordate nella conversazione del 28 novembre 2026. Documento di pianificazione, non implementazione.
+Stato: decisioni concordate nelle conversazioni del 28 e 29 novembre 2026. Documento di pianificazione, non implementazione.
 
 ## Giornata di Sara
 - Domenica 28: pranzo familiare **dai genitori di Sara**, con **Sally** e **Josh** presenti. Preferito al pranzo dai genitori di Josh per riportare Sally in scena.
@@ -10,7 +10,25 @@ Stato: decisioni concordate nella conversazione del 28 novembre 2026. Documento 
   - intermedio: Sally coglie maggiore disinvoltura e può scherzarci;
   - alto: Sally nota un cambiamento più marcato, senza necessariamente condannarlo.
 - Scelte di risposta per Sara (minimizzare, scherzare, aprirsi) da dettagliare; Josh può reagire in funzione del suo sospetto, se coerente con le variabili esistenti.
-- Pomeriggio/sera prima del finale ancora da scrivere. Evitare grandi colpi di scena che competano con l'epilogo.
+- Evitare grandi colpi di scena che competano con l'epilogo.
+
+## Pomeriggio e sera — decisioni approvate il 29 novembre 2026
+- Dopo il pranzo Sara torna a casa con Josh e dedica una parte del pomeriggio alla scrittura del suo romanzo.
+- Dopo la scrittura, **solo se Sara ha effettivamente ricevuto/trovato il biglietto minatorio in redazione** nel percorso dell'inchiesta, il giocatore può scegliere se raccontarlo a Josh.
+  - Se glielo racconta, Josh si preoccupa per la sua sicurezza e i due ne parlano.
+  - Se decide di non dirglielo, oppure se non ha iniziato l'inchiesta e quindi non ha ricevuto/trovato il biglietto, questa conversazione viene saltata.
+- Nel tardo pomeriggio, prima di cena, Sara e Josh hanno un momento di intimità. **In tutti i percorsi Josh è deconcentrato e non riesce a raggiungere l'erezione.** Non prevedere un esito fisico positivo come conseguenza del silenzio di Sara: cambia soltanto la motivazione.
+  - Se Sara gli ha raccontato del biglietto, Josh attribuisce la difficoltà alla preoccupazione per lei e alla minaccia appena appresa.
+  - Se non glielo ha raccontato (compreso il caso in cui il biglietto non è stato trovato), Josh attribuisce la difficoltà al disagio che ancora prova per essere stato rimproverato/umiliato pubblicamente da Daniel durante la serata di Dungeons & Dragons.
+- In entrambi i casi Sara può reagire con comprensione e rassicurarlo, oppure manifestare disappunto. Le battute e gli eventuali effetti sulle statistiche restano da dettagliare. Non trasformare la scena in una grossa lite.
+- Sara e Josh cenano insieme, poi guardano un film a casa. **Il film è dopo cena**, non nel pomeriggio.
+- Non affrontare durante questa cena la questione delle uscite di Sara di mercoledì 24: rimandare il confronto al terzo capitolo. Il finale del secondo capitolo non deve ripetere il conflitto di coppia previsto per il giorno 42. La serata si chiude in un clima relativamente tranquillo, in contrasto con la scoperta finale della sorveglianza.
+- Dopo il film Sara va a dormire; seguono il montaggio musicale e il cliffhanger già approvati.
+
+## Nota di continuità — mercoledì 24
+- Nel codice attuale Josh può venire a sapere che Sara è uscita mentre lui giocava a D&D se lei rientra tardi, se Mark gli riferisce di averla vista in città o se Howard gli racconta di averla vista uscire elegante. Sara può giustificarsi dicendo di essere stata da Joanie o di aver fatto una passeggiata.
+- È stata rilevata l'assenza di una risposta sincera nel menu del mercoledì. L'eventuale aggiunta di una risposta veritiera e le relative reazioni di Josh restano da definire: non sono una modifica approvata per la domenica 28.
+
 
 ## Epilogo musicale — immagini concordate
 Montaggio malinconico; ordine definitivo ancora da stabilire.
