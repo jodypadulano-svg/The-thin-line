@@ -333,6 +333,30 @@
 - **Correzione proposta:** mostrare o citare brevemente la convocazione per martedì, verificando prima le chat condivise.
 - **Stato:** da verificare; non applicata.
 
+### N-050 — Giorno 24: copia cartacea del manoscritto
+- **Classificazione:** possibile raccordo mancante; priorità bassa.
+- **Evidenze:** righe 102–113: Sara può consegnare a Darius le cinquanta pagine. Riga 197: la CG della serata a casa presuppone che abbia ancora l'ultima pagina stampata.
+- **Correzione proposta:** esplicitare una seconda copia o mostrare la lettura dal computer.
+- **Stato:** da valutare; non applicata.
+
+### N-051 — Giorno 24: scelta del top nero presuppone che sia già stato indossato
+- **Classificazione:** contraddizione condizionale; priorità media.
+- **Evidenze:** righe 428–433: il top è disponibile se ricevuto il 17, ma il testo e la motivazione statistica presuppongono che Sara lo abbia già indossato con Daniel e con il blazer. Il pranzo del 18 e la scelta del top erano facoltativi.
+- **Correzione proposta:** distinguere primo utilizzo e riutilizzo.
+- **Stato:** da approvare; non applicata.
+
+### N-052 — Giorno 24: la serata è già terminata prima della scelta di prolungarla
+- **Classificazione:** incoerenza di sequenza; priorità media.
+- **Evidenze:** righe 254–258 e 280–290: la scelta di restare ancora arriva dopo il ritorno della label della serata. Daniel ha già offerto il passaggio a casa (411–420 circa), Darius ha già salutato Sara all'angolo (607–617), Howard l'ha già accompagnata alla porta (679–683).
+- **Correzione proposta:** spostare la scelta prima del congedo, come già avviene per Jacob.
+- **Stato:** da approvare; non applicata.
+
+### N-053 — Giorno 24: Joanie riscopre il ballo con Daniel
+- **Classificazione:** incoerenza condizionale; priorità media.
+- **Evidenze:** giorno 19 Sara può raccontare il ballo a Joanie. Giorno 24, righe 525–532: Joanie reagisce come se lo scoprisse per la prima volta.
+- **Correzione proposta:** distinguere prima confidenza e approfondimento; verificare i flag delle conversazioni precedenti.
+- **Stato:** da approvare; non applicata.
+
 ## Copertura e prossimi controlli
 
 - Giorno 1: letto integralmente lo script e confrontate le diramazioni interne; una contraddizione narrativa rilevata (N-007), più una incoerenza visiva segnalata dall’autore (N-025). Nessuna verifica visiva indipendente delle CG o esecuzione del gioco.
@@ -358,7 +382,7 @@
 - Giorno 21: letto integralmente lo script principale (531 righe), confrontato con il giorno 20 e i riferimenti ai giorni precedenti. N-043–N-045. Da verificare anche i riferimenti a messaggi fuori scena e la continuità con le chat dinamiche. Nessuna esecuzione o verifica visiva.
 - Giorno 22: letto integralmente lo script principale (305 righe); N-046 e N-047. Confermata N-005 sulla colazione e N-045 sulla conferma del mercoledì, che avviene soltanto questa sera. L'incontro con Dawn è condizionato all'accettazione. Non analizzate integralmente le funzioni condivise Barbara e Howard, né le chat dinamiche; nessuna esecuzione o verifica visiva.
 - Giorno 23: letto lo script principale (349 righe), confrontato con i giorni 20–22. N-048 e N-049; corretta la distinzione delle informazioni ricevute da Dawn. Da verificare se gli inviti telefonici rispettano la chiusura dei percorsi (a differenza dell'invito a Simon non controllano esplicitamente percorso().chiuso). Nessuna esecuzione o verifica visiva; funzioni condivise e chat non analizzate integralmente.
-- Giorno 24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
+- Giorno 24: letto lo script principale (737 righe) e il primo incontro modulare di Jacob. N-050–N-053. Revisione narrativa statica principale dei giorni 1–24 completata. Restano aperti i controlli trasversali su chat, funzioni condivise, inchiesta a caselle, CG/video e test di esecuzione. Nessuna correzione applicata al gioco.
 - Da approfondire: telefono dinamico, memoria dei personaggi, condizioni di accesso e conseguenze delle scelte, in particolare giorni 19–24.
 - Giorni 25 e successivi: esclusi da questa revisione.
 
