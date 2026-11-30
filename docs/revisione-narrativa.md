@@ -230,6 +230,12 @@
 - **Correzione proposta:** Dire «a number saved earlier that night» o «a few hours ago».
 - **Stato:** da approvare; non applicata.
 
+### N-033 — Giorno 14: il programma di martedì con Darius
+- **Classificazione:** possibile raccordo mancante, non contraddizione; priorità bassa.
+- **Evidenze:** [giorno 7, righe 80–85](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno07.rpy#L80-L85): Darius propone una serata con tutti, genericamente «one of these weekends», senza fissare una data. [Giorno 14, righe 137–171](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio2/ep2_giorno14.rpy#L137-L171): Sara parla già di martedì come di una data concordata. Il giorno 16 la cena e i biscotti sono coerenti con la scena del supermercato. L'accordo può essere avvenuto fuori scena.
+- **Correzione proposta:** facoltativa: una breve battuta che renda esplicito l'accordo per martedì, senza cambiare la trama.
+- **Stato:** da valutare; non applicata.
+
 ## Copertura e prossimi controlli
 
 - Giorno 1: letto integralmente lo script e confrontate le diramazioni interne; una contraddizione narrativa rilevata (N-007), più una incoerenza visiva segnalata dall’autore (N-025). Nessuna verifica visiva indipendente delle CG o esecuzione del gioco.
@@ -245,7 +251,8 @@
 - Giorno 11: letto integralmente lo script e confrontato con i giorni 1–10. Una incoerenza di diramazione e un possibile raccordo (N-022, N-023). Continuità di chiavi, oroscopo del Toro, reazioni all’abbraccio e invito precedente coerente. Nessuna verifica visiva delle CG o esecuzione del gioco.
 - Giorno 12: letto integralmente lo script e confrontato con i giorni 1–11. Una incoerenza condizionale minore (N-024). Verificati i rami dell’articolo, la progressione delle visite di Howard e i principali ricordi delle conversazioni con Simon e Daniel. Nessuna verifica visiva delle CG o esecuzione del gioco.
 - Giorno 13: letto integralmente lo script (1009 righe), incluse variante videoclip, montaggio e teaser; confrontato con le giornate precedenti. Sette nuove segnalazioni N-026–N-032, incluse imprecisioni temporali e di diramazione. N-001 già registra il conflitto con il giorno 14 sul contratto Harrow. Nessuna esecuzione del gioco o verifica visiva di CG e filmati.
-- Giorni 14–16: prima lettura mirata, da ripetere giorno per giorno con il nuovo metodo.
+- Giorno 14: letto integralmente lo script (224 righe) e confrontato con i giorni precedenti; confermata N-001 (data Harrow), senza duplicarla. Un raccordo facoltativo N-033. La scena con Darius può rappresentare una riscrittura del passaggio del romanzo già iniziato nei giorni 7/11; non è una contraddizione certa. Verificato il controllo di sblocco del telefono nelle funzioni pertinenti, non le singole conversazioni dinamiche. Nessuna esecuzione o verifica visiva.
+- Giorni 15–16: prima lettura mirata, da ripetere giorno per giorno con il nuovo metodo.
 - Giorni 17–24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
 - Da approfondire: telefono dinamico, memoria dei personaggi, condizioni di accesso e conseguenze delle scelte, in particolare giorni 19–24.
 - Giorni 25 e successivi: esclusi da questa revisione.
