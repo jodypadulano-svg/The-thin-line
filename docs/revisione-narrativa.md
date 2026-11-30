@@ -249,6 +249,24 @@
 - **Correzione proposta:** inserire il dettaglio nel dialogo comune del giorno 15 oppure eliminare il riferimento temporale.
 - **Stato:** da valutare; non applicata.
 
+### N-036 — Giorno 18: abbigliamento da Howard
+- **Classificazione:** incoerenza condizionale; priorità media.
+- **Evidenze:** giorno 18, righe 47–61: scelta fra top nero, vestito grigio e abiti abituali. Righe 619–652: incontro sul pianerottolo prima di entrare in casa. Righe 695, 777, 788–805: le scene della lampadina e della macchia presuppongono una camicetta, anche nei rami con vestito o top.
+- **Correzione proposta:** prevedere un cambio esplicito prima della visita, oppure adattare le scene all'abito effettivo. Verificare anche le CG comuni in redazione e al ristorante.
+- **Stato:** da approvare; non applicata.
+
+### N-037 — Giorno 18: Jessica viene citata con la battuta del ramo sbagliato
+- **Classificazione:** contraddizione condizionale certa; priorità media.
+- **Evidenze:** giorno 18, righe 129–133: Jessica dice che Sara sembra voler fare una domanda al fotografo solo senza glamour. Righe 275–276: con Interest Daniel >= 12 Sara riferisce quella battuta anche nel ramo glamour.
+- **Correzione proposta:** condizionare il racconto a ep2_d17_glamour, riprendendo la battuta effettivamente pronunciata.
+- **Stato:** da approvare; non applicata.
+
+### N-038 — Giorno 18: conto e uscita nel ramo privato
+- **Classificazione:** possibile raccordo mancante; priorità bassa.
+- **Evidenze:** righe 224–245, 298–303, 400–450: il conto è esplicito nel ramo professionale o se Interest Daniel >= 12. Nel ramo privato senza tale soglia si passa all'uscita senza mostrarlo; inoltre il blazer tolto per il ballo non viene esplicitamente recuperato. Entrambi i gesti possono avvenire fuori scena.
+- **Correzione proposta:** facoltativa, aggiungere un breve raccordo prima dell'uscita.
+- **Stato:** da valutare; non applicata.
+
 ## Copertura e prossimi controlli
 
 - Giorno 1: letto integralmente lo script e confrontate le diramazioni interne; una contraddizione narrativa rilevata (N-007), più una incoerenza visiva segnalata dall’autore (N-025). Nessuna verifica visiva indipendente delle CG o esecuzione del gioco.
@@ -268,7 +286,8 @@
 - Giorno 15: letto integralmente lo script (211 righe), confrontato con giorni 13–14 e principali antecedenti. N-034: possibile raccordo sulla scadenza promessa a Magnus. Confermati invio delle pagine in entrambi i rami, conferma automatica del pranzo solo dopo il confronto e richiamo alla promessa di informare Josh; la data di lettura del manoscritto (domenica) è già registrata in N-002 per il conflitto con il giorno 16. Consultati i test del giorno 15 e i riferimenti telefonici a Daniel e Magnus, senza esecuzione o copertura completa delle chat dinamiche; nessuna verifica visiva.
 - Giorno 16: letto integralmente lo script (263 righe) e confrontato con i giorni precedenti e il calendario narrativo. Confermata N-002: Sara dice a Joanie che Josh ha letto il manoscritto lunedì sera, mentre il giorno 15 Josh precisa che lo ha letto domenica. Nessuna ulteriore contraddizione certa. La reazione di Hugo è condizionata al litigio, la promessa di informare Josh è richiamata nel ramo pertinente, la consegna dei biscotti e il riferimento alla stanza del romanzo riprendono il giorno 14. Il ritiro della teglia è previsto dal calendario; il suo trasferimento dopo il pranzo domenicale è sottinteso, non classificato come errore. Non eseguiti test o verifica visiva; chat dinamiche non rilette integralmente.
 - Giorno 17: letto lo script principale (313 righe), confrontato con giorni 14–16. N-035: possibile raccordo sull’orologio. Continuità del pacco e della cena con Mark confermata. Da verificare le CG comuni dopo la scelta del top da palestra, soprattutto allenamento da sola e uscita. Sottoprogramma ep2_d17_foto_extra e funzioni condivise Howard non analizzati integralmente; nessuna esecuzione o verifica visiva.
-- Giorni 18–24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
+- Giorno 18: esaminato lo script e confrontati i principali antecedenti; confermate N-003 e N-004, già registrate. Nuove N-036–N-038. V-001 (invito Magnus) resta aperta. Nessuna esecuzione o verifica visiva di CG e video; non tutte le funzioni condivise e chat sono state rilette.
+- Giorni 19–24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
 - Da approfondire: telefono dinamico, memoria dei personaggi, condizioni di accesso e conseguenze delle scelte, in particolare giorni 19–24.
 - Giorni 25 e successivi: esclusi da questa revisione.
 
