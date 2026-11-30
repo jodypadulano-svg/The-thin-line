@@ -243,6 +243,12 @@
 - **Correzione proposta:** nel solo ramo interessato aggiungere un breve riconoscimento del ritardo al messaggio o al pensiero di Sara, oppure togliere «tomorrow» dalla promessa del giorno 13. Conservare l'invio dopo il confronto del lunedì in entrambi i rami.
 - **Stato:** da valutare; non applicata.
 
+### N-035 — Giorno 17: l'orologio della palestra
+- **Classificazione:** possibile raccordo mancante; priorità bassa.
+- **Evidenze:** giorno 17, riga 246: Sara ricorda che Simon le ha detto lunedì che l'orologio è avanti di sette minuti. Nella scena della palestra del giorno 15 non compare questa informazione. Può essere avvenuta fuori scena.
+- **Correzione proposta:** inserire il dettaglio nel dialogo comune del giorno 15 oppure eliminare il riferimento temporale.
+- **Stato:** da valutare; non applicata.
+
 ## Copertura e prossimi controlli
 
 - Giorno 1: letto integralmente lo script e confrontate le diramazioni interne; una contraddizione narrativa rilevata (N-007), più una incoerenza visiva segnalata dall’autore (N-025). Nessuna verifica visiva indipendente delle CG o esecuzione del gioco.
@@ -261,7 +267,8 @@
 - Giorno 14: letto integralmente lo script (224 righe) e confrontato con i giorni precedenti; confermata N-001 (data Harrow), senza duplicarla. Un raccordo facoltativo N-033. La scena con Darius può rappresentare una riscrittura del passaggio del romanzo già iniziato nei giorni 7/11; non è una contraddizione certa. Verificato il controllo di sblocco del telefono nelle funzioni pertinenti, non le singole conversazioni dinamiche. Nessuna esecuzione o verifica visiva.
 - Giorno 15: letto integralmente lo script (211 righe), confrontato con giorni 13–14 e principali antecedenti. N-034: possibile raccordo sulla scadenza promessa a Magnus. Confermati invio delle pagine in entrambi i rami, conferma automatica del pranzo solo dopo il confronto e richiamo alla promessa di informare Josh; la data di lettura del manoscritto (domenica) è già registrata in N-002 per il conflitto con il giorno 16. Consultati i test del giorno 15 e i riferimenti telefonici a Daniel e Magnus, senza esecuzione o copertura completa delle chat dinamiche; nessuna verifica visiva.
 - Giorno 16: letto integralmente lo script (263 righe) e confrontato con i giorni precedenti e il calendario narrativo. Confermata N-002: Sara dice a Joanie che Josh ha letto il manoscritto lunedì sera, mentre il giorno 15 Josh precisa che lo ha letto domenica. Nessuna ulteriore contraddizione certa. La reazione di Hugo è condizionata al litigio, la promessa di informare Josh è richiamata nel ramo pertinente, la consegna dei biscotti e il riferimento alla stanza del romanzo riprendono il giorno 14. Il ritiro della teglia è previsto dal calendario; il suo trasferimento dopo il pranzo domenicale è sottinteso, non classificato come errore. Non eseguiti test o verifica visiva; chat dinamiche non rilette integralmente.
-- Giorni 17–24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
+- Giorno 17: letto lo script principale (313 righe), confrontato con giorni 14–16. N-035: possibile raccordo sull’orologio. Continuità del pacco e della cena con Mark confermata. Da verificare le CG comuni dopo la scelta del top da palestra, soprattutto allenamento da sola e uscita. Sottoprogramma ep2_d17_foto_extra e funzioni condivise Howard non analizzati integralmente; nessuna esecuzione o verifica visiva.
+- Giorni 18–24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
 - Da approfondire: telefono dinamico, memoria dei personaggi, condizioni di accesso e conseguenze delle scelte, in particolare giorni 19–24.
 - Giorni 25 e successivi: esclusi da questa revisione.
 
