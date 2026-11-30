@@ -357,6 +357,34 @@
 - **Correzione proposta:** distinguere prima confidenza e approfondimento; verificare i flag delle conversazioni precedenti.
 - **Stato:** da approvare; non applicata.
 
+## Secondo passaggio — nuove segnalazioni
+
+### N-054 — Giorno 11: «Monday» riferito alla prima settimana anziché alla precedente
+- **Classificazione:** ambiguità cronologica; priorità bassa.
+- **Evidenze:** giorno 1, riga 162, Roberta dice «I notice people too». Giorno 11, riga 46 circa, Sara ricorda «Monday too. The first day», ma è giovedì della seconda settimana.
+- **Proposta:** «Last Monday. The first day.»
+- **Stato:** da valutare.
+
+### N-055 — Giorno 19: orario della mattina di Roberta
+- **Classificazione:** incoerenza temporale; priorità media.
+- **Evidenze:** giorno 19, righe 76–81: intestazione 10:40 a.m., ma Roberta saluta Sara come se fosse arrivata prima delle nove meno un quarto. Giorno 12, riga 41, Sara era già arrivata alle 8:40.
+- **Proposta:** adeguare il saluto all'orario effettivo, oppure chiarire che si riferisce alla pausa caffè.
+- **Stato:** da valutare.
+
+### N-056 — Giorno 24: Howard può vedere Sara uscire prima che scelga l'abito
+- **Classificazione:** incoerenza di sequenza certa; priorità media.
+- **Evidenze:** giorno 24, righe 243–255 e 263–265: il controllo Howard può mostrare Sara sul pianerottolo alle 19:40. Solo dopo, nel ramo Daniel, righe 356–358 e 424–440, Sara torna in camera alle 19:35 per scegliere l'abito.
+- **Proposta:** chiamare la scelta dell'abito prima del controllo sul pianerottolo.
+- **Stato:** da approvare.
+
+### N-057 — Giorno 24: Mark esce per birre durante la propria sessione
+- **Classificazione:** possibile raccordo mancante; priorità bassa.
+- **Evidenze:** giorno 22, riga 273, e giorno 24, riga 1: Mark ospita la sessione di D&D. Giorno 24, righe 713–715: Josh riferisce che Mark è uscito per birre e ha visto Sara in città. Possibile pausa, ma non esplicitata.
+- **Proposta:** chiarire che Mark è uscito a comprare le birre durante una pausa.
+- **Stato:** da valutare.
+
+**Copertura del secondo passaggio:** ricerca mirata di riferimenti temporali, ricordi e ripetizioni nei 24 script principali; approfondimento di estratti selezionati. Non equivale a una seconda lettura integrale di ogni ramo. Non eseguiti test, verifica visiva o audit completo delle chat e funzioni condivise. Nessuna modifica agli script.
+
 ## Copertura e prossimi controlli
 
 - Giorno 1: letto integralmente lo script e confrontate le diramazioni interne; una contraddizione narrativa rilevata (N-007), più una incoerenza visiva segnalata dall’autore (N-025). Nessuna verifica visiva indipendente delle CG o esecuzione del gioco.
