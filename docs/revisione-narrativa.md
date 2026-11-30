@@ -309,6 +309,18 @@
 - **Correzione proposta:** mostrare la conferma di Josh o formulare il pensiero come ipotesi.
 - **Stato:** da valutare; non applicata.
 
+### N-046 — Giorno 22: Sara ricorda la valigetta di Nadia senza conoscerla
+- **Classificazione:** contraddizione condizionale certa; priorità media.
+- **Evidenze:** giorno 22, righe 139–164: soltanto il ramo ep2_d22_dawn_fiducia rivela la valigetta con quaranta colori. Riga 184: il pensiero conclusivo la cita in entrambi i rami.
+- **Correzione proposta:** nel ramo dei fatti richiamare invece ciò che Nadia aveva visto, mantenendo la mezza targa in entrambi.
+- **Stato:** da approvare; non applicata.
+
+### N-047 — Giorno 22: il cappotto di Josh
+- **Classificazione:** incoerenza di continuità testuale; priorità bassa.
+- **Evidenze:** riga 213: Sara impiega dieci minuti a togliere il cappotto a Josh. Riga 245: lo abbraccia ancora con il cappotto addosso.
+- **Correzione proposta:** uniformare la descrizione del gesto e verificare le CG.
+- **Stato:** da approvare; non applicata.
+
 ## Copertura e prossimi controlli
 
 - Giorno 1: letto integralmente lo script e confrontate le diramazioni interne; una contraddizione narrativa rilevata (N-007), più una incoerenza visiva segnalata dall’autore (N-025). Nessuna verifica visiva indipendente delle CG o esecuzione del gioco.
@@ -332,7 +344,8 @@
 - Giorno 19: esaminato lo script principale (719 righe), confrontato in particolare con giorni 10 e 16–18. N-039 e N-040. V-001 resta aperta: l'appuntamento con Magnus è dato per acquisito anche senza pranzo con Daniel. Raccordo Jacob coerente con il retroscena del giorno 16; non analizzati integralmente i sottoprogrammi degli occhiolini, la convocazione Barbara e le chat dinamiche. Nessuna esecuzione o verifica visiva.
 - Giorno 20: letto lo script principale (488 righe), confrontato con gli antecedenti pertinenti. N-041 e N-042; confermata N-006, V-001 resta aperta. Il riferimento di Magnus alla risposta del giorno 13 è correttamente condizionato. Da verificare disponibilità delle varianti verdi delle CG (d20_abito_se ripiega sull'originale). Nessuna esecuzione, verifica visiva o analisi completa delle chat e scene condivise.
 - Giorno 21: letto integralmente lo script principale (531 righe), confrontato con il giorno 20 e i riferimenti ai giorni precedenti. N-043–N-045. Da verificare anche i riferimenti a messaggi fuori scena e la continuità con le chat dinamiche. Nessuna esecuzione o verifica visiva.
-- Giorni 22–24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
+- Giorno 22: letto integralmente lo script principale (305 righe); N-046 e N-047. Confermata N-005 sulla colazione e N-045 sulla conferma del mercoledì, che avviene soltanto questa sera. L'incontro con Dawn è condizionato all'accettazione. Non analizzate integralmente le funzioni condivise Barbara e Howard, né le chat dinamiche; nessuna esecuzione o verifica visiva.
+- Giorni 23–24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
 - Da approfondire: telefono dinamico, memoria dei personaggi, condizioni di accesso e conseguenze delle scelte, in particolare giorni 19–24.
 - Giorni 25 e successivi: esclusi da questa revisione.
 
