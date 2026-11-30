@@ -236,6 +236,13 @@
 - **Correzione proposta:** facoltativa: una breve battuta che renda esplicito l'accordo per martedì, senza cambiare la trama.
 - **Stato:** da valutare; non applicata.
 
+### N-034 — Giorno 15: promessa di invio delle pagine a Magnus
+- **Classificazione:** possibile raccordo mancante, non contraddizione certa; priorità bassa.
+- **Percorso:** solo se il giorno 13 Sara promette esplicitamente di mandare le prime cinquanta pagine l'indomani (`ep1_d13_magnus_pagine`).
+- **Evidenze:** [giorno 13, righe 354–362](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L354-L362): sabato Sara dice «I'll send you the first fifty pages tomorrow». [Giorno 15, righe 183–190](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio2/ep2_giorno15.rpy#L183-L190): l'invio avviene lunedì sera, senza menzionare il ritardo. Nelle altre risposte a Magnus non è fissata la scadenza domenicale. L'invio tardivo è plausibile, ma il dialogo non riconosce la promessa mancata.
+- **Correzione proposta:** nel solo ramo interessato aggiungere un breve riconoscimento del ritardo al messaggio o al pensiero di Sara, oppure togliere «tomorrow» dalla promessa del giorno 13. Conservare l'invio dopo il confronto del lunedì in entrambi i rami.
+- **Stato:** da valutare; non applicata.
+
 ## Copertura e prossimi controlli
 
 - Giorno 1: letto integralmente lo script e confrontate le diramazioni interne; una contraddizione narrativa rilevata (N-007), più una incoerenza visiva segnalata dall’autore (N-025). Nessuna verifica visiva indipendente delle CG o esecuzione del gioco.
@@ -252,7 +259,8 @@
 - Giorno 12: letto integralmente lo script e confrontato con i giorni 1–11. Una incoerenza condizionale minore (N-024). Verificati i rami dell’articolo, la progressione delle visite di Howard e i principali ricordi delle conversazioni con Simon e Daniel. Nessuna verifica visiva delle CG o esecuzione del gioco.
 - Giorno 13: letto integralmente lo script (1009 righe), incluse variante videoclip, montaggio e teaser; confrontato con le giornate precedenti. Sette nuove segnalazioni N-026–N-032, incluse imprecisioni temporali e di diramazione. N-001 già registra il conflitto con il giorno 14 sul contratto Harrow. Nessuna esecuzione del gioco o verifica visiva di CG e filmati.
 - Giorno 14: letto integralmente lo script (224 righe) e confrontato con i giorni precedenti; confermata N-001 (data Harrow), senza duplicarla. Un raccordo facoltativo N-033. La scena con Darius può rappresentare una riscrittura del passaggio del romanzo già iniziato nei giorni 7/11; non è una contraddizione certa. Verificato il controllo di sblocco del telefono nelle funzioni pertinenti, non le singole conversazioni dinamiche. Nessuna esecuzione o verifica visiva.
-- Giorni 15–16: prima lettura mirata, da ripetere giorno per giorno con il nuovo metodo.
+- Giorno 15: letto integralmente lo script (211 righe), confrontato con giorni 13–14 e principali antecedenti. N-034: possibile raccordo sulla scadenza promessa a Magnus. Confermati invio delle pagine in entrambi i rami, conferma automatica del pranzo solo dopo il confronto e richiamo alla promessa di informare Josh; la data di lettura del manoscritto (domenica) è già registrata in N-002 per il conflitto con il giorno 16. Consultati i test del giorno 15 e i riferimenti telefonici a Daniel e Magnus, senza esecuzione o copertura completa delle chat dinamiche; nessuna verifica visiva.
+- Giorno 16: prima lettura mirata, da ripetere con il nuovo metodo.
 - Giorni 17–24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
 - Da approfondire: telefono dinamico, memoria dei personaggi, condizioni di accesso e conseguenze delle scelte, in particolare giorni 19–24.
 - Giorni 25 e successivi: esclusi da questa revisione.
