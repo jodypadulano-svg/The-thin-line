@@ -279,6 +279,18 @@
 - **Correzione proposta:** adattare l'inizio del racconto al ramo effettivo, oppure lasciare il riferimento come episodio sottinteso.
 - **Stato:** da valutare; non applicata.
 
+### N-041 — Giorno 20: Sara segue un consiglio di Magnus non ricevuto
+- **Classificazione:** incoerenza condizionale; priorità media.
+- **Evidenze:** giorno 20, righe 117–137: solo ep2_d20_magnus_migliora contiene il consiglio di eliminare le frasi in cui la protagonista si giustifica. Righe 309–316: il pomeriggio di scrittura applica sempre quel consiglio.
+- **Correzione proposta:** distinguere la revisione pomeridiana secondo il flag della mattina, oppure rendere esplicito che Sara arriva autonomamente alla stessa conclusione.
+- **Stato:** da approvare; non applicata.
+
+### N-042 — Giorno 20: la domanda di Daniel
+- **Classificazione:** incoerenza di formulazione; priorità bassa.
+- **Evidenze:** righe 189–196: Sara scrive che Magnus le ha posto una domanda; righe 410–411: Daniel scrive «Still thinking about your question», benché nella chat mostrata non sia stata Sara a formulare la domanda.
+- **Correzione proposta:** precisare «Still thinking about his question» o «the question», salvo riferimento intenzionale a una domanda diversa.
+- **Stato:** da valutare; non applicata.
+
 ## Copertura e prossimi controlli
 
 - Giorno 1: letto integralmente lo script e confrontate le diramazioni interne; una contraddizione narrativa rilevata (N-007), più una incoerenza visiva segnalata dall’autore (N-025). Nessuna verifica visiva indipendente delle CG o esecuzione del gioco.
@@ -300,7 +312,8 @@
 - Giorno 17: letto lo script principale (313 righe), confrontato con giorni 14–16. N-035: possibile raccordo sull’orologio. Continuità del pacco e della cena con Mark confermata. Da verificare le CG comuni dopo la scelta del top da palestra, soprattutto allenamento da sola e uscita. Sottoprogramma ep2_d17_foto_extra e funzioni condivise Howard non analizzati integralmente; nessuna esecuzione o verifica visiva.
 - Giorno 18: esaminato lo script e confrontati i principali antecedenti; confermate N-003 e N-004, già registrate. Nuove N-036–N-038. V-001 (invito Magnus) resta aperta. Nessuna esecuzione o verifica visiva di CG e video; non tutte le funzioni condivise e chat sono state rilette.
 - Giorno 19: esaminato lo script principale (719 righe), confrontato in particolare con giorni 10 e 16–18. N-039 e N-040. V-001 resta aperta: l'appuntamento con Magnus è dato per acquisito anche senza pranzo con Daniel. Raccordo Jacob coerente con il retroscena del giorno 16; non analizzati integralmente i sottoprogrammi degli occhiolini, la convocazione Barbara e le chat dinamiche. Nessuna esecuzione o verifica visiva.
-- Giorni 20–24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
+- Giorno 20: letto lo script principale (488 righe), confrontato con gli antecedenti pertinenti. N-041 e N-042; confermata N-006, V-001 resta aperta. Il riferimento di Magnus alla risposta del giorno 13 è correttamente condizionato. Da verificare disponibilità delle varianti verdi delle CG (d20_abito_se ripiega sull'originale). Nessuna esecuzione, verifica visiva o analisi completa delle chat e scene condivise.
+- Giorni 21–24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
 - Da approfondire: telefono dinamico, memoria dei personaggi, condizioni di accesso e conseguenze delle scelte, in particolare giorni 19–24.
 - Giorni 25 e successivi: esclusi da questa revisione.
 
