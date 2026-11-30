@@ -188,6 +188,48 @@
 - **Correzione proposta:** registrare la scelta in un flag dedicato e predisporre le varianti delle CG successive in cui la camicetta è visibile, mantenendo il bottone aperto fino a un eventuale gesto esplicito di richiusura o cambio d’abito. Verificare anche la reazione a Barbara (righe 125–148): se Sara richiude effettivamente la camicetta, aggiornare lo stato da quel momento. Non modificare gli effetti della scelta originale.
 - **Stato:** segnalata dall’autore; da verificare visivamente e correggere, non applicata.
 
+### N-026 — Giorno 13: sei settimane di palestra
+- **Classificazione:** Contraddizione temporale certa; priorità media.
+- **Evidenze:** [giorno 13, righe 184–188](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L184-L188): Simon dice «Six weeks ago you couldn't find this building». Il primo allenamento di Sara è il giorno 2, non sei settimane prima; il giorno 13 è undici giorni dopo.
+- **Correzione proposta:** Sostituire con «Less than two weeks ago» o un riferimento al primo allenamento.
+- **Stato:** da approvare; non applicata.
+
+### N-027 — Giorno 13: Josh al lavoro tutte le sere fino alle otto
+- **Classificazione:** Contraddizione temporale se letta letteralmente; priorità media.
+- **Evidenze:** [giorno 13, righe 254–286](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L254-L286) e [giorno 13, righe 571–590](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L571-L590): si afferma più volte che Josh ha lavorato ogni sera fino alle otto per sei settimane. Nelle giornate precedenti è a casa prima in varie occasioni (giorno 5, rientro 19:15; giorno 8, già a casa alle 19:40); il giorno 6 esce con Sara e Joanie. La durata complessiva del progetto Harrow non è contestata.
+- **Correzione proposta:** Mantenere le sei settimane di lavoro, ma sostituire «every night until eight» con «so many late nights», «most evenings» o formule equivalenti; adeguare anche la difesa di Sara («I ate dinner alone. Every night»).
+- **Stato:** da approvare; non applicata.
+
+### N-028 — Giorno 13: Magnus e la porta del romanzo
+- **Classificazione:** Incoerenza di diramazione; priorità media.
+- **Evidenze:** [giorno 13, righe 335–345](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L335-L345): Sara dice che sta ancora cercando di capire cosa ci sia dietro la porta. Se ha scelto di scrivere il giorno 7 ([giorno 7, righe 104–133](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno07.rpy#L104-L133)), la protagonista ha già aperto la porta e trovato una stanza e un uomo. Se ha scritto a pranzo il giorno 11 ([giorno 11, righe 71–81](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno11.rpy#L71-L81)), la stanza e un cassetto sono già descritti, anche senza la scelta del giorno 7.
+- **Correzione proposta:** Condizionare la risposta a ep1_d7_scrive o ep1_d11_pranzo_sola: Sara conosce la stanza ma non sa ancora che cosa significhi o che cosa accadrà. Mantenere l'incertezza originale negli altri rami.
+- **Stato:** da approvare; non applicata.
+
+### N-029 — Giorno 13: Daniel pensa all'articolo da tutta la settimana
+- **Classificazione:** Contraddizione temporale; priorità bassa.
+- **Evidenze:** [giorno 13, righe 455–466](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L455-L466) e [giorno 13, righe 974–978](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L974-L978): Daniel dice di aver pensato all'ultima frase dell'articolo per tutta la settimana, anche nel videoclip. Il pezzo è uscito venerdì mattina ([giorno 12, righe 36–64](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno12.rpy#L36-L64)) e Daniel lo ha letto in ufficio venerdì ([giorno 12, righe 382–388](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno12.rpy#L382-L388)), alla vigilia della festa; nessuna lettura anticipata è mostrata.
+- **Correzione proposta:** Usare «since yesterday» in entrambe le versioni della terrazza.
+- **Stato:** da approvare; non applicata.
+
+### N-030 — Giorno 13: le mani di Simon «questo pomeriggio»
+- **Classificazione:** Contraddizione certa di diramazione; priorità media.
+- **Evidenze:** [giorno 13, righe 625–628](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L625-L628): il pensiero «And Simon's hands, this afternoon» è attivato anche da ep1_d8_tace_simon, un flag del lunedì precedente. Può comparire se sabato Sara ha saltato la palestra o non ha chiesto la correzione con le mani.
+- **Correzione proposta:** Riservare «this afternoon» a ep1_d13_mani_simon; se è attivo soltanto ep1_d8_tace_simon, richiamare la seduta di lunedì senza inventare contatto fisico (il giorno 8 poteva rifiutarlo).
+- **Stato:** da approvare; non applicata.
+
+### N-031 — Giorno 13: il vestito blu della cena aziendale
+- **Classificazione:** Possibile incoerenza di formulazione; priorità bassa.
+- **Evidenze:** [giorno 13, righe 59–62](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L59-L62): Joanie richiama «that navy thing from the company dinner» anche se il giorno 3 Sara poteva aver scelto il nero o il rosso ([giorno 3, righe 100–129](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno03.rpy#L100-L129)). Può intendere il vestito che era tra le opzioni, ma il riferimento sembra attribuirlo alla cena.
+- **Correzione proposta:** Condizionare la battuta alla scelta del giorno 3 oppure dire semplicemente «that navy thing» in ogni ramo.
+- **Stato:** da approvare; non applicata.
+
+### N-032 — Giorno 13: orario del salvataggio del numero di Daniel
+- **Classificazione:** Incoerenza temporale minore.
+- **Evidenze:** [giorno 13, righe 315–318](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L315-L318) e [giorno 13, righe 377–409](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L377-L409): l'incontro con Magnus comincia alle 22:15 e il numero di Daniel viene salvato dopo la conversazione e il ritorno di Daniel. Alle 01:12, il narratore lo descrive come salvato quattro ore prima ([giorno 13, righe 637–672](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L637-L672)); sono trascorse meno di tre ore.
+- **Correzione proposta:** Dire «a number saved earlier that night» o «a few hours ago».
+- **Stato:** da approvare; non applicata.
+
 ## Copertura e prossimi controlli
 
 - Giorno 1: letto integralmente lo script e confrontate le diramazioni interne; una contraddizione narrativa rilevata (N-007), più una incoerenza visiva segnalata dall’autore (N-025). Nessuna verifica visiva indipendente delle CG o esecuzione del gioco.
@@ -202,7 +244,7 @@
 - Giorno 10: letto integralmente lo script e confrontato con i giorni 1–9. Nessuna nuova contraddizione certa; un possibile raccordo (N-021). Il ricordo di Anna Karenina a tre mesi conferma N-011; il racconto della visita a Howard rispetta i flag principali del giorno 9. La descrizione della CG degli oroscopi parla di pomeriggio prima della scena delle 13:10: possibile dettaglio visivo da verificare, non errore narrativo accertato. Nessuna verifica visiva o esecuzione.
 - Giorno 11: letto integralmente lo script e confrontato con i giorni 1–10. Una incoerenza di diramazione e un possibile raccordo (N-022, N-023). Continuità di chiavi, oroscopo del Toro, reazioni all’abbraccio e invito precedente coerente. Nessuna verifica visiva delle CG o esecuzione del gioco.
 - Giorno 12: letto integralmente lo script e confrontato con i giorni 1–11. Una incoerenza condizionale minore (N-024). Verificati i rami dell’articolo, la progressione delle visite di Howard e i principali ricordi delle conversazioni con Simon e Daniel. Nessuna verifica visiva delle CG o esecuzione del gioco.
-- Giorno 13: prima lettura mirata, non esaustiva.
+- Giorno 13: letto integralmente lo script (1009 righe), incluse variante videoclip, montaggio e teaser; confrontato con le giornate precedenti. Sette nuove segnalazioni N-026–N-032, incluse imprecisioni temporali e di diramazione. N-001 già registra il conflitto con il giorno 14 sul contratto Harrow. Nessuna esecuzione del gioco o verifica visiva di CG e filmati.
 - Giorni 14–16: prima lettura mirata, da ripetere giorno per giorno con il nuovo metodo.
 - Giorni 17–24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
 - Da approfondire: telefono dinamico, memoria dei personaggi, condizioni di accesso e conseguenze delle scelte, in particolare giorni 19–24.
