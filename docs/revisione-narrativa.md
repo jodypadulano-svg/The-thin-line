@@ -267,6 +267,18 @@
 - **Correzione proposta:** facoltativa, aggiungere un breve raccordo prima dell'uscita.
 - **Stato:** da valutare; non applicata.
 
+### N-039 — Giorno 19: Joanie apprende nuovamente della lettura del manoscritto
+- **Classificazione:** incoerenza condizionale di dialogo; priorità media.
+- **Evidenze:** giorno 16, scena cena, flag ep2_d16_confida_joanie: Sara racconta la lettura e il confronto con Josh. Giorno 19, righe 206–217: Joanie reagisce come se apprendesse la vicenda per la prima volta, senza distinguere il flag.
+- **Correzione proposta:** nel ramo della confidenza già avvenuta riprendere la conversazione di martedì, mantenendo la funzione narrativa della scena.
+- **Stato:** da approvare; non applicata.
+
+### N-040 — Giorno 19: il conto di Daniel nel racconto a Joanie
+- **Classificazione:** possibile raccordo mancante; priorità bassa.
+- **Evidenze:** giorno 19, righe 493–504: senza ballo Sara introduce un episodio al momento del conto. Nel giorno 18 il ramo privato con ballo rifiutato e senza ep2_d18_ragazzina non mostra un episodio al conto (vedi N-038).
+- **Correzione proposta:** adattare l'inizio del racconto al ramo effettivo, oppure lasciare il riferimento come episodio sottinteso.
+- **Stato:** da valutare; non applicata.
+
 ## Copertura e prossimi controlli
 
 - Giorno 1: letto integralmente lo script e confrontate le diramazioni interne; una contraddizione narrativa rilevata (N-007), più una incoerenza visiva segnalata dall’autore (N-025). Nessuna verifica visiva indipendente delle CG o esecuzione del gioco.
@@ -287,7 +299,8 @@
 - Giorno 16: letto integralmente lo script (263 righe) e confrontato con i giorni precedenti e il calendario narrativo. Confermata N-002: Sara dice a Joanie che Josh ha letto il manoscritto lunedì sera, mentre il giorno 15 Josh precisa che lo ha letto domenica. Nessuna ulteriore contraddizione certa. La reazione di Hugo è condizionata al litigio, la promessa di informare Josh è richiamata nel ramo pertinente, la consegna dei biscotti e il riferimento alla stanza del romanzo riprendono il giorno 14. Il ritiro della teglia è previsto dal calendario; il suo trasferimento dopo il pranzo domenicale è sottinteso, non classificato come errore. Non eseguiti test o verifica visiva; chat dinamiche non rilette integralmente.
 - Giorno 17: letto lo script principale (313 righe), confrontato con giorni 14–16. N-035: possibile raccordo sull’orologio. Continuità del pacco e della cena con Mark confermata. Da verificare le CG comuni dopo la scelta del top da palestra, soprattutto allenamento da sola e uscita. Sottoprogramma ep2_d17_foto_extra e funzioni condivise Howard non analizzati integralmente; nessuna esecuzione o verifica visiva.
 - Giorno 18: esaminato lo script e confrontati i principali antecedenti; confermate N-003 e N-004, già registrate. Nuove N-036–N-038. V-001 (invito Magnus) resta aperta. Nessuna esecuzione o verifica visiva di CG e video; non tutte le funzioni condivise e chat sono state rilette.
-- Giorni 19–24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
+- Giorno 19: esaminato lo script principale (719 righe), confrontato in particolare con giorni 10 e 16–18. N-039 e N-040. V-001 resta aperta: l'appuntamento con Magnus è dato per acquisito anche senza pranzo con Daniel. Raccordo Jacob coerente con il retroscena del giorno 16; non analizzati integralmente i sottoprogrammi degli occhiolini, la convocazione Barbara e le chat dinamiche. Nessuna esecuzione o verifica visiva.
+- Giorni 20–24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
 - Da approfondire: telefono dinamico, memoria dei personaggi, condizioni di accesso e conseguenze delle scelte, in particolare giorni 19–24.
 - Giorni 25 e successivi: esclusi da questa revisione.
 
