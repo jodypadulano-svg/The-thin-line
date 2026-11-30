@@ -291,6 +291,24 @@
 - **Correzione proposta:** precisare «Still thinking about his question» o «the question», salvo riferimento intenzionale a una domanda diversa.
 - **Stato:** da valutare; non applicata.
 
+### N-043 — Giorno 21: risposta di Jacob al messaggio sbagliato
+- **Classificazione:** contraddizione condizionale certa; priorità media.
+- **Evidenze:** righe 301–305: il messaggio varia secondo ep2_d19_ballo_jacob. Righe 409–411 e 439–441: Jacob e Sara rispondono sempre come se il messaggio riguardasse il ballo.
+- **Correzione proposta:** differenziare entrambe le risposte secondo il flag del ballo.
+- **Stato:** da approvare; non applicata.
+
+### N-044 — Giorno 21: Joanie ricorda la conversazione sulle mani di Jacob anche se Sara l'ha rifiutata
+- **Classificazione:** contraddizione condizionale; priorità media.
+- **Evidenze:** giorno 20, righe 295–306: Sara può rifiutare di parlare di Jacob. Giorno 21, righe 126–129: basta la visita a Joanie per attivare il ricordo della conversazione sulle mani.
+- **Correzione proposta:** registrare la scelta effettiva del giorno 20 e distinguere il dialogo.
+- **Stato:** da approvare; non applicata.
+
+### N-045 — Giorno 21: mercoledì di Josh dato per certo
+- **Classificazione:** possibile raccordo mancante; priorità bassa.
+- **Evidenze:** giorno 20, righe 368–374: Josh dice che ci penserà riguardo a Dungeons and Dragons. Giorno 21, riga 478: Sara considera già mercoledì una serata libera.
+- **Correzione proposta:** mostrare la conferma di Josh o formulare il pensiero come ipotesi.
+- **Stato:** da valutare; non applicata.
+
 ## Copertura e prossimi controlli
 
 - Giorno 1: letto integralmente lo script e confrontate le diramazioni interne; una contraddizione narrativa rilevata (N-007), più una incoerenza visiva segnalata dall’autore (N-025). Nessuna verifica visiva indipendente delle CG o esecuzione del gioco.
@@ -313,7 +331,8 @@
 - Giorno 18: esaminato lo script e confrontati i principali antecedenti; confermate N-003 e N-004, già registrate. Nuove N-036–N-038. V-001 (invito Magnus) resta aperta. Nessuna esecuzione o verifica visiva di CG e video; non tutte le funzioni condivise e chat sono state rilette.
 - Giorno 19: esaminato lo script principale (719 righe), confrontato in particolare con giorni 10 e 16–18. N-039 e N-040. V-001 resta aperta: l'appuntamento con Magnus è dato per acquisito anche senza pranzo con Daniel. Raccordo Jacob coerente con il retroscena del giorno 16; non analizzati integralmente i sottoprogrammi degli occhiolini, la convocazione Barbara e le chat dinamiche. Nessuna esecuzione o verifica visiva.
 - Giorno 20: letto lo script principale (488 righe), confrontato con gli antecedenti pertinenti. N-041 e N-042; confermata N-006, V-001 resta aperta. Il riferimento di Magnus alla risposta del giorno 13 è correttamente condizionato. Da verificare disponibilità delle varianti verdi delle CG (d20_abito_se ripiega sull'originale). Nessuna esecuzione, verifica visiva o analisi completa delle chat e scene condivise.
-- Giorni 21–24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
+- Giorno 21: letto integralmente lo script principale (531 righe), confrontato con il giorno 20 e i riferimenti ai giorni precedenti. N-043–N-045. Da verificare anche i riferimenti a messaggi fuori scena e la continuità con le chat dinamiche. Nessuna esecuzione o verifica visiva.
+- Giorni 22–24: prima scansione mirata dei riferimenti temporali e di alcune diramazioni; analisi sistematica non ancora conclusa.
 - Da approfondire: telefono dinamico, memoria dei personaggi, condizioni di accesso e conseguenze delle scelte, in particolare giorni 19–24.
 - Giorni 25 e successivi: esclusi da questa revisione.
 
