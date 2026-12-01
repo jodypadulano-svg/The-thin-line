@@ -630,3 +630,7 @@ Ogni nuova voce avrà un identificativo stabile, classificazione (contraddizione
 ### N-110 — Scheda di Howard: 63 anni (vademecum O1)
 - **Stato:** segnalata. Il gioco usa già 64 anni; aggiunta una nota nella scheda, da allineare con Jody.
 
+### N-111 — «Josh» scritto a mano in notifiche, retroscena e anteprime
+- **Evidenze:** trovate da tools/controlli_coerenza.py: 14 stringhe visibili al giocatore (motivi dei punteggi ai giorni 18, 21, 22; retroscena di Howard al giorno 12; due anteprime dell'episodio 2 al giorno 13).
+- **Stato:** sistemata. Tutte usano [nome_compagno].
+

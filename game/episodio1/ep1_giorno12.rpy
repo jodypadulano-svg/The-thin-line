@@ -166,7 +166,7 @@ label ep1_d12_howard:
                 rs "On some days there's a small pencil mark. A «J» and a time. «J 21». «J 20». «J 19:30»."
                 rs "Every evening [nome_compagno] has come home late this month, through the wall, on the stairs. Howard has written it down."
                 rs "Tonight he writes «J 20». Then he smiles at the kitten. No hurry. There'll be another late evening. There always is."
-                $ retroscena("howard", "He keeps a calendar of the evenings Josh comes home late. He's in no hurry.")
+                $ retroscena("howard", "He keeps a calendar of the evenings [nome_compagno] comes home late. He's in no hurry.")
                 call fine_retroscena
     return
 

@@ -1,0 +1,14 @@
+# Frasi vietate perché contraddicono il vademecum o il canone approvato.
+# Formato: espressione regolare | motivo. Una riga per regola; # per i commenti.
+# Aggiungere una riga ogni volta che si corregge un errore di canone, così non torna.
+
+\bTaurus\b                                  | Sara è nata l'11 novembre: Scorpione (A1, N-077)
+sixty-three                                 | Howard ha 64 anni (O1, N-075, N-078)
+\bmid-thirties\b                            | Daniel ha 43 anni (D1, N-062)
+woman she noticed at the table: forties     | Emma ha 33 anni (E1, N-063)
+He's not very tall                          | Simon è alto 184 cm (S1, N-061)
+level with her shoulder                     | Howard e Sara sono alti entrambi 165 cm (A1, O1, N-088)
+\bher husband asleep\b                      | la protagonista del romanzo è fidanzata, non sposata (N-067)
+hundred and twenty                          | il romanzo ha circa cinquanta pagine (T-027)
+since we were at school                     | Sara e Joanie si conoscono dal college (N-089)
+every week since September                  | Josh conosce Mark dal giorno 16 (N-066, N-096)

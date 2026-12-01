@@ -722,7 +722,7 @@ label ep1_teaser:
         if fatto("ep1_howard_caffe") in ("si", "forse") or howard_visite >= 2:
             _anteprime.append((
                 "Episode 2 preview: a sketch of the green door ajar on the landing, two cups on a tray",
-                "Josh works late again. And next door, the coffee is already on.",
+                "[nome_compagno] works late again. And next door, the coffee is already on.",
                 "images/cg/ep2/teaser_howard.webp",
             ))
         if fatto("ep1_d10_bottone_aperto") or fatto("ep1_aperitivo_accettato"):
@@ -734,7 +734,7 @@ label ep1_teaser:
         if not _anteprime:
             _anteprime.append((
                 "Episode 2 preview: a sketch of a candlelit table for two, a hand near a small box in a jacket pocket",
-                "Josh has booked a table. He's been planning something.",
+                "[nome_compagno] has booked a table. He's been planning something.",
                 "images/cg/ep2/teaser_josh.webp",
             ))
         if fatto("ep1_d13_biglietto"):

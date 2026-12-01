@@ -273,15 +273,15 @@ label ep2_d21_colpa:
                 sp "Joanie and [nome_compagno]. On their own. I don't know what she'd say. I don't know what he'd say back."
                 "Let Joanie talk to him." (acceleratore=True):
                     $ segna("ep2_d21_joanie_parla_josh")
-                    $ interest("amica", 2, "Sara trusted her with Josh.")
-                    $ corruption(1, "Sara let Joanie talk to Josh.")
+                    $ interest("amica", 2, "Sara trusted her with [nome_compagno].")
+                    $ corruption(1, "Sara let Joanie talk to [nome_compagno].")
                     s "...Okay. Talk to him. But Jo. Be kind."
                     ch "I'm always kind. I'm just kind in unexpected directions."
                     n "She squeezes Sara's hands once, hard, and lets go, and is herself again, reaching for an almond croissant as if nothing has been decided."
                     sp "Something's been decided."
                 "«No, Jo. Not him.»":
                     $ segna("ep2_d21_joanie_fermata")
-                    $ confidence(1, "Sara kept Josh out of it.")
+                    $ confidence(1, "Sara kept [nome_compagno] out of it.")
                     s "No, Jo. Not him. Whatever this is, it's mine to deal with."
                     ch "Fair. The offer doesn't expire. Like a really good coupon."
                     n "That's the rule. If Sara doesn't want to, Joanie doesn't mind. She means it. She also, Sara notices, doesn't say she'll forget it."

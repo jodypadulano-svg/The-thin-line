@@ -9,7 +9,7 @@
 init python:
     discorso("amica_intro", "amica", ESTRANEI)
     discorso("amica_a1", "amica", CONOSCENTI)
-    discorso("amica_a2", "amica", CONOSCENTI, se="fatto('ep2_shopping_joanie_vigilia') == giorno", argomento="The shopping trip", scade="aperta_da >= 1")
+    discorso("amica_a2", "amica", CONOSCENTI)  ## generica: il flag della vigilia non veniva mai impostato
     discorso("amica_a3", "amica", CONOSCENTI)
     discorso("amica_a4", "amica", CONOSCENTI)
     discorso("amica_a5", "amica", CONOSCENTI)
@@ -183,7 +183,7 @@ label chat_amica_a2:
     label tel_chat_amica_a2_1:
     if telefono_minuti_blocco("tel_chat_amica_a2_1", "invia", 1):
         return
-    $ msg("sara", "I need a dress for Saturday and everything I own is beige.")
+    $ msg("sara", "I need a new dress and everything I own is beige.")
     return
 
 label chat_amica_a2_1:
@@ -191,7 +191,7 @@ label chat_amica_a2_1:
     if telefono_minuti_blocco("tel_chat_amica_a2_1_1", "ricevi", 2):
         return
     $ msg("amica", "FINALLY. I've been waiting years for this message")
-    $ msg("amica", "tomorrow after work. the mall. I'm choosing. you're not allowed to say «too short»")
+    $ msg("amica", "one of these days after work. the mall. I'm choosing. you're not allowed to say «too short»")
     label tel_chat_amica_a2_1_2:
     if telefono_minuti_blocco("tel_chat_amica_a2_1_2", "scelta"):
         return

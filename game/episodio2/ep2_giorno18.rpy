@@ -333,7 +333,7 @@ label ep2_d18_premio:
     ## seducente. Ha capito che prevalere su Josh è ciò che eccita Daniel, e glielo regala.
     $ segna("ep2_d18_sfotto_josh")
     $ interest("daniel", 3, "Sara joined in, and gave him exactly what he wanted.")
-    $ corruption(3, "Sara mocked Josh for Daniel, on purpose.")
+    $ corruption(3, "Sara mocked [nome_compagno] for Daniel, on purpose.")
     sp "That's what he wants. Not me laughing. Me choosing. Him over [nome_compagno]."
     sp "Just once. I can give him that."
     if renpy.loadable("images/video/ep2/d18_06c_premio.webm"):
@@ -360,12 +360,12 @@ label ep2_d18_professionale:
     menu:
         sp "He's talking about [nome_compagno]."
         "Laugh.":
-            $ interest("daniel", 1, "Sara laughed at his joke about Josh.")
+            $ interest("daniel", 1, "Sara laughed at his joke about [nome_compagno].")
             n "It comes out before she can stop it. A short laugh, into her napkin."
             da "There. You see? You're allowed."
             sp "I shouldn't have laughed. It was funny, though. That's the worst part."
         "«Don't talk about him like that.»":
-            $ confidence(1, "Sara stopped Daniel mocking Josh.")
+            $ confidence(1, "Sara stopped Daniel mocking [nome_compagno].")
             s "Don't talk about him like that. Not to me."
             da "Fair enough. Not to you."
             n "He says it as if he were writing it down somewhere, to be looked at later."
@@ -386,8 +386,8 @@ label ep2_d18_privato:
         "«Go on, then. What else did he do?»" if sara_corruption > 25:
             ## Non lo confessa: lo fa capire con una battuta (24/11).
             $ segna("ep2_d18_lascia_proseguire")
-            $ interest("daniel", 2, "Sara let him go on about Josh.")
-            $ corruption(2, "Sara let Daniel go on about Josh, and liked it.")
+            $ interest("daniel", 2, "Sara let him go on about [nome_compagno].")
+            $ corruption(2, "Sara let Daniel go on about [nome_compagno], and liked it.")
             s "Go on, then. What else did he do? I've got until two."
             n "Daniel's eyebrows lift, just slightly. It's the first time she has seen him surprised. He hides it quickly, but she saw."
             da "He thanked me. After I told him. He thanked me for the chance to do it again."
@@ -397,11 +397,11 @@ label ep2_d18_privato:
             da "You didn't have to. You asked for more."
             sp "I did. I asked for more."
         "Laugh.":
-            $ interest("daniel", 1, "Sara laughed at his joke about Josh.")
+            $ interest("daniel", 1, "Sara laughed at his joke about [nome_compagno].")
             n "She laughs into her glass. She doesn't look away while she does it."
             da "That's better."
         "«Don't talk about him like that.»":
-            $ confidence(1, "Sara stopped Daniel mocking Josh.")
+            $ confidence(1, "Sara stopped Daniel mocking [nome_compagno].")
             s "Don't. Not to me."
             da "As you like."
             n "He doesn't apologise. He just lets the silence sit there until she's the one who wants to fill it."

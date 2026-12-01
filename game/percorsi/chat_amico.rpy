@@ -7,11 +7,12 @@
 ## le sue chat restano fra amici.
 
 init python:
-    discorso("amico_intro", "amico", ESTRANEI, se="fatto('ep2_preparativi_compleanno_josh')")
+    ## Flag mai impostati sostituiti con fatti veri (controlli_coerenza, 01/12).
+    discorso("amico_intro", "amico", ESTRANEI)
     discorso("amico_a1", "amico", ESTRANEI)
     discorso("amico_a2", "amico", CONOSCENTI)
     discorso("amico_a3", "amico", CONOSCENTI)
-    discorso("amico_a4", "amico", CONOSCENTI, se="giorno >= 17 and fatto('ep2_serata_amici_giorno') == giorno - 1", argomento="The night out with everyone", scade="aperta_da >= 1")
+    discorso("amico_a4", "amico", CONOSCENTI, se="giorno == 17", argomento="The night out with everyone", scade="giorno > 17")  ## la cena del giorno 16
     discorso("amico_a5", "amico", CONOSCENTI)
     discorso("amico_a6", "amico", CONOSCENTI)
     discorso("amico_a7", "amico", CONOSCENTI)
@@ -29,7 +30,7 @@ label chat_amico_intro:
     label tel_chat_amico_intro_1:
     if telefono_minuti_blocco("tel_chat_amico_intro_1", "invia", 1):
         return
-    $ msg("sara", "Hey Darius, it's Sara. [nome_compagno]'s birthday is next month. Help me plan something?")
+    $ msg("sara", "Hey Darius, it's Sara. [nome_compagno]'s birthday is in February. I know it's ages away. Help me plan something?")
     return
 
 label chat_amico_intro_entrata:

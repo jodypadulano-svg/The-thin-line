@@ -260,7 +260,7 @@ label ep2_d22_josh:
             $ segna("ep2_d22_irritata_josh")
             $ interest("josh", -3, "Sara couldn't hide it: he just took it.")
             $ interest("daniel", 1, "Daniel said it in front of everyone, and she heard it.")
-            $ corruption(1, "Sara was angry with Josh, not with Daniel.")
+            $ corruption(1, "Sara was angry with [nome_compagno], not with Daniel.")
             $ via_cg()
             $ cg("Sara standing up from the sofa with her arms folded, looking down at Josh, who looks up at her, stricken", "images/cg/ep2/d22_c4_irritata.webp")
             s "You said «yes, she does»."

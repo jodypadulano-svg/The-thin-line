@@ -74,3 +74,8 @@ T-009 è una discrepanza verificata fra commento e implementazione; le altre ric
 | T-033 | sistemata (01/12). Chat Howard A3: tolto l'orario 17:00–20:30, mai compreso nelle sessioni serali; Sara parla delle lasagne al passato («smelled amazing earlier»). |
 | T-034 | sistemata (01/12). Chat Howard B5: legata alla sera del giorno 16 se Joanie ha ordinato il pacco (il flag precedente non veniva mai impostato); Sara chiede di tenere d'occhio il corriere «tomorrow». |
 | T-035 | sistemata (01/12). Chat Howard B2: «More than once. Never properly. Margaret…», compatibile con Lorna dei giorni 11–12. |
+| T-036 | sistemata (01/12, trovata da tools/controlli_coerenza.py). Introduzione di Darius: non dipende più da un flag mai impostato; il compleanno di Josh è «in February» (vademecum F1). |
+| T-037 | sistemata (01/12, idem). Chat Darius A4: legata alla sera del giorno 17, dopo la cena del giorno 16. |
+| T-038 | sistemata (01/12, idem). Chat Joanie A2: resa generica («I need a new dress», «one of these days after work»). |
+| T-039 | sistemata (01/12, idem). Chat Simon A1: il giorno dopo ogni allenamento reale (14, 16, 18, 21 se c'è stata la palestra del 20, 24). |
+
