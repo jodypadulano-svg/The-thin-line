@@ -34,3 +34,43 @@ Priorità del prossimo controllo: calendario, scadenze degli argomenti, prerequi
 | T-017 | telefono_temporizzato.rpy:76–80; telefono.rpy:250–256 | Una chat già verificata può proseguire dopo che il prerequisito narrativo è cessato, se non ha una scadenza esplicita. | Aggiungere scadenze specifiche per eventi e introduzioni obsolete. |
 
 T-009 è una discrepanza verificata fra commento e implementazione; le altre richiedono conferma di raggiungibilità o della specifica. Controllati estratti di tutte le sezioni A/B e le funzioni centrali di disponibilità, ripresa e ingresso. Non ancora lettura integrale di ogni battuta, verifica di tutti i chiamanti o esecuzione dei test. Non dichiarare audit integrale concluso.
+
+## Stato delle correzioni
+
+| ID | Stato |
+|---|---|
+| T-001 | sistemata (01/12). Sara chiede consiglio perché non trova un tempo regolare per scrivere, non più «only on weekends». |
+| T-002 | sistemata (01/12). Dal giorno 17 tre battute dell'introduzione «le cinquanta pagine» non chiedono più conferma della ricezione; la chat non scade, perché rompe il ghiaccio con Magnus. |
+| T-003 | sistemata (01/12). Il brunch di Joanie diventa un invito senza data («one of these Sundays»); tolto il pranzo inesistente con i genitori di Sara. |
+| T-004 | sistemata (01/12). L'invito a cena a Darius diventa «Some night soon.», senza un sabato mai messo in calendario. |
+| T-005 | sistemata (01/12). La visita di Howard per il rubinetto resta senza data né orario («one evening before seven» / «whenever suits you both»). |
+| T-006 | sistemata (01/12). La playlist di Simon si prova «next time», non «tomorrow». |
+| T-007 | sistemata (01/12). Sara dice a Daniel «You haven't read a line of my book.»: lui ha letto solo l'articolo. |
+| T-011 | sistemata (01/12). Daniel capisce gli uomini dei racconti di Sara «from the way you talk about them», non dalla prima pagina che non ha mai letto. |
+| T-008 | verificata (01/12): intenzionale. La specifica del 25/11 (§12.1) vuole Casual senza gradino; l'introduzione, sempre prima, porta ai conoscenti. Nessuna modifica. |
+| T-009 | sistemata (01/12, scelta A di Jody). Resta una chat nuova al giorno per contatto; corretti commento del codice e specifica §12.1. |
+| T-010 | verificata (01/12): non è un problema. La Flirt non ricambiata di Magnus è editore_n1 in argomenti_editore.rpy; il motore la propone per prima. |
+| T-012 | sistemata (01/12). La scelta diventa «Not dumped. But [nome_compagno] says I live in my laptop.»; Simon ricorda pagina cinquantuno se ne avevano parlato al Lantern; Sara parla del romanzo come di un lavoro in corso. |
+| T-013 | sistemata (01/12). Il consiglio sul top rosso o bianco è «for work», senza «tomorrow». |
+| T-014 | sistemata (01/12). Le notti di videogiochi di Josh con Darius diventano un'abitudine al presente, senza data. |
+| T-015 | sistemata (01/12). Il caffè con Howard diventa «one of these days» / «Just say when.»; il flag howard_caffe_domenica resta per usi futuri. |
+| T-016 | verificata (01/12): non raggiungibile oggi. Le nove sessioni a orario (giorni 14–22) sono tutte serali, una al giorno; aggiunto un commento d'avviso nel codice. |
+| T-017 | sistemata (01/12). Aggiunta la scadenza a cinque chat ad argomento con una finestra di giorni (amica_t1, amico_t1, editore_t2, howard_t8, howard_t9): se lasciate a metà si chiudono quando la finestra finisce. |
+| T-018 | sistemata (01/12). Simon non fa più escursioni il sabato mattina: «Saturday mornings I'm at the open gym», coerente con l'invito del giorno 8; la domenica resta «sacred». |
+| T-019 | sistemata (01/12). Chat Jacob C1: il jukebox «still plays the one song»; alla domanda «What does it want?» Jacob risponde «just that one». |
+| T-020 | sistemata (01/12). Chat Jacob A7: «Still writing. A novel, actually. A publisher's reading it.» |
+| T-021 | sistemata (01/12). Chat Jacob B3: la bugia «one night» resta; Sara la smaschera in un pensiero (con o senza il tradimento detto al Lantern). |
+| T-022 | sistemata (01/12). Chat Jacob D1: la mano sulla nuca diventa un ricordo («I keep remembering…» / «four years and I still know where it went»). |
+| T-023 | decisa (Jody, 01/12, opzione a). Chat Jacob D2: Jacob può rivelare da sé le altre donne; aggiornata la scheda di Jacob. |
+| T-024 | sistemata (Jody, 01/12, opzione b). L'introduzione di Barbara non dipende più da ep2_pezzo_extra_inviato_barbara (mai impostato) e si apre quando Sara ha il suo numero (giorno 18): Sara cita «things that can't wait until morning». Poi (stesso giorno) sistemate allo stesso modo anche A1 (scadenza generica, «the morning or the night before»), A3 (la riunione del mercoledì), A4 (le foto del giorno 17, solo senza il trucco glamour: niente più foto da rifare, «Next time, darker lipstick») e B3 (un'intervista generica, «Next time: the black dress»). |
+| T-025 | sistemata (01/12). Chat Barbara T1: «It took me since the cheese festival» invece di «six weeks». |
+| T-026 | sistemata (01/12). Chat Barbara D1: «I'm still in my office. Everyone's gone home…», coerente con le sessioni serali. |
+| T-027 | sistemata (01/12). Introduzione Daniel: le pagine sono «about fifty», non centoventi. |
+| T-028 | sistemata (01/12). Chat Daniel A5: «never in the office on Monday mornings» (il giorno 22 Daniel è alla riunione del lunedì). |
+| T-029 | sistemata (01/12). Chat Daniel A8: legata alla sera del giorno 22 (il flag precedente non veniva mai impostato) e riscritta sul nano invece del telecomando caduto. |
+| T-030 | sistemata (01/12). Chat Daniel C2: Sara chiede «Where do you go when you don't want to be found?» invece di citare un posto mai nominato. |
+| T-031 | sistemata (01/12). Chat Daniel D2: «I'm at a dinner», coerente con le sessioni serali. |
+| T-032 | sistemata (01/12). Chat Howard A2: «I could come round one evening» (residuo di T-005). |
+| T-033 | sistemata (01/12). Chat Howard A3: tolto l'orario 17:00–20:30, mai compreso nelle sessioni serali; Sara parla delle lasagne al passato («smelled amazing earlier»). |
+| T-034 | sistemata (01/12). Chat Howard B5: legata alla sera del giorno 16 se Joanie ha ordinato il pacco (il flag precedente non veniva mai impostato); Sara chiede di tenere d'occhio il corriere «tomorrow». |
+| T-035 | sistemata (01/12). Chat Howard B2: «More than once. Never properly. Margaret…», compatibile con Lorna dei giorni 11–12. |

@@ -10,7 +10,7 @@
 ## Decisions with Jody:
 ## - 19/11 Q&A: no locksmith, the keys turn up on day 11 (Howard, I20).
 ## - 20/11: Howard lives next door, a shared wall with the bedroom.
-## Reviewed with Jody on 21/11/2026: horoscopes, Madame Celeste and Sara a Taurus
+## Reviewed with Jody on 21/11/2026: horoscopes, Madame Celeste and Sara a Scorpio (N-077: nata l'11 novembre, vademecum A1)
 ## confirmed; Jessica arrived after Sara; margin note kept; bedspring ending kept.
 ## Game text in English; comments in Italian.
 ## CG: docs/prompt-immagini/inquadrature-giorno-10.md. Finché mancano,
@@ -93,8 +93,8 @@ label ep1_d10_barbara:
     else:
         $ cg("Sara at her desk in the afternoon, blouse buttoned to the collarbone, chin in her hand, writing horoscopes with a half-guilty, half-amused smile, the open folder beside her", "images/cg/ep1/d10_02_oroscopi.webp")
     n "Aries gets a promotion. Gemini gets an unexpected phone call. Leo, for no reason at all, should beware of pigeons."
-    n "By the time she reaches Taurus, her own sign, she's almost enjoying herself."
-    n "{i}Taurus. Something you thought you had lost is closer than you think. It will come back to you sooner than you expect, and it will not come alone.{/i}"
+    n "By the time she reaches Scorpio, her own sign, she's almost enjoying herself."
+    n "{i}Scorpio. Something you thought you had lost is closer than you think. It will come back to you sooner than you expect, and it will not come alone.{/i}"
     sp "Very mysterious. Madame Celeste would be proud."
     sp "If only it worked for keys."
     return

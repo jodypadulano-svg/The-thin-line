@@ -130,7 +130,7 @@ label ep2_d18_redazione:
         je "It's not very you either. Or it's very you and nobody knew."
     else:
         je "You look like you're about to ask the photographer a question."
-    s "I was."
+        s "I was."
     if fatto("ep2_d18_pranzo_daniel_confermato") and not fatto("ep2_d18_pranzo_annullato"):
         n "Sara checks the time in the corner of the screen. Then again, four minutes later."
         if fatto("ep2_d18_top_nero"):
@@ -195,8 +195,9 @@ label ep2_d18_pranzo_daniel:
     da "He hasn't said a word to me about them. Not one. That's how I know he's read them."
     s "Is that good?"
     da "Magnus talks about the books he doesn't care about. The ones he wants, he keeps to himself. Like a man with a good bottle."
-    da "What happens to her? Your girl on the terrace."
-    sp "He remembers the terrace. Of course he does."
+    ## N-087: Daniel non ha letto le pagine; conosce solo la porta (giorno 3).
+    da "What happens to her? Your woman with the door."
+    sp "He remembers the door. Of course he does."
     s "She has a choice to make."
     da "And she makes it?"
     s "On page fifty."
@@ -234,6 +235,11 @@ label ep2_d18_pranzo_daniel:
     if fatto("ep2_d18_ballo"):
         $ musica("ristorante")
         $ vai("ristorante", "Ristorante Verde — 1:55 p.m.")
+        ## N-038: il conto (se non già mostrato) e il blazer lasciato sulla sedia per il ballo.
+        if not fatto("ep2_d18_ragazzina"):
+            n "Daniel settles the bill on the way out, without breaking his stride."
+        if fatto("ep2_d18_top_nero"):
+            n "Sara takes her blazer from the back of the chair. She doesn't put it on until the door."
         if fatto("ep2_d18_sfotto_josh"):
             $ cg("Daniel walks Sara to the restaurant door with his hand on her back", "images/cg/ep2/d18_uscita_daniel_mano_schiena.png")
             n "He walks her to the door of the restaurant with his hand at the small of her back, the whole way, as if the corridor belonged to him. She lets it stay there."
@@ -276,7 +282,11 @@ label ep2_d18_ragazzina:
     $ via_cg()
     $ cg("Sara with her elbows on the table and her chin in her hands, beaming, leaning toward Daniel as she talks", "images/cg/ep2/d18_05c_raggiante.webp")
     n "Then the words start and she can't stop them. Elbows on the table, chin in her hands. The website photo. The yellow slip under her monitor. Fifty pages sent at midnight, with her own name at the bottom."
-    s "And Jess said my portrait looks like I'm about to ask the photographer a question. Which I was. I was going to ask him if I could—sorry. I'm talking too much."
+    ## N-037: Sara riferisce la battuta che Jessica ha detto davvero.
+    if fatto("ep2_d17_glamour"):
+        s "And Jess said my portrait isn't very me. Or it's very me and nobody knew. I don't know which is worse—sorry. I'm talking too much."
+    else:
+        s "And Jess said my portrait looks like I'm about to ask the photographer a question. Which I was. I was going to ask him if I could—sorry. I'm talking too much."
     da "You're not."
     s "I am. I can hear myself."
     da "Then keep going. I want to hear the rest."
@@ -646,6 +656,10 @@ label ep2_d18_howard:
             $ interest("howard", 2, "Sara came round on Thursday evening.")
             $ howard_visite += 1
             $ segna("ep2_d18_visita_howard")
+            ## N-036: le scene da Howard presuppongono la camicetta crema; con top o vestito Sara si cambia.
+            if fatto("ep2_d18_top_nero") or fatto("ep2_d18_vestito_grigio"):
+                s "Give me two minutes, Howard."
+                n "She drops her bag inside and swaps the work outfit for a cream blouse and jeans. Something for a neighbour's flat, not for a newsroom."
             if howard_visite <= 2:
                 call ep2_d18_howard_tazze
             elif howard_visite == 3:
@@ -715,7 +729,7 @@ label ep2_d18_howard_ragu:
     $ cg("Howard's small kitchen: Sara at the stove with a wooden spoon, Howard behind her, his hands over hers on the spoon", "images/cg/ep2/d18_13_ragu.webp")
     n "Howard's kitchen smells of onions and red wine. A pot the size of a bucket is already ticking on the stove."
     ho "Slowly. Always the same way. You stir it like you're telling it a secret."
-    n "He stands behind her and puts his hands over hers on the spoon. He's not tall. His chin is about level with her shoulder, and his eyes are a good deal lower than that."
+    n "He stands behind her and puts his hands over hers on the spoon. He's no taller than she is. His chin is close to her shoulder, and his eyes are a good deal lower than that."
     ho "My mother had a figure like yours. Well. Not quite like yours. Nobody has a figure quite like yours."
     if complesso_crocerossina:
         sp "I should say something. Move. Why am I still stirring?"

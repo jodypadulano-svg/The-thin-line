@@ -16,3 +16,5 @@ Scheda narrativa approvata il 16/11/2026. **Da applicare al gioco in un lotto su
 - **Ancora aperto:** esatti punti di inserimento, variabili e soglie, modalità del bacio se rifiutato, conseguenze dei bivi, intrecci con gli altri percorsi. Nessuna scena o codice da scrivere ora.
 
 **Aspetto (Jody, 16/11/2026):** **testa rasata**, **massiccio ma non grasso**, sicuro di sé, **pizzetto senza baffi**. 31 anni (24/11/2026).
+
+> **Aggiornamento (Jody, 01/12/2026, T-023):** oltre alla scoperta tramite indagine, a confidenza intima (chat D2) Jacob può offrire spontaneamente di dire a Sara «who and when». La rivelazione resta legata alle scelte del giocatore nella chat.

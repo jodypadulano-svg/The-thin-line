@@ -362,7 +362,7 @@ label ep2_d19_finale:
     $ via_cg()
     $ cg("The same kiss, deeper: Sara's eyes, heavy-lidded now, still on Joanie", "images/cg/ep2/d19_w12d_bacio_vicino.webp")
     n "All of it. Joanie's hand is flat on her own heart."
-    jacob "My place is by the station. It'll be shut by now."
+    jacob "My place is by the station. I closed it early tonight."
     s "What sort of place?"
     jacob "Come and see."
 

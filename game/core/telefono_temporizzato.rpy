@@ -156,6 +156,8 @@ init -4 python:
 
     def _telefono_messaggi_in_entrata():
         """All'inizio della sera: al massimo due messaggi nuovi, in ordine a sorte."""
+        ## T-016: va chiamata solo da sessioni serali. La prima sessione del giorno consuma
+        ## giorno_entrata: una sessione diurna aggiunta in futuro toglierebbe le entrate della sera.
         if store.giorno_entrata == store.giorno:
             return
         store.giorno_entrata = store.giorno

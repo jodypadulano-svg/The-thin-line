@@ -15,8 +15,8 @@ init python:
             "riserva": "prima",
             "scelte": [
                 ## Giorno 1
-                "Button it all the way up.", "Apologize right away.",
-                "Blush and close her blouse", "Decline politely.",
+                "Apologize right away.",
+                "Blush and clutch her collar", "Decline politely.",
                 "Close the laptop and spend the evening with him.",
                 "Cook something nice for him.", "Say yes, excited.",
                 ## Giorno 2
@@ -82,7 +82,7 @@ init python:
             "riserva": "ultima",
             "scelte": [
                 ## Giorno 1
-                "Leave one button open.", "A joke:", "«Thanks... I think.»",
+                "A joke:", "«Thanks... I think.»",
                 "Accept.", "Write for one more hour", "Order a pizza.",
                 "Say yes, with a sigh.",
                 ## Giorno 2
@@ -142,7 +142,7 @@ init python:
                 ## Giorno 24
                 "Give him the fifty pages.", "Offer to help Howard.", "Text Joanie: «Cover for me tonight?»",
                 "Let herself remember them.", "Don't. Don't make it a thing.", "«One more…»", "«I was at Joanie's.»",
-                "«Deal. I'll come more often.»", "Joanie's black top again.", "Sit on his knee.",
+                "«Deal. I'll come more often.»", "Joanie's black top.", "Sit on his knee.",
                 "Rest her head on his shoulder.", "Stay in the spell and play along.", "Admit it.",
                 "Share the blanket.", "Let it be.", "Let him sleep.", "Ask him about himself.", "Hug him goodbye.",
             ],
@@ -152,7 +152,7 @@ init python:
             "riserva": "prima",
             "scelte": [
                 ## Giorno 1
-                "Leave one button open.", "Explain calmly", "Pretend she didn't hear.",
+                "Explain calmly", "Pretend she didn't hear.",
                 "Decline politely.", "Write for one more hour", "Order a pizza.",
                 "Say yes, with a sigh.",
                 ## Giorno 2
@@ -212,7 +212,7 @@ init python:
                 ## Giorno 24
                 "Give him the fifty pages.", "Leave Joanie out of it.", "Let herself remember them.",
                 "Give him the point, and laugh it off.", "«I should get back.»", "«I was at Joanie's.»",
-                "«Deal. I'll come more often.»", "Joanie's black top again.", "Sit on his knee.",
+                "«Deal. I'll come more often.»", "Joanie's black top.", "Sit on his knee.",
                 "Rest her head on his shoulder.", "Stay in the spell and play along.", "Admit it.",
                 "Share the blanket.", "Let it be.", "Let him sleep.", "Ask him about himself.", "Hug him goodbye.",
             ],

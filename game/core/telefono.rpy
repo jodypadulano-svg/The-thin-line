@@ -214,7 +214,7 @@ init -5 python:
         return [d for d in discorsi_disponibili(chiave) if d.argomento]
 
     def discorsi_di_tipo(chiave, tipo):
-        """Una sola chat nuova per tipo al giorno con ogni contatto; gli argomenti non contano."""
+        """Una sola chat nuova al giorno con ogni contatto, di qualunque tipo; gli argomenti non contano (T-009, Jody 01/12)."""
         if store.giorno_tipo.get(chiave) == store.giorno:
             return []
         tutti = [d for d in discorsi_disponibili(chiave) if not d.argomento and d.tipo == tipo]
@@ -429,7 +429,7 @@ default fascia_corrente = 0
 default ultima_entrata = {}
 default giorno_entrata = -1
 default uscite = []                    # [(giorno, chiave, detto_a_josh)]
-default giorno_tipo = {}               # chiave -> ultimo giorno con una chat nuova per tipo
+default giorno_tipo = {}               # chiave -> ultimo giorno con una chat nuova (di qualunque tipo)
 default daniel_tace = False            # Sara lo ha ignorato: non scrive finché non lo cerca lei
 default tel_scrive = None              # chi sta scrivendo, per «typing…»
 default anteprime_chat = {}            # (chiave, tipo) -> (giorno, id della chat proposta)

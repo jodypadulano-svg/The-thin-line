@@ -644,7 +644,7 @@ label chat_ex_c1_1:
     if telefono_minuti_blocco("tel_chat_ex_c1_1_1", "ricevi", 2):
         return
     $ msg("ex", "quiet. smells of lemon and last night")
-    $ msg("ex", "you'd like it. there's a jukebox with a crack down the glass. plays what it wants")
+    $ msg("ex", "you'd like it. there's a jukebox with a crack down the glass. still plays the one song")  ## T-019
     label tel_chat_ex_c1_1_2:
     if telefono_minuti_blocco("tel_chat_ex_c1_1_2", "scelta"):
         return
@@ -658,7 +658,7 @@ label chat_ex_c1_1:
             label tel_chat_ex_c1_1_4:
             if telefono_minuti_blocco("tel_chat_ex_c1_1_4", "ricevi", 1):
                 return
-            $ msg("ex", "slow stuff. it's older than it looks")
+            $ msg("ex", "just that one. it's older than it looks")
         "«I'm not asking to come.»":
             label tel_chat_ex_c1_1_5:
             if telefono_minuti_blocco("tel_chat_ex_c1_1_5", "invia", 1):
@@ -924,14 +924,15 @@ label chat_ex_d1:
     label tel_chat_ex_d1_1:
     if telefono_minuti_blocco("tel_chat_ex_d1_1", "invia", 1):
         return
-    $ msg("sara", "I can still feel your hand on the back of my neck.")
+    ## T-022: un ricordo, non un contatto recente.
+    $ msg("sara", "I keep remembering your hand on the back of my neck.")
     return
 
 label chat_ex_d1_1:
     label tel_chat_ex_d1_1_1:
     if telefono_minuti_blocco("tel_chat_ex_d1_1_1", "ricevi", 1):
         return
-    $ msg("ex", "it's still warm. I haven't washed it")
+    $ msg("ex", "four years and I still know where it went")
     label tel_chat_ex_d1_1_2:
     if telefono_minuti_blocco("tel_chat_ex_d1_1_2", "scelta"):
         return

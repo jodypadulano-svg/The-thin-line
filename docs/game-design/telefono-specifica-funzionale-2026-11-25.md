@@ -110,7 +110,7 @@ La prima realizzazione (commit `98d7e3a`) è stata **ritirata**: grafica cambiat
 
 ### 12.1 Cosa è applicato sul telefono vecchio (25/11, notte)
 - **Tipi** (Jody): Casual, Friendly, Flirt, Sexting. Le 113 chat esistenti sono classificate: A e introduzioni = Casual, B = Friendly, sette B già sensuali = Flirt (Daniel B1 B4 B5, Magnus B3 B4, Jacob B1 B4). Sexting: nessuna chat ancora; un tipo senza chat non si mostra.
-- **Soglie:** Friendly oltre 5, Flirt oltre 15, Sexting dopo un bacio (`bacio_<chiave>`). Una chat nuova per tipo al giorno per contatto; gli argomenti non contano. Anteprima confermabile, uguale per tutto il giorno.
+- **Soglie:** Friendly oltre 5, Flirt oltre 15, Sexting dopo un bacio (`bacio_<chiave>`). Una chat nuova al giorno per contatto, di qualunque tipo; gli argomenti non contano (chiarito da Jody il 01/12, T-009). Anteprima confermabile, uguale per tutto il giorno.
 - **Argomenti:** undici chat legate a un fatto si scelgono per nome; prima chat nuova `howard_t1`, «The sauce on the blouse».
 - **Chat in sospeso:** riprendere, cambiare discorso (raccordo secondo l'ultimo messaggio) o salutare. La chat introduttiva non si può perdere.
 - **Sere 17, 18 e 19:** telefono a orario, con le CG già fatte.

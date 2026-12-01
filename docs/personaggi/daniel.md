@@ -64,3 +64,5 @@ Questa sezione registra le nuove decisioni narrative e le date **provvisorie** d
 - **NON ancora deciso:** se **fin dalla prima notte** Daniel manifesti apertamente la sua personalità dominante e Sara accolga volentieri questa guida, oppure se inizialmente la faccia sentire una regina, desiderata e privilegiata, introducendo la componente di dominio più marcata soltanto dopo. La discussione si è interrotta prima della risposta; non inventare la scelta.
 
 **Stato:** aggiornamento documentale del 19/11/2026; narrativa e condizioni progettuali da recepire nel calendario dinamico e, solo con successiva autorizzazione, nel codice Ren'Py.
+
+> **Nota (01/12/2026):** «sui 35 anni» contrasta con il vademecum D1 (43 anni), che prevale. Nel gioco Daniel è «early forties» (N-062). Da allineare con Jody.

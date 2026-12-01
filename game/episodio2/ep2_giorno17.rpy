@@ -252,7 +252,7 @@ label ep2_d17_palestra:
     $ via_cg()
     $ cg("Sara pauses by the half-open stretching room door", "images/cg/ep2/d17_palestra_02_porta.png")
     n "She walks past the treadmills toward the stretching room. The door is open a hand's width. She sees Joanie's reflection in the wall mirror first. Then Simon moves, close against her, and Sara understands what she's walked in on."
-    n "The night before, she watched Mark and Josh get on as if they'd known each other for years. Now Mark's face comes back to her before she can think what to do."
+    n "The night before, she watched Mark and [nome_compagno] get on as if they'd known each other for years. Now Mark's face comes back to her before she can think what to do."
     menu:
         "Stay for another moment.":
             $ corruption(2, "Sara stayed a moment after discovering Joanie and Simon.")

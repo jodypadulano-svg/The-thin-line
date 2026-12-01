@@ -261,11 +261,11 @@ label chat_amico_a3_2:
     if telefono_minuti_blocco("tel_chat_amico_a3_2_2", "scelta"):
         return
     menu (screen="scelta_telefono"):
-        "«Deal. Come on Saturday.»":
+        "«Deal. Some night soon.»":  ## T-004: senza data, la cena non è in calendario.
             label tel_chat_amico_a3_2_3:
             if telefono_minuti_blocco("tel_chat_amico_a3_2_3", "invia", 1):
                 return
-            $ msg("sara", "Deal. Come on Saturday.")
+            $ msg("sara", "Deal. Some night soon.")
             $ caldo()
             label tel_chat_amico_a3_2_4:
             if telefono_minuti_blocco("tel_chat_amico_a3_2_4", "ricevi", 1):
@@ -439,7 +439,8 @@ label chat_amico_a6:
     label tel_chat_amico_a6_1:
     if telefono_minuti_blocco("tel_chat_amico_a6_1", "invia", 1):
         return
-    $ msg("sara", "Why did [nome_compagno] stay up until 3 playing with you? He was a zombie at breakfast.")
+    ## T-014: un'abitudine, non una notte precisa.
+    $ msg("sara", "Why does [nome_compagno] stay up until 3 playing with you? He's a zombie at breakfast.")
     return
 
 label chat_amico_a6_1:

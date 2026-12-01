@@ -185,7 +185,9 @@ label ep2_d23_magnus:
     $ vai("casa_editrice", "The publishing house — Lunch")
     $ ambiente(None)
     $ musica("magnus")
-    $ cg("Magnus facing Sara across the low table at the publishing house, the stack of fifty pages between them; Sara seen from behind above the shoulders", "images/cg/ep2/d23_c1_magnus.webp")
+    ## N-049: la convocazione di Magnus, arrivata lunedì sera.
+    n "Magnus's email came on Monday night. {i}Tuesday, at lunch, if you can spare it. M.{/i}"
+    $ cg("Magnus facing Sara across the low table at the publishing house, the stack of pages between them; Sara seen from behind above the shoulders", "images/cg/ep2/d23_c1_magnus.webp")
     ed "I'd like to read the rest."
     $ via_cg()
     $ cg("Close-up of Sara's face as Magnus's words register, her cup just entering the frame", "images/cg/ep2/d23_c3_sara.webp")
@@ -209,6 +211,8 @@ label ep2_d23_magnus:
     s "And if I like it the way it is?"
     ed "Then leave it. But read it out loud first."
     n "He rests a finger on the papers until she takes them. This time she picks up the cup, too."
+    ## N-048: la pagina cinquanta è rimasta nel cassetto di Magnus (retroscena del giorno 20).
+    n "Forty-nine pages. If she counted them, she'd find one missing. She doesn't count."
     $ segna("ep2_d23_magnus_responso")
     $ interest("editore", 2, "Magnus wants to read the rest.")
     $ confidence(2, "Magnus wants to read the whole book.")
@@ -322,7 +326,7 @@ label ep2_d23_telefono:
         "Text Darius." if "amico" in contatti() and valore_interest("amico") >= 12:
             call ep2_d23_invito("amico", "Do you fancy a coffee tomorrow evening?", "I'd like that. I'll even let you pick the biscuits.")
         "Text Daniel." if "daniel" in contatti() and valore_interest("daniel") >= 24:
-            call ep2_d23_invito("daniel", "Would you like to go out tomorrow evening?", "Yes. I'll see you tomorrow.")
+            call ep2_d23_invito("daniel", "Would you like to go out tomorrow evening?", "Yes. A jazz club I like. I'll send a car to your corner at eight.")  ## N-109
         "Text Howard." if "howard" in contatti() and valore_interest("howard") >= 14:
             call ep2_d23_invito("howard", "Would it be all right if I came round tomorrow evening?", "Of course. Come to mine.")
         "Put the phone down.":

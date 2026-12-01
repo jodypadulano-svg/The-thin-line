@@ -15,7 +15,8 @@ label ep2_d15_redazione:
     $ musica("redazione")
     $ ambiente("redazione")
     $ cg("Sara and Barbara at the editorial meeting", "images/cg/ep2/d15_01_redazione.webp")
-    n "Barbara has spread Friday's paper across the meeting table. The fold runs right through Sara's byline. Sara smooths it flat with the side of her hand."
+    ## N-082: le riunioni sono il mercoledì (giorno 3); questa è straordinaria.
+    n "Barbara has called everyone to the meeting table, though it isn't Wednesday. She has spread Friday's paper across it. The fold runs right through Sara's byline. Sara smooths it flat with the side of her hand."
     ba "Before we move on. Anything we should go back to from Friday?"
     n "Sara has an idea written in the margin of her notebook. She puts her thumb on the first word."
     menu:
@@ -44,6 +45,9 @@ label ep2_d15_palestra:
     ch "I saved this for you. By sitting on it. People respect that."
     s "People are afraid to ask you to get up."
     ch "Same result."
+    ## N-035: l'orologio avanti di sette minuti, ricordato il giorno 17.
+    n "Simon goes past behind them with a stack of plates and nods at the clock above reception."
+    si "Ignore the clock. It's seven minutes fast. Nobody's fixed it since I started."
     $ cg("Simon demonstrates the elbow angle while Sara does a dumbbell press", "images/cg/ep2/d15_03_manubri.webp")
     n "On the last set, Sara brings the dumbbells down too quickly. Simon comes over and crouches beside the bench, where she can see him without lifting her head."
     si "Try taking three counts on the way down. Here. Watch my elbow."
@@ -184,7 +188,11 @@ label ep2_d15_casa:
     $ segna("ep2_d15_manoscritto_rivisto")
     $ segna("ep2_pagine_magnus")
     $ cg("Sara opens the sent copy of the manuscript", "images/cg/ep2/d15_07_invio.webp")
-    n "{i}Dear Magnus, here are the first fifty pages, as promised. Thank you for asking to see them. Sara Collins.{/i}"
+    ## N-034: se sabato aveva promesso le pagine «tomorrow», Sara riconosce il giorno di ritardo.
+    if fatto("ep1_d13_magnus_pagine"):
+        n "{i}Dear Magnus, here are the first fifty pages, a day later than promised. I wanted the ending to be right. Thank you for asking to see them. Sara Collins.{/i}"
+    else:
+        n "{i}Dear Magnus, here are the first fifty pages, as promised. Thank you for asking to see them. Sara Collins.{/i}"
     $ confidence(2, "Sara sent her manuscript to Magnus.")
     $ interest("editore", 1, "Sara sent Magnus the first fifty pages.")
     n "She opens the sent copy. There it is, under her own name. Someone she hasn't known all her life is going to read past the first page."

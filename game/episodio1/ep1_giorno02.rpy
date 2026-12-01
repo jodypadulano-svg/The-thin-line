@@ -265,7 +265,8 @@ label ep1_d2_palestra:
     ch "And that is Simon. The reason I never skip a session."
     $ cg("Simon explaining an exercise to a client: not very tall, broad shoulders, dark hair, easy smile", "images/cg/ep1/d2_08_simon.webp")
     $ incontra("simon")
-    sp "He's not very tall. But those arms..."
+    ## N-061: Simon è alto 184 cm (vademecum S1).
+    sp "He's tall. And those arms..."
     sp "He's definitely more muscular than [nome_compagno]. Not that it matters."
 
     $ cg("Joanie leaning towards Sara with a sly grin", "images/cg/ep1/d2_09_joanie_ammicca.webp")

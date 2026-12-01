@@ -57,7 +57,11 @@ label ep1_d13_shopping:
     $ musica("aperitivo")
     $ cg("A small, elegant boutique: Joanie holding three dresses up against Sara at once, grinning; Sara laughing, half-protesting, in front of a tall mirror", "images/cg/ep1/d13_01_boutique.webp")
     n "Joanie picks her up at ten on the dot, honks twice, and doesn't let her finish her coffee."
-    ch "Villa of the year. Bosses, clients, money. You are not going in that navy thing from the company dinner."
+    ## N-031: la cena aziendale si cita solo se il giorno 3 Sara ha messo il blu.
+    if fatto("ep1_d3_sobrio"):
+        ch "Villa of the year. Bosses, clients, money. You are not going in that navy thing from the company dinner."
+    else:
+        ch "Villa of the year. Bosses, clients, money. You are not going in that navy thing."
     s "What's wrong with the navy thing?"
     ch "Nothing. That's what's wrong with it."
     n "The boutique is the kind of place Sara walks past and never walks into. Joanie walks into it as if she owned the lease."
@@ -184,7 +188,7 @@ label ep1_d13_simon:
         "«Just tell me. I'll get it.»":
             $ interest("simon", 2, "An hour of squats with Simon.")
             n "He tells her. Twice more. On the fourth try she gets it, and he whistles."
-            si "There. That's a real squat. Six weeks ago you couldn't find this building."
+            si "There. That's a real squat. Less than two weeks ago you couldn't find this building."
             n "She laughs. He's proud of her, she can tell. Like a teacher. Like something more than a teacher, maybe. She doesn't look too closely."
     $ ambiente(None)
     $ nota_sara("simon", "Open gym on Saturday. Simon asked about Joanie a bit too casually.")
@@ -257,7 +261,7 @@ label ep1_d13_festa:
     n "At half past nine someone taps a glass. Daniel is on the third step of the staircase, so he can see everyone and everyone can see him."
     da "I'll be quick, because the wine is better than I am."
     da "Yesterday at eight p.m. we closed the Harrow contract. The biggest in this company's history."
-    n "Applause. [nome_compagno] squeezes her hand so hard it hurts. Six weeks. Every evening. Friday until eight."
+    n "Applause. [nome_compagno] squeezes her hand so hard it hurts. Six weeks. So many late nights. Friday until eight."
     da "I want to thank the team. You know who you are. Every one of you."
     da "To the team."
     n "Glasses rise. [nome_compagno]'s rises a second later than the others. His name doesn't come. It isn't going to."
@@ -283,7 +287,7 @@ label ep1_d13_festa:
             $ interest("josh", 2, "Sara stands up for [nome_compagno] in front of his boss.")
             $ interest("daniel", 1, "Daniel enjoys it when she bites.")
             $ segna("ep1_d13_difende_josh")
-            s "He was there every night until eight. I know, because I ate dinner alone. Every night."
+            s "He was there until eight, most evenings. I know, because I ate dinner alone. Night after night."
             n "It comes out smaller than she wanted. Her voice shakes on «alone»."
             $ cg("Daniel smiles after Sara defends Josh; the clients listen", "images/cg/ep1/d13_daniel_josh_clienti.webp")
             n "A silence. Then Daniel smiles at her, slow and pleased, the way you smile at a puppy that has growled."
@@ -318,7 +322,7 @@ label ep1_d13_festa:
     n "Half an hour later, Daniel finds her by the bookshelves, where she has gone to stop thinking."
     da "There you are. Come. There's someone you should meet. [nome_compagno] tells me you write."
     s "[nome_compagno] tells you...?"
-    da "He talks about you all the time. It's the only interesting thing he talks about. And I read your piece on Friday. «Not bad», I told him."
+    da "He talks about you all the time. It's the only interesting thing he talks about. And I read your piece yesterday. «Not bad», I told him."
     if fatto("ep1_d3_proposta_cinema"):
         da "It was better than «not bad». Ada and Walter. Row F. I'm not going to tell him that."
     else:
@@ -339,7 +343,12 @@ label ep1_d13_festa:
             $ segna("ep1_d13_magnus_entusiasmo")
             s "A novel about a woman who finds a door in her flat. A door that wasn't there before."
             ed "And what's behind it?"
-            s "That's what I'm trying to find out. For three chapters now."
+            ## N-028: se ha già scritto la stanza (giorno 7 o 11), Sara sa cosa c'è ma non cosa significhi.
+            if fatto("ep1_d7_scrive") or fatto("ep1_d11_pranzo_sola"):
+                s "A room. Warm, full of someone else's things. I know that much."
+                s "What I'm trying to find out is what it means. For three chapters now."
+            else:
+                s "That's what I'm trying to find out. For three chapters now."
             ed "Then here's my second question. Does she close it again, after?"
             s "...I don't know yet."
             ed "Good. That's the most honest answer I've heard from a writer in years. Most of them know too much."
@@ -456,7 +465,7 @@ label ep1_d13_terrazza:
     ## La giacca (Jody, 22/11): da dietro, si vedono solo spalle e capelli: vale per tutti i vestiti.
     $ cg("The terrace at night seen from behind Sara, at shoulder height: Daniel, in his white shirt, settling his dark suit jacket on her shoulders, his hands lingering; Sara's face in profile, turned slightly towards him, the valley lights below", "images/cg/ep1/d13_10b_giacca_spalle.webp")
     n "Without a word, Daniel takes off his jacket and puts it on her shoulders. It's warm. It smells of him: wood, smoke, something expensive."
-    da "Last line of your piece. I've been thinking about it all week."
+    da "Last line of your piece. I've been thinking about it since yesterday."
     if fatto("ep1_d3_proposta_cinema"):
         da "«The Riverside closes on the thirtieth. The people it made will stay open.»"
         da "Who made you, Sara? And who's keeping you closed?"
@@ -575,7 +584,7 @@ label ep1_d13_ritorno:
     $ cg("Inside the car at night, rain on the windscreen: Josh driving in silence, jaw tight, the dashboard lights on his glasses; Sara in the passenger seat, looking out of the window, her coat pulled tight", "images/cg/ep1/d13_13_auto.webp")
     n "It starts to rain on the way down the hill. [nome_compagno] drives in silence for ten minutes. Then:"
     c "He didn't say my name."
-    c "Six weeks. Every night until eight. And he didn't say my name."
+    c "Six weeks. So many late nights. And he didn't say my name."
     if fatto("ep1_d13_difende_josh"):
         c "You stood up for me, though. In front of the Harrow people."
         c "...He made it sound like you had to. Like I needed my girlfriend to—"
@@ -624,8 +633,11 @@ label ep1_d13_ritorno:
             sp "It isn't a secret. It's just... not yet."
     if fatto("ep1_d13_pranzo_forse"):
         sp "And the lunch. «Maybe.» That one isn't «not yet». That one is just a secret."
-    if fatto("ep1_d8_tace_simon") or fatto("ep1_d13_mani_simon"):
+    ## N-030: «this afternoon» solo se oggi ha chiesto la correzione con le mani; altrimenti il lunedì taciuto.
+    if fatto("ep1_d13_mani_simon"):
         sp "And Simon's hands, this afternoon. That's nothing. That's the gym."
+    elif fatto("ep1_d8_tace_simon"):
+        sp "And the session with Simon, Monday. The one I didn't mention. That's nothing. That's the gym."
     return
 
 
@@ -669,7 +681,7 @@ label ep1_d13_notte:
     $ chat_aperta = None
     $ suono("telefono_vibra")
     $ musica("daniel_notte")    ## il messaggio dell'1:12 (Jody, 21/11)
-    n "Then a new message appears. A number saved four hours ago."
+    n "Then a new message appears. A number saved a few hours ago."
     if fatto("ep1_d13_cerniera") and fatto("ep1_d13_pranzo_forse"):
         n "{i}Daniel: «You tilted your head. And you said maybe. Both of those were yes, Sara.»{/i}"
     elif fatto("ep1_d13_cerniera"):
@@ -971,7 +983,7 @@ label ep1_d13_videoclip:
     $ vc_a(98); vc_quadro(VC_PP_SARA); vc_riga("Sara", "Don't.", VC_SARA)
     $ vc_a(101); vc_quadro(VC_PP_DANIEL); vc_riga("Daniel", "Don't what?", VC_DANIEL)
     $ vc_a(104); vc_quadro(VC_PP_SARA); vc_riga(None, "Don't stop.", pensiero=True)
-    $ vc_a(108); vc_quadro(VC_PP_DANIEL); vc_riga("Daniel", "The last line of your piece. I've been thinking about it all week.", VC_DANIEL)
+    $ vc_a(108); vc_quadro(VC_PP_DANIEL); vc_riga("Daniel", "The last line of your piece. I've been thinking about it since yesterday.", VC_DANIEL)
     if fatto("ep1_d3_proposta_cinema"):
         $ vc_a(113); vc_riga("Daniel", "«The people it made will stay open.» Who's keeping you closed, Sara?", VC_DANIEL)
     else:

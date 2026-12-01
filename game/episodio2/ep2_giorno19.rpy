@@ -78,7 +78,8 @@ label ep2_d19_roberta:
     $ cg("Roberta by the kitchen window, side-on, a small gold heart open in her palm, the photo out of sight", "images/cg/ep2/d19_03_ciondolo.webp")
     n "Roberta is by the window with her back to the door. Her little gold heart is open in her palm. Sara didn't know it opened."
     n "It shuts with a click."
-    ro "Sara! You're early. You're never in before quarter to. Sit, sit. I'll do yours the way you like."
+    ## N-055: alle 10:40 il saluto riguarda la pausa caffè, non l'arrivo.
+    ro "Sara! Coffee already? You never come up for one before eleven. Sit, sit. I'll do yours the way you like."
     menu:
         sp "I didn't know it opened."
         "«Who's in there?»":
@@ -203,7 +204,18 @@ label ep2_d19_joanie:
     n "At home [nome_compagno] has a cardboard shield drying on the kitchen table, for Sunday. He barely looked up when she said she was going to Joanie's."
     ch "Wine, or the other wine?"
     n "Sara takes the glass. The last time she was close to Joanie there was a mirror between them. She hasn't said anything about Wednesday. She doesn't know how to start."
-    if fatto("ep2_d15_litigio_josh"):
+    ## N-039: se Sara si è confidata martedì, Joanie riprende quella conversazione.
+    if fatto("ep2_d16_confida_joanie") and fatto("ep2_d15_litigio_josh"):
+        ch "On Tuesday you told me he'd read it. You didn't tell me what he asked."
+        s "Why she was engaged. My heroine. As if I owed him an answer."
+        ch "And you told him he had no right."
+        s "And then I sent him to bed."
+        ch "Good."
+    elif fatto("ep2_d16_confida_joanie"):
+        ch "On Tuesday you said you'd finished talking about it. Have you?"
+        s "...No. He read my book without asking. I keep coming back to it."
+        ch "There she is."
+    elif fatto("ep2_d15_litigio_josh"):
         s "He read my book, Jo. He just sat down and read it. And then he asked me why she was engaged."
         ch "He {i}asked{/i} you?"
         s "As if I owed him an answer. We had a proper fight. I sent him to bed."
@@ -498,9 +510,13 @@ label ep2_d19_lantern:
         s "That he was an arrogant—"
         n "She starts again. There's a better place to start."
         if fatto("ep2_d18_ballo"):
+            $ segna("ep2_d19_ballo_accennato")
             s "He asked me to dance, Jo. In the middle of lunch. And I—"
+        ## N-040: il racconto parte dal momento che c'è stato davvero.
+        elif fatto("ep2_d18_ragazzina"):
+            s "So the bill comes, and I get up, and I—"
         else:
-            s "So the bill comes, and he looks at me, and he—"
+            s "So we're talking about the book, and he looks at me, and he—"
         n "She never gets to the verb."
     else:
         ch "That barman's new. Look at his arms. Don't look at his—"

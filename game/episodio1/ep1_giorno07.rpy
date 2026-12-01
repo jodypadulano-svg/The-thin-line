@@ -78,7 +78,8 @@ label ep1_d7_darius:
         c "Disgustingly."
 
     n "Darius looks at the clock and swears softly: he's promised his sister he'd help her move a wardrobe."
-    dr "We need a proper night. All of us, Joanie, her guy, everyone. Like before."
+    ## N-073: Josh non ha mai incontrato Mark (N-066).
+    dr "We need a proper night. All of us. Joanie, even her famous invisible guy. Everyone."
     c "You say that every time."
     dr "And every time you're working. That Daniel works you like a mule, mate."
     c "Daniel's just... demanding. It's a good job."

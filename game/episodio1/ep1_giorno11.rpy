@@ -14,7 +14,7 @@
 ## - 21/11: Howard's visit ladder. Every meeting brings an invitation; today's is
 ##   the first real one (step 2: the new cups). With the Savior Complex Sara can't
 ##   say no to everyday requests (slippers, texting Josh) and it feels like a dream.
-## - Day 10: Sara wrote in the Taurus horoscope that something lost would come
+## - Day 10: Sara wrote in the Scorpio horoscope that something lost would come
 ##   back «and not alone».
 ## Reviewed with Jody on 21/11/2026 (invented details and Barbara's folder kept;
 ## stats kept, ladder gates raised; Howard's line after a refusal softened).
@@ -43,7 +43,8 @@ label ep1_d11_pranzo:
     ro "Lunch? I got you one already. Tuna, no onions, extra lemon."
     s "That's... exactly what I always get."
     ro "I know. I notice people."
-    sp "She said that on Monday too. The first day. It was sweet then."
+    ## N-054: il primo giorno è il lunedì della settimana precedente.
+    sp "She said that on the first day, too. It was sweet then."
 
     menu:
         sp "Lunch with Roberta?"
@@ -53,7 +54,7 @@ label ep1_d11_pranzo:
             n "They eat in the little kitchen behind the copy desk. Roberta has brought napkins, two lemons and a tiny salt shaker shaped like a cat."
             ro "I've been here six years, you know. Longer than anyone except her."
             n "«Her». Not Barbara. Just «her», as if there were only one."
-            ro "Your horoscopes were lovely. Taurus especially. Something lost that comes back... she read it out loud to me. Twice."
+            ro "Your horoscopes were lovely. Scorpio especially. Something lost that comes back... she read it out loud to me. Twice."
             s "She read my horoscopes out loud?"
             ro "She reads everything you write. She has a folder."
             n "Roberta says it the way you'd mention someone's birthday. Kindly. As if it were the most normal thing in the world."
@@ -142,9 +143,9 @@ label ep1_d11_chiavi:
             ho "Only on good days, my dear. And this is a very good day."
             n "He smiles, pink to the ears, delighted with himself, like a boy who has said a rude word in church and got away with it."
             if fatto("ep1_d9_abbraccio"):
-                sp "He's sixty-three. He lives next door. He cried in my arms on Tuesday."
+                sp "He's sixty-four. He lives next door. He cried in my arms on Tuesday."
             else:
-                sp "He's sixty-three. He lives next door. He cried in his armchair on Tuesday."
+                sp "He's sixty-four. He lives next door. He cried in his armchair on Tuesday."
             sp "And I'm laughing. Why am I laughing?"
             $ nota_sara("howard", "He found the keys. And when I hugged him, he made a joke... he likes me. Like that. I laughed.")
 

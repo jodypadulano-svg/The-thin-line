@@ -44,6 +44,10 @@ label jacob_incontro_1:
     $ ambiente("locale_chiuso")
     $ cg("Jacob's empty club after hours: chairs upside down on the tables, the stage dark, only the bar and an old jukebox lit; Jacob behind the bar setting down two glasses, Sara on a stool", "images/cg/ep2/jacob1_02_bancone.webp")
     n "The chairs are upside down on the tables. The stage is dark. Only the bar is lit, and a jukebox in the corner that looks older than both of them put together."
+    ## N-099: è il loro jukebox (chat A4, finale del 19): suona una sola canzone.
+    n "Sara knows it before she's halfway across the room. The place with the sticky floor, where he asked her name."
+    s "You kept it."
+    jacob "Some things you don't let go."
     jacob "One drink."
     n "He pours it, and holds up a finger. One."
     s "You're really counting."
@@ -64,7 +68,7 @@ label jacob_incontro_1:
 
     $ cg("Jacob at the jukebox feeding it a coin, his back half-turned, Sara watching from the bar stool", "images/cg/ep2/jacob1_04_jukebox.webp")
     $ suono("jukebox")
-    n "He goes to the jukebox. He doesn't need to look at the list."
+    n "He goes to the jukebox and feeds it a coin. There's nothing to choose. It only ever plays one."
     jacob "Festival. The second year. You danced on my shoes because the field was mud."
     s "I danced on your shoes because you said I couldn't dance."
     jacob "You couldn't. You could stand on shoes very well."

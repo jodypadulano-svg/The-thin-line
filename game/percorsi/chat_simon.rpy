@@ -454,11 +454,11 @@ label chat_simon_a3_2:
     if telefono_minuti_blocco("tel_chat_simon_a3_2_2", "scelta"):
         return
     menu (screen="scelta_telefono"):
-        "«I'll try it tomorrow.»":
+        "«I'll try it next time.»":  ## T-006: la palestra non è sempre il giorno dopo.
             label tel_chat_simon_a3_2_3:
             if telefono_minuti_blocco("tel_chat_simon_a3_2_3", "invia", 1):
                 return
-            $ msg("sara", "I'll try it tomorrow.")
+            $ msg("sara", "I'll try it next time.")
             label tel_chat_simon_a3_2_4:
             if telefono_minuti_blocco("tel_chat_simon_a3_2_4", "ricevi", 1):
                 return
@@ -582,7 +582,8 @@ label chat_simon_a5_1:
     label tel_chat_simon_a5_1_1:
     if telefono_minuti_blocco("tel_chat_simon_a5_1_1", "ricevi", 3):
         return
-    $ msg("simon", "Saturday mornings I hike with some friends. Saturday nights, out.")
+    ## T-018: il sabato mattina c'è la palestra aperta (giorno 8).
+    $ msg("simon", "Saturday mornings I'm at the open gym. Saturday nights, out.")
     $ msg("simon", "Sunday I do absolutely nothing. It's sacred.")
     $ msg("simon", "You?")
     label tel_chat_simon_a5_1_2:
@@ -1254,20 +1255,24 @@ label chat_simon_b4_2:
                 return
             $ msg("simon", "Good for you. Leaving takes guts.")
             sp "I don't want to talk about Jacob. Not with him."
-        "«Only for my writing. [nome_compagno] says I live in my laptop.»":
+        ## T-012: Josh è ancora il compagno; il romanzo esiste già.
+        "«Not dumped. But [nome_compagno] says I live in my laptop.»":
             label tel_chat_simon_b4_2_5:
             if telefono_minuti_blocco("tel_chat_simon_b4_2_5", "invia", 1):
                 return
-            $ msg("sara", "Only for my writing. [nome_compagno] says I live in my laptop.")
+            $ msg("sara", "Not dumped. But [nome_compagno] says I live in my laptop.")
             $ caldo()
             label tel_chat_simon_b4_2_6:
             if telefono_minuti_blocco("tel_chat_simon_b4_2_6", "ricevi", 1):
                 return
-            $ msg("simon", "Writing? You never told me. What do you write?")
+            if fatto("ep1_d6_parla_simon"):
+                $ msg("simon", "The novel. You still owe me page fifty-one.")
+            else:
+                $ msg("simon", "Writing? You never told me. What do you write?")
             label tel_chat_simon_b4_2_7:
             if telefono_minuti_blocco("tel_chat_simon_b4_2_7", "invia", 1):
                 return
-            $ msg("sara", "Stories. A novel, maybe. One day.")
+            $ msg("sara", "A novel. It's getting longer than I planned.")
             label tel_chat_simon_b4_2_8:
             if telefono_minuti_blocco("tel_chat_simon_b4_2_8", "ricevi", 1):
                 return

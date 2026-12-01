@@ -39,16 +39,8 @@ label ep1_d1_mattina:
     n "She picks the plain white blouse and buttons it in front of the mirror."
     n "Her fingers stop at the last button, the one at the collar."
 
-    menu:
-        sp "All the way up, like every Monday?"
-        "Button it all the way up.":
-            sp "All the way up. Nobody reads the culture page for the journalist's collarbones."
-        "Leave one button open. She feels pretty today.":
-            ## A3
-            $ cg("Sara smiles shyly at her reflection, top button open", "images/cg/ep1/d1_01c_un_bottone.webp")
-            $ confidence(1, "Sara likes what she sees in the mirror.")
-            sp "One button. That's all. Today I feel... nice."
-            sp "Is that allowed on a Monday?"
+    ## N-025 (Jody, 01/12): tolta la scelta del bottone aperto; le CG successive mostrano la camicetta chiusa.
+    sp "All the way up, like every Monday. Nobody reads the culture page for the journalist's collarbones."
 
     ## A4
     $ cg("Josh in the doorway kisses Sara on the temple while she buttons her blouse", "images/cg/ep1/d1_02_bacio_tempia.webp")
@@ -105,7 +97,7 @@ label ep1_d1_redazione:
             s "I'm sorry. I'll change it right now."
             $ cg("Barbara at Sara's desk waving a printed page", "images/cg/ep1/d1_04d_barbara_foglio.webp")
             ba "Of course you will."
-        "Explain calmly: it was the editor's suggestion.":
+        "Explain calmly: it was the copy desk's line.":  ## N-059
             $ confidence(1)
             s "It was the copy desk's line, actually. I wanted «Aged to perfection», but they said it sounded like a wine ad."
             $ cg("Barbara at Sara's desk waving a printed page", "images/cg/ep1/d1_04d_barbara_foglio.webp")
@@ -132,7 +124,7 @@ label ep1_d1_redazione:
 
     menu:
         sp "Did she really just say that? In front of everyone?"
-        "Blush and close her blouse with one hand.":
+        "Blush and clutch her collar with one hand.":  ## N-058: la camicetta è già chiusa.
             ## B7
             $ cg("Sara blushes, clutching the collar of her blouse; a colleague giggles", "images/cg/ep1/d1_04e_sara_arrossisce.webp")
             n "Sara's hand goes to her collar on its own. Her cheeks are burning."
@@ -296,7 +288,8 @@ label ep1_d1_sera:
     s "You signed me up without asking?"
     ## G1
     $ cg("Sara on the bed on the phone; Josh asleep", "images/cg/ep1/d1_11_telefonata_joanie.webp")
-    ch "I signed you up {i}for{/i} you. That's different. Six o'clock. I'll pick you up."
+    ## N-060: il giorno 2 Joanie la passa a prendere alle cinque, in ufficio.
+    ch "I signed you up {i}for{/i} you. That's different. Five o'clock. I'll pick you up from work."
 
     ## G2
     $ cg("Close-up of Sara on the phone, rolling her eyes and laughing", "images/cg/ep1/d1_11b_telefonata_primo_piano.webp")

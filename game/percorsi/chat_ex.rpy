@@ -535,11 +535,11 @@ label chat_ex_a7_1:
     if telefono_minuti_blocco("tel_chat_ex_a7_1_2", "scelta"):
         return
     menu (screen="scelta_telefono"):
-        "«Still writing. A novel, maybe.»":
+        "«Still writing. A novel, actually. A publisher's reading it.»":  ## T-020
             label tel_chat_ex_a7_1_3:
             if telefono_minuti_blocco("tel_chat_ex_a7_1_3", "invia", 1):
                 return
-            $ msg("sara", "Still writing. A novel, maybe.")
+            $ msg("sara", "Still writing. A novel, actually. A publisher's reading it.")
             $ caldo()
             label tel_chat_ex_a7_1_4:
             if telefono_minuti_blocco("tel_chat_ex_a7_1_4", "ricevi", 1):
@@ -809,6 +809,11 @@ label chat_ex_b3_1:
     $ msg("ex", "my side. ok")
     $ msg("ex", "it was one night. it meant nothing. i was stupid and she was there")
     $ msg("ex", "you found out and you were gone in an hour. you didn't even shout")
+    ## T-021: Jacob mente; Sara lo nota.
+    if fatto("ep2_d19_detto_tradimento"):
+        sp "One night. On Friday he said «for a long time». To my face."
+    else:
+        sp "One night. I counted more than one."
     label tel_chat_ex_b3_1_2:
     if telefono_minuti_blocco("tel_chat_ex_b3_1_2", "scelta"):
         return

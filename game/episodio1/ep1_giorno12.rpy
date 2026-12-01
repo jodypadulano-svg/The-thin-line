@@ -97,7 +97,7 @@ label ep1_d12_articolo:
             n "Fourteen seconds. A voice message. Sara holds the phone a good ten centimetres from her ear."
             ch "{i}WHO'S LAUGHING? WHO IS LAUGHING? I'm buying ten copies. I'm buying the newsagent. I'm framing it in my bathroom!{/i}"
             ch "{i}My best friend is a JOURNALIST. A real one. With a NAME.{/i}"
-            sp "She's been telling me I could do this since we were at school."
+            sp "She's been telling me I could do this since we were at college."
             n "Then she sends it to [nome_compagno]. He's in a meeting, so it's a few minutes before he answers: {i}AMAZING. Printing it. So proud of you.{/i}"
     $ nota_sara("capa", "My first real piece came out. Barbara left a note on it: she liked it, and she'll never say so out loud.")
 
@@ -156,7 +156,7 @@ label ep1_d12_howard:
                 call ep1_d12_tazze
         "«Not tonight, Howard. I'm dead on my feet.»" (rifiuto_howard=True):
             $ segna("ep1_d12_rifiuta_invito")
-            ho "Of course. Of course. Not tonight. The bottle has waited thirty years, it can wait a few more days."
+            ho "Of course. Of course. Not tonight. The bottle has waited since 1990, it can wait a few more days."
             n "He presses one of the three papers into her hands, the one to keep, and closes the green door very gently."
             if fatto("ep1_d11_rifiuta_invito"):
                 ## Due rifiuti di fila: il retroscena mostra la strategia (21/11).
@@ -274,7 +274,11 @@ label ep1_d12_scaletta:
                 $ cg("Howard's corridor in yellow light: Sara on the stepladder laughing, one hand on Howard's shoulder for balance, cheeks pink; Howard looking up at her, delighted; Sara barefoot in her tights, her heels on the floor", "images/cg/ep1/d12_05_ride_scalza.webp")
             else:
                 $ cg("Howard's corridor in yellow light: Sara on the stepladder laughing, one hand on Howard's shoulder for balance, cheeks pink; Howard looking up at her, delighted", "images/cg/ep1/d12_05_ride.webp")
-            n "And Sara laughs. Again. Like yesterday, like a hiccup, out of nowhere."
+            ## N-024: il richiamo a ieri vale solo se il giorno 11 Sara ha riso alla battuta.
+            if fatto("ep1_d11_capisce_howard"):
+                n "And Sara laughs. Again. Like yesterday, like a hiccup, out of nowhere."
+            else:
+                n "And Sara laughs. Like a hiccup, out of nowhere."
             s "Then you'd better hold the ladder tighter, Howard. If I fall, I'm falling on you."
             ho "Oh, my dear. Promises, promises."
             n "She puts a hand on his shoulder to climb down. She doesn't need it. She leaves it there one step longer than she needs to."
@@ -437,7 +441,7 @@ label ep1_d12_telefonata:
     ch "You've been the good girl your whole life. Good daughter, good girlfriend, good little journalist doing the cheese festival."
     ch "And today your name's in the paper, and the world didn't end. So tomorrow, at that party..."
     if fatto("ep1_d12_parla_simon"):
-        ch "...and tomorrow morning at the open gym, if a certain someone is there..."
+        ch "...and tomorrow afternoon at the open gym, after I'm done with you, if a certain someone is there..."
     elif fatto("ep1_d12_parla_daniel"):
         ch "...when Mr Villa looks at you, you look back. And you don't look away first."
     ch "...you stop asking permission to take up space. You let me pick the dress. You let them look. You've earned it."
@@ -492,8 +496,9 @@ label ep1_d12_parla_simon:
         s "He's just... nice. At the gym. He remembers things. What I said, what I lift."
     if fatto("simon_numero"):
         ch "And he gave you his number."
-        s "He gave everybody his number. It's on the card."
-        ch "He gave {i}you{/i} his number, on the card, with his own hand."
+        ## N-080: il numero era in fondo alla scheda d'allenamento (giorno 8).
+        s "Everybody gets a plan. It's on the plan."
+        ch "He gave {i}you{/i} his number, on the plan, in his own handwriting."
     if fatto("ep1_d8_tace_simon"):
         s "And I didn't tell [nome_compagno] about the session. I don't even know why. There was nothing to tell."
         ch "That's exactly why you didn't tell him. When there's really nothing, you tell."

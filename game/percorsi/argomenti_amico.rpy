@@ -1,7 +1,7 @@
 ## GENERATO da tools/telefono/componi.py: si modifica tools/telefono/amico.txt.
 
 init python:
-    discorso("amico_t1", "amico", ESTRANEI, argomento="The room beyond the door", se="giorno in (14, 15)")
+    discorso("amico_t1", "amico", ESTRANEI, argomento="The room beyond the door", se="giorno in (14, 15)", scade="giorno > 15")
     discorso("amico_t2", "amico", CONOSCENTI, argomento="Her minute", se="fatto('ep2_d16_minuto_darius')")
     discorso("amico_t3", "amico", CONOSCENTI, argomento="The blue packet", se="giorno >= 16")
     discorso("amico_c1", "amico", COMPLICI, flirt=True)

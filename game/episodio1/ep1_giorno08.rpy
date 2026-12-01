@@ -112,8 +112,9 @@ label ep1_d8_simon:
     $ cg("Simon showing Sara how to hold a dumbbell, at a professional distance", tuta_d8("05_manubrio"))
     n "He shows her how to hold the dumbbell, standing at a professional distance, explaining each movement like it matters."
     si "Elbow close to your body. No rush. The movement matters more than the weight."
-    s "That's what you said last time."
-    si "And I'll say it every time until you stop rushing."
+    ## N-074: il giorno 2 Simon aveva corretto Joanie, non Sara.
+    s "No rush. Got it."
+    si "Everyone says that. I'll keep saying it until you stop rushing."
     si "Can I? Your shoulder's creeping up. Let me fix it."
 
     menu:

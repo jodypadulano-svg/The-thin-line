@@ -178,7 +178,7 @@
 - **Percorso:** giorno 11, stretta di mano anziché abbraccio, accettazione della visita; giorno 12, visita della lampadina e scelta «Laugh, and give it back to him.»
 - **Evidenze:** [giorno 11, righe 113–149](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno11.rpy#L113-L149): Sara ride alla battuta di Howard solo se lo abbraccia; la stretta di mano prevede un sorriso cortese e una battuta che comprende solo a metà. [Giorno 12, righe 260–283](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno12.rpy#L260-L283): il testo distingue correttamente la scoperta dell'interesse di Howard tramite `ep1_d11_capisce_howard`, ma la risata successiva viene sempre descritta come «Again. Like yesterday», anche dopo la stretta di mano. Il riferimento alla risata del giorno precedente non è garantito in quel ramo.
 - **Correzione proposta:** condizionare «Again. Like yesterday» a `ep1_d11_capisce_howard`; negli altri casi descrivere la risata senza richiamare la battuta del giorno precedente. Mantenere invariati gli effetti della scelta.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. La risata «Again. Like yesterday» resta solo se il giorno 11 Sara ha riso alla battuta di Howard; negli altri casi ride senza richiamare il giorno prima.
 
 ### N-025 — Giorno 1: continuità visiva della camicetta dopo la scelta del bottone
 - **Classificazione:** incoerenza grafica legata a una scelta del giocatore; priorità media.
@@ -186,176 +186,176 @@
 - **Percorso:** mattina del giorno 1, scelta «Leave one button open. She feels pretty today.»
 - **Evidenze:** [giorno 1, righe 38–65](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno01.rpy#L38-L65): la scelta mostra la CG `d1_01c_un_bottone.webp` e aumenta Confidence, ma non registra un flag per il bottone; le CG successive sono comuni ai due rami. L’autore ha osservato che le immagini successive mostrano Sara con la camicetta chiusa anche quando ha scelto di lasciarla aperta. La verifica visiva diretta di tutte le CG resta da effettuare.
 - **Correzione proposta:** registrare la scelta in un flag dedicato e predisporre le varianti delle CG successive in cui la camicetta è visibile, mantenendo il bottone aperto fino a un eventuale gesto esplicito di richiusura o cambio d’abito. Verificare anche la reazione a Barbara (righe 125–148): se Sara richiude effettivamente la camicetta, aggiornare lo stato da quel momento. Non modificare gli effetti della scelta originale.
-- **Stato:** segnalata dall’autore; da verificare visivamente e correggere, non applicata.
+- **Stato:** sistemata (decisione di Jody, 01/12): la scelta del bottone è stata tolta. Sara abbottona la camicetta fino al collo, coerente con tutte le CG successive; la CG d1_01c_un_bottone non è più usata e scompare il possibile Confidence +1. Tolte le voci dai preset di debug.
 
 ### N-026 — Giorno 13: sei settimane di palestra
 - **Classificazione:** Contraddizione temporale certa; priorità media.
 - **Evidenze:** [giorno 13, righe 184–188](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L184-L188): Simon dice «Six weeks ago you couldn't find this building». Il primo allenamento di Sara è il giorno 2, non sei settimane prima; il giorno 13 è undici giorni dopo.
 - **Correzione proposta:** Sostituire con «Less than two weeks ago» o un riferimento al primo allenamento.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Simon dice «Less than two weeks ago you couldn't find this building.»
 
 ### N-027 — Giorno 13: Josh al lavoro tutte le sere fino alle otto
 - **Classificazione:** Contraddizione temporale se letta letteralmente; priorità media.
 - **Evidenze:** [giorno 13, righe 254–286](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L254-L286) e [giorno 13, righe 571–590](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L571-L590): si afferma più volte che Josh ha lavorato ogni sera fino alle otto per sei settimane. Nelle giornate precedenti è a casa prima in varie occasioni (giorno 5, rientro 19:15; giorno 8, già a casa alle 19:40); il giorno 6 esce con Sara e Joanie. La durata complessiva del progetto Harrow non è contestata.
 - **Correzione proposta:** Mantenere le sei settimane di lavoro, ma sostituire «every night until eight» con «so many late nights», «most evenings» o formule equivalenti; adeguare anche la difesa di Sara («I ate dinner alone. Every night»).
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Restano le sei settimane, ma con «so many late nights» e «most evenings»; la difesa di Sara diventa «until eight, most evenings… Night after night.»
 
 ### N-028 — Giorno 13: Magnus e la porta del romanzo
 - **Classificazione:** Incoerenza di diramazione; priorità media.
 - **Evidenze:** [giorno 13, righe 335–345](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L335-L345): Sara dice che sta ancora cercando di capire cosa ci sia dietro la porta. Se ha scelto di scrivere il giorno 7 ([giorno 7, righe 104–133](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno07.rpy#L104-L133)), la protagonista ha già aperto la porta e trovato una stanza e un uomo. Se ha scritto a pranzo il giorno 11 ([giorno 11, righe 71–81](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno11.rpy#L71-L81)), la stanza e un cassetto sono già descritti, anche senza la scelta del giorno 7.
 - **Correzione proposta:** Condizionare la risposta a ep1_d7_scrive o ep1_d11_pranzo_sola: Sara conosce la stanza ma non sa ancora che cosa significhi o che cosa accadrà. Mantenere l'incertezza originale negli altri rami.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Se Sara ha scritto il giorno 7 o a pranzo il giorno 11, dice a Magnus che dietro la porta c'è una stanza e che cerca di capire cosa significhi; altrimenti resta la risposta originale.
 
 ### N-029 — Giorno 13: Daniel pensa all'articolo da tutta la settimana
 - **Classificazione:** Contraddizione temporale; priorità bassa.
 - **Evidenze:** [giorno 13, righe 455–466](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L455-L466) e [giorno 13, righe 974–978](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L974-L978): Daniel dice di aver pensato all'ultima frase dell'articolo per tutta la settimana, anche nel videoclip. Il pezzo è uscito venerdì mattina ([giorno 12, righe 36–64](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno12.rpy#L36-L64)) e Daniel lo ha letto in ufficio venerdì ([giorno 12, righe 382–388](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno12.rpy#L382-L388)), alla vigilia della festa; nessuna lettura anticipata è mostrata.
 - **Correzione proposta:** Usare «since yesterday» in entrambe le versioni della terrazza.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Daniel pensa all'ultima frase dell'articolo «since yesterday», nella scena e nel videoclip.
 
 ### N-030 — Giorno 13: le mani di Simon «questo pomeriggio»
 - **Classificazione:** Contraddizione certa di diramazione; priorità media.
 - **Evidenze:** [giorno 13, righe 625–628](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L625-L628): il pensiero «And Simon's hands, this afternoon» è attivato anche da ep1_d8_tace_simon, un flag del lunedì precedente. Può comparire se sabato Sara ha saltato la palestra o non ha chiesto la correzione con le mani.
 - **Correzione proposta:** Riservare «this afternoon» a ep1_d13_mani_simon; se è attivo soltanto ep1_d8_tace_simon, richiamare la seduta di lunedì senza inventare contatto fisico (il giorno 8 poteva rifiutarlo).
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. «Simon's hands, this afternoon» resta solo con ep1_d13_mani_simon; con il solo ep1_d8_tace_simon Sara ripensa alla seduta di lunedì che non ha raccontato, senza contatto fisico.
 
 ### N-031 — Giorno 13: il vestito blu della cena aziendale
 - **Classificazione:** Possibile incoerenza di formulazione; priorità bassa.
 - **Evidenze:** [giorno 13, righe 59–62](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L59-L62): Joanie richiama «that navy thing from the company dinner» anche se il giorno 3 Sara poteva aver scelto il nero o il rosso ([giorno 3, righe 100–129](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno03.rpy#L100-L129)). Può intendere il vestito che era tra le opzioni, ma il riferimento sembra attribuirlo alla cena.
 - **Correzione proposta:** Condizionare la battuta alla scelta del giorno 3 oppure dire semplicemente «that navy thing» in ogni ramo.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Joanie cita la cena aziendale solo se il giorno 3 Sara ha scelto il vestito blu; altrimenti dice soltanto «that navy thing».
 
 ### N-032 — Giorno 13: orario del salvataggio del numero di Daniel
 - **Classificazione:** Incoerenza temporale minore.
 - **Evidenze:** [giorno 13, righe 315–318](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L315-L318) e [giorno 13, righe 377–409](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L377-L409): l'incontro con Magnus comincia alle 22:15 e il numero di Daniel viene salvato dopo la conversazione e il ritorno di Daniel. Alle 01:12, il narratore lo descrive come salvato quattro ore prima ([giorno 13, righe 637–672](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L637-L672)); sono trascorse meno di tre ore.
 - **Correzione proposta:** Dire «a number saved earlier that night» o «a few hours ago».
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Il numero di Daniel risulta salvato «a few hours ago».
 
 ### N-033 — Giorno 14: il programma di martedì con Darius
 - **Classificazione:** possibile raccordo mancante, non contraddizione; priorità bassa.
 - **Evidenze:** [giorno 7, righe 80–85](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno07.rpy#L80-L85): Darius propone una serata con tutti, genericamente «one of these weekends», senza fissare una data. [Giorno 14, righe 137–171](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio2/ep2_giorno14.rpy#L137-L171): Sara parla già di martedì come di una data concordata. Il giorno 16 la cena e i biscotti sono coerenti con la scena del supermercato. L'accordo può essere avvenuto fuori scena.
 - **Correzione proposta:** facoltativa: una breve battuta che renda esplicito l'accordo per martedì, senza cambiare la trama.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Al supermercato Darius dice che Josh gli ha confermato la cena di martedì da loro, prima della battuta sui biscotti.
 
 ### N-034 — Giorno 15: promessa di invio delle pagine a Magnus
 - **Classificazione:** possibile raccordo mancante, non contraddizione certa; priorità bassa.
 - **Percorso:** solo se il giorno 13 Sara promette esplicitamente di mandare le prime cinquanta pagine l'indomani (`ep1_d13_magnus_pagine`).
 - **Evidenze:** [giorno 13, righe 354–362](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L354-L362): sabato Sara dice «I'll send you the first fifty pages tomorrow». [Giorno 15, righe 183–190](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio2/ep2_giorno15.rpy#L183-L190): l'invio avviene lunedì sera, senza menzionare il ritardo. Nelle altre risposte a Magnus non è fissata la scadenza domenicale. L'invio tardivo è plausibile, ma il dialogo non riconosce la promessa mancata.
 - **Correzione proposta:** nel solo ramo interessato aggiungere un breve riconoscimento del ritardo al messaggio o al pensiero di Sara, oppure togliere «tomorrow» dalla promessa del giorno 13. Conservare l'invio dopo il confronto del lunedì in entrambi i rami.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Con ep1_d13_magnus_pagine l'email del lunedì dice «a day later than promised. I wanted the ending to be right.»; negli altri rami resta «as promised».
 
 ### N-035 — Giorno 17: l'orologio della palestra
 - **Classificazione:** possibile raccordo mancante; priorità bassa.
 - **Evidenze:** giorno 17, riga 246: Sara ricorda che Simon le ha detto lunedì che l'orologio è avanti di sette minuti. Nella scena della palestra del giorno 15 non compare questa informazione. Può essere avvenuta fuori scena.
 - **Correzione proposta:** inserire il dettaglio nel dialogo comune del giorno 15 oppure eliminare il riferimento temporale.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Il lunedì in palestra Simon dice che l'orologio sopra la reception è avanti di sette minuti; il ricordo del giorno 17 è ora vero.
 
 ### N-036 — Giorno 18: abbigliamento da Howard
 - **Classificazione:** incoerenza condizionale; priorità media.
 - **Evidenze:** giorno 18, righe 47–61: scelta fra top nero, vestito grigio e abiti abituali. Righe 619–652: incontro sul pianerottolo prima di entrare in casa. Righe 695, 777, 788–805: le scene della lampadina e della macchia presuppongono una camicetta, anche nei rami con vestito o top.
 - **Correzione proposta:** prevedere un cambio esplicito prima della visita, oppure adattare le scene all'abito effettivo. Verificare anche le CG comuni in redazione e al ristorante.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Se indossa il top nero o il vestito grigio, Sara passa da casa e mette camicetta crema e jeans prima di entrare da Howard. Le CG in redazione e al ristorante non sono state ricontrollate.
 
 ### N-037 — Giorno 18: Jessica viene citata con la battuta del ramo sbagliato
 - **Classificazione:** contraddizione condizionale certa; priorità media.
 - **Evidenze:** giorno 18, righe 129–133: Jessica dice che Sara sembra voler fare una domanda al fotografo solo senza glamour. Righe 275–276: con Interest Daniel >= 12 Sara riferisce quella battuta anche nel ramo glamour.
 - **Correzione proposta:** condizionare il racconto a ep2_d17_glamour, riprendendo la battuta effettivamente pronunciata.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Nel ramo glamour Sara riferisce a Daniel la battuta che Jessica ha detto davvero; anche «I was.» resta solo nel ramo del fotografo.
 
 ### N-038 — Giorno 18: conto e uscita nel ramo privato
 - **Classificazione:** possibile raccordo mancante; priorità bassa.
 - **Evidenze:** righe 224–245, 298–303, 400–450: il conto è esplicito nel ramo professionale o se Interest Daniel >= 12. Nel ramo privato senza tale soglia si passa all'uscita senza mostrarlo; inoltre il blazer tolto per il ballo non viene esplicitamente recuperato. Entrambi i gesti possono avvenire fuori scena.
 - **Correzione proposta:** facoltativa, aggiungere un breve raccordo prima dell'uscita.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Dopo il ballo, senza la scena del bacio sulla guancia, Daniel salda il conto uscendo; con il top nero Sara riprende il blazer dalla sedia.
 
 ### N-039 — Giorno 19: Joanie apprende nuovamente della lettura del manoscritto
 - **Classificazione:** incoerenza condizionale di dialogo; priorità media.
 - **Evidenze:** giorno 16, scena cena, flag ep2_d16_confida_joanie: Sara racconta la lettura e il confronto con Josh. Giorno 19, righe 206–217: Joanie reagisce come se apprendesse la vicenda per la prima volta, senza distinguere il flag.
 - **Correzione proposta:** nel ramo della confidenza già avvenuta riprendere la conversazione di martedì, mantenendo la funzione narrativa della scena.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Se martedì Sara si è confidata, Joanie riprende quella conversazione (con o senza litigio) invece di sentire la storia per la prima volta.
 
 ### N-040 — Giorno 19: il conto di Daniel nel racconto a Joanie
 - **Classificazione:** possibile raccordo mancante; priorità bassa.
 - **Evidenze:** giorno 19, righe 493–504: senza ballo Sara introduce un episodio al momento del conto. Nel giorno 18 il ramo privato con ballo rifiutato e senza ep2_d18_ragazzina non mostra un episodio al conto (vedi N-038).
 - **Correzione proposta:** adattare l'inizio del racconto al ramo effettivo, oppure lasciare il riferimento come episodio sottinteso.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Senza ballo, Sara attacca dal conto solo dopo il bacio sulla guancia («and I get up, and I—»); negli altri rami dal discorso sul libro.
 
 ### N-041 — Giorno 20: Sara segue un consiglio di Magnus non ricevuto
 - **Classificazione:** incoerenza condizionale; priorità media.
 - **Evidenze:** giorno 20, righe 117–137: solo ep2_d20_magnus_migliora contiene il consiglio di eliminare le frasi in cui la protagonista si giustifica. Righe 309–316: il pomeriggio di scrittura applica sempre quel consiglio.
 - **Correzione proposta:** distinguere la revisione pomeridiana secondo il flag della mattina, oppure rendere esplicito che Sara arriva autonomamente alla stessa conclusione.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Se la mattina non ha chiesto a Magnus come migliorare, Sara rilegge il capitolo e capisce da sola che la protagonista si giustifica troppo.
 
 ### N-042 — Giorno 20: la domanda di Daniel
 - **Classificazione:** incoerenza di formulazione; priorità bassa.
 - **Evidenze:** righe 189–196: Sara scrive che Magnus le ha posto una domanda; righe 410–411: Daniel scrive «Still thinking about your question», benché nella chat mostrata non sia stata Sara a formulare la domanda.
 - **Correzione proposta:** precisare «Still thinking about his question» o «the question», salvo riferimento intenzionale a una domanda diversa.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. A cena il messaggio di Daniel diventa «Still thinking about his question?», riferito alla domanda di Magnus.
 
 ### N-043 — Giorno 21: risposta di Jacob al messaggio sbagliato
 - **Classificazione:** contraddizione condizionale certa; priorità media.
 - **Evidenze:** righe 301–305: il messaggio varia secondo ep2_d19_ballo_jacob. Righe 409–411 e 439–441: Jacob e Sara rispondono sempre come se il messaggio riguardasse il ballo.
 - **Correzione proposta:** differenziare entrambe le risposte secondo il flag del ballo.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Senza il ballo del giorno 19 Jacob risponde «bored on a sunday. some things never change» e Sara «I'm NOT bored. I'll tell her.»
 
 ### N-044 — Giorno 21: Joanie ricorda la conversazione sulle mani di Jacob anche se Sara l'ha rifiutata
 - **Classificazione:** contraddizione condizionale; priorità media.
 - **Evidenze:** giorno 20, righe 295–306: Sara può rifiutare di parlare di Jacob. Giorno 21, righe 126–129: basta la visita a Joanie per attivare il ricordo della conversazione sulle mani.
 - **Correzione proposta:** registrare la scelta effettiva del giorno 20 e distinguere il dialogo.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Nuovo flag ep2_d20_parla_jacob; senza di esso Joanie ricorda che il giorno prima Sara ha cambiato discorso.
 
 ### N-045 — Giorno 21: mercoledì di Josh dato per certo
 - **Classificazione:** possibile raccordo mancante; priorità bassa.
 - **Evidenze:** giorno 20, righe 368–374: Josh dice che ci penserà riguardo a Dungeons and Dragons. Giorno 21, riga 478: Sara considera già mercoledì una serata libera.
 - **Correzione proposta:** mostrare la conferma di Josh o formulare il pensiero come ipotesi.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Il pensiero del giorno 21 sul mercoledì diventa un'ipotesi («If [nome_compagno] says yes to the dragons...»); la conferma resta al giorno 22.
 
 ### N-046 — Giorno 22: Sara ricorda la valigetta di Nadia senza conoscerla
 - **Classificazione:** contraddizione condizionale certa; priorità media.
 - **Evidenze:** giorno 22, righe 139–164: soltanto il ramo ep2_d22_dawn_fiducia rivela la valigetta con quaranta colori. Riga 184: il pensiero conclusivo la cita in entrambi i rami.
 - **Correzione proposta:** nel ramo dei fatti richiamare invece ciò che Nadia aveva visto, mantenendo la mezza targa in entrambi.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Nel ramo dei fatti il pensiero finale cita ciò che Nadia aveva visto invece della valigetta; la mezza targa resta.
 
 ### N-047 — Giorno 22: il cappotto di Josh
 - **Classificazione:** incoerenza di continuità testuale; priorità bassa.
 - **Evidenze:** riga 213: Sara impiega dieci minuti a togliere il cappotto a Josh. Riga 245: lo abbraccia ancora con il cappotto addosso.
 - **Correzione proposta:** uniformare la descrizione del gesto e verificare le CG.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Tolto «coat and all» dall'abbraccio; la CG non mostra il cappotto.
 
 ### N-048 — Giorno 23: la cinquantesima pagina di Magnus
 - **Classificazione:** possibile raccordo mancante; priorità bassa.
 - **Evidenze:** giorno 20, righe 164–173: Magnus separa la pagina cinquanta e la conserva nel cassetto. Giorno 23, righe 188 e 211: il fascicolo è descritto come cinquanta pagine e viene restituito a Sara.
 - **Correzione proposta:** chiarire se Magnus ha ristampato la pagina o restituito l'originale; preservare il significato del retroscena.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Magnus restituisce quarantanove pagine: il narratore lo nota per il giocatore, Sara non conta. Didascalia della CG d23_c1 resa generica («the stack of pages»).
 
 ### N-049 — Giorno 23: manca il raccordo per il secondo incontro con Magnus
 - **Classificazione:** possibile raccordo mancante; priorità bassa.
 - **Evidenze:** giorno 20, righe 104–162: Magnus non dà un responso né fissa esplicitamente un nuovo incontro; giorno 23, righe 184–189: Sara è già alla casa editrice per il responso. Un contatto fuori scena è possibile.
 - **Correzione proposta:** mostrare o citare brevemente la convocazione per martedì, verificando prima le chat condivise.
-- **Stato:** da verificare; non applicata.
+- **Stato:** sistemata. Verificato che nessuna chat o giornata fissava l'incontro; il giorno 23 si apre con l'email di Magnus arrivata lunedì sera («Tuesday, at lunch, if you can spare it. M.»).
 
 ### N-050 — Giorno 24: copia cartacea del manoscritto
 - **Classificazione:** possibile raccordo mancante; priorità bassa.
 - **Evidenze:** righe 102–113: Sara può consegnare a Darius le cinquanta pagine. Riga 197: la CG della serata a casa presuppone che abbia ancora l'ultima pagina stampata.
 - **Correzione proposta:** esplicitare una seconda copia o mostrare la lettura dal computer.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Se ha dato il fascicolo a Darius, la sera Sara ristampa l'ultima pagina; la CG d24_f1_legge resta valida.
 
 ### N-051 — Giorno 24: scelta del top nero presuppone che sia già stato indossato
 - **Classificazione:** contraddizione condizionale; priorità media.
 - **Evidenze:** righe 428–433: il top è disponibile se ricevuto il 17, ma il testo e la motivazione statistica presuppongono che Sara lo abbia già indossato con Daniel e con il blazer. Il pranzo del 18 e la scelta del top erano facoltativi.
 - **Correzione proposta:** distinguere primo utilizzo e riutilizzo.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. La scelta diventa «Joanie's black top.»; la narrazione distingue il primo utilizzo dal riutilizzo dopo il giorno 18. Aggiornati preset di debug e test_giorno24.
 
 ### N-052 — Giorno 24: la serata è già terminata prima della scelta di prolungarla
 - **Classificazione:** incoerenza di sequenza; priorità media.
 - **Evidenze:** righe 254–258 e 280–290: la scelta di restare ancora arriva dopo il ritorno della label della serata. Daniel ha già offerto il passaggio a casa (411–420 circa), Darius ha già salutato Sara all'angolo (607–617), Howard l'ha già accompagnata alla porta (679–683).
 - **Correzione proposta:** spostare la scelta prima del congedo, come già avviene per Jacob.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Con Daniel, Darius e Howard «One more…» arriva dentro l'uscita, prima del congedo; con Jacob e Simon resta dov'era. Aggiornato l'ordine delle scelte di Darius in test_giorno24.
 
 ### N-053 — Giorno 24: Joanie riscopre il ballo con Daniel
 - **Classificazione:** incoerenza condizionale; priorità media.
 - **Evidenze:** giorno 19 Sara può raccontare il ballo a Joanie. Giorno 24, righe 525–532: Joanie reagisce come se lo scoprisse per la prima volta.
 - **Correzione proposta:** distinguere prima confidenza e approfondimento; verificare i flag delle conversazioni precedenti.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Nuovo flag ep2_d19_ballo_accennato: se al Lantern Sara aveva cominciato a raccontare il ballo, il giorno 24 Joanie riprende da lì.
 
 ## Secondo passaggio — nuove segnalazioni
 
@@ -363,25 +363,25 @@
 - **Classificazione:** ambiguità cronologica; priorità bassa.
 - **Evidenze:** giorno 1, riga 162, Roberta dice «I notice people too». Giorno 11, riga 46 circa, Sara ricorda «Monday too. The first day», ma è giovedì della seconda settimana.
 - **Proposta:** «Last Monday. The first day.»
-- **Stato:** da valutare.
+- **Stato:** sistemata. Il ricordo diventa «She said that on the first day, too.», senza il giorno della settimana.
 
 ### N-055 — Giorno 19: orario della mattina di Roberta
 - **Classificazione:** incoerenza temporale; priorità media.
 - **Evidenze:** giorno 19, righe 76–81: intestazione 10:40 a.m., ma Roberta saluta Sara come se fosse arrivata prima delle nove meno un quarto. Giorno 12, riga 41, Sara era già arrivata alle 8:40.
 - **Proposta:** adeguare il saluto all'orario effettivo, oppure chiarire che si riferisce alla pausa caffè.
-- **Stato:** da valutare.
+- **Stato:** sistemata. Roberta saluta Sara per la pausa caffè anticipata («You never come up for one before eleven»), coerente con le 10:40.
 
 ### N-056 — Giorno 24: Howard può vedere Sara uscire prima che scelga l'abito
 - **Classificazione:** incoerenza di sequenza certa; priorità media.
 - **Evidenze:** giorno 24, righe 243–255 e 263–265: il controllo Howard può mostrare Sara sul pianerottolo alle 19:40. Solo dopo, nel ramo Daniel, righe 356–358 e 424–440, Sara torna in camera alle 19:35 per scegliere l'abito.
 - **Proposta:** chiamare la scelta dell'abito prima del controllo sul pianerottolo.
-- **Stato:** da approvare.
+- **Stato:** sistemata. Nel ramo Daniel la scelta dell'abito (19:35) avviene prima del controllo di Howard (19:40).
 
 ### N-057 — Giorno 24: Mark esce per birre durante la propria sessione
 - **Classificazione:** possibile raccordo mancante; priorità bassa.
 - **Evidenze:** giorno 22, riga 273, e giorno 24, riga 1: Mark ospita la sessione di D&D. Giorno 24, righe 713–715: Josh riferisce che Mark è uscito per birre e ha visto Sara in città. Possibile pausa, ma non esplicitata.
 - **Proposta:** chiarire che Mark è uscito a comprare le birre durante una pausa.
-- **Stato:** da valutare.
+- **Stato:** sistemata. Josh spiega che a metà serata sono rimasti senza birra e Mark è uscito a comprarla.
 
 **Copertura del secondo passaggio:** ricerca mirata di riferimenti temporali, ricordi e ripetizioni nei 24 script principali; approfondimento di estratti selezionati. Non equivale a una seconda lettura integrale di ogni ramo. Non eseguiti test, verifica visiva o audit completo delle chat e funzioni condivise. Nessuna modifica agli script.
 
@@ -417,3 +417,216 @@
 ## Criteri di registrazione
 
 Ogni nuova voce avrà un identificativo stabile, classificazione (contraddizione certa, possibile incoerenza o suggerimento), percorso coinvolto, evidenze nello script, proposta e stato. Le ambiguità intenzionali non saranno considerate errori. Nessuna correzione viene considerata approvata o applicata senza decisione dell'autore.
+
+## Terzo passaggio: giorni 1–3 (01/12/2026)
+
+### N-058 — Giorno 1: «close her blouse» con la camicetta già chiusa
+- **Evidenze:** dopo N-025 Sara abbottona sempre la camicetta fino al collo; la scelta davanti a Barbara diceva «Blush and close her blouse with one hand».
+- **Stato:** sistemata. La scelta diventa «Blush and clutch her collar with one hand.»; aggiornato il preset di debug.
+
+### N-059 — Giorno 1: «editor» nella scelta, «copy desk» nella battuta
+- **Stato:** sistemata. La scelta diventa «Explain calmly: it was the copy desk's line.»
+
+### N-060 — Giorni 1–2: orario della palestra
+- **Evidenze:** Joanie dice «Six o'clock. I'll pick you up.»; il giorno 2 la chiama alle cinque in punto sotto l'ufficio.
+- **Stato:** sistemata. Joanie dice «Five o'clock. I'll pick you up from work.»
+
+### N-061 — Giorno 2: Simon «not very tall» (vademecum S1)
+- **Evidenze:** il vademecum fissa Simon a 184 cm, più alto di Josh (174). La scheda personaggi/simon.md dice «non particolarmente alto»: contrasta con il vademecum, che prevale.
+- **Stato:** sistemata. Sara pensa «He's tall. And those arms...». Segnalato il contrasto nella scheda di Simon.
+
+### N-062 — Giorno 3: Daniel «Mid-thirties» (vademecum D1)
+- **Evidenze:** il vademecum fissa Daniel a 43 anni; la scheda personaggi/daniel.md dice «sui 35».
+- **Stato:** sistemata. Daniel è «Early forties». Segnalato il contrasto nella scheda di Daniel.
+
+### N-063 — Giorno 3: Emma «forties» (vademecum E1)
+- **Stato:** sistemata. Emma ha 33 anni: «early thirties».
+
+### N-064 — Giorno 3: Sara ignora i modi di Hugo
+- **Evidenze:** in auto Sara pensa che Josh non le abbia mai parlato del padre, ma conosce Hugo dai pranzi di famiglia (giorno 14, le due famiglie insieme).
+- **Stato:** sistemata. In entrambi i rami: «His father. I've sat through those Sunday lunches, and I never put it together.»
+
+### N-065 — Giorni 3 e 13: «He never talks about you» / «He talks about you all the time»
+- **Stato:** lasciata così (Jody, 01/12): è una provocazione di Daniel, che non deve essere coerente.
+
+### N-066 — Giorni 2 e 16: Mark presentato a Sara come a una sconosciuta
+- **Evidenze:** il giorno 2 Sara sa che Joanie sta con Mark da tre anni; il giorno 16 Joanie li presentava come se non si conoscessero.
+- **Stato:** sistemata (indicazione di Jody: Joanie non lo presenta come uno sconosciuto). Il giorno 16 Joanie presenta Mark a Josh, che non l'ha mai incontrato; Mark e Sara si salutano come vecchi conoscenti e la storia del ragno la racconta Mark a Josh.
+
+## Terzo passaggio: giorni 4–6 (01/12/2026)
+
+### N-067 — Giorno 4: la protagonista del romanzo ha un marito
+- **Evidenze:** dal giorno 15 la protagonista è fidanzata («Why did you make her engaged?»).
+- **Stato:** sistemata. «Her fiancé asleep.»
+
+### N-068 — Giorno 4: il capitolo tre «evitato da un mese»
+- **Evidenze:** lunedì sera Sara ci lavorava; con ep1_prologo_scrive pensava di sapere cosa c'è dietro la porta.
+- **Stato:** sistemata. «The one that has been stuck for a month»; con ep1_prologo_scrive Sara pensa «On Monday I thought I knew. I was wrong.»
+
+### N-069 — Giorno 4: nessuna risposta se Sara è rimasta ad acqua
+- **Stato:** sistemata. Aggiunto il ramo «Water. All night.» / «Better.»
+
+### N-070 — Giorno 4: Barbara ripete la battuta di Daniel
+- **Stato:** sistemata. Barbara dice «Water. How virtuous. How annoying.»
+
+### N-071 — Giorno 5: «Go, I'll be quick» detto da chi esce
+- **Stato:** sistemata. «I'll be quick. Promise. One glass.»
+
+### N-072 — Giorno 6: Simon sa che il top era di Joanie
+- **Stato:** lasciata così (Jody, 01/12): può averlo intuito, Joanie è presente.
+
+## Terzo passaggio: giorni 7–9 (01/12/2026)
+
+### N-073 — Giorno 7: «Joanie, her guy… Like before»
+- **Evidenze:** dopo N-066 Josh non ha mai incontrato Mark.
+- **Stato:** sistemata. Darius dice «Joanie, even her famous invisible guy».
+
+### N-074 — Giorno 8: «That's what you said last time»
+- **Evidenze:** il giorno 2 Simon aveva corretto lo squat di Joanie, non Sara.
+- **Stato:** sistemata. Sara: «No rush. Got it.» / Simon: «Everyone says that. I'll keep saying it until you stop rushing.»
+
+### N-075 — Giorno 9: Howard «sixty-three» (vademecum O1)
+- **Stato:** sistemata. Howard ha 64 anni: «sixty-four».
+
+### N-076 — Giorno 7: i ricci di Josh
+- **Stato:** lasciata così (Jody, 01/12).
+
+**Nota:** la scheda di Josh indica 22–23 anni, il vademecum F1 ne fissa 25 (prevale il vademecum). Da allineare con Jody.
+
+## Terzo passaggio: giorni 10–12 (01/12/2026)
+
+### N-077 — Giorni 10–11: Sara del Toro (vademecum A1)
+- **Evidenze:** Sara è nata l'11 novembre, quindi è dello Scorpione; la revisione del 21/11 (Toro) precede il vademecum.
+- **Stato:** sistemata. Oroscopo e battuta di Roberta passano a «Scorpio»; il testo della previsione resta.
+
+### N-078 — Giorno 11: Howard «sixty-three» (vademecum O1)
+- **Stato:** sistemata. «sixty-four» in entrambi i rami.
+
+### N-079 — Giorno 12: la bottiglia del 1990 «ha aspettato trent'anni»
+- **Stato:** sistemata. «The bottle has waited since 1990».
+
+### N-080 — Giorno 12: il numero di Simon «on the card»
+- **Evidenze:** il giorno 8 il numero è in fondo alla scheda d'allenamento.
+- **Stato:** sistemata. «It's on the plan» / «on the plan, in his own handwriting».
+
+### N-081 — Giorno 12: «tomorrow morning at the open gym»
+- **Evidenze:** la mattina del giorno 13 Joanie porta Sara a fare shopping; la palestra è il pomeriggio.
+- **Stato:** sistemata. «tomorrow afternoon at the open gym, after I'm done with you».
+
+## Terzo passaggio: giorni 13–15 (01/12/2026)
+
+### N-082 — Giorno 15: riunione di redazione di lunedì
+- **Evidenze:** il giorno 3 la riunione è «every Wednesday».
+- **Stato:** sistemata. Barbara convoca tutti al tavolo «though it isn't Wednesday».
+
+### N-083 — Giorno 13: «I read your piece on Friday» detto sabato
+- **Stato:** sistemata. «I read your piece yesterday.»
+
+## Terzo passaggio: giorni 16–18 (01/12/2026)
+
+### N-084 — Giorno 16: «an editor» per Magnus
+- **Stato:** sistemata. «to a publisher».
+
+### N-085 — Giorno 16: il giovedì senza riferimento
+- **Stato:** sistemata. «I knew I could keep changing it for another month and still find something to change.»
+
+### N-086 — Giorno 16: «walks them to the front door»
+- **Stato:** sistemata. «walks Joanie and Mark down to the front door».
+
+### N-087 — Giorno 18: Daniel conosce la terrazza del romanzo
+- **Evidenze:** Daniel non ha letto le pagine e Magnus non gliene ha parlato.
+- **Stato:** sistemata. Daniel chiede della «woman with the door»; Sara pensa «He remembers the door.»
+
+### N-088 — Giorno 18: Howard molto più basso di Sara (vademecum A1, O1)
+- **Evidenze:** entrambi sono alti 165 cm.
+- **Stato:** sistemata. «He's no taller than she is. His chin is close to her shoulder…»
+
+## Terzo passaggio: giorni 19–21 (01/12/2026)
+
+### N-089 — Giorno 12: Joanie «since we were at school»
+- **Evidenze:** il giorno 19 Joanie dice «since I was nineteen»; il giorno 2 «since college».
+- **Stato:** sistemata. «since we were at college».
+
+### N-090 — Giorno 20: Simon stupito di vederla di sabato
+- **Stato:** sistemata. Se il giorno 13 Sara è andata alla palestra aperta, Simon dice «Saturday again?».
+
+### N-091 — Giorno 21: Josh esce alle sei, sveglio dalle cinque
+- **Evidenze:** il giorno 20 Josh dice «I've got to be up at six».
+- **Stato:** sistemata. «left before seven» / «He's been up since six».
+
+### N-092 — Giorno 21: «the editor» per Magnus
+- **Stato:** sistemata. «the publisher».
+
+### N-093 — Giorni 17, 21, 22: «Josh» scritto a mano
+- **Evidenze:** cinque battute usavano «Josh» al posto di [nome_compagno], il nome scelto dal giocatore.
+- **Stato:** sistemata. Tutte e cinque usano [nome_compagno].
+
+## Terzo passaggio: giorni 22–24 (01/12/2026)
+
+### N-094 — Giorno 22: riunione di lunedì
+- **Stato:** sistemata. Barbara passa «on the way to her office».
+
+### N-095 — Giorno 22: «Their faces are on the website»
+- **Evidenze:** anche il ritratto di Sara è sul sito dai giorni 17–18.
+- **Stato:** sistemata. Barbara parla delle firme: «Their bylines have been in this paper for years.»
+
+### N-096 — Giorno 22: Mark invita Josh «every week since September»
+- **Evidenze:** Josh conosce Mark dal giorno 16 (N-066); il giorno 20 l'invito è una novità.
+- **Stato:** sistemata. «Mark's asked me twice since Tuesday… I kept saying probably not».
+
+### N-097 — Giorno 24: «After an editor and a man who reads it for a living»
+- **Stato:** sistemata. «After me, and a man who reads it for a living.»
+
+### N-098 — Giorno 24: «since Wednesday» detto di mercoledì
+- **Stato:** sistemata. «since last Wednesday» (correzione del testo introdotto con N-051).
+
+**Copertura del terzo passaggio:** lettura dei dialoghi e della narrazione dei giorni 1–24 (righe tecniche e sequenze video escluse), con confronto con il vademecum. Non eseguiti test.
+
+## Percorso di Jacob (01/12/2026)
+
+### N-099 — Giorno 24: Sara non riconosce il loro jukebox
+- **Evidenze:** nella chat A4 e nel finale «The Wink» il jukebox viene dal locale dove si sono conosciuti e suona una sola canzone; il 24 Jacob sceglieva «without looking at the list».
+- **Stato:** sistemata. Sara lo riconosce («You kept it.»); «There's nothing to choose. It only ever plays one.»
+
+### N-100 — Giorno 19, finale: lo strip club «shut by now» il venerdì notte
+- **Stato:** sistemata. «I closed it early tonight.»
+
+## Serate di mercoledì con Joanie e Darius (01/12/2026)
+
+### N-101 — Giorni 21 e 24: il ballo con Daniel raccontato due volte
+- **Evidenze:** domenica Sara «finishes» il racconto del pranzo con Joanie; mercoledì il ballo arrivava come notizia.
+- **Stato:** sistemata. Domenica Sara tace il ballo («She leaves out the dance.»); mercoledì: «There's a bit I left out on Sunday… we danced.» Sostituisce le varianti di N-053 (il flag ep2_d19_ballo_accennato resta registrato ma non è più letto).
+
+### N-102 — Giorno 24: «Jacob's back.» come notizia a Joanie
+- **Stato:** sistemata. La scelta diventa «Jacob wrote.»; la battuta distingue se Sara gli ha risposto domenica. Aggiornato test_giorno24.
+
+### N-103 — Giorno 24: «you said it last» anche se Magnus è la prima confidenza
+- **Stato:** sistemata. Se è la prima: «And you led with it. Good girl.»
+
+### N-104 — Giorno 24: i fratelli di Darius
+- **Stato:** sistemata. Se a pranzo Sara gli ha dato le pagine, i fratelli non erano stati nominati: Sara chiede della famiglia.
+
+### N-105 — Giorno 24: di nuovo la porta, la sera
+- **Stato:** sistemata. Con le pagine: «where it goes after page fifty»; senza: «You only got the door at lunch.»
+
+### N-106 — Giorno 24: «the bench where nobody ever sits»
+- **Stato:** sistemata. Se Sara ha incontrato Dawn: «past the third bench, which Sara doesn't look at».
+
+## Serata di mercoledì con Simon (01/12/2026)
+
+### N-107 — Giorno 24: la serata con Simon finisce senza tempo né saluto
+- **Stato:** sistemata. Restano sul muretto dopo gli hamburger; «One more…» arriva dentro la scena (come per Daniel, Darius e Howard) ed è seguito dal saluto di Simon. Ordine delle scelte del test invariato.
+
+### N-108 — Giorno 24: nessun pensiero su Simon e Joanie
+- **Stato:** sistemata. Pensiero di Sara sulla camicia: «He's sleeping with my best friend, and he's ironed a shirt for me…»
+
+## Percorso di Daniel (01/12/2026)
+
+### N-109 — Giorni 23–24: Sara sa del jazz club senza che nessuno gliel'abbia detto
+- **Stato:** sistemata. Daniel risponde all'invito: «Yes. A jazz club I like. I'll send a car to your corner at eight.»
+
+## Percorso di Howard (01/12/2026)
+
+### N-110 — Scheda di Howard: 63 anni (vademecum O1)
+- **Stato:** segnalata. Il gioco usa già 64 anni; aggiunta una nota nella scheda, da allineare con Jody.
+

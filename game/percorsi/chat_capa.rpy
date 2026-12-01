@@ -10,18 +10,20 @@
 ## Non nomina MAI il modo di fumare. Percorso lento: il vero inizio è nel mese 2.
 
 init python:
-    discorso("capa_intro", "capa", ESTRANEI, se="fatto('ep2_pezzo_extra_inviato_barbara')")
-    discorso("capa_a1", "capa", CONOSCENTI, se="fatto('ep2_scadenza_redazione_venerdi')", argomento="Friday's deadline")
+    ## T-024: l'introduzione non dipende più da un flag mai impostato; si apre col numero (giorno 18).
+    discorso("capa_intro", "capa", ESTRANEI)
+    ## T-024: A1, A3, A4 e B3 dipendevano da flag mai impostati; ora sono legate a fatti veri o generiche.
+    discorso("capa_a1", "capa", CONOSCENTI)
     discorso("capa_a2", "capa", ESTRANEI)
-    discorso("capa_a3", "capa", CONOSCENTI, se="fatto('ep2_riunione_sponsor_vigilia') == giorno", argomento="The sponsor meeting", scade="aperta_da >= 1")
-    discorso("capa_a4", "capa", CONOSCENTI, se="fatto('ep2_sessione_foto_riprogrammata')", argomento="The photo session")
+    discorso("capa_a3", "capa", CONOSCENTI)
+    discorso("capa_a4", "capa", CONOSCENTI, se="giorno >= 17 and not fatto('ep2_d17_glamour')", argomento="The photo session")
     discorso("capa_a5", "capa", CONOSCENTI)
     discorso("capa_a6", "capa", CONOSCENTI)
     discorso("capa_a7", "capa", CONOSCENTI)
     discorso("capa_a8", "capa", CONOSCENTI)
     discorso("capa_b1", "capa", CONFIDENZA)
     discorso("capa_b2", "capa", CONFIDENZA)
-    discorso("capa_b3", "capa", CONFIDENZA, se="fatto('ep2_intervista_consigliere_vigilia') == giorno", argomento="The councillor interview", scade="aperta_da >= 1")
+    discorso("capa_b3", "capa", CONFIDENZA)
     discorso("capa_b4", "capa", CONFIDENZA)
     discorso("capa_b5", "capa", CONFIDENZA)
 
@@ -32,14 +34,14 @@ label chat_capa_intro:
     label tel_chat_capa_intro_1:
     if telefono_minuti_blocco("tel_chat_capa_intro_1", "invia", 1):
         return
-    $ msg("sara", "Barbara, it's Sara. The extra piece is finished. I sent it to your inbox.")
+    $ msg("sara", "Barbara, it's Sara. You said this number was for things that can't wait until morning. I'm not sure this is one.")
     return
 
 label chat_capa_intro_1:
     label tel_chat_capa_intro_1_1:
     if telefono_minuti_blocco("tel_chat_capa_intro_1_1", "ricevi", 2):
         return
-    $ msg("capa", "I know, darling. I read it in the lift.")
+    $ msg("capa", "Then it's practice, darling. I read your copy in the lift.")
     $ msg("capa", "Paragraph four is limp. LIMP. Fix it tonight and send it back by eight tomorrow.")
     sp "Tonight. Of course tonight."
     label tel_chat_capa_intro_1_2:
@@ -79,7 +81,7 @@ label chat_capa_intro_2:
     if telefono_minuti_blocco("tel_chat_capa_intro_2_1", "ricevi", 2):
         return
     $ msg("capa", "The rest is good. Better than good. Don't let it go to your head.")
-    $ msg("capa", "And Sara. That blue blouse you wore. Finally something with a neckline. Keep going in that direction.")
+    $ msg("capa", "And Sara. A little more neckline. You'd be amazed what it does for a byline. Keep going in that direction.")
     sp "She noticed my blouse. Of course she did."
     label tel_chat_capa_intro_2_2:
     if telefono_minuti_blocco("tel_chat_capa_intro_2_2", "scelta"):
@@ -120,14 +122,14 @@ label chat_capa_a1:
     label tel_chat_capa_a1_1:
     if telefono_minuti_blocco("tel_chat_capa_a1_1", "invia", 1):
         return
-    $ msg("sara", "Barbara, quick question about Friday's deadline. Is it Friday morning or Friday night?")
+    $ msg("sara", "Barbara, quick question about my next deadline. Is it the morning or the night before?")
     return
 
 label chat_capa_a1_1:
     label tel_chat_capa_a1_1_1:
     if telefono_minuti_blocco("tel_chat_capa_a1_1_1", "ricevi", 2):
         return
-    $ msg("capa", "Friday morning. Friday night is for people with no ambition.")
+    $ msg("capa", "The morning. The night before is for people with no ambition.")
     $ msg("capa", "Are you going to be late?")
     label tel_chat_capa_a1_1_2:
     if telefono_minuti_blocco("tel_chat_capa_a1_1_2", "scelta"):
@@ -180,7 +182,7 @@ label chat_capa_a1_2:
             label tel_chat_capa_a1_2_4:
             if telefono_minuti_blocco("tel_chat_capa_a1_2_4", "ricevi", 1):
                 return
-            $ msg("capa", "Thorough. Cute word. Be thorough by Friday morning.")
+            $ msg("capa", "Thorough. Cute word. Be thorough by the morning.")
         "«I'll do my best.»":
             label tel_chat_capa_a1_2_5:
             if telefono_minuti_blocco("tel_chat_capa_a1_2_5", "invia", 1):
@@ -292,7 +294,7 @@ label chat_capa_a3:
     label tel_chat_capa_a3_1:
     if telefono_minuti_blocco("tel_chat_capa_a3_1", "invia", 1):
         return
-    $ msg("sara", "Barbara, the dress code for Thursday's meeting with the sponsors. Formal?")
+    $ msg("sara", "Barbara, the Wednesday meeting. Is there a dress code nobody told me about?")
     return
 
 label chat_capa_a3_1:
@@ -300,7 +302,7 @@ label chat_capa_a3_1:
     if telefono_minuti_blocco("tel_chat_capa_a3_1_1", "ricevi", 2):
         return
     $ msg("capa", "Formal is for funerals. Elegant. Memorable.")
-    $ msg("capa", "Tomorrow, wear the green blouse. The one with the low neckline. Not the grey thing you hide in.")
+    $ msg("capa", "On Wednesday, wear the green blouse. The one with the low neckline. Not the grey thing you hide in.")
     sp "How does she even know what's in my wardrobe?"
     label tel_chat_capa_a3_1_2:
     if telefono_minuti_blocco("tel_chat_capa_a3_1_2", "scelta"):
@@ -368,7 +370,7 @@ label chat_capa_a4_1:
     if telefono_minuti_blocco("tel_chat_capa_a4_1_1", "ricevi", 2):
         return
     $ msg("capa", "I did. You looked like a nun on holiday.")
-    $ msg("capa", "We're reshooting Monday. Darker lipstick. Burgundy. You have the lips for it, you just don't use them.")
+    $ msg("capa", "Next time, darker lipstick. Burgundy. You have the lips for it, you just don't use them.")
     label tel_chat_capa_a4_1_2:
     if telefono_minuti_blocco("tel_chat_capa_a4_1_2", "scelta"):
         return
@@ -765,14 +767,14 @@ label chat_capa_b3:
     label tel_chat_capa_b3_1:
     if telefono_minuti_blocco("tel_chat_capa_b3_1", "invia", 1):
         return
-    $ msg("sara", "What should I wear for the councillor interview?")
+    $ msg("sara", "What should I wear when I interview someone important?")
     return
 
 label chat_capa_b3_entrata:
     label tel_chat_capa_b3_entrata_1:
     if telefono_minuti_blocco("tel_chat_capa_b3_entrata_1", "ricevi", 1):
         return
-    $ msg("capa", "Sara. Tomorrow is the interview with the councillor. I want you to make an impression.")
+    $ msg("capa", "Sara. Your next interview. I want you to make an impression.")
     label tel_chat_capa_b3_entrata_2:
     if telefono_minuti_blocco("tel_chat_capa_b3_entrata_2", "invia", 1):
         return
@@ -784,7 +786,7 @@ label chat_capa_b3_1:
     if telefono_minuti_blocco("tel_chat_capa_b3_1_1", "ricevi", 2):
         return
     $ msg("capa", "A woman who is seen is a woman who is listened to.")
-    $ msg("capa", "Tomorrow: the black dress. Low neckline. No cardigan. I want to see you, not your shyness.")
+    $ msg("capa", "Next time: the black dress. Low neckline. No cardigan. I want to see you, not your shyness.")
     sp "No cardigan. She always says that."
     label tel_chat_capa_b3_1_2:
     if telefono_minuti_blocco("tel_chat_capa_b3_1_2", "scelta"):

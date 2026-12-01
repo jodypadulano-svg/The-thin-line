@@ -33,15 +33,15 @@ init python:
         ## Simon: complimento, impegno in palestra, resta di più.
         "simon": [_D24_TIENI, "«It suits you. Really.»", "«Deal. I'll come more often.»", _D24_RESTA, _D24_SCUSA_J],
         ## Daniel, tutto: top di Joanie, grembo, spalla, sfottò accettato, confessione (Corr 50, Daniel 32).
-        "daniel_pieno": [_D24_TIENI, "Joanie's black top again.", "Sit on his knee.", "Rest her head on his shoulder.",
+        "daniel_pieno": [_D24_TIENI, "Joanie's black top.", "Sit on his knee.", "Rest her head on his shoulder.",
                          "Stay in the spell and play along.", "Admit it.", _D24_RESTA, _D24_SCUSA_J],
         ## Daniel, soglie minime dello sfottò (Corr 40, Daniel 25): Sara difende Josh.
         "daniel_difende": [_D24_TIENI, "The good grey dress.", "«I'll wait for the chair.»",
                            "Rest her head on his shoulder.", "Defend [nome_compagno].", _D24_TORNA],
         ## Joanie: due confidenze, poi «That's everything.» (niente «One more…»).
-        "amica": [_D24_TIENI, "Jacob's back.", "Lunch with Darius.", "«That's everything.»"],
-        ## Darius: pagine, gli chiede di lui, abbraccio, torna in tempo.
-        "amico": [_D24_DAI, "Ask him about himself.", "Hug him goodbye.", _D24_TORNA],
+        "amica": [_D24_TIENI, "Jacob wrote.", "Lunch with Darius.", "«That's everything.»"],
+        ## Darius: pagine, gli chiede di lui, torna in tempo (prima del congedo), abbraccio.
+        "amico": [_D24_DAI, "Ask him about himself.", _D24_TORNA, "Hug him goodbye."],
         ## Howard: coperta, braccio, finto sonno; resta di più.
         "howard": [_D24_TIENI, "Share the blanket.", "Let it be.", "Let him sleep.", _D24_RESTA, _D24_SCUSA_J],
     }

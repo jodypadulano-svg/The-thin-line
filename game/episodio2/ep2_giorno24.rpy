@@ -112,7 +112,7 @@ label ep2_d24_darius:
             s "I'll hate it next Wednesday."
             dr "And don't tell [nome_compagno] I read. It ruins my whole image."
         "Keep them for now.":
-            s "When it's ready, you're first. After an editor and a man who reads it for a living."
+            s "When it's ready, you're first. After me, and a man who reads it for a living."
             dr "Third. Fine. I'm used to being third. I've got two older brothers."
     $ via_cg()
     return
@@ -195,6 +195,9 @@ label ep2_d24_romanzo:
     $ vai("casa", "Home — Wednesday evening")
     $ musica("notte")
     $ cg("Sara cross-legged on the sofa with the laptop on her knees and the printed last page in her hand, reading aloud to the empty room; the lamp on", "images/cg/ep2/d24_f1_legge.webp")
+    ## N-050: se il fascicolo è da Darius, Sara ristampa l'ultima pagina.
+    if fatto("ep2_d24_darius_pagine"):
+        n "Darius has the printed copy. She prints the last page again, just the one, so she has something to hold."
     if fatto("ep2_d23_magnus_responso"):
         n "Read the last page aloud, Magnus said. So she does, to the sofa cushions and the dark window."
         n "Halfway down, there it is. A sentence that sounds like somebody being careful. Not like her heroine at all."
@@ -240,6 +243,9 @@ label ep2_d24_uscita:
     $ corruption(1, "Sara went out on Wednesday and kept it to herself.")
     $ segreto("ep2_d24_uscita", "Wednesday the 24th: out with {} while {} played D&D.".format(nome_percorso(percorso(_contatto)), nome_compagno), sospetto=0)
 
+    ## N-056: con Daniel l'abito si sceglie prima che Howard possa vederla uscire.
+    if _contatto == "daniel":
+        call ep2_d24_daniel_abito
     if _contatto != "howard":
         if ep2_d24_tiro("howard", 0.5):
             call ep2_d24_howard_vede
@@ -254,7 +260,8 @@ label ep2_d24_uscita:
         call expression ("ep2_d24_uscita_" + _contatto)
         $ _serata_piena = _return
 
-    if _serata_piena and _contatto != "amica":
+    ## N-052: Daniel, Darius e Howard chiedono «One more…» prima del congedo, dentro la propria uscita.
+    if _serata_piena and _contatto == "ex":
         call ep2_d24_tardi(_contatto)
     if _contatto == "ex" and _serata_piena:
         call jacob_incontro_1_saluto
@@ -316,6 +323,8 @@ label ep2_d24_uscita_simon:
         "«Who died?»":
             s "Who died?"
             si "My confidence, about four seconds ago. Sit down."
+    ## N-108: dal giorno 17 Sara sa di Simon e Joanie.
+    sp "He's sleeping with my best friend, and he's ironed a shirt for me. I don't know which of those I'm supposed to mind."
     $ via_cg()
     $ cg("Sara and Simon side by side on the river wall eating burgers out of paper, legs dangling, the water dark behind them", "images/cg/ep2/d24_s2_muretto.webp")
     $ suono("carta_hamburger")
@@ -342,6 +351,11 @@ label ep2_d24_uscita_simon:
         "«I've got so much on. And I come enough already.»":
             s "I've got so much on. And I come enough already. Honestly."
             si "Fair. The offer stays on the table. Next to the protein bars."
+    ## N-107: il tempo passa, poi «One more…» e il saluto, come per Daniel, Darius e Howard.
+    n "They stay on the wall long after the burgers are gone. He tells her about the man with the cat in the backpack again, and it's funnier the second time."
+    call ep2_d24_tardi("simon")
+    si "Wednesday. Proper programme. Don't eat a whole burger before."
+    s "Too late."
     $ via_cg()
     return True
 
@@ -354,7 +368,6 @@ label ep2_d24_uscita_simon:
 ## provocazione: confessare (Daniel +10). Nessun bacio, nessun'altra escalation. Scelte normali.
 
 label ep2_d24_uscita_daniel:
-    call ep2_d24_daniel_abito
     $ vai("locale", "The jazz club — 8:30 p.m.")
     $ ambiente("jazz_club")
     $ musica("jazz_club")
@@ -414,6 +427,7 @@ label ep2_d24_uscita_daniel:
             n "She stays upright, her hands round her glass, and lets the music do all the leaning. It's enough. It's almost too much."
             $ suono("applausi_jazz")
     $ via_cg()
+    call ep2_d24_tardi("daniel")
     $ cg("Outside the club at night: Daniel holding the car door open for Sara, the club sign glowing behind them (not readable)", "images/cg/ep2/d24_n9_uscita.webp")
     da "I'll drop you at the corner. Not the door. I know how these things work."
     s "Do you? How do they work?"
@@ -426,10 +440,15 @@ label ep2_d24_daniel_abito:
     $ cg("Sara at the open wardrobe holding up outfits for the evening, the dresser mirror behind her", "images/cg/ep2/d24_n0_armadio.webp")
     menu:
         sp "A jazz club. With Daniel. What on earth do you wear to that?"
-        "Joanie's black top again." if fatto("ep2_d17_top_ricevuto"):
+        "Joanie's black top." if fatto("ep2_d17_top_ricevuto"):
             $ segna("ep2_d24_abito_top")
-            $ corruption(1, "Sara wore Joanie's sheer top for Daniel again.")
-            n "The black top. The two dark circles, the sleeves like smoke. Last time there was a blazer. Tonight there is no blazer."
+            ## N-051: prima volta o riutilizzo, secondo il giorno 18.
+            if fatto("ep2_d18_top_nero"):
+                $ corruption(1, "Sara wore Joanie's sheer top for Daniel again.")
+                n "The black top. The two dark circles, the sleeves like smoke. Last time there was a blazer. Tonight there is no blazer."
+            else:
+                $ corruption(1, "Sara wore Joanie's sheer top for Daniel.")
+                n "The black top Joanie gave her. The two dark circles, the sleeves like smoke. It's been in the drawer since last Wednesday. Tonight there is no blazer."
         "The good grey dress.":
             $ segna("ep2_d24_abito_grigio")
             n "The grey dress. Serious, and then a little more than serious, and she knows it."
@@ -525,16 +544,22 @@ label ep2_d24_joanie_menu:
         "Daniel. The dance." if fatto("ep2_d18_ballo") and "daniel" not in ep2_d24_raccontati:
             $ ep2_d24_raccontati.append("daniel")
             call ep2_d24_confida("Sara told Joanie about the dance with Daniel.")
-            s "Thursday, after lunch. Daniel and I... danced. There was music."
-            ch "You DANCED? Sara Collins. Hands where?"
+            ## N-101 (sostituisce N-053): domenica Sara ha raccontato il pranzo e ha taciuto il ballo.
+            s "There's a bit I left out on Sunday. Thursday, after lunch... Daniel and I danced. There was music."
+            ch "You left out a DANCE? Sara Collins. Hands where?"
             s "Waist. Mostly."
             ch "Mostly. I'm going to need a diagram."
             jump ep2_d24_joanie_menu
-        "Jacob's back." if fatto("jacob_tornato") and "jacob" not in ep2_d24_raccontati:
+        "Jacob wrote." if fatto("jacob_tornato") and "jacob" not in ep2_d24_raccontati:
             $ ep2_d24_raccontati.append("jacob")
-            call ep2_d24_confida("Sara talked to Joanie about Jacob coming back.")
-            s "Jacob keeps writing. He wants to have a drink. Like friends."
-            ch "Like friends. Jacob doesn't know what that word means. That's what's fun about him."
+            call ep2_d24_confida("Sara talked to Joanie about Jacob writing to her.")
+            ## N-102: Joanie sa già che Jacob è tornato; la novità è il messaggio di domenica.
+            if fatto("ep2_d21_risposto_jacob"):
+                s "He wrote on Sunday night. He wants a drink. Like friends."
+                ch "Like friends. Jacob doesn't know what that word means. That's what's fun about him."
+            else:
+                s "He wrote on Sunday night. I didn't answer."
+                ch "Of course you didn't. He'll write again. Jacob always writes again."
             n "Joanie's eyes are shining in a way Sara decides not to look at too closely."
             jump ep2_d24_joanie_menu
         "The story at work." if fatto("ep2_d22_inchiesta_accettata") and "inchiesta" not in ep2_d24_raccontati:
@@ -547,7 +572,11 @@ label ep2_d24_joanie_menu:
             $ ep2_d24_raccontati.append("magnus")
             call ep2_d24_confida("Sara told Joanie that Magnus wants to read the whole book.")
             s "Magnus wants to read the rest. All of it."
-            ch "SARA. That's huge. That's the biggest thing you've said all night and you said it last."
+            ## N-103: dipende da quando lo racconta.
+            if len(ep2_d24_raccontati) == 1:
+                ch "SARA. That's huge. And you led with it. Good girl."
+            else:
+                ch "SARA. That's huge. That's the biggest thing you've said all night and you said it last."
             jump ep2_d24_joanie_menu
         "Lunch with Darius." if "darius" not in ep2_d24_raccontati:
             $ ep2_d24_raccontati.append("darius")
@@ -589,21 +618,36 @@ label ep2_d24_uscita_amico:
     $ via_cg()
     $ cg("Sara and Darius walking the long way home along the river at night, a paper bag of biscuits between them, street lamps on the water", "images/cg/ep2/d24_r2_via_lunga.webp")
     $ ambiente("fiume_sera")
-    n "They take the long way home without either of them suggesting it. Along the river, past the boathouse, past the bench where nobody ever sits."
+    ## N-106: se c'è stato l'incontro con Dawn, Sara conosce quella panchina.
+    if fatto("ep2_d22_inchiesta_accettata"):
+        n "They take the long way home without either of them suggesting it. Along the river, past the boathouse, past the third bench, which Sara doesn't look at."
+    else:
+        n "They take the long way home without either of them suggesting it. Along the river, past the boathouse, past the bench where nobody ever sits."
     menu:
         sp "I've known him for years and I've never really asked him anything."
         "Ask him about himself.":
             $ interest("amico", 1, "Sara asked Darius about himself.")
-            s "Tell me about the two older brothers."
-            dr "One's a lawyer, one's in prison. Mum says it's a balanced portfolio."
+            ## N-104: i fratelli li ha nominati a pranzo solo se Sara ha tenuto le pagine.
+            if fatto("ep2_d24_darius_pagine"):
+                s "Tell me about you. Your family. I don't even know if you've got brothers."
+                dr "Two. Older. One's a lawyer, one's in prison. Mum says it's a balanced portfolio."
+            else:
+                s "Tell me about the two older brothers."
+                dr "One's a lawyer, one's in prison. Mum says it's a balanced portfolio."
             s "Darius."
             dr "Fine. One's a lawyer, one's an accountant. The prison one's more fun to say."
             n "He talks about his mum's kitchen, and the bunk bed he never got the top of. He's funnier about it than it probably was."
         "Talk about the book.":
-            s "Can I tell you about the door? The one [nome_compagno] tells everyone about?"
-            dr "Please. I want to know if it's as good as he says."
+            ## N-105: della porta hanno parlato a pranzo; con le pagine Darius lo sta leggendo.
+            if fatto("ep2_d24_darius_pagine"):
+                s "Can I tell you where it goes after page fifty?"
+                dr "Spoilers. ...Go on, then. One."
+            else:
+                s "Can I tell you the rest? You only got the door at lunch."
+                dr "Please. I want to know if it's as good as [nome_compagno] says."
             n "She tells him. He asks three questions, all of them better than she expected."
     $ via_cg()
+    call ep2_d24_tardi("amico")
     $ cg("At the street corner near Sara's building under a lamp, Darius and Sara saying goodbye, Darius handing her the biscuit bag", "images/cg/ep2/d24_r3_angolo.webp")
     dr "This is your corner. I know the rules. Dice night, everybody home by half eleven."
     menu:
@@ -676,6 +720,7 @@ label ep2_d24_uscita_howard:
             "Ease him back onto the cushion." (rifiuto_howard=True):
                 n "She eases him back onto the cushion. He mumbles, and doesn't wake up. Or does a very good job of not waking up."
     $ via_cg()
+    call ep2_d24_tardi("howard")
     $ cg("Howard at his door seeing Sara out onto the landing, the tartan blanket round his shoulders like a cape", "images/cg/ep2/d24_o6_saluto.webp")
     ho "Thank you, Sara. I don't remember the last time I watched one with somebody."
     sp "Poor man. Twenty steps from his door to mine, and he still says goodbye like I'm catching a train."
@@ -712,7 +757,8 @@ label ep2_d24_notte:
 
     if fatto("ep2_d24_mark_parla"):
         $ suspicion(2, "Mark mentioned seeing Sara out.")
-        c "Funny thing. Mark went out for beers and said he saw you. In town."
+        ## N-057: Mark esce durante una pausa della sessione che ospita.
+        c "Funny thing. Halfway through, we ran out of beer. Mark went to get some and said he saw you. In town."
     if fatto("ep2_d24_howard_dice"):
         $ suspicion(3, "Howard mentioned that Sara went out.")
         c "And Howard was on the landing. Said you went out. All dressed up, he said."

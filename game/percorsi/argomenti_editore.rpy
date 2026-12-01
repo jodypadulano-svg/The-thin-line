@@ -2,7 +2,7 @@
 
 init python:
     discorso("editore_t1", "editore", ESTRANEI, argomento="Your card", se="fatto('ep1_d13_biglietto') and not fatto('ep2_pagine_magnus')")
-    discorso("editore_t2", "editore", ESTRANEI, argomento="The pages I sent", se="fatto('ep2_pagine_magnus') and giorno < 23")
+    discorso("editore_t2", "editore", ESTRANEI, argomento="The pages I sent", se="fatto('ep2_pagine_magnus') and giorno < 23", scade="giorno >= 23")
     discorso("editore_t3", "editore", ESTRANEI, argomento="Your two questions", se="fatto('ep1_d13_magnus_pagine')")
     discorso("editore_c1", "editore", COMPLICI, flirt=True)
     discorso("editore_c2", "editore", COMPLICI, flirt=True)

@@ -143,7 +143,7 @@ label ep1_d3_cena:
 
     $ cg("Daniel stands up from the table: dark suit, magazine-cover smile, a handshake one moment too long", "images/cg/ep1/d3_07_daniel_saluta.webp")
     $ incontra("daniel")
-    n "He stands up. Mid-thirties, tall, a dark suit that probably costs more than their rent. A smile that knows exactly how good it is."
+    n "He stands up. Early forties, tall, a dark suit that probably costs more than their rent. A smile that knows exactly how good it is."
     da "Sara. Finally. He never talks about you. Now I understand why: he keeps you hidden."
     n "His handshake lasts one moment too long. Warm, dry, sure of itself."
     s "Nice to meet you. [nome_compagno] talks about you all the time."
@@ -289,7 +289,7 @@ label ep1_d3_cena:
     $ musica(None)
     $ ambiente(None)
     n "Between the main course and dessert Sara escapes to the ladies' room. Two minutes. Two minutes without Daniel's voice."
-    n "At the mirror there's a woman she noticed at the table: forties, elegant, the wife of one of [nome_compagno]'s colleagues. She's reapplying her lipstick with the calm of someone who's done this many times."
+    n "At the mirror there's a woman she noticed at the table: early thirties, elegant, the wife of one of [nome_compagno]'s colleagues. She's reapplying her lipstick with the calm of someone who's done this many times."
     $ cg("Close-up of Emma at the mirror, lipstick in hand, a knowing, slightly tired smile", "images/cg/ep1/d3_18_emma.webp")
     $ suono("rossetto")
     em "First company dinner?"
@@ -373,7 +373,8 @@ label ep1_d3_auto:
             s "Used to it?"
             c "My father talks like that. He always has. At every dinner, every Christmas. You learn to smile and wait for it to pass."
             n "He says it lightly, as if it were nothing. He doesn't look at her."
-            sp "His father. All this time, and he's never told me that."
+            ## N-064: Sara conosce Hugo dai pranzi di famiglia.
+            sp "His father. I've sat through those Sunday lunches, and I never put it together."
             s "You don't have to wait for anything to pass with me. You know that, right?"
             c "I know. That's why I love you."
         "Ask him why he didn't react.":
@@ -385,7 +386,7 @@ label ep1_d3_auto:
             s "Something. Anything. He called you a loser in front of everybody, and you laughed."
             c "My father talks like that. He always has. You learn to laugh along, or it gets worse."
             n "He says it flatly, eyes on the road. It doesn't sound like an excuse. It sounds like a rule he learned a long time ago."
-            sp "His father. He's never told me that."
+            sp "His father. I've sat through those Sunday lunches, and I never put it together."
             sp "He's right, Daniel's his boss. And yet..."
             sp "And yet tonight, for the first time, I wanted him to be someone else."
 

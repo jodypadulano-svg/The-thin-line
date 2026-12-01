@@ -107,10 +107,12 @@ label ep2_d16_cena:
         s "I sent the pages last night."
         c "Oh. You did it, then."
         s "Yeah. I did."
-    ch "Mark, this is Sara. Sara, this is Mark. I've been telling each of you about the other one for years, so please agree with everything I've said."
-    mark "I only remember the nice parts."
-    s "How much did she have to leave out?"
-    mark "She told me you once left a birthday party to take a spider outside."
+    ## N-066: Sara conosce Mark da anni; è Josh a incontrarlo per la prima volta.
+    ch "Mark, this is [nome_compagno]. [nome_compagno], Mark. Three years, and you two have never been in the same room. That ends tonight."
+    mark "Hi, Sara. Good to see you."
+    s "You too, Mark."
+    mark "Did she ever tell you she once left a birthday party to take a spider outside?"
+    c "...No."
     s "It was in my glass."
     ch "She took the glass with her. We had to explain it to the bar."
     n "Mark laughs and shakes [nome_compagno]'s hand. Then something hisses in the oven."
@@ -129,7 +131,7 @@ label ep2_d16_cena:
     s "You actually did it."
     dr "I did. I also checked the name was still on there after I'd eaten one."
     mark "Joanie says you're writing a book. How's it going?"
-    s "I sent the first fifty pages to an editor last night."
+    s "I sent the first fifty pages to a publisher last night."
     mark "Fifty? That's a lot of pages to let out of the house."
     s "It felt like it when I pressed send."
     mark "How'd you know they were ready?"
@@ -169,7 +171,7 @@ label ep2_d16_cena:
             $ segna("ep2_d16_minuto_darius")
             $ interest("amico", 1)
         "Confide in Joanie in the kitchen.":
-            s "I knew I could keep changing it until Thursday and I'd still find something to change on Thursday."
+            s "I knew I could keep changing it for another month and still find something to change."
             n "Sara picks up the empty jug and touches Joanie's elbow on the way past."
             $ cg("Joanie listens while filling the jug", "images/cg/ep2/d16_05_confidenza_joanie.webp")
             ch "What happened?"
@@ -208,7 +210,7 @@ label ep2_d16_cena:
     mark "There. Now you have to send me a photo. I want to see how bad it is."
     ch "He's going to come round here with a screwdriver next Tuesday. You've only yourselves to blame."
     c "He can come round with a screwdriver any Tuesday he likes."
-    n "Sara takes her keys and walks them to the front door. Darius stays to help with the last of the glasses."
+    n "Sara takes her keys and walks Joanie and Mark down to the front door. Darius stays to help with the last of the glasses."
     $ via_cg()
     return
 

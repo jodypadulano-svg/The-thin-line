@@ -10,7 +10,7 @@ init python:
     discorso("howard_intro", "howard", ESTRANEI)
     discorso("howard_a1", "howard", CONOSCENTI)
     discorso("howard_a2", "howard", CONOSCENTI)
-    discorso("howard_a3", "howard", CONOSCENTI, orario=(17 * 60, 20 * 60 + 30))
+    discorso("howard_a3", "howard", CONOSCENTI)  ## T-033: le sessioni sono serali
     discorso("howard_a4", "howard", CONOSCENTI)
     discorso("howard_a5", "howard", CONOSCENTI)
     discorso("howard_a6", "howard", CONOSCENTI, se="giorno >= 17 and fatto('ep2_pacco_joanie_da_howard') and not fatto('ep2_d17_ritiro_howard')", argomento="The parcel", scade="fatto('ep2_d17_ritiro_howard')")
@@ -20,7 +20,8 @@ init python:
     discorso("howard_b2", "howard", CONFIDENZA)
     discorso("howard_b3", "howard", CONFIDENZA, orario=(22 * 60, 2 * 60))
     discorso("howard_b4", "howard", CONFIDENZA)
-    discorso("howard_b5", "howard", CONFIDENZA, se="giorno >= 17 and fatto('ep2_corriere_atteso_turno_sara') == giorno", argomento="The courier", scade="aperta_da >= 1")
+    ## T-034: il flag non veniva mai impostato; ora la sera prima del pacco di Joanie (giorno 17).
+    discorso("howard_b5", "howard", CONFIDENZA, se="giorno == 16 and fatto('ep2_d14_maglione_ordinato')", argomento="The courier", scade="giorno > 16")
 
 ## Retroscena breve alla fine di una chat (la chat si chiude prima).
 label howard_retroscena_chat(testo_rs, testo_diario):
@@ -227,7 +228,7 @@ label chat_howard_a2_1:
         return
     $ msg("howard", "A plumber? No no no. Don't waste money.")
     $ msg("howard", "It's the washer. Ten minutes. I can fix it.")
-    $ msg("howard", "I have all the tools. I could come tomorrow afternoon.")
+    $ msg("howard", "I have all the tools. I could come round one evening.")  ## T-032
     label tel_chat_howard_a2_1_2:
     if telefono_minuti_blocco("tel_chat_howard_a2_1_2", "scelta"):
         return
@@ -264,22 +265,23 @@ label chat_howard_a2_2:
     label tel_chat_howard_a2_2_1:
     if telefono_minuti_blocco("tel_chat_howard_a2_2_1", "ricevi", 2):
         return
-    $ msg("howard", "What time is [nome_compagno] at work tomorrow? So I know when to come.")
+    ## T-005: niente data; la visita per il rubinetto non è in calendario.
+    $ msg("howard", "When is [nome_compagno] usually out? So I know when to come.")
     $ msg("howard", "I mean, so I don't disturb you both. Two people at home and a man under the sink, it's crowded.")
     sp "That's thoughtful of him. I think."
     label tel_chat_howard_a2_2_2:
     if telefono_minuti_blocco("tel_chat_howard_a2_2_2", "scelta"):
         return
     menu (screen="scelta_telefono"):
-        "«He's out until seven. Come at four?»":
+        "«He's usually back around seven. Come one evening before that?»":
             label tel_chat_howard_a2_2_3:
             if telefono_minuti_blocco("tel_chat_howard_a2_2_3", "invia", 1):
                 return
-            $ msg("sara", "He's out until seven. Come at four?")
+            $ msg("sara", "He's usually back around seven. Come one evening before that?")
             label tel_chat_howard_a2_2_4:
             if telefono_minuti_blocco("tel_chat_howard_a2_2_4", "ricevi", 1):
                 return
-            $ msg("howard", "Four. Perfect. I'll be there at four.")
+            $ msg("howard", "Before seven. Perfect. I'll bring my toolbox.")
             $ segna("howard_rubinetto")
         "«Come when we're both home, it's fine.»":
             label tel_chat_howard_a2_2_5:
@@ -289,7 +291,7 @@ label chat_howard_a2_2:
             label tel_chat_howard_a2_2_6:
             if telefono_minuti_blocco("tel_chat_howard_a2_2_6", "ricevi", 1):
                 return
-            $ msg("howard", "Oh. Of course. Of course. Saturday then.")
+            $ msg("howard", "Oh. Of course. Of course. Whenever suits you both.")
         "Back to messages." if telefono_minuti_attivo():
             $ telefono_minuti_riprese[chat_aperta] = "tel_chat_howard_a2_2_2"
             return
@@ -306,7 +308,7 @@ label chat_howard_a3:
     label tel_chat_howard_a3_1:
     if telefono_minuti_blocco("tel_chat_howard_a3_1", "invia", 1):
         return
-    $ msg("sara", "Howard, the whole stairwell smells amazing. Is that you?")
+    $ msg("sara", "Howard, the whole stairwell smelled amazing earlier. Was that you?")
     return
 
 label chat_howard_a3_entrata:
@@ -802,17 +804,17 @@ label chat_howard_a8_1:
             if telefono_minuti_blocco("tel_chat_howard_a8_1_4", "ricevi", 1):
                 return
             $ msg("howard", "It is. But I'm used to it.")
-        "«Come over for coffee on Sunday.»":
+        "«Come over for coffee one of these days.»":  ## T-015: invito senza data.
             label tel_chat_howard_a8_1_5:
             if telefono_minuti_blocco("tel_chat_howard_a8_1_5", "invia", 1):
                 return
-            $ msg("sara", "Come over for coffee on Sunday.")
+            $ msg("sara", "Come over for coffee one of these days.")
             $ caldo()
             label tel_chat_howard_a8_1_6:
             if telefono_minuti_blocco("tel_chat_howard_a8_1_6", "ricevi", 2):
                 return
             $ msg("howard", "Really? Really really?")
-            $ msg("howard", "What time? I'll be there. I'll bring the biscuits. The good ones.")
+            $ msg("howard", "Just say when. I'll bring the biscuits. The good ones.")
             $ segna("howard_caffe_domenica")
         "Back to messages." if telefono_minuti_attivo():
             $ telefono_minuti_riprese[chat_aperta] = "tel_chat_howard_a8_1_2"
@@ -976,7 +978,7 @@ label chat_howard_b2_1:
     label tel_chat_howard_b2_1_1:
     if telefono_minuti_blocco("tel_chat_howard_b2_1_1", "ricevi", 3):
         return
-    $ msg("howard", "Once. Margaret. Thirty years ago. She worked at the post office.")
+    $ msg("howard", "More than once. Never properly. Margaret, thirty years ago. She worked at the post office.")  ## T-035: Lorna è dei giorni 11-12
     $ msg("howard", "I bought stamps every day for a year. I had three thousand stamps.")
     $ msg("howard", "I never asked her out. She married a mechanic.")
     label tel_chat_howard_b2_1_2:
@@ -1256,7 +1258,7 @@ label chat_howard_b5:
     label tel_chat_howard_b5_1:
     if telefono_minuti_blocco("tel_chat_howard_b5_1", "invia", 1):
         return
-    $ msg("sara", "I'm working late tonight. Could you tell me if the courier comes? Sorry to ask.")
+    $ msg("sara", "I'm at work all day tomorrow. Could you listen out for a courier? Sorry to ask.")
     return
 
 label chat_howard_b5_1:

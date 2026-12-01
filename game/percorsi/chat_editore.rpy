@@ -33,7 +33,11 @@ label chat_editore_intro_pagine:
     label tel_chat_editore_intro_pagine_1:
     if telefono_minuti_blocco("tel_chat_editore_intro_pagine_1", "invia", 1):
         return
-    $ msg("sara", "Good evening, Mr. Magnus. It's Sara. I just wanted to make sure the pages arrived.")
+    ## T-002: dal giorno 17 (email di Magnus) Sara sa già che le pagine sono arrivate.
+    if giorno >= 17:
+        $ msg("sara", "Good evening, Mr. Magnus. It's Sara. I still can't quite believe you read them.")
+    else:
+        $ msg("sara", "Good evening, Mr. Magnus. It's Sara. I just wanted to make sure the pages arrived.")
     return
 
 label chat_editore_intro_pagine_entrata:
@@ -44,14 +48,17 @@ label chat_editore_intro_pagine_entrata:
     label tel_chat_editore_intro_pagine_entrata_2:
     if telefono_minuti_blocco("tel_chat_editore_intro_pagine_entrata_2", "invia", 1):
         return
-    $ msg("sara", "Oh. Thank you. I didn't expect you to read them so soon.")
+    if giorno >= 17:
+        $ msg("sara", "Oh. Thank you. I keep thinking about it.")
+    else:
+        $ msg("sara", "Oh. Thank you. I didn't expect you to read them so soon.")
     return
 
 label chat_editore_intro_pagine_1:
     label tel_chat_editore_intro_pagine_1_1:
     if telefono_minuti_blocco("tel_chat_editore_intro_pagine_1_1", "ricevi", 2):
         return
-    $ msg("editore", "They arrived, and I read them twice. Please, just Magnus. «Mr.» makes me feel like my own father, and he was a dreadful man.")
+    $ msg("editore", ("I did, and twice." if giorno >= 17 else "They arrived, and I read them twice.") + " Please, just Magnus. «Mr.» makes me feel like my own father, and he was a dreadful man.")
     $ msg("editore", "Your sentences are careful. Too careful, in places. As if you were writing with someone reading over your shoulder. M.")
     sp "That's exactly how it feels when I write."
     label tel_chat_editore_intro_pagine_1_2:
@@ -334,7 +341,8 @@ label chat_editore_a3:
     label tel_chat_editore_a3_1:
     if telefono_minuti_blocco("tel_chat_editore_a3_1", "invia", 1):
         return
-    $ msg("sara", "Do you have any advice? I only manage to write on weekends.")
+    ## T-001: Sara scrive anche in settimana; il problema è la regolarità.
+    $ msg("sara", "Do you have any advice? I never manage to find regular time to write.")
     return
 
 label chat_editore_a3_1:

@@ -31,7 +31,7 @@ label ep2_d21_mattina:
     $ vai("casa", "Home — Sunday, 9:10 a.m.")
     $ musica("casa")
     $ cg("The kitchen table in morning light: a note in Josh's handwriting propped against the sugar bowl, a single croissant crumb, Sara's coffee", "images/cg/ep2/d21_a1_biglietto.webp")
-    n "[nome_compagno] left at six, with the shield under his arm and his good trousers on. She heard the door. She pretended not to, so that he could feel he'd been quiet."
+    n "[nome_compagno] left before seven, with the shield under his arm and his good trousers on. She heard the door. She pretended not to, so that he could feel he'd been quiet."
     n "On the table, against the sugar bowl: {i}Judging from 10. Back for dinner. Don't let the flat get lonely. x{/i}"
     n "He'd asked her to come. Twice, and once more on the stairs last night. She'd said no, nicely. A whole day of other people's dragons."
     if fatto("ep2_d20_serata_romantica"):
@@ -53,7 +53,7 @@ label ep2_d21_darius:
     n "The intercom goes the way only Darius makes it go: two short, one long, as if it were a password."
     n "He's on the landing with a paper bag going transparent at the corners."
     dr "Morning. I brought the good ones. Is he up?"
-    s "He's been up since five, Darius. He's at the convention."
+    s "He's been up since six, Darius. He's at the convention."
     n "She watches it arrive. It takes a second."
     dr "The convention. It's today. He told me about it eleven times. He made me look at the shield."
     dr "I'm an idiot. Right. I'll leave these with you and go and be an idiot somewhere else."
@@ -77,7 +77,7 @@ label ep2_d21_darius:
             dr "That sounds like a yes from somebody who doesn't do yeses."
             s "That's what Joanie said. With more screaming."
             n "He gets crumbs on the table and sweeps them into his palm without being asked, the way he did on moving day, when there was nothing in the flat but boxes and the three of them."
-            dr "He's proud of you, you know. Josh. He won't say it right, but he is."
+            dr "He's proud of you, you know. [nome_compagno]. He won't say it right, but he is."
             s "I know. He wrote topics on his hand."
             dr "He did that before his driving test."
             ## Il congedo anche dopo il caffè, così Joanie non lo trova in casa (Jody 27/11).
@@ -123,8 +123,11 @@ label ep2_d21_joanie:
     $ interest("amica", 1, "Sara let Joanie in for the afternoon.")
 
     ## 1. Jacob
-    if fatto("ep2_d20_da_joanie"):
+    ## N-044: le mani di Jacob solo se ieri Sara ha accettato di parlarne.
+    if fatto("ep2_d20_da_joanie") and fatto("ep2_d20_parla_jacob"):
         ch "Item one. Coffee man. Part two. Yesterday we only got as far as the hands."
+    elif fatto("ep2_d20_da_joanie"):
+        ch "Item one. Coffee man. Yesterday you changed the subject. Today you don't get to."
     else:
         ch "Item one. Coffee man. You've been very quiet about coffee man, which is how I know."
     ch "Has he written?"
@@ -160,7 +163,10 @@ label ep2_d21_joanie:
     ## 2. Daniel, solo se il pranzo del 18 c'è stato
     if fatto("ep2_d18_pranzo_daniel"):
         ch "Item two. Friday. You were in the middle of Daniel and then a giant walked in. Finish."
-        n "So Sara finishes. The restaurant, the way he ordered for both of them without looking at the menu, the editor he knows by his first name."
+        n "So Sara finishes. The restaurant, the way he ordered for both of them without looking at the menu, the publisher he knows by his first name."
+        ## N-101: il ballo lo racconta solo mercoledì.
+        if fatto("ep2_d18_ballo"):
+            n "She leaves out the dance. She doesn't know why."
         ch "Rich. Powerful. Knows everyone. Looks at you like you're the only thing in the room that's worth what it costs."
         ch "I'm only saying. If I were a girl with a book to sell."
         menu:
@@ -407,7 +413,11 @@ label ep2_d21_jacob:
     $ chat_aperta = "ex"
     show screen telefono_chat("ex")
     if fatto("ep2_d21_messaggio_inviato"):
-        $ msg("ex", "only for special occasions")
+        ## N-043: la risposta segue il messaggio davvero inviato.
+        if fatto("ep2_d19_ballo_jacob"):
+            $ msg("ex", "only for special occasions")
+        else:
+            $ msg("ex", "bored on a sunday. some things never change")
         $ msg("ex", "and tell joanie lowercase doesn't suit her")
         hide screen telefono_chat
         $ chat_aperta = None
@@ -437,7 +447,10 @@ label ep2_d21_jacob:
             $ chat_aperta = "ex"
             show screen telefono_chat("ex")
             if fatto("ep2_d21_messaggio_inviato"):
-                $ msg("sara", "It WAS a one off. I'll tell her.", premia_avvio=False)
+                if fatto("ep2_d19_ballo_jacob"):
+                    $ msg("sara", "It WAS a one off. I'll tell her.", premia_avvio=False)
+                else:
+                    $ msg("sara", "I'm NOT bored. I'll tell her.", premia_avvio=False)
                 $ msg("ex", "capitals. there she is")
             else:
                 $ msg("sara", "It was nice to see you too.", premia_avvio=False)
@@ -475,7 +488,8 @@ label ep2_d21_jacob_invito:
     $ msg("ex", "wednesday. one drink. same bar.")
     hide screen telefono_chat
     $ chat_aperta = None
-    sp "Wednesday. [nome_compagno]'s dragons. He doesn't even know, and he picked the one night."
+    ## N-045: il sì di Josh al gioco del mercoledì arriva solo il giorno 22.
+    sp "Wednesday. If [nome_compagno] says yes to the dragons... He doesn't even know, and he picked the one night."
     menu:
         sp "One drink. He always said one drink."
         "Say yes.":

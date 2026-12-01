@@ -191,7 +191,7 @@ label ep1_d5_film:
     return
 
 label ep1_d5_joanie:
-    s "Go, I'll be quick. Promise. One glass."
+    s "I'll be quick. Promise. One glass."
     c "Have fun. Say hi to Joanie. I'll be here. Horizontal."
     $ vai("enoteca", "A wine bar — 9:00 p.m.")
     $ ambiente("enoteca")

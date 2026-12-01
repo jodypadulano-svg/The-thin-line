@@ -452,7 +452,8 @@ label chat_amica_a6:
     label tel_chat_amica_a6_1:
     if telefono_minuti_blocco("tel_chat_amica_a6_1", "invia", 1):
         return
-    $ msg("sara", "Honest opinion. The red top or the white one for tomorrow?")
+    ## T-013: senza «tomorrow», la scelta non tocca il guardaroba del giorno dopo.
+    $ msg("sara", "Honest opinion. The red top or the white one, for work?")
     return
 
 label chat_amica_a6_1:
@@ -514,21 +515,22 @@ label chat_amica_a7_1:
     label tel_chat_amica_a7_1_1:
     if telefono_minuti_blocco("tel_chat_amica_a7_1_1", "ricevi", 2):
         return
-    $ msg("amica", "Saturday dinner with Mark's parents. pray for me")
-    $ msg("amica", "Sunday free. brunch? you, me, mimosas")
+    ## T-003: invito senza data; le domeniche del calendario sono già occupate.
+    $ msg("amica", "Mark's parents, probably. pray for me")
+    $ msg("amica", "brunch one of these Sundays? you, me, mimosas")
     label tel_chat_amica_a7_1_2:
     if telefono_minuti_blocco("tel_chat_amica_a7_1_2", "scelta"):
         return
     menu (screen="scelta_telefono"):
-        "«Can't, Sunday is lunch with my parents.»":
+        "«Sundays are tricky. Soon, though.»":
             label tel_chat_amica_a7_1_3:
             if telefono_minuti_blocco("tel_chat_amica_a7_1_3", "invia", 1):
                 return
-            $ msg("sara", "Can't, Sunday is lunch with my parents.")
+            $ msg("sara", "Sundays are tricky. Soon, though.")
             label tel_chat_amica_a7_1_4:
             if telefono_minuti_blocco("tel_chat_amica_a7_1_4", "ricevi", 1):
                 return
-            $ msg("amica", "noooo. next week then. I'm writing it in blood")
+            $ msg("amica", "noooo. I'm writing it in blood anyway")
         "«Brunch. Yes. Please.»":
             label tel_chat_amica_a7_1_5:
             if telefono_minuti_blocco("tel_chat_amica_a7_1_5", "invia", 1):
@@ -538,7 +540,7 @@ label chat_amica_a7_1:
             label tel_chat_amica_a7_1_6:
             if telefono_minuti_blocco("tel_chat_amica_a7_1_6", "ricevi", 1):
                 return
-            $ msg("amica", "bottomless mimosas. I'm booking")
+            $ msg("amica", "bottomless mimosas. I'll find us a Sunday")
         "Back to messages." if telefono_minuti_attivo():
             $ telefono_minuti_riprese[chat_aperta] = "tel_chat_amica_a7_1_2"
             return

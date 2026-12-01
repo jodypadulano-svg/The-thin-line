@@ -183,7 +183,7 @@ label ep1_d9_da_howard:
     n "About the factory where he worked for thirty-one years. About his mother, whom he looked after until the end. About dinners in front of the television."
     ho "At my age you stop hoping, you know. You get up, you eat, you watch the telly, you go to bed. And tomorrow, the same."
     ho "I always thought there'd be someone. A woman. Someone to cook for. Someone to tell about my day."
-    ho "Then one day you look up and you're sixty-three, and the someone never came."
+    ho "Then one day you look up and you're sixty-four, and the someone never came."
     sp "God. Poor man."
     n "Then his voice cracks. He puts his mug down. He covers his face with his hands, and his shoulders begin to shake."
 

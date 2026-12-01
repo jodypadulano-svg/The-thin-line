@@ -145,7 +145,7 @@ label chat_capa_t1_3:
             label tel_chat_capa_t1_3_6:
             if telefono_minuti_blocco("tel_chat_capa_t1_3_6", "ricevi", 1):
                 return
-            $ msg("capa", "You'll do nothing of the kind, darling. It took me six weeks.")
+            $ msg("capa", "You'll do nothing of the kind, darling. It took me since the cheese festival.")  ## T-025
         "Back to messages." if telefono_minuti_attivo():
             $ telefono_minuti_riprese[chat_aperta] = "tel_chat_capa_t1_3_2"
             return
@@ -1145,7 +1145,8 @@ label chat_capa_d1_2:
     label tel_chat_capa_d1_2_1:
     if telefono_minuti_blocco("tel_chat_capa_d1_2_1", "ricevi", 1):
         return
-    $ msg("capa", "I'm in my office. The blind is down. I have eleven minutes. Amuse me.")
+    ## T-026: le sessioni del telefono sono serali.
+    $ msg("capa", "I'm still in my office. Everyone's gone home. The blind is down. I have eleven minutes. Amuse me.")
     label tel_chat_capa_d1_2_2:
     if telefono_minuti_blocco("tel_chat_capa_d1_2_2", "scelta"):
         return

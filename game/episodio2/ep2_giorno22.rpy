@@ -38,7 +38,7 @@ label ep2_d22_abiti:
     $ musica("redazione")
     $ ambiente("redazione")
     $ cg("Barbara stopping beside Sara's desk with a coffee, looking her up and down over her glasses; Sara in a buttoned cardigan", "images/cg/ep2/d22_a1_barbara_scrivania.webp")
-    n "Barbara stops at her desk on the way to the meeting, the way she stops at the window to look at the weather."
+    n "Barbara stops at her desk on the way to her office, the way she stops at the window to look at the weather."
     ba "Cardigan. Buttoned. On a Monday."
     s "It's cold in here."
     ba "It's cold everywhere, Sara. That's what other people are for."
@@ -76,7 +76,8 @@ label ep2_d22_lettera:
     n "{i}NOBODY WILL ASK BECAUSE OF WHAT SHE DID FOR A LIVING. I'M ASKING.{/i}"
     ba "We ran it. Page nineteen, under the weather. «Woman, 26, found dead.» Four lines. Whoever wrote this can count."
     s "Why are you showing me?"
-    ba "Because I can't send anyone with a byline. Their faces are on the website. Anyone who wanted to know who was asking would know by lunch."
+    ## N-095: anche il ritratto di Sara è sul sito (giorni 17–18); conta la firma.
+    ba "Because I can't send anyone people know. Their bylines have been in this paper for years. Anyone who wanted to know who was asking would know by lunch."
     ba "You, nobody's looked at yet. Not properly. That's not an insult. In this job, for a little while, it's the most useful thing you've got."
     ba "Find out if there's anything in it. If there isn't, we've lost a morning. If there is..."
     n "She doesn't finish. She takes her glasses off and looks at Sara without them, which she almost never does."
@@ -181,7 +182,11 @@ label ep2_d22_dawn:
     $ cg("The bench empty except for Sara, the paper cup left beside her, Dawn's hood far away down the river path between the trees", "images/cg/ep2/d22_b5_sola.webp")
     n "She gets up without saying goodbye and walks away the opposite way from the paper. She doesn't look back once. Sara is sure that's on purpose too."
     n "The cup is still on the bench. Sara drops it in the bin on the way back, and only on the stairs realises she's checked twice who's behind her."
-    sp "Half a number plate. A case with forty colours. That's all I've got."
+    ## N-046: la valigetta dei colori Sara la conosce solo se ha chiesto di Nadia.
+    if fatto("ep2_d22_dawn_fiducia"):
+        sp "Half a number plate. A case with forty colours. That's all I've got."
+    else:
+        sp "Half a number plate. Something Nadia saw and wouldn't say. That's all I've got."
     sp "It's more than four lines."
     $ via_cg()
     return
@@ -217,7 +222,7 @@ label ep2_d22_josh:
     c "Brother Hollin Ashbeard. Cleric, level three. Two pages. With the backstory."
     n "He nearly laughs. It doesn't make it all the way out."
     c "He didn't say anything about it in the email. He waited for the Monday meeting. Twenty people. He had it printed."
-    c "He read it out. All of it. He did a voice. He asked me «how was the dragon thing at the weekend, Josh» and everybody laughed, and then he read out my, my vow of the forge..."
+    c "He read it out. All of it. He did a voice. He asked me «how was the dragon thing at the weekend, [nome_compagno]» and everybody laughed, and then he read out my, my vow of the forge..."
     sp "And you sat there. I know you did. You laughed with them so it would look like a joke you were in on."
     c "I laughed. What was I supposed to do? It's Daniel."
     $ via_cg()
@@ -227,10 +232,10 @@ label ep2_d22_josh:
     n "He says it in Daniel's voice without meaning to. It's a good imitation. That's the worst part."
     c "And they laughed at that too. And I said «yes, she does». I actually said it. «Yes, she does.»"
     n "Sara doesn't say anything for a moment, because the first thing she feels isn't for [nome_compagno]."
-    sp "The most beautiful woman in this city. He said it to twenty people so that it would come home tonight in Josh's mouth."
+    sp "The most beautiful woman in this city. He said it to twenty people so that it would come home tonight in [nome_compagno]'s mouth."
     sp "It wasn't about the report. It was a letter. To me."
     if fatto("ep2_d18_sfotto_josh"):
-        sp "And I laughed with him, on Thursday, about Josh. He remembers. That's why he's sure it'll work."
+        sp "And I laughed with him, on Thursday, about [nome_compagno]. He remembers. That's why he's sure it'll work."
     elif fatto("ep2_d21_colpa_si"):
         sp "I told Joanie it makes me feel guilty. It does. It doesn't make it stop."
     n "She knows exactly what he's doing. Knowing doesn't make it stop either. There's a warmth under her ribs she didn't ask for, and it stays."
@@ -242,7 +247,7 @@ label ep2_d22_josh:
             $ via_cg()
             $ cg("Sara holding Josh's head against her shoulder on the sofa, his arms round her waist, the character sheet crumpled on the floor", "images/cg/ep2/d22_c4_consola.webp")
             s "Come here."
-            n "She pulls his head down onto her shoulder, coat and all, and he lets her."
+            n "She pulls his head down onto her shoulder, and he lets her."
             s "He did it because he can. Because it's Monday, and you were there. It isn't about you."
             n "It isn't. It's about her. She doesn't say that part."
             c "I said «yes, she does»."
@@ -270,7 +275,8 @@ label ep2_d22_josh:
     $ cg("Late, Josh at the kitchen table typing a message on his phone, a calmer face; the dwarf's character sheet smoothed out beside his plate", "images/cg/ep2/d22_c5_mark.webp")
     $ segna("ep2_d22_josh_dnd")
     n "Later, at the table, he smooths the character sheet out with the side of his hand until the creases are almost gone."
-    c "Mark's asked me every week since September. Wednesdays, at his. I always said no, because of you. Because of us."
+    ## N-096: Josh ha conosciuto Mark il giorno 16.
+    c "Mark's asked me twice since Tuesday. Wednesdays, at his. I kept saying probably not, because of you. Because of us."
     c "I'm going to say yes. I want one night a week where I'm good at something and nobody does a voice."
     if fatto("ep2_d22_consola_josh"):
         s "Go. Be a dwarf. I'll miss you a reasonable amount."

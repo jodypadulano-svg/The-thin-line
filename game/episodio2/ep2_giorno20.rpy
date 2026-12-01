@@ -232,7 +232,11 @@ label ep2_d20_palestra:
     $ musica("palestra")
     $ ambiente("palestra")
     $ cg("The gym almost empty on a Saturday, Simon alone putting plates back on the rack", "images/cg/ep2/d20_d1a_simon_solo.webp")
-    si "Saturday? Who are you and what have you done with Sara?"
+    ## N-090: il giorno 13 Sara può essere già venuta alla palestra aperta di sabato.
+    if fatto("ep1_d13_palestra"):
+        si "Saturday again? Who are you and what have you done with Sara?"
+    else:
+        si "Saturday? Who are you and what have you done with Sara?"
     s "I've had a big morning. I need to lift something."
     si "Best reason there is. Come on. Bench."
     $ interest("simon", 2, "Sara came in on a Saturday.")
@@ -297,6 +301,7 @@ label ep2_d20_joanie:
         "«We're talking about him.»":
             $ interest("ex", 1, "Sara talked about Jacob.")
             $ corruption(1, "Sara talked about Jacob and didn't change the subject.")
+            $ segna("ep2_d20_parla_jacob")
             s "We're talking about him."
             ch "Oh thank God. Start with the hands."
             n "Sara starts with the hands. It takes a while. The rabbit's heard worse."
@@ -312,6 +317,9 @@ label ep2_d20_scrivere:
     $ cg("Sara at the table by the window, page fifty-one blank on the screen", "images/cg/ep2/d20_d3a_pagina_bianca.webp")
     $ confidence(2, "Sara cut everything she'd apologised for.")
     n "[nome_compagno] has gone to set up his table for tomorrow. The flat's full of glue and quiet."
+    ## N-041: il consiglio di Magnus c'è solo se gli ha chiesto come migliorare; altrimenti Sara ci arriva da sola.
+    if not fatto("ep2_d20_magnus_migliora"):
+        n "She reads the last chapter again and sees it. Every time her heroine explains herself, she sounds as if she's apologising for wanting something."
     n "She takes out every sentence in which her heroine explains herself. It takes an hour. It's like opening windows."
     n "Then page fifty-one is there, quite white, and the woman is still standing where she can see them both."
     menu:
@@ -408,7 +416,7 @@ label ep2_d20_cena:
             $ via_cg()
             $ cg("The phone's light on Sara's face across the candles, Josh watching her", "images/cg/ep2/d20_e5_schermo.webp")
             if fatto("ep2_d18_pranzo_daniel"):
-                n "{i}Still thinking about your question.{/i} Daniel. She puts it away. It was only a second. It's a very long second, from the other side of the table."
+                n "{i}Still thinking about his question?{/i} Daniel. She puts it away. It was only a second. It's a very long second, from the other side of the table."
             else:
                 n "{i}how's the candle place. is he doing the eyebrows{/i} Joanie. She puts it away. It was only a second. It's a very long second, from the other side of the table."
             c "Work?"

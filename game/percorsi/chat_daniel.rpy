@@ -17,7 +17,8 @@ init python:
     discorso("daniel_a5", "daniel", CONOSCENTI)
     discorso("daniel_a6", "daniel", CONOSCENTI)
     discorso("daniel_a7", "daniel", CONOSCENTI)
-    discorso("daniel_a8", "daniel", CONOSCENTI, se="fatto('ep2_relazione_trimestrale_josh') == giorno", argomento="[nome_compagno]'s quarterly report", scade="aperta_da >= 1")
+    ## T-029: il flag non veniva mai impostato; ora è la sera del giorno 22 (il nano).
+    discorso("daniel_a8", "daniel", CONOSCENTI, se="giorno == 22", argomento="[nome_compagno]'s quarterly report", scade="giorno > 22")
     discorso("daniel_b1", "daniel", CONFIDENZA, tipo="Flirt")
     discorso("daniel_b2", "daniel", CONFIDENZA)
     discorso("daniel_b3", "daniel", CONFIDENZA)
@@ -42,14 +43,15 @@ label chat_daniel_intro_entrata:
     label tel_chat_daniel_intro_entrata_2:
     if telefono_minuti_blocco("tel_chat_daniel_intro_entrata_2", "invia", 1):
         return
-    $ msg("sara", "Good evening to you too. About a hundred and twenty.")
+    ## T-027: tre capitoli, circa cinquanta pagine.
+    $ msg("sara", "Good evening to you too. About fifty. On a good day.")
     return
 
 label chat_daniel_intro_1:
     label tel_chat_daniel_intro_1_1:
     if telefono_minuti_blocco("tel_chat_daniel_intro_1_1", "ricevi", 2):
         return
-    $ msg("daniel", "A hundred and twenty pages and you hide them in a drawer. Typical.")
+    $ msg("daniel", "Fifty pages and you hide them in a drawer. Typical.")
     $ msg("daniel", "Talent always apologises for existing. Mediocrity never does.")
     sp "Is that a compliment? It sounds like a lecture."
     label tel_chat_daniel_intro_1_2:
@@ -129,7 +131,7 @@ label chat_daniel_a1:
     label tel_chat_daniel_a1_1:
     if telefono_minuti_blocco("tel_chat_daniel_a1_1", "invia", 1):
         return
-    $ msg("sara", "You said talent hides. What makes you think I have any? You haven't read a line.")
+    $ msg("sara", "You said talent hides. What makes you think I have any? You haven't read a line of my book.")
     return
 
 label chat_daniel_a1_1:
@@ -500,7 +502,7 @@ label chat_daniel_a5:
     label tel_chat_daniel_a5_1:
     if telefono_minuti_blocco("tel_chat_daniel_a5_1", "invia", 1):
         return
-    $ msg("sara", "[nome_compagno] says you're never in the office on Mondays. Where do you go?")
+    $ msg("sara", "[nome_compagno] says you're never in the office on Monday mornings. Where do you go?")  ## T-028
     return
 
 label chat_daniel_a5_1:
@@ -817,7 +819,7 @@ label chat_daniel_a8_2:
     if telefono_minuti_blocco("tel_chat_daniel_a8_2_1", "ricevi", 2):
         return
     $ msg("daniel", "We had a long day too. [nome_compagno] presented the quarterly report.")
-    $ msg("daniel", "He did very well. He only dropped the clicker twice.")
+    $ msg("daniel", "Or a dwarf. Level three. I'm still deciding which.")
     label tel_chat_daniel_a8_2_2:
     if telefono_minuti_blocco("tel_chat_daniel_a8_2_2", "scelta"):
         return
@@ -841,17 +843,17 @@ label chat_daniel_a8_2:
             if telefono_minuti_blocco("tel_chat_daniel_a8_2_6", "ricevi", 1):
                 return
             $ msg("daniel", "Read. No answer. You're learning.")
-        "«Twice?»":
+        "«A dwarf?»":
             label tel_chat_daniel_a8_2_7:
             if telefono_minuti_blocco("tel_chat_daniel_a8_2_7", "invia", 1):
                 return
-            $ msg("sara", "Twice?")
+            $ msg("sara", "A dwarf?")
             $ caldo()
             $ corruption(1)
             label tel_chat_daniel_a8_2_8:
             if telefono_minuti_blocco("tel_chat_daniel_a8_2_8", "ricevi", 1):
                 return
-            $ msg("daniel", "The second time, it slid under the projector. It took two interns to get it out.")
+            $ msg("daniel", "Brother Hollin Ashbeard. I read the backstory aloud. Best thing in the quarter.")
             sp "Poor [nome_compagno]. Why am I smiling?"
         "Back to messages." if telefono_minuti_attivo():
             $ telefono_minuti_riprese[chat_aperta] = "tel_chat_daniel_a8_2_2"
@@ -948,7 +950,8 @@ label chat_daniel_b1_2:
             label tel_chat_daniel_b1_2_6:
             if telefono_minuti_blocco("tel_chat_daniel_b1_2_6", "ricevi", 1):
                 return
-            $ msg("daniel", "I know. I could tell from the first page.")
+            ## T-011: Daniel non ha mai letto il romanzo.
+            $ msg("daniel", "I know. I could tell from the way you talk about them.")
         "Back to messages." if telefono_minuti_attivo():
             $ telefono_minuti_riprese[chat_aperta] = "tel_chat_daniel_b1_2_2"
             return

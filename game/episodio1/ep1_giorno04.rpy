@@ -202,7 +202,8 @@ label ep1_d4_aperitivo:
         "Decline with a smile.":
             s "That's very kind. Just water for me, if you don't mind."
             n "For a moment Barbara's smile doesn't move at all. Then it widens."
-            ba "A woman who knows what she wants. How rare. How annoying."
+            ## N-070: non ripete la battuta di Daniel del giorno 3.
+            ba "Water. How virtuous. How annoying."
             n "She hands the pink glass to Jessica without looking. Jessica takes it as if it were a prize."
 
     ## Col drink rosa se l'ha accettato, con un bicchiere d'acqua se l'ha rifiutato.
@@ -295,9 +296,13 @@ label ep1_d4_serata_libera:
             $ confidence(1, "Sara chooses her novel.")
             $ segna("ep1_d4_capitolo_tre")
             $ cg("Night, the kitchen: Sara alone at the table with her laptop, a cold cup of tea, the window dark behind her, typing with total concentration", "images/cg/ep1/d4_12_sara_scrive.webp")
-            n "She opens the laptop at the kitchen table. Chapter three. The one she's been avoiding for a month."
-            n "A woman alone in a kitchen, at night. Her husband asleep. A door at the end of the corridor that she has never opened."
-            sp "What's behind the door? I don't know. I've never known."
+            ## N-067/N-068: la protagonista è fidanzata; il capitolo tre è fermo, non evitato.
+            n "She opens the laptop at the kitchen table. Chapter three. The one that has been stuck for a month."
+            n "A woman alone in a kitchen, at night. Her fiancé asleep. A door at the end of the corridor that she has never opened."
+            if fatto("ep1_prologo_scrive"):
+                sp "What's behind the door? On Monday I thought I knew. I was wrong."
+            else:
+                sp "What's behind the door? I don't know. I've never known."
             sp "Every time I get to the door, I stop writing."
             n "Tonight she gets to the door again. Her fingers stop on the keyboard."
             n "She doesn't open it. But for the first time, she writes that the handle is warm."
@@ -337,6 +342,10 @@ label ep1_d4_notte:
         elif fatto("ep1_d4_lasciarsi_andare"):
             s "Pink. I ordered it myself."
             c "Worse."
+        else:
+            ## N-069: rimasta ad acqua tutta la sera.
+            s "Water. All night."
+            c "Better."
     $ cg("Bedside light: Sara touches the base of her throat, thinking of Jessica's gold heart", "images/cg/ep1/d4_notte_gesto_gola.webp")
     n "Before she switches off the light, she touches her own throat. Where Jessica wears the little gold heart."
     sp "When you belong."

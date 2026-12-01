@@ -142,6 +142,8 @@ label ep2_d14_darius:
     dr "I've made up my mind four times."
     s "The ones on the left."
     dr "See, you say that, but you'd steal the ones on the right if I put them out at your place."
+    ## N-033: l'accordo per martedì, preso fuori scena con Josh.
+    dr "[nome_compagno] says Tuesday's still on. Dinner at yours."
     s "Well, now you know what to bring on Tuesday."
     n "He puts both packets in his basket. At the tills, Sara can see the little café across the road. There's a table free by the window."
     s "Have you got time for a coffee?"

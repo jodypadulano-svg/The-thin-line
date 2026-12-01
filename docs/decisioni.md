@@ -811,6 +811,10 @@ Scelte fatte da Claude per rendere il gioco giocabile, non ancora confermate da 
 
 ## Applicate
 
+### Giorno 1 · Tolta la scelta del bottone (Jody, 01/12/2026)
+
+Allo specchio Sara abbottona la camicetta fino al collo, senza scelta. Elimina l'incoerenza con le CG successive (N-025). La CG `d1_01c_un_bottone.webp` non è più usata; il Confidence +1 di quella scelta non esiste più.
+
 ### Giorno 17 · Foto, scherzo di Joanie e palestra (24/11/2026)
 
 [Scene e dialoghi in Ren'Py](../game/episodio2/ep2_giorno17.rpy). Makeover facoltativo, bar con il bivio della recita e il gesto del colletto nel ramo glamour, foto alle 14, rientro e palestra. HYPNO resta l'annuncio-esca del giorno 14. All'apertura del pacco Sara scopre il vero regalo: top in mesh nera, maniche lunghe, collo alto ondulato e due pannelli tondi opachi uniti da un ponticello. Joanie confessa lo scherzo e si offre di comprarle anche quello con le spirali. Se c'è un ordine, la consegna diretta o da Howard è scelta dal gioco. L'offerta di Joanie non registra un secondo ordine. Le CG del 17 ancora mancanti usano segnaposti.
