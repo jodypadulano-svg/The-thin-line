@@ -21,8 +21,12 @@ def count_line(text, needle):
 
 def facts(text):
     # Literal flags only. Computed keys and Python expressions need manual review.
+    # Commenti e docstring esclusi (contengono esempi, non letture vere).
+    text = "\n".join(l for l in text.splitlines() if not l.lstrip().startswith("#") and '"""' not in l)
     writes = set(re.findall(r"""\bsegna\(\s*['"]([^'"]+)['"]""", text))
     reads = set(re.findall(r"""\bfatto\(\s*['"]([^'"]+)['"]""", text))
+    # Chiavi composte a runtime («bacio_» + chiave) e flag di fine chat scritti dal motore.
+    reads = {f for f in reads if not f.endswith("_") and not f.startswith("chat_")}
     return writes, reads
 
 def affected(changed, scenes):
@@ -32,6 +36,97 @@ def affected(changed, scenes):
         if extra <= result:
             return result
         result |= extra
+
+## --- Controlli statici aggiunti il 01/12/2026 (ex tools/controlli_coerenza.py) -------------
+WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+
+def game_files():
+    return [p for p in sorted((ROOT / "game").rglob("*.rpy"))
+            if "test" not in p.relative_to(ROOT / "game").parts]
+
+def hardcoded_partner(path, text):
+    """«Josh» scritto a mano in una stringa che il giocatore vede (N-093, N-111)."""
+    skip = ('"""', "cg(", "cg13(", "quadro(", "default nome_compagno", "nome_compagno = nome", "renpy.input")
+    out = []
+    for n, line in enumerate(text.splitlines(), 1):
+        if line.lstrip().startswith("#") or any(k in line for k in skip):
+            continue
+        if re.search(r'"[^"]*\bJosh\b[^"]*"', line):
+            out.append(f"{path}:{n}: hard-coded «Josh», use [nome_compagno]")
+    return out
+
+def session_windows(texts):
+    """Finestre (inizio, fine) in minuti delle sessioni del telefono a orario."""
+    found = []
+    for text in texts:
+        for a, b in re.findall(r"call telefono_minuti_sessione\(([^,]+),\s*([^,)]+)", text):
+            try:
+                found.append((eval(a, {}), eval(b, {})))
+            except Exception:
+                pass
+    return found
+
+def chat_outside_sessions(path, text, windows):
+    """Chat con orario= che nessuna sessione copre: non si apre mai (T-033)."""
+    out = []
+    for n, line in enumerate(text.splitlines(), 1):
+        m = re.search(r'discorso\(\s*"(\w+)".*orario=\(([^,]+),\s*([^)]+)\)', line)
+        if not m:
+            continue
+        start, end = eval(m.group(2), {}) % 1440, eval(m.group(3), {}) % 1440
+        def inside(t):
+            t %= 1440
+            return start <= t < end if start < end else t >= start or t < end
+        if not any(inside(t) for a, b in windows for t in range(a, b)):
+            out.append(f"{path}:{n}: chat «{m.group(1)}» has an orario no phone session covers")
+    return out
+
+def wrong_weekday(path, text):
+    """Intestazione vai() con un giorno della settimana diverso da quello del giorno (N-082, N-094)."""
+    out, day = [], None
+    for n, line in enumerate(text.splitlines(), 1):
+        m = re.search(r"nuovo_giorno\((\d+)", line)
+        if m:
+            day = int(m.group(1))
+        m = re.search(r'vai\(\s*"\w+",\s*"([^"]+)"', line)
+        if day is None or not m:
+            continue
+        expected = WEEKDAYS[(day - 1) % 7]
+        for name in WEEKDAYS:
+            if name in m.group(1) and name != expected:
+                out.append(f"{path}:{n}: header «{m.group(1)}» on day {day}, which is a {expected}")
+    return out
+
+def canon_rules():
+    """Frasi vietate dal vademecum: tools/continuity/canone_vietato.txt (regex | motivo)."""
+    rules = []
+    for line in (HERE / "canone_vietato.txt").read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.startswith("#") and "|" in line:
+            pattern, reason = line.split("|", 1)
+            rules.append((re.compile(pattern.strip(), re.I), reason.strip()))
+    return rules
+
+def against_canon(path, text, rules):
+    out = []
+    for n, line in enumerate(text.splitlines(), 1):
+        if line.lstrip().startswith("#"):
+            continue
+        for pattern, reason in rules:
+            if pattern.search(line):
+                out.append(f"{path}:{n}: against canon: {reason}")
+    return out
+
+def static_checks():
+    files = [(str(p.relative_to(ROOT)), p.read_text(encoding="utf-8-sig")) for p in game_files()]
+    windows = session_windows(t for _, t in files)
+    rules = canon_rules()
+    errors = []
+    for path, text in files:
+        errors += hardcoded_partner(path, text)
+        errors += chat_outside_sessions(path, text, windows)
+        errors += wrong_weekday(path, text)
+        errors += against_canon(path, text, rules)
+    return errors
 
 def validate_ledger(data):
     errors = []
@@ -55,6 +150,7 @@ def main():
     rules = json.loads((HERE / "regressions.json").read_text(encoding="utf-8"))
     ledger = json.loads((HERE / "ledger.json").read_text(encoding="utf-8"))
     errors = validate_ledger(ledger)
+    errors += static_checks()
     baseline = rules["baseline"]
     old = {}
     new = {}
