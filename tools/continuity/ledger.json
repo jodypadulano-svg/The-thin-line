@@ -1,0 +1,547 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "id": "day-1",
+      "files": [
+        "game/episodio1/ep1_giorno01.rpy"
+      ],
+      "depends_on": [],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-2",
+      "files": [
+        "game/episodio1/ep1_giorno02.rpy"
+      ],
+      "depends_on": [
+        "day-1"
+      ],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-3",
+      "files": [
+        "game/episodio1/ep1_giorno03.rpy"
+      ],
+      "depends_on": [],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-4",
+      "files": [
+        "game/episodio1/ep1_giorno04.rpy"
+      ],
+      "depends_on": [],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-5",
+      "files": [
+        "game/episodio1/ep1_giorno05.rpy"
+      ],
+      "depends_on": [],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-6",
+      "files": [
+        "game/episodio1/ep1_giorno06.rpy"
+      ],
+      "depends_on": [],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-7",
+      "files": [
+        "game/episodio1/ep1_giorno07.rpy"
+      ],
+      "depends_on": [],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-8",
+      "files": [
+        "game/episodio1/ep1_giorno08.rpy"
+      ],
+      "depends_on": [],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-9",
+      "files": [
+        "game/episodio1/ep1_giorno09.rpy"
+      ],
+      "depends_on": [],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-10",
+      "files": [
+        "game/episodio1/ep1_giorno10.rpy"
+      ],
+      "depends_on": [],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-11",
+      "files": [
+        "game/episodio1/ep1_giorno11.rpy"
+      ],
+      "depends_on": [],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-12",
+      "files": [
+        "game/episodio1/ep1_giorno12.rpy"
+      ],
+      "depends_on": [],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-13",
+      "files": [
+        "game/episodio1/ep1_giorno13.rpy"
+      ],
+      "depends_on": [
+        "day-12"
+      ],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-14",
+      "files": [
+        "game/episodio2/ep2_giorno14.rpy"
+      ],
+      "depends_on": [
+        "day-12",
+        "day-13"
+      ],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-15",
+      "files": [
+        "game/episodio2/ep2_giorno15.rpy"
+      ],
+      "depends_on": [
+        "day-13"
+      ],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-16",
+      "files": [
+        "game/episodio2/ep2_giorno16.rpy"
+      ],
+      "depends_on": [
+        "day-15",
+        "day-14"
+      ],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-17",
+      "files": [
+        "game/episodio2/ep2_giorno17.rpy"
+      ],
+      "depends_on": [
+        "day-16"
+      ],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-18",
+      "files": [
+        "game/episodio2/ep2_giorno18.rpy"
+      ],
+      "depends_on": [
+        "day-13",
+        "day-15",
+        "day-17"
+      ],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-19",
+      "files": [
+        "game/episodio2/ep2_giorno19.rpy"
+      ],
+      "depends_on": [
+        "day-17",
+        "day-18"
+      ],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-20",
+      "files": [
+        "game/episodio2/ep2_giorno20.rpy"
+      ],
+      "depends_on": [
+        "day-15",
+        "day-16"
+      ],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-21",
+      "files": [
+        "game/episodio2/ep2_giorno21.rpy"
+      ],
+      "depends_on": [
+        "day-19"
+      ],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-22",
+      "files": [
+        "game/episodio2/ep2_giorno22.rpy"
+      ],
+      "depends_on": [
+        "day-17"
+      ],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-23",
+      "files": [
+        "game/episodio2/ep2_giorno23.rpy"
+      ],
+      "depends_on": [],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "day-24",
+      "files": [
+        "game/episodio2/ep2_giorno24.rpy"
+      ],
+      "depends_on": [
+        "day-22"
+      ],
+      "facts": [],
+      "review": "pending semantic mapping"
+    },
+    {
+      "id": "phone-amica",
+      "files": [
+        "game/percorsi/chat_amica.rpy",
+        "game/percorsi/argomenti_amica.rpy"
+      ],
+      "depends_on": [
+        "day-1",
+        "day-2",
+        "day-3",
+        "day-4",
+        "day-5",
+        "day-6",
+        "day-7",
+        "day-8",
+        "day-9",
+        "day-10",
+        "day-11",
+        "day-12",
+        "day-13",
+        "day-14",
+        "day-15",
+        "day-16",
+        "day-17",
+        "day-18",
+        "day-19",
+        "day-20",
+        "day-21",
+        "day-22",
+        "day-23",
+        "day-24",
+        "phone-engine"
+      ],
+      "facts": [],
+      "review": "conservative dependencies until audited"
+    },
+    {
+      "id": "phone-amico",
+      "files": [
+        "game/percorsi/chat_amico.rpy",
+        "game/percorsi/argomenti_amico.rpy"
+      ],
+      "depends_on": [
+        "day-1",
+        "day-2",
+        "day-3",
+        "day-4",
+        "day-5",
+        "day-6",
+        "day-7",
+        "day-8",
+        "day-9",
+        "day-10",
+        "day-11",
+        "day-12",
+        "day-13",
+        "day-14",
+        "day-15",
+        "day-16",
+        "day-17",
+        "day-18",
+        "day-19",
+        "day-20",
+        "day-21",
+        "day-22",
+        "day-23",
+        "day-24",
+        "phone-engine"
+      ],
+      "facts": [],
+      "review": "conservative dependencies until audited"
+    },
+    {
+      "id": "phone-capa",
+      "files": [
+        "game/percorsi/chat_capa.rpy",
+        "game/percorsi/argomenti_capa.rpy"
+      ],
+      "depends_on": [
+        "day-1",
+        "day-2",
+        "day-3",
+        "day-4",
+        "day-5",
+        "day-6",
+        "day-7",
+        "day-8",
+        "day-9",
+        "day-10",
+        "day-11",
+        "day-12",
+        "day-13",
+        "day-14",
+        "day-15",
+        "day-16",
+        "day-17",
+        "day-18",
+        "day-19",
+        "day-20",
+        "day-21",
+        "day-22",
+        "day-23",
+        "day-24",
+        "phone-engine"
+      ],
+      "facts": [],
+      "review": "conservative dependencies until audited"
+    },
+    {
+      "id": "phone-daniel",
+      "files": [
+        "game/percorsi/chat_daniel.rpy",
+        "game/percorsi/argomenti_daniel.rpy"
+      ],
+      "depends_on": [
+        "day-1",
+        "day-2",
+        "day-3",
+        "day-4",
+        "day-5",
+        "day-6",
+        "day-7",
+        "day-8",
+        "day-9",
+        "day-10",
+        "day-11",
+        "day-12",
+        "day-13",
+        "day-14",
+        "day-15",
+        "day-16",
+        "day-17",
+        "day-18",
+        "day-19",
+        "day-20",
+        "day-21",
+        "day-22",
+        "day-23",
+        "day-24",
+        "phone-engine"
+      ],
+      "facts": [],
+      "review": "conservative dependencies until audited"
+    },
+    {
+      "id": "phone-editore",
+      "files": [
+        "game/percorsi/chat_editore.rpy",
+        "game/percorsi/argomenti_editore.rpy"
+      ],
+      "depends_on": [
+        "day-1",
+        "day-2",
+        "day-3",
+        "day-4",
+        "day-5",
+        "day-6",
+        "day-7",
+        "day-8",
+        "day-9",
+        "day-10",
+        "day-11",
+        "day-12",
+        "day-13",
+        "day-14",
+        "day-15",
+        "day-16",
+        "day-17",
+        "day-18",
+        "day-19",
+        "day-20",
+        "day-21",
+        "day-22",
+        "day-23",
+        "day-24",
+        "phone-engine"
+      ],
+      "facts": [],
+      "review": "conservative dependencies until audited"
+    },
+    {
+      "id": "phone-ex",
+      "files": [
+        "game/percorsi/chat_ex.rpy",
+        "game/percorsi/argomenti_ex.rpy"
+      ],
+      "depends_on": [
+        "day-1",
+        "day-2",
+        "day-3",
+        "day-4",
+        "day-5",
+        "day-6",
+        "day-7",
+        "day-8",
+        "day-9",
+        "day-10",
+        "day-11",
+        "day-12",
+        "day-13",
+        "day-14",
+        "day-15",
+        "day-16",
+        "day-17",
+        "day-18",
+        "day-19",
+        "day-20",
+        "day-21",
+        "day-22",
+        "day-23",
+        "day-24",
+        "phone-engine"
+      ],
+      "facts": [],
+      "review": "conservative dependencies until audited"
+    },
+    {
+      "id": "phone-howard",
+      "files": [
+        "game/percorsi/chat_howard.rpy",
+        "game/percorsi/argomenti_howard.rpy"
+      ],
+      "depends_on": [
+        "day-1",
+        "day-2",
+        "day-3",
+        "day-4",
+        "day-5",
+        "day-6",
+        "day-7",
+        "day-8",
+        "day-9",
+        "day-10",
+        "day-11",
+        "day-12",
+        "day-13",
+        "day-14",
+        "day-15",
+        "day-16",
+        "day-17",
+        "day-18",
+        "day-19",
+        "day-20",
+        "day-21",
+        "day-22",
+        "day-23",
+        "day-24",
+        "phone-engine"
+      ],
+      "facts": [],
+      "review": "conservative dependencies until audited"
+    },
+    {
+      "id": "phone-simon",
+      "files": [
+        "game/percorsi/chat_simon.rpy"
+      ],
+      "depends_on": [
+        "day-1",
+        "day-2",
+        "day-3",
+        "day-4",
+        "day-5",
+        "day-6",
+        "day-7",
+        "day-8",
+        "day-9",
+        "day-10",
+        "day-11",
+        "day-12",
+        "day-13",
+        "day-14",
+        "day-15",
+        "day-16",
+        "day-17",
+        "day-18",
+        "day-19",
+        "day-20",
+        "day-21",
+        "day-22",
+        "day-23",
+        "day-24",
+        "phone-engine"
+      ],
+      "facts": [],
+      "review": "conservative dependencies until audited"
+    },
+    {
+      "id": "phone-engine",
+      "files": [
+        "game/core/telefono.rpy",
+        "game/core/telefono_temporizzato.rpy"
+      ],
+      "depends_on": [],
+      "facts": []
+    }
+  ]
+}
