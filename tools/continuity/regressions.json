@@ -1,0 +1,791 @@
+{
+  "baseline": "144ae4bdca21246d79343722f39f58799d2156a0",
+  "note": "Sentinelle testuali derivate dal diff delle correzioni; non equivalgono a test semantici. Aggiornare solo con motivazione.",
+  "rules": [
+    {
+      "id": "REV-1",
+      "path": "game/core/debug.rpy",
+      "forbid": "\"Button it all the way up.\", \"Apologize right away.\","
+    },
+    {
+      "id": "REV-2",
+      "path": "game/core/debug.rpy",
+      "forbid": "\"Blush and close her blouse\", \"Decline politely.\","
+    },
+    {
+      "id": "REV-3",
+      "path": "game/core/debug.rpy",
+      "forbid": "\"Leave one button open.\", \"A joke:\", \"«Thanks... I think.»\","
+    },
+    {
+      "id": "REV-4",
+      "path": "game/core/debug.rpy",
+      "forbid": "\"«Deal. I'll come more often.»\", \"Joanie's black top again.\", \"Sit on his knee.\","
+    },
+    {
+      "id": "REV-5",
+      "path": "game/core/debug.rpy",
+      "forbid": "\"Leave one button open.\", \"Explain calmly\", \"Pretend she didn't hear.\","
+    },
+    {
+      "id": "REV-6",
+      "path": "game/core/debug.rpy",
+      "forbid": "\"«Deal. I'll come more often.»\", \"Joanie's black top again.\", \"Sit on his knee.\","
+    },
+    {
+      "id": "REV-7",
+      "path": "game/episodio1/ep1_giorno01.rpy",
+      "forbid": "sp \"All the way up, like every Monday?\""
+    },
+    {
+      "id": "REV-8",
+      "path": "game/episodio1/ep1_giorno01.rpy",
+      "forbid": "sp \"All the way up. Nobody reads the culture page for the journalist's collarbones.\""
+    },
+    {
+      "id": "REV-9",
+      "path": "game/episodio1/ep1_giorno01.rpy",
+      "forbid": "\"Leave one button open. She feels pretty today.\":"
+    },
+    {
+      "id": "REV-10",
+      "path": "game/episodio1/ep1_giorno01.rpy",
+      "forbid": "sp \"One button. That's all. Today I feel... nice.\""
+    },
+    {
+      "id": "REV-11",
+      "path": "game/episodio1/ep1_giorno01.rpy",
+      "forbid": "\"Explain calmly: it was the editor's suggestion.\":"
+    },
+    {
+      "id": "REV-12",
+      "path": "game/episodio1/ep1_giorno01.rpy",
+      "forbid": "\"Blush and close her blouse with one hand.\":"
+    },
+    {
+      "id": "REV-13",
+      "path": "game/episodio1/ep1_giorno01.rpy",
+      "forbid": "ch \"I signed you up {i}for{/i} you. That's different. Six o'clock. I'll pick you up.\""
+    },
+    {
+      "id": "REV-14",
+      "path": "game/episodio1/ep1_giorno02.rpy",
+      "forbid": "sp \"He's not very tall. But those arms...\""
+    },
+    {
+      "id": "REV-15",
+      "path": "game/episodio1/ep1_giorno03.rpy",
+      "forbid": "n \"He stands up. Mid-thirties, tall, a dark suit that probably costs more than their rent. A smile that knows exactly how good it is.\""
+    },
+    {
+      "id": "REV-16",
+      "path": "game/episodio1/ep1_giorno03.rpy",
+      "forbid": "n \"At the mirror there's a woman she noticed at the table: forties, elegant, the wife of one of [nome_compagno]'s colleagues. She's reapplying her lipstick with the calm of someone who's done this many times.\""
+    },
+    {
+      "id": "REV-17",
+      "path": "game/episodio1/ep1_giorno03.rpy",
+      "forbid": "sp \"His father. All this time, and he's never told me that.\""
+    },
+    {
+      "id": "REV-18",
+      "path": "game/episodio1/ep1_giorno03.rpy",
+      "forbid": "sp \"His father. He's never told me that.\""
+    },
+    {
+      "id": "REV-19",
+      "path": "game/episodio1/ep1_giorno04.rpy",
+      "forbid": "ba \"A woman who knows what she wants. How rare. How annoying.\""
+    },
+    {
+      "id": "REV-20",
+      "path": "game/episodio1/ep1_giorno04.rpy",
+      "forbid": "n \"She opens the laptop at the kitchen table. Chapter three. The one she's been avoiding for a month.\""
+    },
+    {
+      "id": "REV-21",
+      "path": "game/episodio1/ep1_giorno04.rpy",
+      "forbid": "n \"A woman alone in a kitchen, at night. Her husband asleep. A door at the end of the corridor that she has never opened.\""
+    },
+    {
+      "id": "REV-22",
+      "path": "game/episodio1/ep1_giorno04.rpy",
+      "forbid": "sp \"What's behind the door? I don't know. I've never known.\""
+    },
+    {
+      "id": "REV-23",
+      "path": "game/episodio1/ep1_giorno05.rpy",
+      "forbid": "s \"Go, I'll be quick. Promise. One glass.\""
+    },
+    {
+      "id": "REV-24",
+      "path": "game/episodio1/ep1_giorno07.rpy",
+      "forbid": "dr \"We need a proper night. All of us, Joanie, her guy, everyone. Like before.\""
+    },
+    {
+      "id": "REV-25",
+      "path": "game/episodio1/ep1_giorno08.rpy",
+      "forbid": "si \"And I'll say it every time until you stop rushing.\""
+    },
+    {
+      "id": "REV-26",
+      "path": "game/episodio1/ep1_giorno09.rpy",
+      "forbid": "ho \"Then one day you look up and you're sixty-three, and the someone never came.\""
+    },
+    {
+      "id": "REV-27",
+      "path": "game/episodio1/ep1_giorno10.rpy",
+      "forbid": "n \"By the time she reaches Taurus, her own sign, she's almost enjoying herself.\""
+    },
+    {
+      "id": "REV-28",
+      "path": "game/episodio1/ep1_giorno10.rpy",
+      "forbid": "n \"{i}Taurus. Something you thought you had lost is closer than you think. It will come back to you sooner than you expect, and it will not come alone.{/i}\""
+    },
+    {
+      "id": "REV-29",
+      "path": "game/episodio1/ep1_giorno11.rpy",
+      "forbid": "sp \"She said that on Monday too. The first day. It was sweet then.\""
+    },
+    {
+      "id": "REV-30",
+      "path": "game/episodio1/ep1_giorno11.rpy",
+      "forbid": "ro \"Your horoscopes were lovely. Taurus especially. Something lost that comes back... she read it out loud to me. Twice.\""
+    },
+    {
+      "id": "REV-31",
+      "path": "game/episodio1/ep1_giorno11.rpy",
+      "forbid": "sp \"He's sixty-three. He lives next door. He cried in my arms on Tuesday.\""
+    },
+    {
+      "id": "REV-32",
+      "path": "game/episodio1/ep1_giorno11.rpy",
+      "forbid": "sp \"He's sixty-three. He lives next door. He cried in his armchair on Tuesday.\""
+    },
+    {
+      "id": "REV-33",
+      "path": "game/episodio1/ep1_giorno12.rpy",
+      "forbid": "sp \"She's been telling me I could do this since we were at school.\""
+    },
+    {
+      "id": "REV-34",
+      "path": "game/episodio1/ep1_giorno12.rpy",
+      "forbid": "ho \"Of course. Of course. Not tonight. The bottle has waited thirty years, it can wait a few more days.\""
+    },
+    {
+      "id": "REV-35",
+      "path": "game/episodio1/ep1_giorno12.rpy",
+      "forbid": "n \"And Sara laughs. Again. Like yesterday, like a hiccup, out of nowhere.\""
+    },
+    {
+      "id": "REV-36",
+      "path": "game/episodio1/ep1_giorno12.rpy",
+      "forbid": "ch \"...and tomorrow morning at the open gym, if a certain someone is there...\""
+    },
+    {
+      "id": "REV-37",
+      "path": "game/episodio1/ep1_giorno12.rpy",
+      "forbid": "s \"He gave everybody his number. It's on the card.\""
+    },
+    {
+      "id": "REV-38",
+      "path": "game/episodio1/ep1_giorno12.rpy",
+      "forbid": "ch \"He gave {i}you{/i} his number, on the card, with his own hand.\""
+    },
+    {
+      "id": "REV-39",
+      "path": "game/episodio1/ep1_giorno13.rpy",
+      "forbid": "ch \"Villa of the year. Bosses, clients, money. You are not going in that navy thing from the company dinner.\""
+    },
+    {
+      "id": "REV-40",
+      "path": "game/episodio1/ep1_giorno13.rpy",
+      "forbid": "si \"There. That's a real squat. Six weeks ago you couldn't find this building.\""
+    },
+    {
+      "id": "REV-41",
+      "path": "game/episodio1/ep1_giorno13.rpy",
+      "forbid": "n \"Applause. [nome_compagno] squeezes her hand so hard it hurts. Six weeks. Every evening. Friday until eight.\""
+    },
+    {
+      "id": "REV-42",
+      "path": "game/episodio1/ep1_giorno13.rpy",
+      "forbid": "s \"He was there every night until eight. I know, because I ate dinner alone. Every night.\""
+    },
+    {
+      "id": "REV-43",
+      "path": "game/episodio1/ep1_giorno13.rpy",
+      "forbid": "da \"He talks about you all the time. It's the only interesting thing he talks about. And I read your piece on Friday. «Not bad», I told him.\""
+    },
+    {
+      "id": "REV-44",
+      "path": "game/episodio1/ep1_giorno13.rpy",
+      "forbid": "s \"That's what I'm trying to find out. For three chapters now.\""
+    },
+    {
+      "id": "REV-45",
+      "path": "game/episodio1/ep1_giorno13.rpy",
+      "forbid": "da \"Last line of your piece. I've been thinking about it all week.\""
+    },
+    {
+      "id": "REV-46",
+      "path": "game/episodio1/ep1_giorno13.rpy",
+      "forbid": "c \"Six weeks. Every night until eight. And he didn't say my name.\""
+    },
+    {
+      "id": "REV-47",
+      "path": "game/episodio1/ep1_giorno13.rpy",
+      "forbid": "n \"Then a new message appears. A number saved four hours ago.\""
+    },
+    {
+      "id": "REV-48",
+      "path": "game/episodio2/ep2_giorno15.rpy",
+      "forbid": "n \"Barbara has spread Friday's paper across the meeting table. The fold runs right through Sara's byline. Sara smooths it flat with the side of her hand.\""
+    },
+    {
+      "id": "REV-49",
+      "path": "game/episodio2/ep2_giorno15.rpy",
+      "forbid": "n \"{i}Dear Magnus, here are the first fifty pages, as promised. Thank you for asking to see them. Sara Collins.{/i}\""
+    },
+    {
+      "id": "REV-50",
+      "path": "game/episodio2/ep2_giorno16.rpy",
+      "forbid": "ch \"Mark, this is Sara. Sara, this is Mark. I've been telling each of you about the other one for years, so please agree with everything I've said.\""
+    },
+    {
+      "id": "REV-51",
+      "path": "game/episodio2/ep2_giorno16.rpy",
+      "forbid": "mark \"I only remember the nice parts.\""
+    },
+    {
+      "id": "REV-52",
+      "path": "game/episodio2/ep2_giorno16.rpy",
+      "forbid": "s \"How much did she have to leave out?\""
+    },
+    {
+      "id": "REV-53",
+      "path": "game/episodio2/ep2_giorno16.rpy",
+      "forbid": "mark \"She told me you once left a birthday party to take a spider outside.\""
+    },
+    {
+      "id": "REV-54",
+      "path": "game/episodio2/ep2_giorno16.rpy",
+      "forbid": "s \"I sent the first fifty pages to an editor last night.\""
+    },
+    {
+      "id": "REV-55",
+      "path": "game/episodio2/ep2_giorno16.rpy",
+      "forbid": "s \"I knew I could keep changing it until Thursday and I'd still find something to change on Thursday.\""
+    },
+    {
+      "id": "REV-56",
+      "path": "game/episodio2/ep2_giorno16.rpy",
+      "forbid": "n \"Sara takes her keys and walks them to the front door. Darius stays to help with the last of the glasses.\""
+    },
+    {
+      "id": "REV-57",
+      "path": "game/episodio2/ep2_giorno17.rpy",
+      "forbid": "n \"The night before, she watched Mark and Josh get on as if they'd known each other for years. Now Mark's face comes back to her before she can think what to do.\""
+    },
+    {
+      "id": "REV-58",
+      "path": "game/episodio2/ep2_giorno18.rpy",
+      "forbid": "da \"What happens to her? Your girl on the terrace.\""
+    },
+    {
+      "id": "REV-59",
+      "path": "game/episodio2/ep2_giorno18.rpy",
+      "forbid": "sp \"He remembers the terrace. Of course he does.\""
+    },
+    {
+      "id": "REV-60",
+      "path": "game/episodio2/ep2_giorno18.rpy",
+      "forbid": "s \"And Jess said my portrait looks like I'm about to ask the photographer a question. Which I was. I was going to ask him if I could—sorry. I'm talking too much.\""
+    },
+    {
+      "id": "REV-61",
+      "path": "game/episodio2/ep2_giorno18.rpy",
+      "forbid": "n \"He stands behind her and puts his hands over hers on the spoon. He's not tall. His chin is about level with her shoulder, and his eyes are a good deal lower than that.\""
+    },
+    {
+      "id": "REV-62",
+      "path": "game/episodio2/ep2_giorno19.rpy",
+      "forbid": "ro \"Sara! You're early. You're never in before quarter to. Sit, sit. I'll do yours the way you like.\""
+    },
+    {
+      "id": "REV-63",
+      "path": "game/episodio2/ep2_giorno19.rpy",
+      "forbid": "s \"So the bill comes, and he looks at me, and he—\""
+    },
+    {
+      "id": "REV-64",
+      "path": "game/episodio2/ep2_giorno19_occhiolini.rpy",
+      "forbid": "jacob \"My place is by the station. It'll be shut by now.\""
+    },
+    {
+      "id": "REV-65",
+      "path": "game/episodio2/ep2_giorno20.rpy",
+      "forbid": "si \"Saturday? Who are you and what have you done with Sara?\""
+    },
+    {
+      "id": "REV-66",
+      "path": "game/episodio2/ep2_giorno20.rpy",
+      "forbid": "n \"{i}Still thinking about your question.{/i} Daniel. She puts it away. It was only a second. It's a very long second, from the other side of the table.\""
+    },
+    {
+      "id": "REV-67",
+      "path": "game/episodio2/ep2_giorno21.rpy",
+      "forbid": "n \"[nome_compagno] left at six, with the shield under his arm and his good trousers on. She heard the door. She pretended not to, so that he could feel he'd been quiet.\""
+    },
+    {
+      "id": "REV-68",
+      "path": "game/episodio2/ep2_giorno21.rpy",
+      "forbid": "s \"He's been up since five, Darius. He's at the convention.\""
+    },
+    {
+      "id": "REV-69",
+      "path": "game/episodio2/ep2_giorno21.rpy",
+      "forbid": "dr \"He's proud of you, you know. Josh. He won't say it right, but he is.\""
+    },
+    {
+      "id": "REV-70",
+      "path": "game/episodio2/ep2_giorno21.rpy",
+      "forbid": "n \"So Sara finishes. The restaurant, the way he ordered for both of them without looking at the menu, the editor he knows by his first name.\""
+    },
+    {
+      "id": "REV-71",
+      "path": "game/episodio2/ep2_giorno21.rpy",
+      "forbid": "$ msg(\"ex\", \"only for special occasions\")"
+    },
+    {
+      "id": "REV-72",
+      "path": "game/episodio2/ep2_giorno21.rpy",
+      "forbid": "$ msg(\"sara\", \"It WAS a one off. I'll tell her.\", premia_avvio=False)"
+    },
+    {
+      "id": "REV-73",
+      "path": "game/episodio2/ep2_giorno21.rpy",
+      "forbid": "sp \"Wednesday. [nome_compagno]'s dragons. He doesn't even know, and he picked the one night.\""
+    },
+    {
+      "id": "REV-74",
+      "path": "game/episodio2/ep2_giorno22.rpy",
+      "forbid": "n \"Barbara stops at her desk on the way to the meeting, the way she stops at the window to look at the weather.\""
+    },
+    {
+      "id": "REV-75",
+      "path": "game/episodio2/ep2_giorno22.rpy",
+      "forbid": "ba \"Because I can't send anyone with a byline. Their faces are on the website. Anyone who wanted to know who was asking would know by lunch.\""
+    },
+    {
+      "id": "REV-76",
+      "path": "game/episodio2/ep2_giorno22.rpy",
+      "forbid": "sp \"Half a number plate. A case with forty colours. That's all I've got.\""
+    },
+    {
+      "id": "REV-77",
+      "path": "game/episodio2/ep2_giorno22.rpy",
+      "forbid": "c \"He read it out. All of it. He did a voice. He asked me «how was the dragon thing at the weekend, Josh» and everybody laughed, and then he read out my, my vow of the forge...\""
+    },
+    {
+      "id": "REV-78",
+      "path": "game/episodio2/ep2_giorno22.rpy",
+      "forbid": "sp \"The most beautiful woman in this city. He said it to twenty people so that it would come home tonight in Josh's mouth.\""
+    },
+    {
+      "id": "REV-79",
+      "path": "game/episodio2/ep2_giorno22.rpy",
+      "forbid": "sp \"And I laughed with him, on Thursday, about Josh. He remembers. That's why he's sure it'll work.\""
+    },
+    {
+      "id": "REV-80",
+      "path": "game/episodio2/ep2_giorno22.rpy",
+      "forbid": "n \"She pulls his head down onto her shoulder, coat and all, and he lets her.\""
+    },
+    {
+      "id": "REV-81",
+      "path": "game/episodio2/ep2_giorno22.rpy",
+      "forbid": "c \"Mark's asked me every week since September. Wednesdays, at his. I always said no, because of you. Because of us.\""
+    },
+    {
+      "id": "REV-82",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "s \"When it's ready, you're first. After an editor and a man who reads it for a living.\""
+    },
+    {
+      "id": "REV-83",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "\"Joanie's black top again.\" if fatto(\"ep2_d17_top_ricevuto\"):"
+    },
+    {
+      "id": "REV-84",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "n \"The black top. The two dark circles, the sleeves like smoke. Last time there was a blazer. Tonight there is no blazer.\""
+    },
+    {
+      "id": "REV-85",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "s \"Thursday, after lunch. Daniel and I... danced. There was music.\""
+    },
+    {
+      "id": "REV-86",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "ch \"You DANCED? Sara Collins. Hands where?\""
+    },
+    {
+      "id": "REV-87",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "\"Jacob's back.\" if fatto(\"jacob_tornato\") and \"jacob\" not in ep2_d24_raccontati:"
+    },
+    {
+      "id": "REV-88",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "s \"Jacob keeps writing. He wants to have a drink. Like friends.\""
+    },
+    {
+      "id": "REV-89",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "ch \"Like friends. Jacob doesn't know what that word means. That's what's fun about him.\""
+    },
+    {
+      "id": "REV-90",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "ch \"SARA. That's huge. That's the biggest thing you've said all night and you said it last.\""
+    },
+    {
+      "id": "REV-91",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "n \"They take the long way home without either of them suggesting it. Along the river, past the boathouse, past the bench where nobody ever sits.\""
+    },
+    {
+      "id": "REV-92",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "s \"Tell me about the two older brothers.\""
+    },
+    {
+      "id": "REV-93",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "dr \"One's a lawyer, one's in prison. Mum says it's a balanced portfolio.\""
+    },
+    {
+      "id": "REV-94",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "s \"Can I tell you about the door? The one [nome_compagno] tells everyone about?\""
+    },
+    {
+      "id": "REV-95",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "dr \"Please. I want to know if it's as good as he says.\""
+    },
+    {
+      "id": "REV-96",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "c \"Funny thing. Mark went out for beers and said he saw you. In town.\""
+    },
+    {
+      "id": "REV-97",
+      "path": "game/percorsi/argomenti_capa.rpy",
+      "forbid": "$ msg(\"capa\", \"You'll do nothing of the kind, darling. It took me six weeks.\")"
+    },
+    {
+      "id": "REV-98",
+      "path": "game/percorsi/argomenti_capa.rpy",
+      "forbid": "$ msg(\"capa\", \"I'm in my office. The blind is down. I have eleven minutes. Amuse me.\")"
+    },
+    {
+      "id": "REV-99",
+      "path": "game/percorsi/argomenti_daniel.rpy",
+      "forbid": "$ msg(\"sara\", \"You said there was a place you'd never taken anyone.\")"
+    },
+    {
+      "id": "REV-100",
+      "path": "game/percorsi/argomenti_daniel.rpy",
+      "forbid": "$ msg(\"sara\", \"To the place you've never taken anyone?\")"
+    },
+    {
+      "id": "REV-101",
+      "path": "game/percorsi/argomenti_daniel.rpy",
+      "forbid": "$ msg(\"daniel\", \"So am I. I'm in a meeting. They think I like the figures.\")"
+    },
+    {
+      "id": "REV-102",
+      "path": "game/percorsi/argomenti_ex.rpy",
+      "forbid": "$ msg(\"ex\", \"you'd like it. there's a jukebox with a crack down the glass. plays what it wants\")"
+    },
+    {
+      "id": "REV-103",
+      "path": "game/percorsi/argomenti_ex.rpy",
+      "forbid": "$ msg(\"ex\", \"slow stuff. it's older than it looks\")"
+    },
+    {
+      "id": "REV-104",
+      "path": "game/percorsi/argomenti_ex.rpy",
+      "forbid": "$ msg(\"sara\", \"I can still feel your hand on the back of my neck.\")"
+    },
+    {
+      "id": "REV-105",
+      "path": "game/percorsi/argomenti_ex.rpy",
+      "forbid": "$ msg(\"ex\", \"it's still warm. I haven't washed it\")"
+    },
+    {
+      "id": "REV-106",
+      "path": "game/percorsi/chat_amica.rpy",
+      "forbid": "$ msg(\"sara\", \"Honest opinion. The red top or the white one for tomorrow?\")"
+    },
+    {
+      "id": "REV-107",
+      "path": "game/percorsi/chat_amica.rpy",
+      "forbid": "$ msg(\"amica\", \"Saturday dinner with Mark's parents. pray for me\")"
+    },
+    {
+      "id": "REV-108",
+      "path": "game/percorsi/chat_amica.rpy",
+      "forbid": "$ msg(\"amica\", \"Sunday free. brunch? you, me, mimosas\")"
+    },
+    {
+      "id": "REV-109",
+      "path": "game/percorsi/chat_amica.rpy",
+      "forbid": "\"«Can't, Sunday is lunch with my parents.»\":"
+    },
+    {
+      "id": "REV-110",
+      "path": "game/percorsi/chat_amica.rpy",
+      "forbid": "$ msg(\"sara\", \"Can't, Sunday is lunch with my parents.\")"
+    },
+    {
+      "id": "REV-111",
+      "path": "game/percorsi/chat_amica.rpy",
+      "forbid": "$ msg(\"amica\", \"noooo. next week then. I'm writing it in blood\")"
+    },
+    {
+      "id": "REV-112",
+      "path": "game/percorsi/chat_amica.rpy",
+      "forbid": "$ msg(\"amica\", \"bottomless mimosas. I'm booking\")"
+    },
+    {
+      "id": "REV-113",
+      "path": "game/percorsi/chat_amico.rpy",
+      "forbid": "$ msg(\"sara\", \"Deal. Come on Saturday.\")"
+    },
+    {
+      "id": "REV-114",
+      "path": "game/percorsi/chat_amico.rpy",
+      "forbid": "$ msg(\"sara\", \"Why did [nome_compagno] stay up until 3 playing with you? He was a zombie at breakfast.\")"
+    },
+    {
+      "id": "REV-115",
+      "path": "game/percorsi/chat_capa.rpy",
+      "forbid": "$ msg(\"sara\", \"Barbara, it's Sara. The extra piece is finished. I sent it to your inbox.\")"
+    },
+    {
+      "id": "REV-116",
+      "path": "game/percorsi/chat_capa.rpy",
+      "forbid": "$ msg(\"capa\", \"I know, darling. I read it in the lift.\")"
+    },
+    {
+      "id": "REV-117",
+      "path": "game/percorsi/chat_capa.rpy",
+      "forbid": "$ msg(\"capa\", \"And Sara. That blue blouse you wore. Finally something with a neckline. Keep going in that direction.\")"
+    },
+    {
+      "id": "REV-118",
+      "path": "game/percorsi/chat_capa.rpy",
+      "forbid": "$ msg(\"sara\", \"Barbara, quick question about Friday's deadline. Is it Friday morning or Friday night?\")"
+    },
+    {
+      "id": "REV-119",
+      "path": "game/percorsi/chat_capa.rpy",
+      "forbid": "$ msg(\"capa\", \"Friday morning. Friday night is for people with no ambition.\")"
+    },
+    {
+      "id": "REV-120",
+      "path": "game/percorsi/chat_capa.rpy",
+      "forbid": "$ msg(\"capa\", \"Thorough. Cute word. Be thorough by Friday morning.\")"
+    },
+    {
+      "id": "REV-121",
+      "path": "game/percorsi/chat_capa.rpy",
+      "forbid": "$ msg(\"sara\", \"Barbara, the dress code for Thursday's meeting with the sponsors. Formal?\")"
+    },
+    {
+      "id": "REV-122",
+      "path": "game/percorsi/chat_capa.rpy",
+      "forbid": "$ msg(\"capa\", \"Tomorrow, wear the green blouse. The one with the low neckline. Not the grey thing you hide in.\")"
+    },
+    {
+      "id": "REV-123",
+      "path": "game/percorsi/chat_capa.rpy",
+      "forbid": "$ msg(\"capa\", \"We're reshooting Monday. Darker lipstick. Burgundy. You have the lips for it, you just don't use them.\")"
+    },
+    {
+      "id": "REV-124",
+      "path": "game/percorsi/chat_capa.rpy",
+      "forbid": "$ msg(\"sara\", \"What should I wear for the councillor interview?\")"
+    },
+    {
+      "id": "REV-125",
+      "path": "game/percorsi/chat_capa.rpy",
+      "forbid": "$ msg(\"capa\", \"Sara. Tomorrow is the interview with the councillor. I want you to make an impression.\")"
+    },
+    {
+      "id": "REV-126",
+      "path": "game/percorsi/chat_capa.rpy",
+      "forbid": "$ msg(\"capa\", \"Tomorrow: the black dress. Low neckline. No cardigan. I want to see you, not your shyness.\")"
+    },
+    {
+      "id": "REV-127",
+      "path": "game/percorsi/chat_daniel.rpy",
+      "forbid": "$ msg(\"sara\", \"Good evening to you too. About a hundred and twenty.\")"
+    },
+    {
+      "id": "REV-128",
+      "path": "game/percorsi/chat_daniel.rpy",
+      "forbid": "$ msg(\"daniel\", \"A hundred and twenty pages and you hide them in a drawer. Typical.\")"
+    },
+    {
+      "id": "REV-129",
+      "path": "game/percorsi/chat_daniel.rpy",
+      "forbid": "$ msg(\"sara\", \"You said talent hides. What makes you think I have any? You haven't read a line.\")"
+    },
+    {
+      "id": "REV-130",
+      "path": "game/percorsi/chat_daniel.rpy",
+      "forbid": "$ msg(\"sara\", \"[nome_compagno] says you're never in the office on Mondays. Where do you go?\")"
+    },
+    {
+      "id": "REV-131",
+      "path": "game/percorsi/chat_daniel.rpy",
+      "forbid": "$ msg(\"daniel\", \"He did very well. He only dropped the clicker twice.\")"
+    },
+    {
+      "id": "REV-132",
+      "path": "game/percorsi/chat_daniel.rpy",
+      "forbid": "$ msg(\"daniel\", \"The second time, it slid under the projector. It took two interns to get it out.\")"
+    },
+    {
+      "id": "REV-133",
+      "path": "game/percorsi/chat_daniel.rpy",
+      "forbid": "$ msg(\"daniel\", \"I know. I could tell from the first page.\")"
+    },
+    {
+      "id": "REV-134",
+      "path": "game/percorsi/chat_editore.rpy",
+      "forbid": "$ msg(\"sara\", \"Good evening, Mr. Magnus. It's Sara. I just wanted to make sure the pages arrived.\")"
+    },
+    {
+      "id": "REV-135",
+      "path": "game/percorsi/chat_editore.rpy",
+      "forbid": "$ msg(\"sara\", \"Oh. Thank you. I didn't expect you to read them so soon.\")"
+    },
+    {
+      "id": "REV-136",
+      "path": "game/percorsi/chat_editore.rpy",
+      "forbid": "$ msg(\"editore\", \"They arrived, and I read them twice. Please, just Magnus. «Mr.» makes me feel like my own father, and he was a dreadful man.\")"
+    },
+    {
+      "id": "REV-137",
+      "path": "game/percorsi/chat_editore.rpy",
+      "forbid": "$ msg(\"sara\", \"Do you have any advice? I only manage to write on weekends.\")"
+    },
+    {
+      "id": "REV-138",
+      "path": "game/percorsi/chat_ex.rpy",
+      "forbid": "$ msg(\"sara\", \"Still writing. A novel, maybe.\")"
+    },
+    {
+      "id": "REV-139",
+      "path": "game/percorsi/chat_howard.rpy",
+      "forbid": "$ msg(\"howard\", \"I have all the tools. I could come tomorrow afternoon.\")"
+    },
+    {
+      "id": "REV-140",
+      "path": "game/percorsi/chat_howard.rpy",
+      "forbid": "$ msg(\"howard\", \"What time is [nome_compagno] at work tomorrow? So I know when to come.\")"
+    },
+    {
+      "id": "REV-141",
+      "path": "game/percorsi/chat_howard.rpy",
+      "forbid": "\"«He's out until seven. Come at four?»\":"
+    },
+    {
+      "id": "REV-142",
+      "path": "game/percorsi/chat_howard.rpy",
+      "forbid": "$ msg(\"sara\", \"He's out until seven. Come at four?\")"
+    },
+    {
+      "id": "REV-143",
+      "path": "game/percorsi/chat_howard.rpy",
+      "forbid": "$ msg(\"howard\", \"Four. Perfect. I'll be there at four.\")"
+    },
+    {
+      "id": "REV-144",
+      "path": "game/percorsi/chat_howard.rpy",
+      "forbid": "$ msg(\"howard\", \"Oh. Of course. Of course. Saturday then.\")"
+    },
+    {
+      "id": "REV-145",
+      "path": "game/percorsi/chat_howard.rpy",
+      "forbid": "$ msg(\"sara\", \"Howard, the whole stairwell smells amazing. Is that you?\")"
+    },
+    {
+      "id": "REV-146",
+      "path": "game/percorsi/chat_howard.rpy",
+      "forbid": "\"«Come over for coffee on Sunday.»\":"
+    },
+    {
+      "id": "REV-147",
+      "path": "game/percorsi/chat_howard.rpy",
+      "forbid": "$ msg(\"sara\", \"Come over for coffee on Sunday.\")"
+    },
+    {
+      "id": "REV-148",
+      "path": "game/percorsi/chat_howard.rpy",
+      "forbid": "$ msg(\"howard\", \"What time? I'll be there. I'll bring the biscuits. The good ones.\")"
+    },
+    {
+      "id": "REV-149",
+      "path": "game/percorsi/chat_howard.rpy",
+      "forbid": "$ msg(\"howard\", \"Once. Margaret. Thirty years ago. She worked at the post office.\")"
+    },
+    {
+      "id": "REV-150",
+      "path": "game/percorsi/chat_howard.rpy",
+      "forbid": "$ msg(\"sara\", \"I'm working late tonight. Could you tell me if the courier comes? Sorry to ask.\")"
+    },
+    {
+      "id": "REV-151",
+      "path": "game/percorsi/chat_simon.rpy",
+      "forbid": "$ msg(\"sara\", \"I'll try it tomorrow.\")"
+    },
+    {
+      "id": "REV-152",
+      "path": "game/percorsi/chat_simon.rpy",
+      "forbid": "$ msg(\"simon\", \"Saturday mornings I hike with some friends. Saturday nights, out.\")"
+    },
+    {
+      "id": "REV-153",
+      "path": "game/percorsi/chat_simon.rpy",
+      "forbid": "\"«Only for my writing. [nome_compagno] says I live in my laptop.»\":"
+    },
+    {
+      "id": "REV-154",
+      "path": "game/percorsi/chat_simon.rpy",
+      "forbid": "$ msg(\"sara\", \"Only for my writing. [nome_compagno] says I live in my laptop.\")"
+    },
+    {
+      "id": "REV-155",
+      "path": "game/percorsi/chat_simon.rpy",
+      "forbid": "$ msg(\"simon\", \"Writing? You never told me. What do you write?\")"
+    },
+    {
+      "id": "REV-156",
+      "path": "game/percorsi/chat_simon.rpy",
+      "forbid": "$ msg(\"sara\", \"Stories. A novel, maybe. One day.\")"
+    },
+    {
+      "id": "REV-157",
+      "path": "game/percorsi/jacob_incontri.rpy",
+      "forbid": "n \"He goes to the jukebox. He doesn't need to look at the list.\""
+    }
+  ]
+}
