@@ -253,25 +253,23 @@ label ep1_d1_sera:
     menu:
         sp "And tonight..."
         "Close the laptop and spend the evening with him." (josh=30):
-            ## F4
-            $ cg("Sara and Josh on the sofa under the throw, bowls of pasta, laughing", "images/cg/ep1/d1_10_divano_pasta.webp")
             $ interest("josh", 3, "Sara chooses him tonight.")
-            s "Enough chapter three. Couch and pasta?"
-            c "I'd marry you just for that sentence."
-            s "You'd marry me for leftover pasta?"
-            c "I'd marry you for leftover anything."
+            s "Chapter three can wait."
+            c "Still getting my signed copy, though?"
+            s "You're getting a whole evening. Don't push it."
         "Write for one more hour: inspiration just arrived.":
             ## F5
             $ cg("Sara types, inspired; Josh quietly brings her a cup of tea", "images/cg/ep1/d1_10b_scrive_te.webp")
             $ confidence(2, "Sara believes a little more in her novel.")
             $ segna("ep1_prologo_scrive")
             s "Give me an hour. I think I know what's behind the door."
-            c "Go. I'll heat up the pasta and bring you a hot tea."
+            c "Go. I'll put the kettle on."
             n "When he comes back with the tea, she doesn't even notice. She's typing fast, for the first time in weeks."
 
     menu:
         sp "Dinner."
         "Cook something nice for him.":
+            $ segna("ep1_d1_cena", "risotto")
             ## F6
             $ cg("Sara stirs a risotto; Josh hugs her from behind", "images/cg/ep1/d1_10c_risotto.webp")
             $ interest("josh", 1)
@@ -280,8 +278,8 @@ label ep1_d1_sera:
             c "What did I do to deserve this?"
             s "You came home."
         "Order a pizza.":
-            ## F4
-            $ cg("Sara and Josh on the sofa under the throw, laughing", "images/cg/ep1/d1_10_divano_pasta.webp")
+            $ segna("ep1_d1_cena", "pizza")
+            $ cg("The living room at home in the evening", "images/cg/ep1/d4_soggiorno_sera.webp")
             n "Pizza on the couch, a bad movie, his feet on the coffee table. A perfect Monday."
 
     $ vai("camera", "Home — night")

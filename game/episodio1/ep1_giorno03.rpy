@@ -273,11 +273,9 @@ label ep1_d3_cena:
             da "How sweet. You two are holding hands under the table, aren't you? [nome_compagno] needs support, eh?"
             n "[nome_compagno] lets go of her hand. His ears are red."
         "Change the subject, gracefully.":
-            s "Can we talk about something else? This wine is wonderful. Who chose it?"
+            s "You said you'd had this red before. What made you order it again?"
             $ cg("Close-up of Daniel leaning back in his chair, wine glass in hand, amused, looking straight at Sara", "images/cg/ep1/d3_11_daniel_brinda.webp")
-            da "I did. Obviously."
-            sp "Obviously."
-            da "A red, fifteen years old. Patient wine. It waits years in the dark before anyone appreciates it. A bit like some employees."
+            da "It's fifteen years old. Patient wine. It waits years in the dark before anyone appreciates it. A bit like some employees."
             n "[nome_compagno] laughs with everyone else. Sara doesn't."
 
     $ cg("The long table: Daniel at the centre holding court, the colleagues laughing; Josh smiling with effort; Sara beside him", vestito_d3("09_tavolata"))

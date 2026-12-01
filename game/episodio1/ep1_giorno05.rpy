@@ -198,7 +198,10 @@ label ep1_d5_joanie:
     $ musica("enoteca")
     $ cg("A small, crowded wine bar: Sara and Joanie at a tiny table by the wall, two glasses of red, Joanie leaning forward, chin on her hands, eager for gossip", "images/cg/ep1/d5_12_enoteca_joanie.webp")
     ch "So. The famous company dinner. Talk."
-    s "There's nothing to talk about. It was a dinner. Risotto. Speeches."
+    if fatto("ep1_d3_ordina_da_sola"):
+        s "There's nothing to talk about. It was a dinner. Risotto. Speeches."
+    else:
+        s "There's nothing to talk about. It was a dinner. Tasting menu. Speeches."
     ch "Sara. I've known you forever. Your left eyebrow is lying to me right now."
     s "Fine. His boss was... a lot."
     ch "The boss. Daniel, right? The one [nome_compagno] complains about. What's he like?"
@@ -237,9 +240,14 @@ label ep1_d5_joanie:
     else:
         s "And [nome_compagno] just... took it. Smiled. Like he always does."
         ch "And you?"
-        s "I squeezed his hand under the table."
-        ch "Sweet."
-        n "Joanie says it the way you'd say «cute» about someone else's dog."
+        if fatto("ep1_d3_mano_josh"):
+            s "I squeezed his hand under the table."
+            ch "Sweet."
+            n "Joanie says it the way you'd say «cute» about someone else's dog."
+        else:
+            s "I asked him about the wine. I thought it might give [nome_compagno] a break."
+            ch "Did it?"
+            s "For about as long as it took Daniel to tell us how old the wine was."
 
     if fatto("ep1_d3_romanzo_daniel"):
         s "He asked about the novel. He actually listened. Chin on his hand, like it mattered."
@@ -280,6 +288,10 @@ label ep1_d5_joanie:
     $ cg("Sara gently covers Josh, asleep on the sofa in his work clothes", "images/cg/ep1/d5_josh_aspetta_divano.webp")
     n "When Sara gets home, the television is talking to nobody. [nome_compagno] is asleep on the sofa, a cushion over his face, still in his work shirt."
     n "She covers him with the blanket and turns off the TV."
-    sp "Men like that are bored to death. Then one day someone says no."
-    sp "Why do I keep thinking about it?"
+    if fatto("ep1_d3_risposta_daniel") or fatto("ep1_d5_risposta_daniel"):
+        sp "Men like that are bored to death. Then one day someone says no."
+        sp "Why do I keep thinking about it?"
+    else:
+        sp "«You light up when you're annoyed.»"
+        sp "Did I really talk about him for twenty minutes?"
     return

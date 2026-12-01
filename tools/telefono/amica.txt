@@ -128,7 +128,7 @@
 * She bought two.
 < go on. night. give the chair my love
 
-@ amica_t5 | CONOSCENTI | After the Lantern | fatto('jacob_tornato')
+@ amica_t5 | CONOSCENTI | After the Lantern | giorno == 19 and fatto('jacob_tornato') | giorno > 19
 > What were the odds, Joanie?
 < soooo
 < fancy that
@@ -218,6 +218,33 @@
 ? And if one day I felt like teasing you about it?
 < then I'd die. happily. you'd get the flat
 < goodnight best person. one eye open ;)
+
+# Due esiti alternativi dello stesso pomeriggio. Joanie sa cosa ha fatto col telefono,
+# ma non sa cosa si siano detti Sara e Jacob una volta che lei è andata via.
+@ amica_t8 | CONOSCENTI | The text to Jacob | fatto('ep2_d21_messaggio_inviato')
+> Jo. About that text you sent Jacob from my phone.
+< can I ask about the text I sent jacob from your phone
+>> I had a feeling you might.
+---
+< I keep remembering us staring at that little word. delivered
+< how do you feel about me pressing send?
+? I was staring at it too, Jo.
+< you were. we nearly knocked heads over that screen
+? Next time, let me do the typing.
+< deal. my thumbs are officially retired
+? I'd rather keep what happens next to myself.
+< fair. you can tell me if you ever feel like it
+
+@ amica_t9 | CONOSCENTI | The text to Jacob | fatto('ep2_d21_messaggio_cancellato')
+> Remember that text you wrote Jacob? I meant it when I took my phone back.
+< I owe you one for grabbing your phone and typing that text to jacob
+>> I did want my phone back, Jo.
+---
+< you deleted it and that was your call. I should've asked first
+? Thank you. I want to choose what I say to him.
+< yeah. your words ought to sound like you
+? You can help me write one if I ask.
+< if you ask. got it
 
 @ amica_c1 | COMPLICI | Flirt: indispensabili
 > I had a bad day and I noticed you were the first person I wanted to tell.

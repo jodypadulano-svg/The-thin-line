@@ -97,7 +97,7 @@ label ep2_d18_avvisa_josh:
     $ cg("Sara rereads Josh's reply beside the bus window", "images/cg/ep2/d18_autobus_avvisa_josh.png")
     $ chat_aperta = "josh"
     show screen telefono_chat("josh")
-    n "On the bus she opens [nome_compagno]'s chat. The last message is from Tuesday, a photo of a sandwich. Nothing since Monday night."
+    n "On the bus, she opens [nome_compagno]'s chat."
     sp "I said he'd know. So he'll know."
     $ msg("sara", "I'm having lunch with Daniel today. He wants to talk about the book and Magnus. Just so you know.", premia_avvio=False)
     n "The two ticks turn blue almost at once. Then nothing, for a whole stop."
@@ -146,7 +146,10 @@ label ep2_d18_pranzo_scrivania:
     $ vai("redazione", "The newsroom — Lunch break")
     $ cg("Sara eats lunch at her desk with her notebook open", "images/cg/ep2/d18_03_pranzo_scrivania.webp")
     n "Sara eats at her desk with her notebook open beside the sandwich. She writes three lines and crosses out two."
-    if fatto("ep1_d13_pranzo_forse"):
+    if fatto("ep2_d18_pranzo_annullato"):
+        sp "I could've just said I'd changed my mind."
+        n "She turns her phone face down and goes back to the one line she kept."
+    elif fatto("ep1_d13_pranzo_forse"):
         sp "«One day.» Daniel never said which day."
         n "Her phone stays dark. She turns it face down anyway."
     $ via_cg()

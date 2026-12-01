@@ -98,7 +98,7 @@ label ep1_d8_simon:
         $ cg("The gym locker room", "images/cg/ep1/d8_spogliatoio.webp")
         n "In the locker room she pulls out her old t-shirt, looks at it for a long moment, and puts it on anyway. Baby steps."
     $ cg("The weight room: Simon turning from the trainers' desk with a wide smile as Sara walks in alone, bag in hand", "images/cg/ep1/d8_04_simon_saluta.webp")
-    si "Hey! My athlete! All on your own tonight?"
+    si "Hey, Sara! All on your own tonight?"
     s "Joanie abandoned me."
     si "Then I'm adopting you for half an hour. If you want."
     if fatto("ep1_d6_parla_simon"):

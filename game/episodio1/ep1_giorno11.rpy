@@ -108,7 +108,7 @@ label ep1_d11_chiavi:
     else:
         ho "I thought: Sara's going to be so happy. I've been listening for you on the stairs all afternoon."
     n "He holds them out. When she takes them, the metal is warm, as if it had been in his hand for a long time."
-    s "Howard, thank you. Really. You have no idea."
+    s "Howard, thank you. [nome_compagno]'s going to be an hour late. I was just getting comfortable on the doormat."
 
     menu:
         sp "How do I thank him?"
@@ -194,7 +194,7 @@ label ep1_d11_chiavi:
     $ suono("chiave_serratura")
     $ cg("The landing: Josh, out of breath in his work clothes, shaking Howard's hand enthusiastically; Sara stands between them holding up her keys", "images/cg/ep1/d11_06_josh_howard.webp")
     n "At half past seven [nome_compagno] runs up the stairs, out of breath, tie loosened."
-    if fatto("ep1_d11_visita"):
+    if fatto("ep1_d11_visita") and not fatto("ep1_d11_uscita_anticipata"):
         n "He knocks on the green door to collect her."
         if fatto("ep1_d11_bottoni"):
             n "At the knock, Sara's hands fly to her blouse. She does the buttons up so fast she gets one wrong, and doesn't notice."
@@ -334,6 +334,8 @@ label ep1_d11_visita:
             $ interest("howard", 1, "A coffee at Howard's.")
             ho "Of course. Of course. You've had a long day."
             n "He doesn't insist. He never insists. He just looks at her with those wet, grateful eyes until she feels guilty for leaving a minute early."
+            $ segna("ep1_d11_uscita_anticipata")
+            n "Sara picks up her coat. Across the landing, she lets herself in with her own key."
     $ ambiente(None)
     $ nota_sara("howard", "Coffee at his flat. He'd tidied up for me, and bought new cups. He listened to my novel.")
     call inizio_retroscena

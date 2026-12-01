@@ -4,6 +4,7 @@ Uso, dalla cartella del gioco:  python tools/telefono/componi.py howard
 
 Formato del testo:
   @ howard_t1 | CONOSCENTI | The sauce stain | fatto('...')   id, gradino, titolo, condizione
+                                        quinto campo facoltativo: condizione di scadenza di una chat aperta
                                         COMPLICI = chat di Flirt, INTIMI = Sexting: si scelgono
                                         per tipo e il titolo è solo un promemoria.
                                         id con _n (daniel_n1) = chat non ricambiata
@@ -81,6 +82,7 @@ def leggi(testo):
         if seg == "@":
             c = [x.strip() for x in t.split("|")]
             chat.append({"id": c[0], "gradino": c[1], "titolo": c[2], "se": c[3] if len(c) > 3 else "",
+                         "scade": c[4] if len(c) > 4 else "",
                          "apre": None, "entrata": [], "risponde": None, "parti": []})
         elif r.startswith(">>"):
             chat[-1]["risponde"] = r[2:].strip()
@@ -109,6 +111,8 @@ def componi(chiave, chat):
     for c in chat:
         se = ', se="%s"' % c["se"] if c["se"] else ""
         come = ", flirt=True" if c["gradino"] in ("COMPLICI", "INTIMI") else ', argomento="%s"' % q(c["titolo"])
+        if c["scade"]:
+            se += ', scade="%s"' % q(c["scade"])
         if re.search(r"_n\d+$", c["id"]):
             come += ", ricambiato=False"
         out.append('    discorso("%s", "%s", %s%s%s)' % (c["id"], chiave, c["gradino"], come, se))

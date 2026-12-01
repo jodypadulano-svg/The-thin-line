@@ -51,7 +51,7 @@ label ep2_d20_vestito:
     s "It's only a chat. He might have hated it."
     c "He asked you in on a Saturday. People don't come in on a Saturday to hate something."
     if fatto("ep2_d15_litigio_josh"):
-        n "He doesn't ask about the pages. He's been not asking since Monday, carefully, like a man carrying a full glass."
+        n "He doesn't ask to read the pages. He's been not asking since Monday, carefully, like a man carrying a full glass."
     menu:
         sp "He's got green paint on his chin. He wants to say the right thing so badly."
         "«Wish me luck.»":

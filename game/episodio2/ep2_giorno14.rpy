@@ -47,7 +47,7 @@ label ep2_d14_pranzo:
     sp "He's sweet the way Dad is. They'd both let the potatoes go cold waiting for me to take the first one."
 
     hugo "I heard about Harrow. Daniel got them to sign on a Friday night, of all things. The man knows how to close."
-    c "It was Thursday. By Friday we'd already—"
+    c "We got them to sign, Dad. I spent six weeks on that contract, and—"
     hugo "I'm sure you had all the copies ready for him."
     n "Sally sets her glass down neatly on its coaster. Andrew keeps his eyes on his plate."
     $ via_cg()
@@ -61,7 +61,7 @@ label ep2_d14_pranzo:
             $ confidence(1)
             s "He worked late for six weeks. I should know. I'm the one who kept reheating dinner."
             s "If you want to know how they got it signed, let him finish."
-            n "Hugo puts another slice on his own plate. While he's doing it, [nome_compagno] tells them what happened on Thursday. Nobody interrupts this time."
+            n "Hugo puts another slice on his own plate. This time, when [nome_compagno] starts again, he gets to finish."
             n "Under the table, his knee touches hers and stays there."
         "Let the remark pass.":
             n "Sara puts a potato on her plate and passes the bowl to Andrew. By the time it reaches Hugo, he's asking for the gravy."

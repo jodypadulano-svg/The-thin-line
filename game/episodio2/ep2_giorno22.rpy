@@ -92,7 +92,7 @@ label ep2_d22_lettera:
             n "Sara turns the letter over to give it back. On the back, small, at the very bottom, as if added after the envelope was already sealed and then opened again:"
             n "{i}IF YOU BELIEVE ME. MONDAY, ONE O'CLOCK. THE RIVER, THIRD BENCH PAST THE BOATHOUSE. COME ALONE. NO CAMERA.{/i}"
             s "Barbara. It's today."
-            ba "Then you'd better eat a big breakfast tomorrow. You won't have lunch today."
+            ba "Then I hope you had a big breakfast."
             sp "She saw it. She saw it on Saturday, and she waited for me to turn it over."
         "«I don't think I'm the right person.»":
             $ segna("ep2_d22_inchiesta_rifiutata")

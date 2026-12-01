@@ -51,9 +51,19 @@ label ep1_d2_redazione:
         "Send sweet messages to [nome_compagno].":
             $ interest("josh", 1, "A few sweet words in the middle of the day.")
             $ cg("Sara smiling at her phone, chin in her hand", "images/cg/ep1/d2_04_messaggi_josh.webp")
-            n "{i}Thinking about you. And about the risotto. Mostly about you.{/i}"
-            $ suono("notifica")
-            n "The answer comes in less than a minute: a heart, a bowl of rice, and «Good luck at the gym tonight, champion»."
+            if fatto("ep1_d1_cena") == "risotto":
+                n "{i}Thinking about you. And about the risotto. Mostly about you.{/i}"
+                $ suono("notifica")
+                n "The answer comes in less than a minute: a heart, a bowl of rice, and «Good luck at the gym tonight, champion»."
+            elif fatto("ep1_d1_cena") == "pizza":
+                n "{i}Thinking about you. Still trying to remember how that awful film ended.{/i}"
+                $ suono("notifica")
+                n "{i}No idea. Same time next Monday?{/i}"
+                n "{i}Good luck at the gym tonight, champion.{/i}"
+            else:
+                n "{i}Wish you were here for lunch.{/i}"
+                $ suono("notifica")
+                n "He sends a heart, then another message. {i}Good luck at the gym tonight, champion.{/i}"
             sp "Champion. He has no idea what's waiting for me."
 
     call ep1_d2_terrazzino
@@ -277,6 +287,7 @@ label ep1_d2_palestra:
     else:
         n "Just for a moment. A polite nod for the new girl in the big t-shirt."
     $ cg("Simon at the desk raising a hand in greeting, looking straight at Sara", "images/cg/ep1/d2_10_simon_saluta.webp")
+    ch "Hey, Simon! This is Sara."
 
     menu:
         sp "He's saying hello. To me."

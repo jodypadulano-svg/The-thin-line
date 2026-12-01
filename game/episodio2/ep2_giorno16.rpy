@@ -173,7 +173,7 @@ label ep2_d16_cena:
             n "Sara picks up the empty jug and touches Joanie's elbow on the way past."
             $ cg("Joanie listens while filling the jug", "images/cg/ep2/d16_05_confidenza_joanie.webp")
             ch "What happened?"
-            s "[nome_compagno] read the draft last night. It was open on my laptop. He sat down and read it."
+            s "[nome_compagno] read the draft on Sunday. It was open on my laptop. He sat down and read it."
             $ segna("ep2_d16_confida_joanie")
             ch "Did he tell you?"
             s "He asked me about a scene. Took me a second to work out how he knew it."

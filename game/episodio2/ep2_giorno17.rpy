@@ -165,6 +165,9 @@ label ep2_d17_foto:
 
 label ep2_d17_rientro:
     $ vai("casa", "Home — After work")
+    n "Sara is putting her keys down when she sees the reply to her manuscript."
+    n "{i}Dear Sara, could you come to the publishing house on Saturday at ten? There's a passage I'd like to discuss with you. M.{/i}"
+    n "She types {i}Saturday at ten works for me{/i}, reads it back, and sends it before she can add anything else."
     if fatto("ep2_d14_maglione_ordinato"):
         ## Il corriere può lasciare il pacco a Sara o al vicino.
         $ segna("ep2_pacco_joanie_da_howard", renpy.random.choice((False, True)))

@@ -186,9 +186,10 @@ label ep1_d6_locale:
     else:
         if fatto("ep1_top_joanie"):
             si "Didn't recognise you without the black top."
+            s "Took me a second, too. Where's the tracksuit?"
         else:
             si "Didn't recognise you without the tent."
-        s "The tent is resting. It had a hard week."
+            s "The tent is resting. It had a hard week."
 
     $ cg("Simon leaning on the high table telling a story with big gestures; Joanie doubled over laughing, Josh laughing too, Sara watching Simon with curiosity", vestito_d6("13_simon_racconta"))
     n "Simon stays for a round. He tells them about the client who brings his cat to the gym in a backpack, about the old lady who out-squats the bodybuilders, about the time he fell off a treadmill in front of a whole class."
@@ -201,7 +202,9 @@ label ep1_d6_locale:
     $ nota_sara("simon", "Outside the gym he's spontaneous and funny. A different man.")
 
     $ cg("The dance floor lit up in warm colours; Josh at the edge of it holding out his hand to Sara, a little shy; Simon at the table behind her, mid-sentence", vestito_d6("14_ballare"))
-    n "The DJ puts on a song everybody knows. Joanie shrieks. [nome_compagno] holds out his hand, a little shy, the way he did at their first party."
+    n "The DJ puts on a song everybody knows. Joanie shrieks."
+    n "[nome_compagno] does a little shuffle on the spot, all elbows. By the time he notices Joanie's phone, she's already filmed it."
+    n "[nome_compagno] holds out his hand, a little shy, the way he did at their first party."
     c "Dance with me? I'll be terrible. I promise."
     si "Go, go. I was just about to tell the story of the protein shake and the fire alarm."
 
@@ -247,6 +250,7 @@ label ep1_d6_locale:
 
     si "Right, I'm off, my friends are waiting. Sara: Monday, no excuses."
     if fatto("ep1_d6_parla_simon"):
+        n "[nome_compagno] comes back to the table and picks up his drink."
         si "And bring me page fifty-one."
     ch "She'll be there. I'll drag her."
     n "Simon disappears into the crowd, his shoulders parting it like a door. Sara follows him with her eyes, just for a second. Then she looks for [nome_compagno]."

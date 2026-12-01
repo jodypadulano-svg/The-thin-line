@@ -34,7 +34,7 @@ init python:
                 "«You look amazing.»", "«You have nothing to be sorry for.»",
                 "«I was harsh in the car. Sorry.»",
                 "«Make it the most beautiful spreadsheet ever.»",
-                "Decline with a smile.", "One drink is enough.",
+                "Decline with a smile.", "Stick with water.",
                 "An evening with [nome_compagno].",
                 ## Giorno 5
                 "Stop for a minute.", "Ignore him.",
@@ -170,7 +170,7 @@ init python:
                 "«I liked you better before.»", "«Tell me about your dad, one day.»",
                 "«Next time, answer him back.»",
                 "«After all, that's how you conquered me.»",
-                "Decline with a smile.", "One drink is enough.", "Write.",
+                "Decline with a smile.", "Stick with water.", "Write.",
                 ## Giorno 5
                 "Cut it short: she's late.", "«At least he doesn't forget people.»",
                 "Ignore him.", "Go out with Joanie.",

@@ -2,7 +2,7 @@
 
 **Ambito:** giorni 1–24 inclusi, episodi 1 e 2; revisione giorno per giorno, dei bivi interni e della continuità con le giornate precedenti. Incluse le anomalie visive segnalate dall’autore.
 **Data di apertura:** 30 novembre 2026. **Sorgente:** ramo `main` del repository GitHub.
-**Stato:** revisione in corso; nessuna modifica agli script. Le proposte devono essere riesaminate dall'autore prima dell'applicazione.
+**Stato:** revisione in corso. Le correzioni applicate sono indicate nelle rispettive voci. Le proposte devono essere riesaminate dall'autore prima dell'applicazione.
 
 ## Anomalie individuate
 
@@ -11,167 +11,167 @@
 - **Percorso:** tutti i percorsi; pranzo di famiglia del giorno 14.
 - **Evidenze:** [giorno 12, righe 125 e 382](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno12.rpy#L125): venerdì, Josh deve restare al lavoro per il contratto e torna alle 20:10. [Giorno 13, righe 259–260](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno13.rpy#L259): Daniel annuncia che il contratto è stato chiuso il giorno prima alle 20, cioè venerdì. [Giorno 14, scena `ep2_d14_pranzo`](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio2/ep2_giorno14.rpy): Hugo parla correttamente di venerdì; Josh lo corregge dicendo che era giovedì. Anche l'eventuale difesa di Josh da parte di Sara rimanda a giovedì.
 - **Correzione proposta:** conservare venerdì alle 20 come data canonica; far correggere a Josh l'attribuzione del merito a Daniel, non il giorno della chiusura. Adeguare anche il riferimento a giovedì nella variante in cui Sara lo difende. Preservare il senso della scena e la dinamica padre–figlio.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Al pranzo del giorno 14 Josh rivendica il lavoro sul contratto chiuso venerdì. Se Sara interviene, Josh riesce a finire la frase.
 
 ### N-002 — Quando Josh ha letto il manoscritto
 - **Classificazione:** contraddizione cronologica; priorità bassa.
 - **Percorso:** giorno 16, scelta di confidarsi con Joanie in cucina, indipendentemente dalla reazione al confronto del giorno 15.
 - **Evidenze:** [giorno 15, righe 122–139](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio2/ep2_giorno15.rpy#L122-L139): lunedì sera Josh dice «It was open yesterday. I sat down and read it.»; dunque la lettura risale a domenica. [Giorno 16, scena `ep2_d16_cena`](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio2/ep2_giorno16.rpy): martedì Sara dice a Joanie che Josh ha letto il manoscritto «last night», cioè lunedì.
 - **Correzione proposta:** distinguere la lettura della domenica dalla scoperta del lunedì. Esempio: «[nome_compagno] read the draft on Sunday. I only found out last night.»
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Il martedì Sara dice a Joanie che Josh ha letto il manoscritto domenica, come lui le aveva raccontato lunedì sera.
 
 ### N-003 — Pranzo con Daniel annullato ma trattato come mai fissato
 - **Classificazione:** contraddizione condizionale; priorità media.
 - **Percorso:** giorno 13 «Maybe», giorno 15 litigio con Josh (pranzo confermato), giorno 18 scelta di annullarlo.
 - **Evidenze:** [giorno 15, righe 194–209](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio2/ep2_giorno15.rpy#L194-L209): Daniel conferma espressamente giovedì. [Giorno 18, righe 73–93 e 145–152](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio2/ep2_giorno18.rpy#L145-L152): dopo l'annullamento, la scena del pranzo alla scrivania usa comunque «One day. Daniel never said which day.» se era stato scelto «Maybe».
 - **Correzione proposta:** distinguere il pranzo mai fissato dal pranzo annullato; nel secondo caso Sara ripensa alla propria decisione di annullare, senza negare l'accordo.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Se Sara annulla il pranzo, alla scrivania ripensa alla scusa data a Daniel. Il pensiero sulla data compare solo se il suo "Maybe" resta in sospeso.
 
 ### N-004 — Ultimo messaggio di Josh: martedì oppure lunedì?
 - **Classificazione:** contraddizione testuale e possibile incoerenza con telefono dinamico; priorità bassa.
 - **Percorso:** giorno 18, pranzo confermato, promessa del giorno 13 di avvisare Josh.
 - **Evidenze:** [giorno 18, righe 95–105](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio2/ep2_giorno18.rpy#L95-L105): «The last message is from Tuesday, a photo of a sandwich. Nothing since Monday night.» Le due indicazioni si contraddicono nella stessa frase; il riferimento fisso potrebbe inoltre non rispettare eventuali conversazioni telefoniche precedenti.
 - **Correzione proposta:** eliminare il riferimento rigido alla data dell'ultimo messaggio, oppure calcolarlo dallo storico reale. Mantenere la promessa di Sara di informarlo.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Sul bus Sara apre la chat di Josh per mantenere la promessa. La scena ora funziona con qualsiasi storico dei messaggi.
 
 ### N-005 — Barbara consiglia di fare colazione domani per un appuntamento di oggi
 - **Classificazione:** contraddizione temporale nel dialogo; priorità bassa.
 - **Percorso:** giorno 22, accettazione dell'inchiesta su Nadia Reyes.
 - **Evidenze:** [giorno 22, righe 92–96](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio2/ep2_giorno22.rpy#L92-L96): l'appuntamento è lunedì alle 13, Sara precisa «It's today»; Barbara risponde «Then you'd better eat a big breakfast tomorrow. You won't have lunch today.»
 - **Correzione proposta:** «Then I hope you had a big breakfast. You won't have lunch today.» Salvo che l'autore intenda la frase originale come battuta surreale.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Barbara risponde "Then I hope you had a big breakfast." quando Sara scopre che l'appuntamento sul fiume si tiene quello stesso giorno.
 
 ### N-006 — Josh avrebbe evitato di chiedere delle pagine dopo il litigio
 - **Classificazione:** incoerenza condizionale di dialogo; priorità media.
 - **Percorso:** litigio del giorno 15, scelta di restare vicina a Josh a cena il giorno 16, mattina del giorno 20.
 - **Evidenze:** [giorno 16, scena ep2_d16_cena](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio2/ep2_giorno16.rpy): Josh dice che voleva sapere com'era andata e Sara lo invita a chiedere; lui domanda come si è sentita dopo l'invio. [Giorno 20, righe 53–54](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio2/ep2_giorno20.rpy#L53-L54): il narratore sostiene che Josh non chiede delle pagine da lunedì. La frase può essere intesa come riferita al contenuto anziché all'invio, ma il testo non lo chiarisce.
 - **Correzione proposta:** precisare che Josh non le ha chiesto di leggere le pagine, né del loro contenuto; in alternativa distinguere il percorso di riavvicinamento del martedì.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Dopo il litigio Josh evita di chiedere di leggere le pagine. Resta coerente anche la conversazione del martedì su come Sara si sia sentita dopo averle inviate.
 
 ### V-001 — Invito di Magnus per sabato: possibile scena di raccordo mancante
 - **Classificazione:** verifica aperta, non contraddizione confermata; priorità media.
 - **Evidenze:** il giorno 15 Sara invia le cinquanta pagine. Il giorno 18, righe 205–207, dice a Daniel di avere appuntamento sabato; anche il giorno 20 Josh ne è al corrente. Nei blocchi dei giorni 16–17 e nella chat principale di Magnus esaminati non è emerso un invito obbligatorio esplicito. Non è stato escluso che esista in un altro script, o che il salto temporale sia voluto.
 - **Proposta:** verificare tutti gli altri file telefonici e l'eventuale invito già formulato al giorno 13; se manca, inserire un breve raccordo obbligatorio, anche solo narrato, valido anche senza pranzo con Daniel.
-- **Stato:** aperta; nessuna modifica.
+- **Stato:** sistemata. Al rientro dal lavoro del giorno 17 Magnus invita Sara via email in casa editrice per sabato alle dieci. Sara conferma in tutti i percorsi.
 
 ### N-007 — Giorno 1: doppia cena nel percorso con Josh
 - **Classificazione:** contraddizione condizionale; priorità media.
 - **Percorso:** sera del giorno 1, scelta «Close the laptop and spend the evening with him» (Josh ≥ 30), seguita da una delle due opzioni di cena.
 - **Evidenze:** [giorno 1, righe 253–285](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno01.rpy#L253-L285). Sara propone divano e pasta, con CG dei due sul divano con ciotole di pasta. Subito dopo, senza condizione, compare il menu Dinner: Sara rimette la pasta in frigorifero e prepara il risotto, oppure ordina una pizza. Non è spiegato il passaggio fra i due pasti.
 - **Correzione proposta:** nella prima scelta mostrare solo la decisione di trascorrere la serata con Josh, senza anticipare un pasto; lasciare al menu Dinner la scelta effettiva della cena. In alternativa, saltare il secondo menu se la pasta è già stata servita, valutando le conseguenze sulle statistiche. La stessa CG della pasta è riutilizzata per l'opzione pizza: controllare l'immagine prima di decidere se sostituirla.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. La scelta sul portatile riguarda la serata con Josh. La cena si decide una sola volta, con il risotto in cucina o la pizza sullo sfondo del soggiorno.
 
 ### N-008 — Giorno 2: Sara ricorda il risotto anche se la sera prima ha ordinato pizza
 - **Classificazione:** contraddizione condizionale certa; priorità media.
 - **Percorso:** giorno 1, scelta «Order a pizza»; giorno 2, pausa pranzo, scelta «Send sweet messages to [nome_compagno]».
 - **Evidenze:** [giorno 1, righe 272–285](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno01.rpy#L272-L285): la cena può essere risotto o pizza. [Giorno 2, righe 51–57](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno02.rpy#L51-L57): Sara scrive «Thinking about you. And about the risotto. Mostly about you.»; Josh risponde con un cuore e una ciotola di riso, senza distinguere la scelta del giorno precedente.
 - **Correzione proposta:** registrare il piatto scelto al giorno 1 e adattare sia il messaggio sia la risposta; in alternativa, usare un riferimento affettuoso alla serata senza nominare il cibo.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Il giorno 1 registra il piatto scelto. Il giorno 2 i messaggi ricordano il risotto o il film della serata pizza; per i vecchi salvataggi Sara manda un saluto affettuoso senza riferimenti alla cena.
 
 ### N-009 — Giorno 2: Simon conosce già il nome di Sara senza una presentazione mostrata
 - **Classificazione:** possibile lacuna di raccordo, non contraddizione certa; priorità bassa.
 - **Percorso:** prima visita in palestra, tutte le varianti.
 - **Evidenze:** [giorno 2, righe 254–294](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno02.rpy#L254-L294): Joanie indica Simon, che saluta da lontano; Sara risponde con un sorriso o un cenno, senza che il suo nome venga pronunciato. [Righe 322–333](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno02.rpy#L322-L333): Simon la chiama Sara e Joanie osserva che si è ricordato il nome dopo un solo saluto.
 - **Correzione proposta:** inserire una breve presentazione durante il primo saluto, oppure chiarire che Joanie aveva già parlato a Simon di Sara o che aveva visto l'iscrizione. Quest'ultima possibilità è già compatibile con quanto raccontato da Joanie al giorno 1.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Joanie presenta Sara a Simon durante il primo saluto, prima della scelta tra sorriso e cenno.
 
 ### N-010 — Giorno 3: il vino ordinato da Sara non coincide con quello del dialogo
 - **Classificazione:** incoerenza condizionale di dialogo; priorità bassa.
 - **Percorso:** cena aziendale, scelta «Order something else, just for herself», seguita da «Change the subject, gracefully».
 - **Evidenze:** [giorno 3, righe 183–202](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno03.rpy#L183-L202): Daniel ordina il rosso per la tavola, ma Sara può ordinare per sé un risotto e un bicchiere di bianco. [Righe 275–281](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno03.rpy#L275-L281): Sara dice «This wine is wonderful. Who chose it?»; Daniel risponde «I did. Obviously» e descrive il suo rosso. Il dialogo è identico anche quando Sara ha ordinato il bianco da sola. Non è mostrato che abbia assaggiato il rosso.
 - **Correzione proposta:** usare la condizione `ep1_d3_ordina_da_sola` già esistente e adattare le battute, oppure farle chiedere del rosso servito agli altri, senza sostenere di averlo bevuto. Conservare la funzione della scena: Daniel riesce comunque a riportare la conversazione sulla propria superiorità e su Josh.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Sara chiede a Daniel cosa gli abbia fatto ordinare di nuovo il rosso. La battuta vale anche se ha scelto il bianco e prepara la frecciata a Josh.
 
 ### N-011 — Giorno 4: il ricordo di Jessica risale a due o tre mesi prima
 - **Classificazione:** probabile incoerenza cronologica; priorità bassa.
 - **Percorso:** tutte le varianti del giorno 4.
 - **Evidenze:** [giorno 1, righe 174–176](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno01.rpy#L174-L176): Sara ricorda Jessica durante la sua prima settimana, tre mesi prima, e il pranzo in cui discussero di Anna Karenina. [Giorno 4, righe 55–62](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno04.rpy#L55-L62): ripensa a Jessica che indossava cardigan e discuteva con lei di Anna Karenina per un intero pranzo, collocando il ricordo due mesi prima. Sembra essere lo stesso episodio, salvo che abbiano avuto due discussioni distinte.
 - **Correzione proposta:** uniformare il riferimento a tre mesi, oppure usare una formula non temporale («When I first met her»).
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Sara colloca il pranzo su Anna Karenina tre mesi prima, nella prima settimana di Jessica in redazione.
 
 ### N-012 — Giorno 4: il secondo cocktail dopo aver rifiutato il primo
 - **Classificazione:** incoerenza condizionale di dialogo; priorità bassa.
 - **Percorso:** aperitivo accettato il giorno 1; rifiutare il cocktail di Barbara e chiedere acqua, poi scegliere «Let herself go».
 - **Evidenze:** [giorno 4, righe 194–230](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno04.rpy#L194-L230): la prima scelta distingue il cocktail dall'acqua (`ep1_d4_drink_barbara`), ma la seconda usa sempre «Why not. One more» e «The second glass goes down easier than the first», dando l'impressione che Sara abbia già bevuto un cocktail. Il testo non chiarisce che la prima bevanda era acqua.
 - **Correzione proposta:** mantenere la scelta di lasciarsi andare, ma nel ramo dell'acqua scrivere una battuta che espliciti il passaggio al primo cocktail; adeguare la descrizione del bicchiere. Il ramo in cui ha già bevuto il cocktail può restare invariato.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Dopo l'acqua Sara può restare sull'acqua oppure ordinare il suo primo cocktail rosa. A casa ricorda a Josh se lo ha ordinato lei.
 
 ### N-013 — Giorno 5: Sara racconta di aver stretto la mano di Josh anche se non l'ha fatto
 - **Classificazione:** contraddizione condizionale certa; priorità media.
 - **Percorso:** giorno 3, scelta «Change the subject, gracefully»; giorno 5, nessuna risposta diretta a Daniel in ufficio, uscita con Joanie.
 - **Evidenze:** [giorno 3, righe 254–281](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno03.rpy#L254-L281): Sara può stringere la mano di Josh (`ep1_d3_mano_josh`) oppure cambiare argomento. [Giorno 5, righe 222–242](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno05.rpy#L222-L242): in assenza di risposte dirette a Daniel, Sara dice sempre «I squeezed his hand under the table.»
 - **Correzione proposta:** distinguere il ramo `ep1_d3_mano_josh` dal ramo in cui Sara cambia argomento, adattando anche la reazione di Joanie.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Quando Sara non ha risposto direttamente a Daniel, racconta a Joanie il gesto della mano o il diversivo del vino secondo la scelta fatta a cena.
 
 ### N-014 — Giorno 5: Sara ripensa a una frase che Joanie potrebbe non aver pronunciato
 - **Classificazione:** contraddizione condizionale certa; priorità media.
 - **Percorso:** nessuna risposta diretta a Daniel nei giorni 3 e 5, uscita con Joanie al giorno 5.
 - **Evidenze:** [giorno 5, righe 223–242](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno05.rpy#L223-L242): Joanie dice «Men like that are bored to death ... Then one day someone says no...» soltanto se Sara ha risposto a Daniel in almeno una delle due occasioni. [Righe 277–285](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno05.rpy#L277-L285): Sara ripensa comunque a quella frase al rientro.
 - **Correzione proposta:** condizionare il pensiero finale allo stesso ramo; in alternativa far pronunciare a Joanie una versione della frase anche nell'altro percorso.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Al rientro Sara ricorda la frase sugli uomini come Daniel solo se gli ha risposto a cena o in ufficio. Negli altri casi ripensa al commento di Joanie e ai venti minuti trascorsi a parlare di lui.
 
 ### N-015 — Giorno 5: il risotto della cena aziendale è dato per scontato
 - **Classificazione:** possibile incoerenza condizionale; priorità bassa.
 - **Percorso:** giorno 3, scelta del menu degustazione di Daniel anziché ordinare il risotto; giorno 5, uscita con Joanie.
 - **Evidenze:** [giorno 3, righe 183–202](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno03.rpy#L183-L202): il risotto è l'ordinazione alternativa di Sara. [Giorno 5, righe 193–204](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno05.rpy#L193-L204): Sara riassume sempre la cena con «It was a dinner. Risotto. Speeches.» Non sappiamo se il menu degustazione contenga effettivamente un risotto.
 - **Correzione proposta:** usare un riferimento generico alla cena oppure distinguere tramite `ep1_d3_ordina_da_sola`.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Quando Joanie chiede della cena aziendale, Sara ricorda il risotto se ha ordinato per conto suo e il menu degustazione se ha lasciato scegliere Daniel.
 
 ### N-016 — Giorno 5: le scarpe di Sara nel racconto di Howard
 - **Classificazione:** possibile lacuna di raccordo; priorità bassa.
 - **Percorso:** giorno 4, aperitivo senza scegliere «Let herself go»; giorno 5, fermarsi a parlare con Howard.
 - **Evidenze:** [giorno 4, righe 311–321](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno04.rpy#L311-L321): Sara si toglie le scarpe in corridoio esplicitamente solo se `ep1_d4_lasciarsi_andare`. [Giorno 5, righe 63–71](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno05.rpy#L63-L71): Howard allude alle scarpe in mano in ogni percorso dell'aperitivo, e Sara pensa che l'abbia sentita togliersi le scarpe. Il gesto potrebbe essere avvenuto fuori scena anche nella variante sobria; la strana conoscenza di Howard è invece chiaramente intenzionale.
 - **Correzione proposta:** mantenere il segnale inquietante su Howard, ma mostrare il gesto in entrambe le varianti oppure differenziare ciò che lui dice secondo la scelta precedente.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Dopo l'aperitivo Sara si toglie le scarpe sul pianerottolo in entrambe le varianti. La risata in corridoio resta legata alla scelta di lasciarsi andare.
 
 ### N-017 — Giorno 6: Sara risponde alla battuta sulla maglietta sbagliata
 - **Classificazione:** incoerenza condizionale certa; priorità bassa.
 - **Percorso:** giorno 2, Sara indossa il top nero di Joanie (`ep1_top_joanie`); giorno 6, sceglie il vestito grigio (`ep1_d6_vestito_sobrio`).
 - **Evidenze:** [giorno 2, righe 231–249](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno02.rpy#L231-L249): Sara sceglie tra la maglietta larga (che Joanie chiama «tent») e il top nero; Simon la vede soltanto dopo la scelta. [Giorno 6, righe 179–191](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno06.rpy#L179-L191): con il vestito grigio Simon distingue correttamente il top dalla maglietta, ma Sara risponde in entrambi i casi «The tent is resting. It had a hard week.» Se indossava il top, Simon non ha parlato della maglietta larga e non l'ha vista indossarla.
 - **Correzione proposta:** lasciare la risposta sul «tent» soltanto nel ramo della maglietta larga; nel ramo del top nero usare una risposta coerente con il suo abbigliamento precedente, mantenendo il tono scherzoso.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Con il vestito grigio Sara scherza sulla tuta di Simon se in palestra indossava il top nero, sulla tenda se aveva tenuto la maglietta larga.
 
 ### N-018 — Giorno 7: il video di Josh che balla non è raccordato a tutte le scelte
 - **Classificazione:** possibile lacuna di raccordo; priorità bassa; non contraddizione certa.
 - **Percorso:** giorno 6, Sara resta con Simon, soprattutto nella scelta «Laugh a little too much at Simon's jokes».
 - **Evidenze:** [giorno 6, righe 203–246](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno06.rpy#L203-L246): Josh balla con Sara nella prima variante; nella terza rimane solo al bordo della pista per tutta la canzone. [Giorno 7, righe 45–49 e 140–144](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno07.rpy#L45-L49): Darius racconta incondizionatamente che Joanie ha pubblicato un video di Josh che balla; la passeggiata riprende la battuta. Potrebbe aver ballato in un altro momento della serata, non mostrato.
 - **Correzione proposta:** nessuna modifica necessaria se si intende che Josh abbia ballato anche fuori scena; altrimenti esplicitare il momento del video o adattare la battuta alla scelta precedente.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Joanie filma il passo di ballo di Josh prima che lui tenda la mano a Sara. Il video citato da Darius esiste in tutti e tre i percorsi.
 
 ### N-019 — Giorno 7: Josh conosce la battuta di Simon su pagina 51
 - **Classificazione:** possibile lacuna di raccordo; priorità bassa; non contraddizione certa.
 - **Percorso:** giorno 6, scelta «Stay and talk with Simon».
 - **Evidenze:** [giorno 6, righe 218–231 e 248–252](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno06.rpy#L218-L252): Sara manda Josh a ballare con Joanie, poi Simon parla del romanzo e chiede pagina 51 quando saluta. [Giorno 7, righe 72–75](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno07.rpy#L72-L75): Josh riferisce a Darius la battuta. Può averla sentita al momento del saluto, oppure Sara può avergliela riferita fuori scena; nessuna delle due possibilità è esclusa dal testo.
 - **Correzione proposta:** lasciare invariato se Josh è vicino al tavolo al momento del saluto; se si vuole rendere esplicita la continuità, indicare che Josh sente la battuta finale.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Se Sara parla del romanzo con Simon, Josh torna al tavolo prima della battuta su pagina 51 che riferisce a Darius il giorno dopo.
 
 ### N-020 — Giorno 8: Simon non pronuncia il nome che Sara dice abbia ricordato
 - **Classificazione:** lacuna di raccordo nel dialogo; priorità bassa.
 - **Percorso:** Sara entra in palestra da sola e il giorno 6 non ha scelto di parlare con Simon (`ep1_d6_parla_simon` assente).
 - **Evidenze:** [giorno 8, righe 100–110](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno08.rpy#L100-L110): Simon la saluta con «Hey! My athlete! All on your own tonight?»; Sara pensa «He remembers me. He even remembers my name», ma il suo nome non viene pronunciato in questo scambio. Il ricordo del nome da parte di Simon in sé è plausibile, essendo già avvenuti gli incontri dei giorni 2 e 6.
 - **Correzione proposta:** aggiungere «Sara» al saluto di Simon, oppure eliminare il riferimento al nome dal pensiero di Sara.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Quando Sara entra da sola, Simon la saluta per nome. Se al Lantern hanno parlato del romanzo, le ricorda anche pagina 51.
 
 ### N-021 — Giorno 10: la conversazione a cena non è la prima lontana da Daniel
 - **Classificazione:** possibile incoerenza di raccordo; priorità bassa; non contraddizione di trama.
 - **Percorso:** giorno 10, scelta di raccontare a Josh la serata da Howard.
 - **Evidenze:** [giorno 10, riga 190](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno10.rpy#L190): «For the first time in days they talk about something that isn't Daniel.» Tuttavia [giorno 8, righe 198–226](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno08.rpy#L198-L226) mostra una conversazione sulla palestra o sulla rinuncia alla palestra; [giorno 9, righe 313–325](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno09.rpy#L313-L325) mostra un dialogo su Howard e sulle chiavi. La frase può essere intesa come iperbole sulla qualità della conversazione, non come riferimento letterale.
 - **Correzione proposta:** se si vuole evitare l'imprecisione, usare «For once, Daniel doesn't come into the conversation.»
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Quando Sara racconta la visita a Howard, il narratore osserva che durante quella conversazione Daniel non viene nominato.
 
 ### N-022 — Giorno 11: Sara decide di andare via, ma Josh la trova ancora da Howard
 - **Classificazione:** incoerenza di diramazione; priorità media.
 - **Percorso:** Sara accetta il primo caffè da Howard, poi sceglie «I should go, really.» (senza Complesso Crocerossina).
 - **Evidenze:** [giorno 11, righe 277–344](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno11.rpy#L277-L344): la variante di rifiuto del secondo caffè descrive l'intenzione di congedarsi e il senso di colpa per andarsene prima. Tuttavia `ep1_d11_visita` rimane vero; [righe 192–205](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno11.rpy#L192-L205): alle 19:30 Josh bussa alla porta di Howard per andare a prendere Sara, che è ancora lì. Non viene mostrato un ripensamento né un rientro a casa.
 - **Correzione proposta:** distinguere la visita effettuata dalla permanenza fino al rientro di Josh, con una condizione dedicata; nel ramo di uscita anticipata mostrare Sara che torna nel proprio appartamento e Josh che ringrazia Howard dopo averla ritrovata a casa. In alternativa esplicitare che Sara decide di restare nonostante il rifiuto del secondo caffè, se è questo l'intento dell'autore.
-- **Stato:** da approvare; non applicata.
+- **Stato:** sistemata. Se rifiuta il secondo caffè, Sara rientra con le proprie chiavi e Josh bussa per ringraziare Howard. Se resta, la trova ancora da lui. Il primo caffè conta comunque come visita.
 
 ### N-023 — Giorno 11: Howard cita una comunicazione che Sara non ha fatto
 - **Classificazione:** possibile lacuna di raccordo; priorità bassa.
 - **Percorso:** tutti i percorsi della restituzione delle chiavi.
 - **Evidenze:** [giorno 11, righe 94–111 e 151–169](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno11.rpy#L94-L169): Sara riceve un messaggio di Josh che preannuncia un'ora di ritardo; non comunica questo dettaglio a Howard nel dialogo mostrato. Lui dice comunque «you said he's going to be an hour». La sua conoscenza può essere intenzionale, ma Sara non reagisce alla stranezza e Howard attribuisce esplicitamente a lei la comunicazione.
 - **Correzione proposta:** inserire una brevissima battuta di Sara sul ritardo, oppure mantenere l'informazione inspiegata e darle un riscontro narrativo se costituisce un indizio deliberato.
-- **Stato:** da valutare; non applicata.
+- **Stato:** sistemata. Quando Howard le restituisce le chiavi, Sara gli dice che Josh arriverà con un'ora di ritardo. Howard riprende la sua frase quando la invita a prendere un caffè.
 
 ### N-024 — Giorno 12: Sara ricorda una risata con Howard che potrebbe non essere avvenuta
 - **Classificazione:** incoerenza condizionale di dialogo; priorità bassa.

@@ -187,7 +187,7 @@ label ep1_d10_sera:
                 s "He asked if we could have a coffee now and then. I said yes."
                 c "Of course you did."
                 n "He says it fondly, and reaches across the table to steal her last piece of pasta."
-            n "He listens to all of it. He asks questions. For the first time in days they talk about something that isn't Daniel."
+            n "He listens to all of it. He asks questions. Daniel's name never comes up."
             c "You're a good person, you know that? Too good for this building."
         "Play it down.":
             $ segna("ep1_d10_minimizza_howard")

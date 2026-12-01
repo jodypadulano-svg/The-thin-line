@@ -19,7 +19,7 @@ init python:
     discorso("amica_b1", "amica", CONFIDENZA)
     discorso("amica_b2", "amica", CONFIDENZA)
     discorso("amica_b3", "amica", CONFIDENZA)
-    discorso("amica_b4", "amica", CONFIDENZA, se="fatto('jacob_tornato')", argomento="Jacob")
+    discorso("amica_b4", "amica", CONFIDENZA, se="giorno == 19 and fatto('jacob_tornato')", argomento="Jacob", scade="giorno > 19")
     discorso("amica_b5", "amica", CONFIDENZA)
 
 

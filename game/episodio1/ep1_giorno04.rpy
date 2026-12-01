@@ -58,7 +58,7 @@ label ep1_d4_redazione:
     n "A red dress, fitted, much shorter than anything Jessica wore when Sara met her. Red lipstick. Heels that click on the floor like a metronome."
     n "And at her throat, on a thin chain, a little gold heart. The same as Roberta's."
     $ cg("Close-up of Sara at her desk looking up at Jessica, a polite smile, a flicker of doubt in her eyes", "images/cg/ep1/d4_04_sara_scrivania.webp")
-    sp "Two months ago she wore cardigans and argued with me about Anna Karenina for a whole lunch break."
+    sp "Three months ago she wore cardigans and argued with me about Anna Karenina for a whole lunch break."
     sp "Now she looks like... like a smaller Barbara."
 
     menu:
@@ -215,17 +215,25 @@ label ep1_d4_aperitivo:
 
     menu:
         sp "Another round is coming."
-        "One drink is enough.":
-            s "Not for me, thanks. Tomorrow's an early start."
-            ba "Of course. Early starts. Sensible girl."
-            sp "Sensible. Why does it sound like an insult when she says it?"
+        "One drink is enough." if fatto("ep1_d4_drink_barbara"):
+            call ep1_d4_rifiuta_giro
+        "Stick with water." if not fatto("ep1_d4_drink_barbara"):
+            call ep1_d4_rifiuta_giro
         "Let herself go.":
             $ corruption(1, "Sara lets herself go a little.")
             $ interest("capa", 1)
             $ segna("ep1_d4_lasciarsi_andare")
-            s "Why not. One more."
-            $ cg("Close-up of Sara at the bar table, laughing freely with her head tilted back, cheeks flushed, a second glass in hand", "images/cg/ep1/d4_09b_sara_ride.webp")
-            n "The second glass goes down easier than the first. At some point Sara realises she's laughing with her head thrown back, loudly, the way she hasn't laughed since university."
+            if fatto("ep1_d4_drink_barbara"):
+                s "Why not. One more."
+            else:
+                n "Sara catches the waiter's eye."
+                s "Actually, I'll try one of those pink ones."
+            $ cg("Close-up of Sara at the bar table, laughing freely with her head tilted back, cheeks flushed, a cocktail in hand", "images/cg/ep1/d4_09b_sara_ride.webp")
+            if fatto("ep1_d4_drink_barbara"):
+                n "The second glass goes down easier than the first."
+            else:
+                n "She sets her water aside. The first sip is sweeter than she expected."
+            n "At some point Sara realises she's laughing with her head thrown back, loudly, the way she hasn't laughed since university."
             ba "There she is. I knew there was someone in there."
             sp "There she is. Who?"
 
@@ -262,6 +270,12 @@ label ep1_d4_aperitivo:
     else:
         sp "Delicious? The drink? Me?"
     $ tappa("capa", 1)
+    return
+
+label ep1_d4_rifiuta_giro:
+    s "Not for me, thanks. Tomorrow's an early start."
+    ba "Of course. Early starts. Sensible girl."
+    sp "Sensible. Why does it sound like an insult when she says it?"
     return
 
 
@@ -309,15 +323,19 @@ label ep1_d4_notte:
     $ ambiente(None)
     $ musica("notte")
     if fatto("ep1_aperitivo_accettato"):
-        $ cg("Sara at the bedroom door after the aperitif, Josh in bed with his work report", "images/cg/ep1/d4_notte_rientro_aperitivo.webp")
-        n "When Sara gets home [nome_compagno] is already in bed, the bedside lamp still on, a work report open on his chest."
+        n "On the landing, Sara slips off her shoes and carries them inside so she won't wake [nome_compagno]."
         if fatto("ep1_d4_lasciarsi_andare"):
-            n "She takes her shoes off in the corridor so she won't wake him, and laughs at herself for no reason at all."
+            n "Halfway down the hall, she starts laughing at herself for tiptoeing in her own flat."
+        $ cg("Sara at the bedroom door after the aperitif, Josh in bed with his work report", "images/cg/ep1/d4_notte_rientro_aperitivo.webp")
+        n "[nome_compagno] is already in bed, the bedside lamp still on, a work report open on his chest."
         c "Fun?"
         s "Strange. Fun. Strange."
         c "Did your boss make you drink something green?"
         if fatto("ep1_d4_drink_barbara"):
             s "Pink."
+            c "Worse."
+        elif fatto("ep1_d4_lasciarsi_andare"):
+            s "Pink. I ordered it myself."
             c "Worse."
     $ cg("Bedside light: Sara touches the base of her throat, thinking of Jessica's gold heart", "images/cg/ep1/d4_notte_gesto_gola.webp")
     n "Before she switches off the light, she touches her own throat. Where Jessica wears the little gold heart."
