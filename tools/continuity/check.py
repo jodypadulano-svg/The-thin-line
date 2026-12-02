@@ -183,6 +183,9 @@ def main():
     for error in errors:
         print("ERROR", error)
     print(f"{len(rules['rules'])} regression sentinels; {len(errors)} errors")
+    # Il grafo e un report statico; gli avvisi non sono errori di continuita.
+    from genera_grafo import generate
+    generate(ROOT, ROOT / 'docs' / 'grafo_generato')
     return int(bool(errors))
 
 if __name__ == "__main__":

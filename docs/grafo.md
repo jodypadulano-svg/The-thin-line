@@ -1,5 +1,7 @@
 # The Thin Line — Grafo del gioco
 
+> **Archivio manuale, non aggiornato sistematicamente.** Dal 02/12/2026 il grafo statico si rigenera dal codice Ren'Py durante il controllo del Continuity Engine. Istruzioni: [grafo automatico](../tools/continuity/README.md#grafo-automatico-02122026). I diagrammi seguenti sono storici.
+
 Aggiornato al 17 novembre 2026 (giorni 1-2 riscritti in inglese; il resto dopo il lotto A1-A10) · Episodio 1 (versione 0.1.0-dev). Si aggiorna a ogni lotto di decisioni applicato ([regole](regole-di-lavoro.md), punto 2).
 
 **Legenda**

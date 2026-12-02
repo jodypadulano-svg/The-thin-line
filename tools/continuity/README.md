@@ -17,3 +17,10 @@ Registri di partenza: docs/revisione-narrativa.md e docs/revisione-incongruenze-
 ## Controlli statici (01/12/2026)
 `check.py` segnala come ERROR anche: «Josh» scritto a mano in una stringa visibile (usare `[nome_compagno]`); chat con `orario=` che nessuna `telefono_minuti_sessione` copre; intestazioni `vai()` con un giorno della settimana diverso da quello del giorno; frasi vietate dal canone elencate in `canone_vietato.txt` (una regex per riga, `regex | motivo`). Ogni correzione di canone aggiunge una riga a quel file.
 
+
+## Grafo automatico (02/12/2026)
+Il controllo `check.py` rigenera anche i grafi da tutti i file Ren'Py di gioco (esclusi test e traduzioni), senza modificare il codice narrativo. Per generare solo il grafo, dalla root:
+
+    python tools/continuity/genera_grafo.py --root .
+
+Aprire `docs/grafo_generato/README.md`: indice per giornata e per file condiviso, diagrammi Mermaid per label, `grafo.json` per analisi successive e `avvisi.txt` per i costrutti da verificare. I report sono locali e non versionati: rigenerarli dopo ogni lotto. Il vecchio `docs/grafo.md` rimane archivio narrativo, non fonte aggiornata dei bivi. I grafi sono statici: non risolvono i prerequisiti né simulano il telefono o le schermate; non dimostrano raggiungibilità né massimi reali delle statistiche. Gli avvisi sono informativi.

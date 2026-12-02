@@ -28,3 +28,6 @@
 
 # Screenshot dei test automatici.
 /tests/
+
+# Grafi generati dal Continuity Engine.
+/docs/grafo_generato/
