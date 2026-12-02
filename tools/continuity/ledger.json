@@ -321,6 +321,71 @@
       "review": "mapped 01/12/2026"
     },
     {
+      "id": "day-26",
+      "files": [
+        "game/episodio2/ep2_giorno26.rpy"
+      ],
+      "depends_on": [
+        "day-22",
+        "day-24",
+        "day-25",
+        "inquiry-grid",
+        "phone-amica"
+      ],
+      "facts": [
+        {
+          "fact": "inchiesta_abbandonata / ep2_d26_busta_detta_barbara",
+          "condition": "busta minatoria solo con ep2_d22_inchiesta_accettata; Barbara +1 se Sara gliela mostra; abbandonare chiude le sessioni (inchiesta_attiva())",
+          "producer": "day-26",
+          "consumers": ["future inquiry sessions"],
+          "source": "docs/decisioni.md (Inchiesta 28/11; Giorno 26 02/12)"
+        },
+        {
+          "fact": "Howard tace sul 24: Howard +2; ramo «parla»: Suspicion +3 già data il 24, nessun doppio",
+          "condition": "ep2_d24_howard_tace / ep2_d24_howard_dice",
+          "producer": "day-26",
+          "consumers": [],
+          "source": "docs/decisioni.md (Giorno 26 28/11; Jody 02/12)"
+        },
+        {
+          "fact": "howard_visite +1 se Sara accetta l'invito; gradino: <=1 tazze, 2 lampadina (scene del 18), 3 ragù breve, 4+ tende",
+          "condition": "percorso Howard incontrato e non chiuso",
+          "producer": "day-26",
+          "consumers": ["episodio 3 (gradini successivi)"],
+          "source": "docs/narrative/howard-scala-visite.md; docs/decisioni.md (02/12)"
+        },
+        {
+          "fact": "ep2_d31_appuntamento",
+          "condition": "uscita del 24 andata bene (jacob_1_rivalutato / simon_palestra_frequente / ep2_d24_spalla o ep2_d24_gioco_daniel) e Sara dice sì",
+          "producer": "day-26",
+          "consumers": ["day-31 (da scrivere)"],
+          "source": "docs/decisioni.md (Giorno 26 02/12)"
+        },
+        {
+          "fact": "ep2_d26_interesse_detto (si/forse/no), ep2_d26_foto_reazione (nostalgia/presente)",
+          "condition": "da Joanie; il primo solo con uscita del 24 con Daniel, Simon o Jacob",
+          "producer": "day-26",
+          "consumers": [],
+          "source": "docs/narrative/giorno26-scheda-2026-12-02.md"
+        },
+        {
+          "fact": "ep2_d25_hugo_obbedito",
+          "condition": "scritto il 25 in «Sit and write.»; letto il 26 per «You listen. Good.»",
+          "producer": "day-25",
+          "consumers": ["day-26"],
+          "source": "docs/decisioni.md (Giorno 26 02/12)"
+        },
+        {
+          "fact": "amica_t10 «The gym office»",
+          "condition": "giorno >= 26, ep2_d17_ha_guardato_joanie_simon e ep2_d25_ha_guardato_joanie_simon; [caldo] Joanie +1 e Corruption +1",
+          "producer": "phone-amica",
+          "consumers": [],
+          "source": "tools/telefono/amica.txt"
+        }
+      ],
+      "review": "mapped 02/12/2026"
+    },
+    {
       "id": "inquiry-grid",
       "files": [
         "game/percorsi/inchiesta_caselle.rpy"

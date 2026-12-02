@@ -1,7 +1,7 @@
 ## GENERATO da tools/telefono/componi.py: si modifica tools/telefono/amica.txt.
 
 init python:
-    discorso("amica_t1", "amica", CONOSCENTI, argomento="Lunch with Daniel", se="giorno < 18 and fatto('ep1_d13_pranzo_forse')", scade="giorno >= 18")
+    discorso("amica_t1", "amica", CONOSCENTI, argomento="Lunch with Daniel", se="giorno < 18 and fatto('ep1_d13_pranzo_forse')")
     discorso("amica_t2", "amica", CONOSCENTI, argomento="My first piece", se="fatto('ep1_d12_prima_joanie')")
     discorso("amica_t3", "amica", CONOSCENTI, argomento="What I told you in the kitchen", se="fatto('ep2_d16_confida_joanie')")
     discorso("amica_t4", "amica", CONOSCENTI, argomento="The black top", se="fatto('ep2_d17_top_ricevuto')")
@@ -10,6 +10,7 @@ init python:
     discorso("amica_t7", "amica", CONFIDENZA, argomento="What you told me on the carpet", se="fatto('ep2_d19_fantasia_joanie')")
     discorso("amica_t8", "amica", CONOSCENTI, argomento="The text to Jacob", se="fatto('ep2_d21_messaggio_inviato')")
     discorso("amica_t9", "amica", CONOSCENTI, argomento="The text to Jacob", se="fatto('ep2_d21_messaggio_cancellato')")
+    discorso("amica_t10", "amica", CONOSCENTI, argomento="The gym office", se="giorno >= 26 and fatto('ep2_d17_ha_guardato_joanie_simon') and fatto('ep2_d25_ha_guardato_joanie_simon')")
     discorso("amica_c1", "amica", COMPLICI, flirt=True)
     discorso("amica_c2", "amica", COMPLICI, flirt=True)
     discorso("amica_c3", "amica", COMPLICI, flirt=True)
@@ -1211,6 +1212,85 @@ label chat_amica_t9_1:
             return
         "[telefono_minuti_uscita]" if telefono_minuti_attivo():
             $ telefono_minuti_riprese[chat_aperta] = "tel_chat_amica_t9_1_2"
+            $ telefono_minuti_chiudi = True
+            return
+    return
+
+
+## --- The gym office
+
+label chat_amica_t10:
+    label tel_chat_amica_t10_1:
+    if telefono_minuti_blocco("tel_chat_amica_t10_1", "invia", 1):
+        return
+    $ msg("sara", "I saw you. Twice.")
+    return
+
+label chat_amica_t10_1:
+    label tel_chat_amica_t10_1_1:
+    if telefono_minuti_blocco("tel_chat_amica_t10_1_1", "ricevi", 2):
+        return
+    $ msg("amica", "oh")
+    $ msg("amica", "the gym. the office. both times?")
+    label tel_chat_amica_t10_1_2:
+    if telefono_minuti_blocco("tel_chat_amica_t10_1_2", "scelta"):
+        return
+    menu (screen="scelta_telefono"):
+        "«Both times.»":
+            label tel_chat_amica_t10_1_3:
+            if telefono_minuti_blocco("tel_chat_amica_t10_1_3", "invia", 1):
+                return
+            $ msg("sara", "Both times.")
+            label tel_chat_amica_t10_1_4:
+            if telefono_minuti_blocco("tel_chat_amica_t10_1_4", "ricevi", 2):
+                return
+            $ msg("amica", "and you stayed. twice")
+            $ msg("amica", "I'm not sorry. I'd like to say I'm sorry. I'm not")
+        "Back to messages." if telefono_minuti_attivo():
+            $ telefono_minuti_riprese[chat_aperta] = "tel_chat_amica_t10_1_2"
+            return
+        "[telefono_minuti_uscita]" if telefono_minuti_attivo():
+            $ telefono_minuti_riprese[chat_aperta] = "tel_chat_amica_t10_1_2"
+            $ telefono_minuti_chiudi = True
+            return
+    return
+
+label chat_amica_t10_2:
+    label tel_chat_amica_t10_2_1:
+    if telefono_minuti_blocco("tel_chat_amica_t10_2_1", "ricevi", 1):
+        return
+    $ msg("amica", "can I ask the real question. why did you stay")
+    label tel_chat_amica_t10_2_2:
+    if telefono_minuti_blocco("tel_chat_amica_t10_2_2", "scelta"):
+        return
+    menu (screen="scelta_telefono"):
+        "«I wanted to see. I couldn't look away.»":
+            label tel_chat_amica_t10_2_3:
+            if telefono_minuti_blocco("tel_chat_amica_t10_2_3", "invia", 1):
+                return
+            $ msg("sara", "I wanted to see. I couldn't look away.")
+            $ caldo()
+            $ corruption(1, "Sara admitted to Joanie she stayed to watch.")
+            label tel_chat_amica_t10_2_4:
+            if telefono_minuti_blocco("tel_chat_amica_t10_2_4", "ricevi", 2):
+                return
+            $ msg("amica", "ok. that's the most honest thing anyone's ever texted me")
+            $ msg("amica", "and the most interesting. don't tell mark either of those")
+        "«I'd rather not talk about it. I just wanted you to know.»":
+            label tel_chat_amica_t10_2_5:
+            if telefono_minuti_blocco("tel_chat_amica_t10_2_5", "invia", 1):
+                return
+            $ msg("sara", "I'd rather not talk about it. I just wanted you to know.")
+            label tel_chat_amica_t10_2_6:
+            if telefono_minuti_blocco("tel_chat_amica_t10_2_6", "ricevi", 2):
+                return
+            $ msg("amica", "ok. it's yours. I won't bring it up")
+            $ msg("amica", "one eye open ;)")
+        "Back to messages." if telefono_minuti_attivo():
+            $ telefono_minuti_riprese[chat_aperta] = "tel_chat_amica_t10_2_2"
+            return
+        "[telefono_minuti_uscita]" if telefono_minuti_attivo():
+            $ telefono_minuti_riprese[chat_aperta] = "tel_chat_amica_t10_2_2"
             $ telefono_minuti_chiudi = True
             return
     return

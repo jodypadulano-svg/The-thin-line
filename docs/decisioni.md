@@ -4,6 +4,17 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 26 · Scheda approvata (Jody, 02/12/2026)
+
+**Stato: scheda [giorno26-scheda-2026-12-02.md](narrative/giorno26-scheda-2026-12-02.md) approvata, tutte le proposte comprese; codice scritto il 02/12 in `ep2_giorno26.rpy`, `percorsi/inchiesta_caselle.rpy` (casella 4 di Dawn, fotografo, caffè, `inchiesta_attiva()`), `tools/telefono/amica.txt` (`amica_t10`), test `giorno26` (non eseguito), `jump debug_d26`; immagini da fare.** Due chiarimenti di Jody del 02/12: nel ramo «Howard parla» niente nuova Suspicion il 26 (il +3 è già dato il 24); lo step 4 (ragù) il 26 è breve, senza cena. Il 25 ora segna `ep2_d25_hugo_obbedito`; nella lampadina del 18 «Only on Thursdays» → «Only on weekdays» (la scena si riusa il venerdì). Risposte alle domande aperte:
+- **Invito per il 31:** arriva se l'uscita del 24 è andata bene: Jacob rivalutato (+2), «Deal» con Simon, Daniel con la testa sulla spalla o al gioco nello sfottò. Accettare +2 a quell'uomo (appuntamento fissato), indecisa nessun effetto, rifiutare −1.
+- **Foto del periodo con Jacob:** «I miss her a little.» Jacob +1 · «I like who I am now.» Confidence +1. Look rock: capelli più corti e lisci, trucco marcato, giacca di pelle.
+- **Busta:** confidarsi con Barbara +1; altrimenti Sara la chiude nel cassetto e decide da sola, nessun effetto.
+- **Howard:** step 5 (tende) anche di venerdì pomeriggio; la torta apre l'invito di qualunque gradino.
+- **Telefono su Simon** (solo con i due flag «ha guardato»): ammettere la curiosità Joanie +1, Corruption +1; chiudere lì nessun effetto.
+- **Hugo:** il discorso è un evento di lavoro con Samantha; Josh a casa, Sara da Joanie. Messaggio notturno «They stood up. Your words.»: rispondere «I'm glad.» Hugo +1, non rispondere niente; se il 25 ha obbedito, riga «You listen. Good.», nessun appuntamento.
+- **Dawn:** ramo del 22 con le istruzioni del sabato → biglietto, risposta in giornata; ramo senza → Sara la ritrova nella via del primo incontro.
+
 ### Prompt immagini · Nuovo foglio ufficiale di Sara (Jody, 01/12/2026)
 
 **Stato: in vigore.** Da ora il primo riferimento di Sara è `riferimenti/attori/Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg` (quattro viste e sei espressioni, maglione color crema, jeans grigi, stivaletti). Sostituisce `Sara_character_sheet_ufficiale.jpg` del 29/11, che resta nella cartella solo come archivio. Il secondo riferimento resta `sara_acquerello_riferimento_v2_capelli_mossi.webp`.

@@ -340,3 +340,25 @@ label debug_d25_palestra:
     call ep2_d25_cena
     $ renpy.notify("DEBUG: fine della palestra del giorno 25")
     return
+
+## Dalla console: jump debug_d26
+## Giorno 26 completo nel ramo più ricco: inchiesta alla casella 4 (fiducia con Dawn), Howard al gradino 5
+## che ha taciuto il 24, uscita del 24 con Daniel andata bene (invito per il 31), Hugo obbedito il 25.
+label debug_d26:
+    python:
+        debug_azzera_stato()
+        episodio = 2
+        for _f in ("ep2_d22_inchiesta_accettata", "ep2_d22_dawn_fiducia", "ep2_d22_targa",
+                   "ep2_d23_nadia_luogo_ritrovamento", "inchiesta_lampione_visto", "inchiesta_altra_vittima",
+                   "inchiesta_vecchio_caso", "ep2_d24_howard_tace", "ep2_d24_spalla", "ep2_d25_hugo_obbedito"):
+            segna(_f)
+        ep2_d24_appuntamento = "daniel"
+        howard_visite = 4
+        for _k, _v in (("daniel", 25), ("howard", 20)):
+            percorso(_k).incontrato = True
+            percorso(_k).interest = _v
+            if _k not in rubrica:
+                rubrica.append(_k)
+    call ep2_d26
+    $ renpy.notify("DEBUG: fine del giorno 26")
+    return

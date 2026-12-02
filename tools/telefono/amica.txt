@@ -246,6 +246,26 @@
 ? You can help me write one if I ask.
 < if you ask. got it
 
+# Dal 26 (registro 28/11, Jody 01/12 e 02/12): solo se Sara è rimasta a guardare sia il 17 sia il 25.
+# Ammettere la curiosità: Joanie +1 (lo dà [caldo]), Corruption +1. Chiudere lì: nessun effetto.
+@ amica_t10 | CONOSCENTI | The gym office | giorno >= 26 and fatto('ep2_d17_ha_guardato_joanie_simon') and fatto('ep2_d25_ha_guardato_joanie_simon')
+> I saw you. Twice.
+---
+< oh
+< the gym. the office. both times?
+? Both times.
+< and you stayed. twice
+< I'm not sorry. I'd like to say I'm sorry. I'm not
+---
+< can I ask the real question. why did you stay
+? I wanted to see. I couldn't look away. [caldo]
+$ corruption(1, "Sara admitted to Joanie she stayed to watch.")
+< ok. that's the most honest thing anyone's ever texted me
+< and the most interesting. don't tell mark either of those
+? I'd rather not talk about it. I just wanted you to know.
+< ok. it's yours. I won't bring it up
+< one eye open ;)
+
 @ amica_c1 | COMPLICI | Flirt: indispensabili
 > I had a bad day and I noticed you were the first person I wanted to tell.
 ---

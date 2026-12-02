@@ -4,7 +4,10 @@
 ## Il 23 resta in ep2_giorno23.rpy con le sue scene; i flag sono gli stessi, quindi i progressi valgono.
 ##
 ## Caselle: 1 indirizzo del ritrovamento (archivio) → 2 altra vittima (lampione, mendicante ascoltato)
-##          → 3 vecchio caso (archivio, dal 25) → 4 Dawn e il cliente facoltoso (dal 26, da scrivere).
+##          → 3 vecchio caso (archivio, dal 25) → 4 Dawn e il cliente facoltoso (dal 26).
+## Dal 26 (Jody, 02/12): parziale in coda «il fotografo e l'auto» (dopo il vecchio caso), infruttuosa
+## in coda «il caffè di fronte al lampione» (dopo averlo visto). inchiesta_attiva(): esclude chi ha
+## abbandonato dopo la busta del 26.
 ## Azioni secondarie fino al 24, in ordine: commissariato (parziale), supermercato (infruttuosa, serve lo
 ## scontrino), cronista al telefono (parziale). Si propongono le prime due non ancora fatte.
 ## Dal 25 (Jody, 01/12): sempre una parziale e una infruttuosa, da due liste separate.
@@ -23,7 +26,13 @@ init python:
             return "inchiesta_lampione"
         if not fatto("inchiesta_vecchio_caso"):
             return "inchiesta_vecchio_caso"
+        if store.giorno >= 26 and not fatto("inchiesta_dawn_cliente"):
+            return "inchiesta_dawn"
         return None
+
+    def inchiesta_attiva():
+        """Accettata il 22 e non abbandonata dopo la busta del 26."""
+        return bool(fatto("ep2_d22_inchiesta_accettata")) and not fatto("inchiesta_abbandonata")
 
     def inchiesta_secondarie():
         """Le prime due azioni secondarie non ancora fatte (supermercato solo con lo scontrino)."""
@@ -43,6 +52,8 @@ init python:
                              ("inchiesta_roberta", "inchiesta_roberta")):
             if not fatto(flag):
                 return azione
+        if fatto("inchiesta_vecchio_caso") and not fatto("inchiesta_fotografo_auto"):
+            return "inchiesta_fotografo_auto"
         return None
 
     def inchiesta_infruttuosa():
@@ -53,6 +64,8 @@ init python:
             return "inchiesta_lampione_vuoto"
         if not fatto("inchiesta_foto_archivio"):
             return "inchiesta_foto_archivio"
+        if not fatto("inchiesta_bar") and fatto("inchiesta_lampione_visto"):
+            return "inchiesta_bar"
         return None
 
     def inchiesta_azioni():
@@ -89,6 +102,12 @@ label inchiesta_sessione:
             call inchiesta_lampione_vuoto
         "Ask the photo desk for pictures of that corner." if "inchiesta_foto_archivio" in _inchiesta_azioni:
             call inchiesta_foto_archivio
+        "Find Dawn and ask about the other woman." if "inchiesta_dawn" in _inchiesta_azioni:
+            call inchiesta_dawn
+        "Ask the photographer about the other woman." if "inchiesta_fotografo_auto" in _inchiesta_azioni:
+            call inchiesta_fotografo_auto
+        "Try the café across from the lamppost." if "inchiesta_bar" in _inchiesta_azioni:
+            call inchiesta_bar
     $ confidence(1, "Sara followed a lead on her own.")
     return
 
@@ -279,4 +298,81 @@ label inchiesta_foto_archivio:
     n "He lets her look through the drawer anyway. Shop openings, a council meeting, a dog show. Nothing with a lamppost in it."
     $ segna("inchiesta_foto_archivio")
     $ via_cg()
+    return
+
+
+## --- Dawn: la prima vittima e il cliente facoltoso (risolutiva, casella 4, dal 26) ----------------
+## Registro 28/11: Dawn aveva sentito parlare dell'altra donna, non sapeva il luogo né aveva collegato
+## le morti; teme un serial killer; la prima vittima aveva lasciato la strada per un cliente ricco.
+## Dawn non sa chi fosse. Niente detective, agenda o mandante; Magnus non si nomina.
+## Ricontatto (Jody, 02/12): ramo fiducia del 22 → biglietto nella porta del giornale «for the third
+## bench», risposta in giornata; ramo fatti → Sara la ritrova alla terza panchina del fiume.
+label inchiesta_dawn:
+    $ ambiente(None)
+    $ musica("inchiesta")
+    if fatto("ep2_d22_dawn_fiducia"):
+        $ vai("redazione", "The newspaper's side door — Morning")
+        $ cg("Sara slipping a small sealed envelope marked «for the third bench» through the letterbox of the newspaper's side door", "images/cg/ep2/d26_h1_biglietto.webp")
+        n "It isn't Saturday. Sara writes {i}for the third bench{/i} on an envelope anyway and pushes it through the side door, the way Dawn told her to."
+        n "At ten past twelve there's a second envelope on the mat. Inside, in pencil: {i}One o'clock. Don't be early.{/i}"
+        $ via_cg()
+    $ vai("fiume", "The river path — 1:10 p.m.")
+    $ cg("The river path at midday, Dawn in her hooded rain jacket at the far end of the third bench, sunglasses on, Sara sitting at the other end with her coat buttoned", "images/cg/ep2/d26_h2_dawn_panchina.webp")
+    if fatto("ep2_d22_dawn_fiducia"):
+        dawn "It's Friday. I said Saturday."
+        s "I know. It couldn't wait."
+    else:
+        n "Third bench past the boathouse. The man with the bread bag is there again. At twenty past one, so is Dawn."
+        dawn "You came back. People don't, usually."
+    s "Years ago, another woman was found on that same corner. Someone like Nadia. Did you know?"
+    n "Dawn's thumb stops on her nail."
+    dawn "I heard about a girl. Before my time. The older ones talked about her. I never knew where they found her."
+    dawn "The same corner?"
+    s "The same corner."
+    $ via_cg()
+    $ cg("Dawn with her sunglasses pushed up, frightened, gripping her paper cup with both hands, Sara turned towards her on the bench", "images/cg/ep2/d26_h3_dawn_paura.webp")
+    dawn "Then it's somebody. Somebody who does it, and waits, and does it again."
+    dawn "It could be me next. It could be any of us, and nobody would write five lines."
+    n "She's quiet for a long time. A jogger goes past. When she speaks again, it's lower."
+    dawn "There's one thing they always said about her. She'd stopped. Just before. Stopped working the street."
+    dawn "She'd found a client. One client. Rich, they said. He paid her so well she didn't need anyone else."
+    dawn "The girls were jealous. They used to say she'd won the lottery."
+    s "Who was he?"
+    dawn "Nobody knew. That was the point of him."
+    sp "A man rich enough to buy a woman off the street. And then she ends up on the same corner as Nadia."
+    $ segna("inchiesta_dawn_cliente")
+    $ via_cg()
+    return
+
+
+## --- Il fotografo e l'auto (parziale, dal 26, dopo il vecchio caso) -------------------------------
+label inchiesta_fotografo_auto:
+    $ vai("redazione", "The newsroom — Photo desk")
+    $ ambiente("redazione")
+    $ musica("inchiesta")
+    $ cg("The weary photographer at his light box, rubbing his chin as he tries to remember, Sara holding up the old clipping", "images/cg/ep2/d26_h4_fotografo.webp")
+    s "Years ago. A woman found on that corner. Do you remember anything about her? Anything at all?"
+    "Photographer" "Not her. I remember a car. A girl who used to get into a car that was far too good for that street."
+    s "What car? Whose?"
+    "Photographer" "Big. Dark. Clean. That's all I've got. I noticed it because nothing on that street was ever clean."
+    n "Sara writes {i}car — too good for the street{/i}. It could be anyone's. It could be nothing."
+    $ segna("inchiesta_fotografo_auto")
+    $ via_cg()
+    return
+
+
+## --- Il caffè di fronte al lampione (infruttuosa, dal 26) -----------------------------------------
+label inchiesta_bar:
+    $ vai("strada", "The café across from the corner")
+    $ ambiente("caffe")
+    $ musica("inchiesta")
+    $ cg("A small shabby café across the street from the lamppost with the dried flowers, the owner behind the counter turning his back on Sara as she shows her press card", "images/cg/ep2/d26_h5_bar.webp")
+    s "I'm from the paper. I wanted to ask about the corner over the road."
+    "Café owner" "Paper. No. I don't talk to the paper."
+    s "I'm not writing about you. I just want to know if you ever saw—"
+    "Café owner" "I see coffee. I see cups. Tea's one-twenty if you want one."
+    n "Sara buys a tea she doesn't want and drinks it by the window. The lamppost and its flowers look back at her across the road."
+    $ segna("inchiesta_bar")
+    $ via_cg()
+    $ ambiente(None)
     return

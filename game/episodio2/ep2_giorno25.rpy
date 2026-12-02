@@ -184,6 +184,7 @@ label ep2_d25_hugo:
             n "Sara puts her bag down at once, goes round the desk and sits exactly where he pointed. The chair is still warm."
             s "Yes, Hugo."
             $ interest_hugo += 2
+            $ segna("ep2_d25_hugo_obbedito")
             n "She uncaps his pen and writes. He stands behind her and doesn't say a word, and somehow that makes her write faster, and better."
             n "She hadn't expected to like it. Being told. Doing it well while he watched."
         "I'll send it to you tonight.":

@@ -716,7 +716,7 @@ label ep2_d18_howard_lampadina:
             $ segna("ep2_d18_battuta_howard")
             $ corruption(1, "Sara laughed at Howard's joke and gave it back.")
             s "Howard, do you always think about things like that?"
-            ho "At my age? Only on Thursdays."
+            ho "At my age? Only on weekdays."
             n "She laughs so much she nearly drops the bulb. He holds her a little tighter, for safety."
         "Get down and leave it there.":
             n "She screws the bulb in and climbs down without a word. Howard is suddenly very interested in the light."

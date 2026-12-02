@@ -17,4 +17,5 @@ label ep2_inizio:
     call ep2_d23
     call ep2_d24
     call ep2_d25
+    call ep2_d26
     return
