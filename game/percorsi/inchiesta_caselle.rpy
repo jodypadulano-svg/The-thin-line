@@ -4,9 +4,12 @@
 ## Il 23 resta in ep2_giorno23.rpy con le sue scene; i flag sono gli stessi, quindi i progressi valgono.
 ##
 ## Caselle: 1 indirizzo del ritrovamento (archivio) → 2 altra vittima (lampione, mendicante ascoltato)
-##          → 3 vecchio caso (archivio, dal 25, da scrivere) → 4 Dawn e il cliente facoltoso (dal 26).
-## Azioni secondarie, in ordine: commissariato (parziale), supermercato (infruttuosa, serve lo scontrino),
-## cronista al telefono (parziale). Si propongono le prime due non ancora fatte.
+##          → 3 vecchio caso (archivio, dal 25) → 4 Dawn e il cliente facoltoso (dal 26, da scrivere).
+## Azioni secondarie fino al 24, in ordine: commissariato (parziale), supermercato (infruttuosa, serve lo
+## scontrino), cronista al telefono (parziale). Si propongono le prime due non ancora fatte.
+## Dal 25 (Jody, 01/12): sempre una parziale e una infruttuosa, da due liste separate.
+##   Parziali: commissariato → cronista → Roberta.
+##   Infruttuose: supermercato (con lo scontrino) → lampione vuoto (dopo il mendicante) → foto d'archivio.
 
 define mendicante = Character("Old man", color="#a89f8c")
 define cronista = Character("Reporter", color="#9fb0a8")
@@ -18,6 +21,8 @@ init python:
             return "inchiesta_archivio"
         if not fatto("inchiesta_altra_vittima"):
             return "inchiesta_lampione"
+        if not fatto("inchiesta_vecchio_caso"):
+            return "inchiesta_vecchio_caso"
         return None
 
     def inchiesta_secondarie():
@@ -31,10 +36,37 @@ init python:
             pool.append("inchiesta_cronista")
         return pool[:2]
 
+    def inchiesta_parziale():
+        """Dal 25: la prima azione parziale non ancora fatta, oppure None."""
+        for azione, flag in (("inchiesta_commissariato", "ep2_d23_nadia_versione_ufficiale"),
+                             ("inchiesta_cronista", "inchiesta_cronista"),
+                             ("inchiesta_roberta", "inchiesta_roberta")):
+            if not fatto(flag):
+                return azione
+        return None
+
+    def inchiesta_infruttuosa():
+        """Dal 25: la prima azione infruttuosa non ancora fatta e possibile, oppure None."""
+        if not fatto("ep2_d23_nadia_supermercato") and fatto("ep2_d22_targa"):
+            return "inchiesta_supermercato"
+        if not fatto("inchiesta_lampione_vuoto") and fatto("inchiesta_altra_vittima"):
+            return "inchiesta_lampione_vuoto"
+        if not fatto("inchiesta_foto_archivio"):
+            return "inchiesta_foto_archivio"
+        return None
+
+    def inchiesta_azioni():
+        """Le azioni del giorno: risolutiva + due secondarie (fino al 24) o + parziale + infruttuosa (dal 25)."""
+        if store.giorno >= 25:
+            azioni = [inchiesta_risolutiva(), inchiesta_parziale(), inchiesta_infruttuosa()]
+        else:
+            azioni = [inchiesta_risolutiva()] + inchiesta_secondarie()
+        return [a for a in azioni if a]
+
 
 ## La sessione di una giornata lavorativa: tre azioni, poi Confidence +1.
 label inchiesta_sessione:
-    $ _inchiesta_azioni = [a for a in [inchiesta_risolutiva()] + inchiesta_secondarie() if a]
+    $ _inchiesta_azioni = inchiesta_azioni()
     if not _inchiesta_azioni:
         return
     menu:
@@ -43,12 +75,20 @@ label inchiesta_sessione:
             call inchiesta_archivio
         "Go to the place where she was found." if "inchiesta_lampione" in _inchiesta_azioni:
             call inchiesta_lampione
+        "Look for the other woman in the archive." if "inchiesta_vecchio_caso" in _inchiesta_azioni:
+            call inchiesta_vecchio_caso
         "Ask at the police station." if "inchiesta_commissariato" in _inchiesta_azioni:
             call inchiesta_commissariato
         "Try the supermarket on the receipt." if "inchiesta_supermercato" in _inchiesta_azioni:
             call inchiesta_supermercato
         "Call the reporter who wrote the brief." if "inchiesta_cronista" in _inchiesta_azioni:
             call inchiesta_cronista
+        "Ask Roberta. She's been here longer." if "inchiesta_roberta" in _inchiesta_azioni:
+            call inchiesta_roberta
+        "Go back to the corner and look for Len." if "inchiesta_lampione_vuoto" in _inchiesta_azioni:
+            call inchiesta_lampione_vuoto
+        "Ask the photo desk for pictures of that corner." if "inchiesta_foto_archivio" in _inchiesta_azioni:
+            call inchiesta_foto_archivio
     $ confidence(1, "Sara followed a lead on her own.")
     return
 
@@ -168,5 +208,75 @@ label inchiesta_cronista:
     cronista "Love, I wrote nine stories that week. The police wrapped it up fast, that much I remember. Faster than I'd have liked."
     n "He wishes her luck in the voice people use for things they don't expect to go anywhere. Sara writes {i}fast{/i} and underlines it twice."
     $ segna("inchiesta_cronista")
+    $ via_cg()
+    return
+
+
+## --- Archivio: il vecchio caso (risolutiva, casella 3, dal 25) --------------------------------
+## Falsa pista del serial killer (Jody, 28/11): non esiste. Nome e data della donna restano aperti.
+label inchiesta_vecchio_caso:
+    $ vai("redazione", "The newspaper archive")
+    $ musica("inchiesta")
+    $ cg("Sara at the archive table under the desk lamp, a stack of old bound editions open in front of her, running her pencil down the index by street name", "images/cg/ep2/d25_b1_vecchio_caso.webp")
+    $ suono("d23_pagina_bozze")
+    n "The index doesn't go by names. It goes by streets. Sara starts from the corner and works backwards, year by year."
+    n "Pigeons. A burst water main. A bus shelter, twice."
+    $ via_cg()
+    $ cg("Close-up of a yellowed newspaper clipping in an old typeface, a short paragraph circled lightly in pencil, the woman's name not visible", "images/cg/ep2/d25_b2_ritaglio.webp")
+    n "Then: a short paragraph, smaller than Nadia's. A woman in her twenties, found at first light on the same corner. Known to police for soliciting. Inquiries continuing."
+    n "Three weeks later, one line further down another page. No arrests. Nothing after that."
+    sp "Same corner. Same kind of life. And then nobody wrote another word."
+    $ via_cg()
+    $ cg("Sara sitting back from the archive table, the clipping and her notebook side by side, the lamp light on her face as she thinks", "images/cg/ep2/d25_b3_ipotesi.webp")
+    sp "Two women, years apart, left in the same place. Somebody who does it more than once?"
+    n "She writes the word down, looks at it, and draws a box around it so it can't get any bigger."
+    $ segna("inchiesta_vecchio_caso")
+    $ via_cg()
+    return
+
+
+## --- Roberta (parziale, dal 25) --------------------------------------------------------------
+label inchiesta_roberta:
+    $ vai("redazione", "The newsroom — Roberta's desk")
+    $ ambiente("redazione")
+    $ musica("inchiesta")
+    $ cg("Roberta at her desk with a mug, frowning as she tries to remember, Sara perched on the corner of the desk with her notebook", "images/cg/ep2/d25_b4_roberta.webp")
+    s "You were here before me. Do you remember anything like the Reyes story? Before?"
+    ro "Like it how?"
+    s "A woman. Four lines. Nobody following it up."
+    ro "There was another girl, years ago. I think. Or I'm mixing it up with something else. They all blur, the small ones."
+    s "Where? When?"
+    ro "Couldn't tell you. Sorry. I was doing the weddings page. Everything else was somebody else's."
+    n "Sara writes {i}another girl?{/i} with the question mark. It's the only part of the sentence she's sure of."
+    $ segna("inchiesta_roberta")
+    $ via_cg()
+    return
+
+
+## --- Lampione vuoto (infruttuosa, dal 25, solo dopo il mendicante) -----------------------------
+label inchiesta_lampione_vuoto:
+    $ vai("strada", "The corner where she was found")
+    $ ambiente(None)
+    $ musica("inchiesta")
+    $ cg("The same lamppost with the dried flowers, the low wall empty, a chipped dog bowl with a little water left in it at the foot of the wall", "images/cg/ep2/d25_b5_lampione_vuoto.webp")
+    n "The wall is empty. No Len. No Duchess. Just her bowl, with a little rainwater in it."
+    sp "He'll be at the station, complaining about the tea."
+    n "Sara waits ten minutes anyway. A man walks past with a squeaky trolley and doesn't say hello."
+    $ segna("inchiesta_lampione_vuoto")
+    $ via_cg()
+    return
+
+
+## --- Foto d'archivio (infruttuosa, dal 25) ----------------------------------------------------
+label inchiesta_foto_archivio:
+    $ vai("redazione", "The newsroom — Photo desk")
+    $ ambiente("redazione")
+    $ musica("inchiesta")
+    $ cg("A cluttered photo desk with contact sheets and a light box, a weary photographer shaking his head at Sara over a drawer of negatives", "images/cg/ep2/d25_b6_foto.webp")
+    "Photographer" "That corner? Nobody's ever sent me there. Nothing happens on that corner."
+    s "Something did."
+    "Photographer" "Not anything they paid me to shoot."
+    n "He lets her look through the drawer anyway. Shop openings, a council meeting, a dog show. Nothing with a lamppost in it."
+    $ segna("inchiesta_foto_archivio")
     $ via_cg()
     return

@@ -36,6 +36,8 @@ Full-body reference of @sara standing in a relaxed neutral pose, front view. Ver
 ```
 
 ## Josh — `@josh`
+**Riferimento ufficiale dal 01/12/2026:** `riferimenti/attori/Josh_ufficiale/Josh_character_sheet_ufficiale.webp` (foglio con quattro viste e sei espressioni, capelli castani mossi e spettinati, occhiali neri rettangolari). Sostituisce `josh_acquerello_candidato.webp` in tutti i prompt nuovi; il vecchio file resta solo come archivio.
+
 **Approvato da Jody (16/11):** il Josh generato è **bello** (volto da modello), snello e non atletico; si tiene così. I prompt qui sotto sono quelli di partenza. Proposta originale **(P)**: un uomo comune, rassicurante, credibile come compagno innamorato. Meno muscoloso di Simon (la scheda di Simon lo richiede), meno affascinante di Daniel.
 
 **Ritratto 4:5**

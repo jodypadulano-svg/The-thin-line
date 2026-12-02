@@ -4,6 +4,27 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Prompt immagini · Nuovo foglio ufficiale di Sara (Jody, 01/12/2026)
+
+**Stato: in vigore.** Da ora il primo riferimento di Sara è `riferimenti/attori/Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg` (quattro viste e sei espressioni, maglione color crema, jeans grigi, stivaletti). Sostituisce `Sara_character_sheet_ufficiale.jpg` del 29/11, che resta nella cartella solo come archivio. Il secondo riferimento resta `sara_acquerello_riferimento_v2_capelli_mossi.webp`.
+
+**Frase fissa di Sara aggiornata (Jody, 01/12):** capelli castani con **riflessi ramati** come nel foglio (non più «only subtle copper… not red, not auburn»), **seno grande** («large breasts, same large bust size as in the reference images»). Resta la regola del 26/11: età solo col numero, mai «adult» né «mature».
+
+`Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images`
+
+### Prompt immagini · Nuovo riferimento ufficiale di Josh (Jody, 01/12/2026)
+
+**Stato: in vigore.** Il riferimento base di Josh è `riferimenti/attori/Josh_ufficiale/Josh_character_sheet_ufficiale.webp` (generato dalla CG `d23_g2_josh`). Capelli castani mossi e spettinati, occhiali neri rettangolari, lentiggini leggere. Si allega sempre al posto di `josh_acquerello_candidato.webp`, che aveva i capelli corti e lisci. Jody lo tiene anche se i ricci sono meno definiti di quelli del giorno 23.
+
+### Giorno 25 · Quattro punti decisi (Jody, 01/12/2026)
+
+**Stato: scheda approvata da Jody il 01/12 (inchiesta a tre rami compresa); codice scritto in `ep2_giorno25.rpy`, `percorsi/palestra_sessioni.rpy` e `percorsi/inchiesta_caselle.rpy`, test `giorno25`, [inquadrature](prompt-immagini/inquadrature-giorno-25.md) (33 CG fatte il 01/12; 3 video e la musica `simon_coppia` da fare).**
+
+- **Hugo** è direttore di filiale di una banca. Il discorso del 25 è per il pensionamento di un collega, da leggere davanti a clienti importanti.
+- **Daniel con un'altra donna elegante** (calendario 22–35) resta nella pausa pranzo del 25, in forma breve.
+- **Progressi in palestra:** la scena dei complimenti di Simon si apre a **8 sessioni**, come l'allenamento in coppia.
+- **Simon e Joanie:** «assistito» significa **rimasta a guardare**. L'argomento al telefono dal 26 richiede `ep2_d17_ha_guardato_joanie_simon` e il flag equivalente del 25.
+
 ### Giorno 26 · Howard, confidenze con Joanie e nuovo invito (28/11/2026)
 
 **Stato: decisioni narrative approvate, da applicare.** La parte investigativa rimane quella già registrata. Questa pianificazione prevale sulle proposte incompatibili del precedente calendario.
@@ -16,7 +37,7 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ### Giorno 25 · Hugo, palestra e primo allenamento in coppia con Simon (28/11/2026)
 
-**Stato: decisioni narrative approvate; da applicare.** Integra la pianificazione investigativa già registrata. Howard resta previsto per venerdì 26.
+**Stato: applicato il 01/12 (vedi «Quattro punti decisi» sopra).** Integra la pianificazione investigativa già registrata. Howard resta previsto per venerdì 26. Il terzo incontro Simon–Joanie e la variante con le visioni restano da progettare; l'argomento al telefono dal 26 resta da scrivere.
 
 - **Hugo nel pomeriggio:** dopo il lavoro, Hugo chiede a Sara un aiuto per preparare un discorso professionale, riconoscendo il suo talento nella scrittura; la invita nel suo ufficio. Occasione per incontrarsi fuori dal contesto familiare, facendo emergere la sua autorevolezza. Dettagli del discorso, dialoghi, scelte e punti ancora da definire.
 - **Simon e Joanie, sera del 25:** secondo incontro in cui Sara li sorprende in un momento intimo in palestra, distinto da quello del 17. Due flag separati per le due occasioni. Solo se Sara ha assistito a entrambe si apre, nei giorni successivi (dal 26), un argomento facoltativo nel telefono per parlarne con Joanie. Non anticipare il confronto nella stessa serata. Nessun nuovo effetto numerico approvato.

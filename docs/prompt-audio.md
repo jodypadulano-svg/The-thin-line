@@ -38,6 +38,7 @@ Bozza di lavoro | 17 novembre 2026 · Musica generata con **Mureka** (piano con 
 | `the_wink` | Giorno 19, finale forzato «The Wink»: mesi dopo e cartello finale. | ✅ |
 | `inchiesta` | Tema dell'inchiesta: dal giorno 22, l'incontro con Dawn al fiume; da riusare nelle scene dell'indagine. | ✅ |
 | `jazz_club` | Giorno 24, Daniel al jazz club (prima e dopo lo spettacolo) | ✅ |
+| `simon_coppia` | Giorno 25, montaggio del primo allenamento in coppia con Simon (5 CG + 2 video, circa 30 s). **Canzone disco/techno con voce femminile** (Jody, 28/11 e 01/12) | ✅ |
 | `jacob_ricordi` | Jacob, incontro #1: il suo locale vuoto e i ricordi in seppia | ✅ |
 | `film_howard` | Giorno 24, il vecchio melodramma in TV da Howard | ✅ |
 | `muretto` | Giorno 24, Simon e gli hamburger sul muretto del fiume | ✅ |
@@ -211,6 +212,62 @@ So many doors...
 **inchiesta**
 ```
 Instrumental quiet investigation theme for a watercolor drama visual novel, a young journalist meeting a frightened witness in secret. Soft muted piano playing a short questioning motif, low sustained cello, a pulsing double bass heartbeat, faint brushed snare, distant airy pads, a lonely clarinet answering the piano. Tense but tender and human, not horror, not action: melancholy, careful, watchful, a sense of a life that deserved more than four lines in the paper. Slow tempo, around 72 BPM. No vocals. Background music for dialogue. Seamless loop.
+```
+
+**simon_coppia** — **canzone con voce** (Jody, 28/11: disco/techno, ritmata ed energica; 01/12: con un testo significativo). Su Mureka modalità **Song**, con il testo qui sotto nel campo dei testi. Durata 2:00-2:30, in loop. Il montaggio dura circa 30 secondi e non ha dialoghi: la voce può stare in primo piano. Il **ritornello arriva subito**, dopo 4 battute, perché nel gioco si sente soprattutto l'inizio.
+
+Stile:
+```
+Upbeat disco-techno pop song with a confident, warm female lead vocal, for a joyful training montage in a watercolor visual novel. Starts at full energy after a four-bar intro: driving four-on-the-floor kick, punchy claps, groovy funky disco bassline, bright plucked synth arpeggios, open hi-hats, filtered string stabs, a catchy rising synth hook. The voice is bright, a little breathless, playful and strong, never sultry. Euphoric, empowering, sweaty, fun, teamwork. Tempo around 124 BPM. Chorus first, early. Clean ending that loops back to the start.
+```
+
+Testo:
+```
+[Intro]
+One, two, count with me
+
+[Chorus]
+You count mine, I count yours
+Side by side across the floor
+Every beat I'm finding more
+Of the girl I'm training for
+
+[Verse 1]
+I used to hide in a T-shirt like a tent
+Kept my eyes on the floor, wherever I went
+Now the mirror looks back and I don't look away
+I didn't come here to be looked at, I came here to stay
+
+[Pre-Chorus]
+Breathe in, breathe out
+Hands on the bar, no doubt
+It's heavy, and it's mine
+
+[Chorus]
+You count mine, I count yours
+Side by side across the floor
+Every beat I'm finding more
+Of the girl I'm training for
+
+[Verse 2]
+Nobody lifts it for me, nobody holds the weight
+You just stand where I can see you, and I set my own pace
+Steel on my shoulders, fire in my chest
+Didn't know I had it in me, now I won't settle for less
+
+[Bridge]
+Eight times I came back
+Eight times I stayed
+Every rep a little door
+I open my own way
+
+[Final Chorus]
+You count mine, I count yours
+Side by side across the floor
+Every beat I'm finding more
+Of the girl I'm training for
+(One more, one more)
+Of the girl I'm training for
 ```
 
 ---

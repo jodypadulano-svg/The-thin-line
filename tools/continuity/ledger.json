@@ -248,6 +248,111 @@
       "review": "pending semantic mapping"
     },
     {
+      "id": "day-25",
+      "files": [
+        "game/episodio2/ep2_giorno25.rpy",
+        "game/percorsi/palestra_sessioni.rpy"
+      ],
+      "depends_on": [
+        "day-2",
+        "day-8",
+        "day-13",
+        "day-15",
+        "day-16",
+        "day-17",
+        "day-20",
+        "day-22",
+        "day-23",
+        "day-24",
+        "inquiry-grid"
+      ],
+      "facts": [
+        {
+          "fact": "palestra_sessioni",
+          "condition": "ricostruito dai flag ep1_palestra_da_sola, ep1_d13_palestra, ep2_d20_palestra + 4 sessioni obbligatorie (2, 15, 17, 23); +1 se Sara va in palestra il 25",
+          "producer": "day-25",
+          "consumers": [
+            "future gym scenes"
+          ],
+          "source": "docs/decisioni.md (Giorno 25, 28/11 e 01/12)"
+        },
+        {
+          "fact": "simon_progressi_fatto",
+          "condition": "palestra_sessioni >= 8, una volta",
+          "producer": "day-25",
+          "consumers": [],
+          "source": "docs/narrative/giorno25-scheda-2026-12-01.md"
+        },
+        {
+          "fact": "simon_coppia_fatto",
+          "condition": "palestra_sessioni >= 8, Interest Simon >= 25, percorso non chiuso, Sara accetta; montaggio una sola volta",
+          "producer": "day-25",
+          "consumers": [
+            "future gym scenes"
+          ],
+          "source": "docs/decisioni.md (Giorno 25, 28/11)"
+        },
+        {
+          "fact": "ep2_d25_ha_guardato_joanie_simon",
+          "condition": "Sara in palestra il 25 e resta a guardare: vede Joanie inginocchiata fare sesso orale a Simon seduto sulla sedia dell'ufficio (video 02/12), non solo baci; con ep2_d17_ha_guardato_joanie_simon apre l'argomento al telefono dal 26 (da scrivere)",
+          "producer": "day-25",
+          "consumers": [
+            "phone-amica (dal 26)"
+          ],
+          "source": "docs/decisioni.md (01/12)"
+        },
+        {
+          "fact": "interest_hugo",
+          "condition": "+1 a fine scena; +2 se obbedisce all'ordine (A6, «Yes, Hugo.»)",
+          "producer": "day-25",
+          "consumers": [],
+          "source": "docs/narrative/giorno25-scheda-2026-12-01.md"
+        },
+        {
+          "fact": "Hugo direttore di filiale di banca; discorso per il pensionamento di un collega (venerdì 26 sera)",
+          "condition": "sempre",
+          "producer": "day-25",
+          "consumers": [
+            "day-26"
+          ],
+          "source": "docs/personaggi/padre-josh.md"
+        }
+      ],
+      "review": "mapped 01/12/2026"
+    },
+    {
+      "id": "inquiry-grid",
+      "files": [
+        "game/percorsi/inchiesta_caselle.rpy"
+      ],
+      "depends_on": [
+        "day-22",
+        "day-23"
+      ],
+      "facts": [
+        {
+          "fact": "Dal giorno 25 ogni sessione offre risolutiva + una parziale + una infruttuosa (liste separate)",
+          "condition": "giorno >= 25",
+          "producer": "inquiry-grid",
+          "consumers": [
+            "day-25",
+            "day-26"
+          ],
+          "source": "docs/decisioni.md (Inchiesta 28/11; Giorno 25 01/12)"
+        },
+        {
+          "fact": "inchiesta_vecchio_caso",
+          "condition": "inchiesta_altra_vittima; donna senza nome, «alcuni anni fa»; serial killer = falsa pista",
+          "producer": "inquiry-grid",
+          "consumers": [
+            "casella 4 Dawn (26)"
+          ],
+          "source": "docs/decisioni.md (Inchiesta 28/11)"
+        }
+      ],
+      "review": "mapped 01/12/2026"
+    },
+    {
       "id": "phone-amica",
       "files": [
         "game/percorsi/chat_amica.rpy",
@@ -278,6 +383,7 @@
         "day-22",
         "day-23",
         "day-24",
+        "day-25",
         "phone-engine"
       ],
       "facts": [],
@@ -314,6 +420,7 @@
         "day-22",
         "day-23",
         "day-24",
+        "day-25",
         "phone-engine"
       ],
       "facts": [],
@@ -350,6 +457,7 @@
         "day-22",
         "day-23",
         "day-24",
+        "day-25",
         "phone-engine"
       ],
       "facts": [],
@@ -386,6 +494,7 @@
         "day-22",
         "day-23",
         "day-24",
+        "day-25",
         "phone-engine"
       ],
       "facts": [],
@@ -422,6 +531,7 @@
         "day-22",
         "day-23",
         "day-24",
+        "day-25",
         "phone-engine"
       ],
       "facts": [],
@@ -458,6 +568,7 @@
         "day-22",
         "day-23",
         "day-24",
+        "day-25",
         "phone-engine"
       ],
       "facts": [],
@@ -494,6 +605,7 @@
         "day-22",
         "day-23",
         "day-24",
+        "day-25",
         "phone-engine"
       ],
       "facts": [],
@@ -529,6 +641,7 @@
         "day-22",
         "day-23",
         "day-24",
+        "day-25",
         "phone-engine"
       ],
       "facts": [],

@@ -75,6 +75,9 @@ init python:
                 "«I've got so much on. And I come enough already.»", "The good grey dress.", "«I'll wait for the chair.»",
                 "Stay where she is.", "Pass him the blanket and stay put.", "«Nothing, really. Tell me about you.»",
                 "Talk about the book.", "Wave and go.",
+                ## Giorno 25
+                "Polish it without changing it.", "I'll send it to you tonight.", "Another time.",
+                "Take the bottle and go.", "Tell him it went well.",
             ],
         },
         "barbara": {
@@ -145,6 +148,9 @@ init python:
                 "«Deal. I'll come more often.»", "Joanie's black top.", "Sit on his knee.",
                 "Rest her head on his shoulder.", "Stay in the spell and play along.", "Admit it.",
                 "Share the blanket.", "Let it be.", "Let him sleep.", "Ask him about himself.", "Hug him goodbye.",
+                ## Giorno 25
+                "Tell him it's stiff.", "Sit and write.", "Go to the gym.", "Train with him.",
+                "Stay a moment.", "Tell him what Hugo's like at work.",
             ],
         },
         "daniel": {
@@ -215,6 +221,9 @@ init python:
                 "«Deal. I'll come more often.»", "Joanie's black top.", "Sit on his knee.",
                 "Rest her head on his shoulder.", "Stay in the spell and play along.", "Admit it.",
                 "Share the blanket.", "Let it be.", "Let him sleep.", "Ask him about himself.", "Hug him goodbye.",
+                ## Giorno 25
+                "Tell him it's stiff.", "Sit and write.", "Go to the gym.", "Train with him.",
+                "Stay a moment.", "Tell him what Hugo's like at work.",
             ],
         },
         "mista": {
@@ -311,3 +320,23 @@ init python:
             renpy.notify("DEBUG: preset «%s»%s" % (_debug_salto["preset"],
                          (", %d scelte senza preferenza" % mancate) if mancate else ""))
     config.label_callbacks.append(_debug_traccia)
+
+
+## Scorciatoia per guardare la palestra del giorno 25 (Jody, 02/12/2026).
+## Dalla console di Ren'Py (Shift+O, solo in modalità sviluppo): jump debug_d25_palestra
+## Porta le sessioni a 7 (la palestra del 25 fa l'ottava) e l'Interest Simon alla soglia della coppia,
+## poi fa partire la palestra: progressi, montaggio in coppia, Simon e Joanie dopo la chiusura.
+label debug_d25_palestra:
+    python:
+        debug_azzera_stato()
+        episodio = 2
+        giorno = 25
+        fascia_corrente = FASCE.index("sera")
+        palestra_sessioni = PALESTRA_SOGLIA_COPPIA - 1
+        palestra_ultimo_giorno = 24
+        percorso("simon").incontrato = True
+        percorso("simon").interest = SIMON_SOGLIA_COPPIA
+    call ep2_d25_palestra
+    call ep2_d25_cena
+    $ renpy.notify("DEBUG: fine della palestra del giorno 25")
+    return
