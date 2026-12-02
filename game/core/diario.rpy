@@ -104,8 +104,12 @@ screen riga_variabile(nome, valore, chiave_colore, descrizione):
             spacing 16
             text nome color COLORI[chiave_colore] min_width 380
             if persistent.numeri_visibili:
-                bar value StaticValue(valore, 100) xmaximum 400 yalign 0.5
-                text "[valore]/100" color "#ffffff88"
+                if chiave_colore == "corruption":
+                    ## Corruption non ha un massimo: niente barra percentuale né denominatore.
+                    text "[valore]" color COLORI[chiave_colore] yalign 0.5
+                else:
+                    bar value StaticValue(valore, 100) xmaximum 400 yalign 0.5
+                    text "[valore]/100" color "#ffffff88"
         text descrizione size 24 color "#ffffffaa"
 
 screen diario_personaggio(p):
