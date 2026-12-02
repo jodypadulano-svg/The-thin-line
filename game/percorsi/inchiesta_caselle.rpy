@@ -329,7 +329,6 @@ label inchiesta_dawn:
     dawn "I heard about a girl. Before my time. The older ones talked about her. I never knew where they found her."
     dawn "The same corner?"
     s "The same corner."
-    $ via_cg()
     $ cg("Dawn with her sunglasses pushed up, frightened, gripping her paper cup with both hands, Sara turned towards her on the bench", "images/cg/ep2/d26_h3_dawn_paura.webp")
     dawn "Then it's somebody. Somebody who does it, and waits, and does it again."
     dawn "It could be me next. It could be any of us, and nobody would write five lines."

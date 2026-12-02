@@ -75,12 +75,10 @@ label ep2_d26_busta:
     $ cg("A plain white envelope lying squarely on Sara's keyboard, no stamp, no name, Sara's hand stopped just above it", "images/cg/ep2/d26_b2_busta.webp")
     n "There's an envelope on her keyboard. Not in the tray. On the keys, squarely, where she'd have to move it to start work."
     n "No stamp. No name. Someone walked it in."
-    $ via_cg()
     $ cg("Close-up of a folded sheet of paper with a single typed line in the middle of it, held in Sara's fingers", "images/cg/ep2/d26_b3_minaccia.webp")
     n "One sheet, folded in three. One typed line, in the middle of the page, as if somebody had measured it."
     n "{i}Four lines were more than enough.{/i}"
     sp "Four lines. Nadia's four lines. Somebody read them, and then somebody read me reading them."
-    $ via_cg()
     menu:
         sp "My hands are cold. That's all. It's a piece of paper."
         "Take it to Barbara.":
@@ -90,7 +88,6 @@ label ep2_d26_busta:
             $ cg("Sara sliding the envelope into her desk drawer and closing it slowly, looking round the newsroom to see if anyone noticed", "images/cg/ep2/d26_b5_cassetto.webp")
             n "Sara puts the envelope in her drawer and closes it the way you close a door on a sleeping baby."
             n "Roberta is on the phone. The sports desk is arguing about a referee. Nobody is looking at her. Somebody, somewhere, was."
-            $ via_cg()
             menu:
                 sp "Nobody has to know. Nobody has to decide but me."
                 "Let the story go.":
@@ -113,7 +110,6 @@ label ep2_d26_busta_barbara:
     ba "If you want to drop it, you drop it, and you don't owe me or anyone a word of explanation. You've nothing to prove. Not here."
     s "And if I don't want to drop it?"
     ba "Then you tell me where you're going before you go. Every time."
-    $ via_cg()
     menu:
         sp "She means it. Both halves."
         "Let the story go.":
@@ -232,7 +228,6 @@ label ep2_d26_howard_tende:
     ho "You choose. I'd only get it wrong. I've been getting it wrong for thirty years."
     n "So she chooses. The curtains go up. The plant moves twice. The shelf goes over the armchair, where the afternoon light will be."
     sp "It looks like somebody lives here. Somebody who likes it."
-    $ via_cg()
     $ cg("Howard holding out a folded apron with small embroidered flowers to Sara in his living room, shy and pleased, the new curtains behind them", "images/cg/ep2/d26_c3_grembiule.webp")
     ho "For you. For when you come. So you don't spoil your clothes on my flat."
     n "It's an apron with small blue flowers along the hem. He must have chosen it. The thought of Howard choosing it does something to her she wasn't expecting."
@@ -241,7 +236,6 @@ label ep2_d26_howard_tende:
     menu:
         sp "He's standing behind the armchair. Waiting to be told yes."
         "Let him.":
-            $ via_cg()
             $ cg("Sara sitting in Howard's armchair with her eyes closed and a small smile, Howard behind her kneading her shoulders, the new curtains glowing in the evening light", "images/cg/ep2/d26_c4_massaggio.webp")
             $ interest("howard", 2, "Sara let him rub her shoulders.")
             $ corruption(1, "Sara let Howard rub her shoulders after work.")
@@ -294,7 +288,6 @@ label ep2_d26_joanie:
     $ cg("Joanie's flat in the evening: Joanie barefoot on the rug with two glasses of wine, patting the cushion next to her, Sara taking off her coat", "images/cg/ep2/d26_e1_joanie.webp")
     ch "Wine. Rug. Talk. In that order, and nobody leaves until I know everything."
     n "Joanie's flat smells of candles and something burnt that she swears was on purpose."
-    $ via_cg()
     if ep2_d24_appuntamento in ("daniel", "simon", "ex"):
         call expression ("ep2_d26_joanie_" + ep2_d24_appuntamento)
         $ _k = ep2_d26_uscita_bene()
@@ -327,7 +320,6 @@ label ep2_d26_joanie_daniel:
             $ segna("ep2_d26_interesse_detto", "no")
             ch "Sure. Just a night out. Just jazz."
             n "She lets it go. Her eyes don't."
-    $ via_cg()
     return
 
 label ep2_d26_joanie_simon:
@@ -350,7 +342,6 @@ label ep2_d26_joanie_simon:
         "«No. He's my trainer.»":
             $ segna("ep2_d26_interesse_detto", "no")
             ch "Your trainer. Right. With the arms."
-    $ via_cg()
     return
 
 label ep2_d26_joanie_ex:
@@ -373,7 +364,6 @@ label ep2_d26_joanie_ex:
             $ segna("ep2_d26_interesse_detto", "no")
             ch "Done. Okay. Done is a word."
             n "Joanie nods too many times, and changes the subject to something she'll change back."
-    $ via_cg()
     return
 
 ## Nuovo invito per mercoledì 31 (registro 28/11; effetti Jody 02/12): sì +2, indecisa —, no −1.
@@ -429,13 +419,11 @@ label ep2_d26_fotografie:
     $ cg("Joanie pulling an old photo album out from under the sofa and dropping it open on the rug between them, grinning", "images/cg/ep2/d26_f1_album.webp")
     ch "Okay. I've been saving this. Don't kill me."
     n "It's an album. A real one, with plastic pages that crackle. Joanie opens it at a page she's obviously found before."
-    $ via_cg()
     $ cg("An old photograph in the album: a younger Sara with shorter straight hair, heavy dark eye make-up and a black leather jacket, laughing with a beer bottle at a crowded gig, Jacob's arm around her shoulders, his face half cut off by the frame", "images/cg/ep2/d26_f2_foto_rock.webp")
     n "A girl at a gig, with short straight hair and black round her eyes, in a leather jacket two sizes too confident. She's laughing with her whole head thrown back. There's an arm round her shoulders. Jacob's."
     s "Oh my God."
     ch "Right? You looked like you'd bite. You looked like you'd bite and enjoy it."
     sp "I don't remember being her. I remember the jacket. I don't remember being the girl in it."
-    $ via_cg()
     $ cg("Sara on Joanie's rug holding the open album on her knees, looking at the old photo with a complicated expression, Joanie watching her over her wine glass", "images/cg/ep2/d26_f3_reazione.webp")
     menu:
         ch "Well? Say something."
