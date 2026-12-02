@@ -24,3 +24,14 @@ Il controllo `check.py` rigenera anche i grafi da tutti i file Ren'Py di gioco (
     python tools/continuity/genera_grafo.py --root .
 
 Aprire `docs/grafo_generato/README.md`: indice per giornata e per file condiviso, diagrammi Mermaid per label, `grafo.json` per analisi successive e `avvisi.txt` per i costrutti da verificare. I report sono locali e non versionati: rigenerarli dopo ogni lotto. Il vecchio `docs/grafo.md` rimane archivio narrativo, non fonte aggiornata dei bivi. I grafi sono statici: non risolvono i prerequisiti né simulano il telefono o le schermate; non dimostrano raggiungibilità né massimi reali delle statistiche. Gli avvisi sono informativi.
+
+## Simulatore sperimentale delle scelte (02/12/2026)
+Primo motore di esplorazione, separato dal controllo ordinario (per non rallentarlo). Usa lo stesso parser delle label del grafo e conserva stati, requisiti, chiamate/ritorni, flag e traccia delle scelte; deduplica stati identici. I risultati non sono una certificazione di raggiungibilita Ren'Py. I costrutti non modellati interrompono quel ramo, senza attribuirgli un punteggio inventato. Non vengono eseguiti Python arbitrario o funzioni Ren'Py.
+
+Esempio di esecuzione dalla root:
+
+    python tools/continuity/simulatore.py --entry ep1_d1 --until-day 1 --output docs/grafo_generato/simulazione-g1.json
+    python tools/continuity/simulatore.py --until-day 25 --output docs/grafo_generato/simulazione-normale.json
+    python tools/continuity/simulatore.py --until-day 25 --secrets --output docs/grafo_generato/simulazione-segreti.json
+
+Exit 2 significa esplorazione incompleta: consultare blockers, pending e parser_warnings. Il limite --max-states e' configurabile. I massimi si riferiscono esclusivamente agli stati arrivati al termine o al confine richiesto e sono accompagnati dalle scelte. Non utilizzare i massimi parziali per tarare soglie definitive. Le prove automatiche includono bivi incompatibili, requisiti, segreto, call/return, budget, costrutti ignoti e giorno 1 reale. Da completare: telefono, eventi casuali, helper dinamici, schermate, parametri generici, fine label implicite, semantica completa dei menu/rollback, confronto con Ren'Py e verifica dei default complessi. Non modificare la trama per adattarla al simulatore.
