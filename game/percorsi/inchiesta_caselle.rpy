@@ -52,7 +52,7 @@ init python:
                              ("inchiesta_roberta", "inchiesta_roberta")):
             if not fatto(flag):
                 return azione
-        if fatto("inchiesta_vecchio_caso") and not fatto("inchiesta_fotografo_auto"):
+        if store.giorno >= 26 and fatto("inchiesta_vecchio_caso") and not fatto("inchiesta_fotografo_auto"):
             return "inchiesta_fotografo_auto"
         return None
 
@@ -64,7 +64,7 @@ init python:
             return "inchiesta_lampione_vuoto"
         if not fatto("inchiesta_foto_archivio"):
             return "inchiesta_foto_archivio"
-        if not fatto("inchiesta_bar") and fatto("inchiesta_lampione_visto"):
+        if store.giorno >= 26 and not fatto("inchiesta_bar") and fatto("inchiesta_lampione_visto"):
             return "inchiesta_bar"
         return None
 

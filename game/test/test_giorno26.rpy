@@ -51,9 +51,9 @@ testsuite giorno26:
         $ segna("inchiesta_lampione_vuoto")
         $ segna("inchiesta_foto_archivio")
         assert eval inchiesta_azioni() == ["inchiesta_dawn", "inchiesta_fotografo_auto", "inchiesta_bar"]
-        ## Il 25 Dawn non c'è ancora.
+        ## Il 25 Dawn, il fotografo e il caffè non ci sono ancora.
         $ giorno = 25
-        assert eval inchiesta_azioni() == ["inchiesta_bar"]
+        assert eval inchiesta_azioni() == []
         $ segna("ep2_d22_inchiesta_accettata")
         assert eval inchiesta_attiva()
         $ segna("inchiesta_abbandonata")
