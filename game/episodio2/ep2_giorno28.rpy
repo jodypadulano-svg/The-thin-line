@@ -95,7 +95,7 @@ label ep2_d28_pranzo:
         n "Sally looks at her daughter twice when she sits down. The second time is longer, and it isn't the dress she's looking at. It's the way Sara sat down."
     $ via_cg()
 
-    $ cg("Andrew at the table holding up his hands, laughing shyly, telling a story; Sara covering her face, Josh delighted, Sally correcting him", "images/cg/ep2/d28_b2_giornalino.webp")
+    $ cg("Andrew at the table holding up his hands, laughing shyly, telling a story; Sara covering her face, Josh delighted, Sally correcting him", "images/cg/ep2/d28_b2_giornalino_" + _abito + ".webp")
     andrew "Did she ever tell you about the newspaper, [nome_compagno]?"
     s "Dad. No."
     andrew "When she was eight. A newspaper. Stapled. One copy. Delivered under our bedroom door every Sunday."
