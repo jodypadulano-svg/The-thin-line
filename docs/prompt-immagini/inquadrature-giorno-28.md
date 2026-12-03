@@ -45,7 +45,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 | | `d28_a1_abito_sobrio.webp` | Sara allo specchio della camera, abito blu col collo alto, cardigan sul braccio, si mette un orecchino | `casa_camera_mattina.webp`, Sara |
 | | `d28_a1_abito_14.webp` | Stessa posa, l'abito del 14, si liscia la scollatura con mezzo sorriso | A1 sobrio, `ep2/d14_04_vestito.webp`, Sara |
 | | `d28_a1_abito_deciso.webp` | Stessa posa, abito nero aderente in maglia, scollo quadrato, sguardo sicuro | A1 sobrio, Sara |
-| | `d28_a2_scatoloni.webp` | Pianerottolo: due scatoloni chiusi col nastro accanto alla porta verde di Howard; Josh li scavalca con le chiavi in mano, Sara dietro | `pianerottolo.webp`, Josh, Sara |
+| | `d28_a2_scatoloni_sobrio.webp`, `_14.webp`, `_deciso.webp` (una per abito, come A1) | Pianerottolo: due scatoloni chiusi col nastro accanto alla porta verde di Howard; Josh li scavalca con le chiavi in mano, Sara dietro | `pianerottolo.webp`, Josh, Sara |
 | | `d28_b1_tavola.webp` | Pranzo: Sally serve a capotavola, Andrew di fronte, Sara e Josh vicini | L1, Sally, Andrew, Josh, Sara |
 | | `d28_b2_giornalino.webp` | Andrew racconta con le mani alzate, ridendo timido; Sara si copre il viso, Josh piegato dal ridere, Sally lo corregge | B1, Andrew, Sally, Josh, Sara |
 | | `d28_c1_lavello.webp` | Sara e Sally al lavello, maniche arrotolate, Sara con lo strofinaccio | L2, Sally, Sara |
@@ -94,7 +94,7 @@ Ogni prompt va preceduto dalla frase fissa sopra; dove compare «Sara», «Josh�
 ### A1 · `d28_a1_abito_deciso.webp`
 > Same framing as the attached image. Sara in a fitted black knit dress with a square neckline, above the knee, bolder than her usual Sunday clothes, hair loose, looking at herself with quiet confidence, not posing. Not the wine-red dress.
 
-### A2 · `d28_a2_scatoloni.webp`
+### A2 · `d28_a2_scatoloni_sobrio.webp` · `_14` · `_deciso`
 > The building's landing from the reference, late morning. Two closed cardboard boxes sealed with brown tape are stacked against the wall beside a green apartment door. Josh, car keys in hand, steps round them with exaggerated care, mouth open in a sigh; Sara behind him in her Sunday dress and coat, amused. Nobody else; the green door is shut.
 
 ### B1 · `d28_b1_tavola.webp`

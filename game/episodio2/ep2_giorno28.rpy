@@ -62,7 +62,9 @@ label ep2_d28_mattina:
     c "We're going to be late. Your mum'll have started counting the potatoes."
     $ via_cg()
     $ vai("pianerottolo", "The landing — Sunday, 11:40 a.m.")
-    $ cg("The landing: two taped cardboard boxes stacked beside Howard's green door, Josh stepping round them with the car keys in his hand", "images/cg/ep2/d28_a2_scatoloni.webp")
+    ## Tre varianti come l'abito della camera (Jody 03/12): _sobrio, _14, _deciso.
+    $ _abito = "sobrio" if (fatto("ep2_d27_brava_ragazza") or ep2_d28_fascia() == "bassa") else ("14" if ep2_d28_fascia() == "intermedia" else "deciso")
+    $ cg("The landing: two taped cardboard boxes stacked beside Howard's green door, Josh stepping round them with the car keys in his hand", "images/cg/ep2/d28_a2_scatoloni_" + _abito + ".webp")
     n "Two cardboard boxes are stacked against the wall by Howard's door, taped shut, in the exact place where the pushchair from the third floor usually goes."
     c "Again?"
     n "[nome_compagno] steps round them with the exaggerated care of a man who intends to mention it later. Sara steps round them too."
