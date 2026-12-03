@@ -15,7 +15,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 |---|---|---|
 | Sara | `Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg` (sempre per primo) + `sara_acquerello_riferimento_v2_capelli_mossi.webp` | Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images |
 | Josh | `Josh_ufficiale/Josh_character_sheet_ufficiale.webp` | Josh, 25, exactly as in the character sheet: slim, gentle face, messy tousled wavy brown hair, black rectangular glasses, light freckles |
-| Sally | `sally_acquerello_candidato.webp` + CG `ep2/d14_06_cucina.webp` | Sally, 49, Sara's mother, exactly as in the reference: composed, neat, a little severe, matronly elegance |
+| Sally | `sally_acquerello_riferimento.webp` (solo questo: sostituisce il candidato e le CG del 14, Jody 03/12) | Sally, 49, Sara's mother, exactly as in the reference: dark hair streaked with grey in a low chignon, brown eyes, red lipstick, pearl necklace, reading glasses on a chain, very large breasts (Sara takes after her), curvy, composed, neat, a little severe, matronly elegance |
 | Andrew | `andrew_acquerello_candidato_v2.webp` + CG `ep2/d14_02_tavola.webp` | Andrew, 50, Sara's father, exactly as in the reference: shy, slightly awkward, kind eyes |
 | Magnus | `magnus_acquerello_candidato_v2.jpg` | Magnus, 71, exactly as in the reference |
 | Jacob | `jacob_acquerello_riferimento.webp` | Jacob, 31, exactly as in the reference, very tall |

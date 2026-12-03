@@ -13,6 +13,7 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 - **Intimità:** Josh non ci riesce in tutti i rami (motivo: la busta o la riunione del 22 con Daniel). Rassicurarlo (Josh 30) Josh +3 · disappunto Josh −3, Corruption +1. Parte esplicita in LM Studio: preliminari orali, Sara lo prende in mano, nessuna erezione; poi Sara da sola. A chi pensa: [nome_compagno], nessuno o un nome scritto a tastiera; +5 a quella persona (Hugo nascosto; personaggi senza percorso solo il volto; nomi sconosciuti ripetono la domanda); montaggio alternato Sara / volto con CG esistenti, sempre più veloce.
 - **Cena e film** del primo appuntamento (recupera la sorpresa di Josh, Nuovo 9). Niente mercoledì 24. **Niente telefono il 28**; `ex_t5` resta aperto fino al 30.
 - **Epilogo:** Sara si addormenta, poi montaggio con Magnus per primo (foto cerchiata), Jacob, Darius (*The Quiet Room*), Daniel al piano muto, Roberta, Joanie e Simon; video del monitor in diretta; canzone nuova con testo che continua sul video. Niente teaser.
+- **Aspetto di Sally (03/12):** nuovo riferimento `sally_acquerello_riferimento.webp`, sostituisce il candidato; Sara ha preso dalla madre (seno molto grande, figura formosa). Dettagli in [madre-sara.md](personaggi/madre-sara.md).
 - **Umiliazione di Josh:** è la riunione del 22 (scheda di D&D letta da Daniel), non una serata di D&D.
 
 ### Giorno 31 · Secondi appuntamenti (03/12/2026)
