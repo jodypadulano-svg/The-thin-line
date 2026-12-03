@@ -33,7 +33,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 
 ## Abiti
 
-- **Sara, mattina e pranzo** (stesso abito per A1, B1–C2, E1–E4): fascia bassa o «brava ragazza» → abito blu scuro col collo alto e cardigan; fascia intermedia → **l'abito della domenica del 14** (allegare `ep2/d14_04_vestito.webp`); fascia alta → abito a portafoglio aderente color vinaccia. **Nel codice B1–C2 ed E1–E4 sono una sola immagine per tutte le fasce:** generarle con l'abito del 14 (intermedio); le varianti per fascia restano un'aggiunta da decidere (vedi domanda in fondo). **Pomeriggio e sera:** maglione crema e jeans del foglio v2. **A letto:** maglietta larga.
+- **Sara, mattina e pranzo** (stesso abito per A1, B1–C2, E1–E4): fascia bassa o «brava ragazza» → abito blu scuro col collo alto e cardigan; fascia intermedia → **l'abito della domenica del 14** (allegare `ep2/d14_04_vestito.webp`); fascia alta → **abito nero aderente in maglia, scollo quadrato, sopra il ginocchio** (richiama la Sara in nero dello specchio del 27; il vinaccia a portafoglio è già l'abito del 14). **Nel codice B1–C2 ed E1–E4 sono una sola immagine per tutte le fasce:** generarle con l'abito del 14 (intermedio); le varianti per fascia restano un'aggiunta da decidere (vedi domanda in fondo). **Pomeriggio e sera:** maglione crema e jeans del foglio v2. **A letto:** maglietta larga.
 - **Josh:** camicia azzurra e maglione blu per il pranzo; in casa maglietta grigia. **Sally:** camicetta e gonna sobrie, filo di perle. **Andrew:** gilet di lana sopra la camicia.
 
 ## CG
@@ -44,7 +44,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 | ✅ | `casa_genitori_cucina.webp` (L2, in `riferimenti/luoghi/`) | Cucina vecchiotta e pulitissima, lavello sotto la finestra | L1 |
 | | `d28_a1_abito_sobrio.webp` | Sara allo specchio della camera, abito blu col collo alto, cardigan sul braccio, si mette un orecchino | `casa_camera_mattina.webp`, Sara |
 | | `d28_a1_abito_14.webp` | Stessa posa, l'abito del 14, si liscia la scollatura con mezzo sorriso | A1 sobrio, `ep2/d14_04_vestito.webp`, Sara |
-| | `d28_a1_abito_deciso.webp` | Stessa posa, abito a portafoglio aderente, sguardo sicuro | A1 sobrio, Sara |
+| | `d28_a1_abito_deciso.webp` | Stessa posa, abito nero aderente in maglia, scollo quadrato, sguardo sicuro | A1 sobrio, Sara |
 | | `d28_a2_scatoloni.webp` | Pianerottolo: due scatoloni chiusi col nastro accanto alla porta verde di Howard; Josh li scavalca con le chiavi in mano, Sara dietro | `pianerottolo.webp`, Josh, Sara |
 | | `d28_b1_tavola.webp` | Pranzo: Sally serve a capotavola, Andrew di fronte, Sara e Josh vicini | L1, Sally, Andrew, Josh, Sara |
 | | `d28_b2_giornalino.webp` | Andrew racconta con le mani alzate, ridendo timido; Sara si copre il viso, Josh piegato dal ridere, Sally lo corregge | B1, Andrew, Sally, Josh, Sara |
@@ -92,7 +92,7 @@ Ogni prompt va preceduto dalla frase fissa sopra; dove compare «Sara», «Josh�
 > Same framing as the attached image. Sara in the Sunday dress of the attached day-14 image, smoothing the neckline with one hand, a small half-smile at her reflection.
 
 ### A1 · `d28_a1_abito_deciso.webp`
-> Same framing as the attached image. Sara in a fitted wine-red wrap dress, bolder than her usual Sunday clothes, looking at herself with quiet confidence, not posing.
+> Same framing as the attached image. Sara in a fitted black knit dress with a square neckline, above the knee, bolder than her usual Sunday clothes, hair loose, looking at herself with quiet confidence, not posing. Not the wine-red dress.
 
 ### A2 · `d28_a2_scatoloni.webp`
 > The building's landing from the reference, late morning. Two closed cardboard boxes sealed with brown tape are stacked against the wall beside a green apartment door. Josh, car keys in hand, steps round them with exaggerated care, mouth open in a sigh; Sara behind him in her Sunday dress and coat, amused. Nobody else; the green door is shut.
