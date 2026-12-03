@@ -71,7 +71,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 | | `d28_m4_darius_legge.webp` | **Montaggio.** Darius in poltrona sotto una lampada legge un tascabile (*The Quiet Room*, titolo illeggibile), tazza accanto. Niente manoscritto | Darius, `ep2/d24_b1_darius_libro.webp` |
 | ✅ | `d28_m5_daniel_piano.webp` | **Montaggio.** Daniel solo nella villa di notte suona il pianoforte a coda con virtuosismo e abbandono, occhi chiusi, maniche arrotolate | `villa_daniel_salone.webp`, Daniel |
 | ✅ | `d28_m6_roberta_collare.webp` | **Montaggio.** Roberta di notte in camera si sfila serena un collare di pelle e lo posa sul comodino, la mano verso la lampada. Serena, non vittima | Roberta |
-| | `d28_m7_joanie_simon.webp` | **Montaggio.** Joanie e Simon insieme nella palestra vuota dopo la chiusura, un momento intimo sotto una sola luce | `palestra_sala.webp`, Joanie, Simon |
+| ✅ | `d28_m7_joanie_simon.webp` | **Montaggio.** Joanie e Simon insieme nella palestra vuota dopo la chiusura, un momento intimo sotto una sola luce | `palestra_sala.webp`, Joanie, Simon |
 
 **Video** `images/video/ep2/d28_monitor_live.webm` (Jody 03/12): stanza buia, l'unica luce è un monitor che mostra in diretta la camera di Sara dall'angolo alto (grana da videosorveglianza); Sara dorme, respira, si gira nel sonno. **Nessuno davanti al monitor**: niente mani, volti o oggetti che indichino chi guarda. Base: un fotogramma generato da H1 ripreso dall'alto, poi animato. Dura pochi secondi; la canzone `chiusura_ep2` continua sopra.
 
