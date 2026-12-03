@@ -25,3 +25,14 @@ Tutti i tapis roulant sono occupati. Sara può aspettare che se ne liberi uno op
 - Nessuna implementazione in questa modifica; la presentazione esatta dell'avviso resta da definire.
 
 Nota dell'autore: il giorno 29 può arrivare al massimo la seconda proposta del primo allenamento in coppia; il blocco al terzo rifiuto riguarda le visite successive. Da rispettare nella progettazione, senza introdurre retroattivamente nuovi inviti.
+
+## Progressione ordinaria e tappe speciali con Simon (approvato 03/12/2026)
+
+- Mantenere un ciclo semplice e riutilizzabile. Per ogni nuova visita programmata si progetta una piccola situazione quotidiana e, se necessario, un nuovo livello di allenamento con Simon; non creare ramificazioni complesse. Le visite di Sara per se stessa usano gli allenamenti generici ciclici e gli eventi quotidiani del pool, senza progressione narrativa automatica con Simon.
+- Nelle sessioni effettivamente svolte con Simon, prevedere Interest Simon +1 o +2 secondo la scena; eventualmente una piccola scelta consente di ottenere +2 anziché +1. Nessun aumento automatico di Simon per il solo allenamento in solitaria. Non sommare due ricompense per la stessa sessione; conservare gli effetti specifici del primo allenamento già approvati.
+- Dopo il primo allenamento in coppia, ciascuna tappa ordinaria presenta un diverso esercizio reale spiegato da Simon, con un grado di complicità che può variare. Sviluppo incrementale, senza costruire ogni volta una grande scena.
+- A intervalli di un certo numero di allenamenti insieme, inserire una nuova tappa speciale di allenamento in coppia, con crescente intimità e complicità tra i due. Il contatore deve riferirsi alle sessioni effettive con Simon, non alla data assoluta. Frequenza esatta, soglie, contenuto e ricompense delle tappe speciali da concordare; non fissare ora valori non approvati.
+
+### Livello 1 — dorsali, lat machine (approvato)
+
+Disponibile alla prima visita utile successiva al primo allenamento in coppia. Simon spiega a Sara la regolazione del fermacosce, il busto stabile e la trazione della barra verso la parte alta del petto, guidando il movimento con i gomiti. Sara inizialmente esegue male il movimento, Simon la corregge e alla serie successiva lei riesce meglio; lui si complimenta. Tono prevalentemente tecnico e professionale. Eventuale scelta breve e valore preciso (+1/+2) da definire nella sceneggiatura. Nessuna implementazione in questa modifica.
