@@ -1,7 +1,7 @@
 # Inquadrature del giorno 28 — «Sunday Best»
 
 Decisioni: [registro](../decisioni.md), «Giorno 28» (03/12); [scheda](../narrative/giorno28-scheda-2026-12-03.md). Codice: `game/episodio2/ep2_giorno28.rpy`.
-**30 CG nuove, 2 riferimenti di luogo nuovi, 1 video. Fatte: 0/30 CG, 1/2 riferimenti (L1 il 03/12: tavola apparecchiata per sei, la cucina si intravede dalla porta con mobili di legno chiaro e piastrelle bianche).** Ogni giocata vede solo una parte: un solo abito della mattina (A1), C2 solo con Corruption ≥ 40, uno fra D1 «gentile» e «audace», D2–D3 solo con il biglietto (D3 solo se Sara lo racconta), uno fra E4 «rassicura» e «delusa», G3 solo senza «non come prima». Il montaggio della masturbazione riusa i **volti già esistenti** (Jody 03/12, elenco in fondo): nessuna CG nuova per quelli. Il montaggio finale (M1–M7) è per tutti.
+**30 CG nuove, 2 riferimenti di luogo nuovi, 1 video. Fatte: 0/30 CG, 2/2 riferimenti (L2 il 03/12: stessa lampada a cupola della sala, tavolino con due sedie a sinistra; L1 il 03/12: tavola apparecchiata per sei, la cucina si intravede dalla porta con mobili di legno chiaro e piastrelle bianche).** Ogni giocata vede solo una parte: un solo abito della mattina (A1), C2 solo con Corruption ≥ 40, uno fra D1 «gentile» e «audace», D2–D3 solo con il biglietto (D3 solo se Sara lo racconta), uno fra E4 «rassicura» e «delusa», G3 solo senza «non come prima». Il montaggio della masturbazione riusa i **volti già esistenti** (Jody 03/12, elenco in fondo): nessuna CG nuova per quelli. Il montaggio finale (M1–M7) è per tutti.
 
 Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del giorno 24](inquadrature-giorno-24.md#come-si-lavora-vale-per-qualunque-assistente): una immagine alla volta, riferimenti allegati in ordine, percentuale a ogni immagine, niente «adult» né «mature», 16:9 almeno 1344×768, `.webp` in `game/images/cg/ep2/`. Lezioni del 26–27: di notte «light, airy watercolor… NOT a dark digital painting»; Joanie senza lentiggini; «no comic symbols, no manga motion lines».
 
@@ -41,7 +41,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 | Fatto | File | Cosa mostra | Allega, in quest'ordine |
 |---|---|---|---|
 | ✅ | `casa_genitori_sala.webp` (L1, in `riferimenti/luoghi/`) | Sala da pranzo piccola e ordinata, tende di pizzo, orologio a muro, tavola per quattro | — |
-| | `casa_genitori_cucina.webp` (L2, in `riferimenti/luoghi/`) | Cucina vecchiotta e pulitissima, lavello sotto la finestra | L1 |
+| ✅ | `casa_genitori_cucina.webp` (L2, in `riferimenti/luoghi/`) | Cucina vecchiotta e pulitissima, lavello sotto la finestra | L1 |
 | | `d28_a1_abito_sobrio.webp` | Sara allo specchio della camera, abito blu col collo alto, cardigan sul braccio, si mette un orecchino | `casa_camera_mattina.webp`, Sara |
 | | `d28_a1_abito_14.webp` | Stessa posa, l'abito del 14, si liscia la scollatura con mezzo sorriso | A1 sobrio, `ep2/d14_04_vestito.webp`, Sara |
 | | `d28_a1_abito_deciso.webp` | Stessa posa, abito a portafoglio aderente, sguardo sicuro | A1 sobrio, Sara |
