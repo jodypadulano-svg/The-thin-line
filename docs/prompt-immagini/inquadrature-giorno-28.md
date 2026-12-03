@@ -65,7 +65,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 | ✅ | `d28_g2_film.webp` | Divano al buio sotto una coperta, la luce della TV sui volti; Josh guarda di lato Sara per vedere se riconosce il film | `casa_soggiorno_sera.webp`, Josh, Sara |
 | ✅ | `d28_g3_abbraccio.webp` | **Senza «non come prima».** Sara rannicchiata contro Josh, il mento di lui sulla sua testa, ciotola di popcorn spostata, sorridono | G2, Josh, Sara |
 | ✅ | `d28_h1_dorme.webp` | Notte: Sara si addormenta su un fianco, Josh già addormentato, tende un po' aperte. **Stessa camera e stesso letto che vedrà il monitor** | `casa_camera_mattina.webp`, Josh, Sara |
-| | `d28_m1_magnus_parete.webp` | **Montaggio.** Magnus solo nello studio buio, immobile davanti a una parete coperta di foto in bianco e nero, tutte sfocate; sguardo quasi predatorio (Jody 03/12) | Magnus |
+| ✅ | `d28_m1_magnus_parete.webp` | **Montaggio.** Magnus solo nello studio buio, immobile davanti a una parete coperta di foto in bianco e nero, tutte sfocate; sguardo quasi predatorio (Jody 03/12) | Magnus |
 | | `d28_m2_foto_cerchiata.webp` | **Montaggio.** Primo piano: fra le foto sfocate in bianco e nero, l'unica a fuoco e a colori è quella di Sara, cerchiata col pennarello rosso (Jody 03/12) | M1, Sara |
 | | `d28_m3_jacob_guida.webp` | **Montaggio.** Jacob guida da solo di notte, luci della città sul parabrezza. Nient'altro (niente telefono, niente anello) | `auto_notte.webp`, Jacob |
 | | `d28_m4_darius_legge.webp` | **Montaggio.** Darius in poltrona sotto una lampada legge un tascabile (*The Quiet Room*, titolo illeggibile), tazza accanto. Niente manoscritto | Darius, `ep2/d24_b1_darius_libro.webp` |
