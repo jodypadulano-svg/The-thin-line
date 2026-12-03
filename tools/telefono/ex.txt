@@ -122,6 +122,34 @@
 < yeah. it's always only something
 < night
 
+@ ex_t5 | ESTRANEI | Guess who I ran into | giorno in (27, 28) and fatto('ep2_d27_tess') | giorno > 28
+> Guess who I ran into at the market.
+---
+< go on
+< tell me it was someone embarrassing
+? Tess. From the gigs. She thinks we're still together. [caldo]
+$ segna("ep2_d27_detto_jacob")
+< no
+< tess with the forearms? tess who wouldn't take my money for a year?
+< what did you say
+* He's laughing. I can hear him laughing through the screen.
+? Nobody. Forget it.
+< nobody. at a market. on a saturday
+< ok. nobody it is
+---
+< she always liked you better than me
+? Everybody liked me better than you.
+< that's fair. that's in the files
+? She asked after your hair.
+< she would. she cut it once. badly. that's how it started going
+---
+< so somewhere in this city there's a woman who thinks we're still a thing
+< I'm not going to correct her
+? Jacob.
+< what. she's happy. I'm happy. it's a public service
+? Goodnight, Jacob.
+< night. say hi to nobody for me
+
 @ ex_c1 | COMPLICI | Flirt: un incontro da soli
 > What's it like, your place, when it's empty?
 < closing up. last one out

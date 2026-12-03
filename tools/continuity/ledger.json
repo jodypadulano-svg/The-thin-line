@@ -337,7 +337,9 @@
           "fact": "inchiesta_abbandonata / ep2_d26_busta_detta_barbara",
           "condition": "busta minatoria solo con ep2_d22_inchiesta_accettata; Barbara +1 se Sara gliela mostra; abbandonare chiude le sessioni (inchiesta_attiva())",
           "producer": "day-26",
-          "consumers": ["future inquiry sessions"],
+          "consumers": [
+            "future inquiry sessions"
+          ],
           "source": "docs/decisioni.md (Inchiesta 28/11; Giorno 26 02/12)"
         },
         {
@@ -351,14 +353,18 @@
           "fact": "howard_visite +1 se Sara accetta l'invito; gradino: <=1 tazze, 2 lampadina (scene del 18), 3 ragù breve, 4+ tende",
           "condition": "percorso Howard incontrato e non chiuso",
           "producer": "day-26",
-          "consumers": ["episodio 3 (gradini successivi)"],
+          "consumers": [
+            "episodio 3 (gradini successivi)"
+          ],
           "source": "docs/narrative/howard-scala-visite.md; docs/decisioni.md (02/12)"
         },
         {
           "fact": "ep2_d31_appuntamento",
           "condition": "uscita del 24 andata bene (jacob_1_rivalutato / simon_palestra_frequente / ep2_d24_spalla o ep2_d24_gioco_daniel) e Sara dice sì",
           "producer": "day-26",
-          "consumers": ["day-31 (da scrivere)"],
+          "consumers": [
+            "day-31 (da scrivere)"
+          ],
           "source": "docs/decisioni.md (Giorno 26 02/12)"
         },
         {
@@ -372,7 +378,9 @@
           "fact": "ep2_d25_hugo_obbedito",
           "condition": "scritto il 25 in «Sit and write.»; letto il 26 per «You listen. Good.»",
           "producer": "day-25",
-          "consumers": ["day-26"],
+          "consumers": [
+            "day-26"
+          ],
           "source": "docs/decisioni.md (Giorno 26 02/12)"
         },
         {
@@ -381,6 +389,92 @@
           "producer": "phone-amica",
           "consumers": [],
           "source": "tools/telefono/amica.txt"
+        }
+      ],
+      "review": "mapped 02/12/2026"
+    },
+    {
+      "id": "day-27",
+      "files": [
+        "game/episodio2/ep2_giorno27.rpy",
+        "tools/telefono/ex.txt",
+        "game/percorsi/argomenti_ex.rpy"
+      ],
+      "depends_on": [
+        "day-24",
+        "day-26",
+        "inquiry-grid",
+        "phone-ex"
+      ],
+      "facts": [
+        {
+          "fact": "ep2_d27_troppo_vicina_<chiave> (Interest -10) / ep2_d27_lascia_<chiave> (+1)",
+          "condition": "percorso aperto e (Interest >= 20 o ep2_d24_appuntamento / ep2_d31_appuntamento == chiave); Barbara solo con sara_stagista; Howard col Complesso: -10 grigio",
+          "producer": "day-27",
+          "consumers": [
+            "day-28 (da scrivere)",
+            "episodio 3"
+          ],
+          "source": "docs/decisioni.md (Giorno 27 02/12)"
+        },
+        {
+          "fact": "Josh +10 o ep2_d27_josh_non_come_prima",
+          "condition": "sempre, testo secondo interest_josh",
+          "producer": "day-27",
+          "consumers": [
+            "day-28 (sorpresa di Josh)"
+          ],
+          "source": "docs/decisioni.md (Giorno 27 02/12)"
+        },
+        {
+          "fact": "Corruption +1 o -10 con ep2_d27_brava_ragazza",
+          "condition": "specchio, sempre",
+          "producer": "day-27",
+          "consumers": [
+            "day-28",
+            "soglie SOGLIA_CORRUPTION"
+          ],
+          "source": "docs/decisioni.md (Giorno 27 02/12)"
+        },
+        {
+          "fact": "ep2_d27_tess, ep2_d27_tess_corretta (Confidence +1)",
+          "condition": "sempre; Tess crede Sara ancora con Jacob",
+          "producer": "day-27",
+          "consumers": [
+            "phone-ex (ex_t5)",
+            "day-27 bagno"
+          ],
+          "source": "docs/narrative/giorno27-scheda-2026-12-02.md"
+        },
+        {
+          "fact": "ex_t5 «Guess who I ran into», ep2_d27_detto_jacob ([caldo] Jacob +1)",
+          "condition": "giorno in (27, 28) e ep2_d27_tess; scade dopo il 28",
+          "producer": "phone-ex",
+          "consumers": [],
+          "source": "tools/telefono/ex.txt"
+        },
+        {
+          "fact": "Mark rassicura Josh: Suspicion -3",
+          "condition": "josh_suspicion > 0; scuse per il 24 se ep2_d24_mark_parla",
+          "producer": "day-27",
+          "consumers": [
+            "day-28 (confronto se Suspicion >= 8)"
+          ],
+          "source": "docs/decisioni.md (I13; Giorno 27 02/12)"
+        },
+        {
+          "fact": "ep2_d27_bagno_racconta (Joanie +2, Corruption +1)",
+          "condition": "bowling, scelta in bagno",
+          "producer": "day-27",
+          "consumers": [],
+          "source": "docs/mese-1.md; Giorno 27 02/12"
+        },
+        {
+          "fact": "Hugo chiede il testo del discorso",
+          "condition": "sempre, nessun effetto",
+          "producer": "day-27",
+          "consumers": [],
+          "source": "calendario 22-35, nuovo 7"
         }
       ],
       "review": "mapped 02/12/2026"

@@ -362,3 +362,33 @@ label debug_d26:
     call ep2_d26
     $ renpy.notify("DEBUG: fine del giorno 26")
     return
+
+## Dalla console: jump debug_d27
+## Giorno 27 nel ramo più ricco: tutti gli otto percorsi aperti (Daniel, Jacob, Howard, Joanie sopra soglia; Sara
+## stagista e bad girl, Complesso attivo), uscita del 24 con Daniel e appuntamento del 31, inchiesta con Dawn e il
+## cliente, foto «nostalgia», Jacob rivalutato, Joanie e Simon visti, Mark che aveva parlato il 24, Suspicion 5.
+label debug_d27:
+    python:
+        debug_azzera_stato()
+        episodio = 2
+        for _f in ("ep2_d22_inchiesta_accettata", "inchiesta_dawn_cliente", "jacob_1_rivalutato", "jacob_tornato",
+                   "ep2_d17_ha_guardato_joanie_simon", "ep2_d25_ha_guardato_joanie_simon", "ep2_d24_mark_parla",
+                   "simon_coppia_fatto"):
+            segna(_f)
+        segna("ep2_d26_foto_reazione", "nostalgia")
+        ep2_d24_appuntamento = "daniel"
+        ep2_d31_appuntamento = "daniel"
+        sara_stagista = True
+        sara_bad_girl = True
+        complesso_crocerossina = True
+        josh_suspicion = 5
+        interest_josh = 45
+        for _k, _v in (("daniel", 30), ("ex", 22), ("simon", 15), ("amico", 10), ("editore", 12),
+                       ("capa", 8), ("howard", 25), ("amica", 24)):
+            percorso(_k).incontrato = True
+            percorso(_k).interest = _v
+            if _k not in rubrica:
+                rubrica.append(_k)
+    call ep2_d27
+    $ renpy.notify("DEBUG: fine del giorno 27")
+    return

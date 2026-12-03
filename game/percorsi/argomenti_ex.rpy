@@ -6,6 +6,7 @@ init python:
     discorso("ex_t2", "ex", ESTRANEI, argomento="What I said to you", se="fatto('ep2_d19_detto_tradimento')")
     discorso("ex_t3", "ex", ESTRANEI, argomento="One song", se="fatto('ep2_d19_ballo_jacob')")
     discorso("ex_t4", "ex", ESTRANEI, argomento="Eleven coffees", se="fatto('ep2_d19_jacob_risata')")
+    discorso("ex_t5", "ex", ESTRANEI, argomento="Guess who I ran into", se="giorno in (27, 28) and fatto('ep2_d27_tess')", scade="giorno > 28")
     discorso("ex_c1", "ex", COMPLICI, flirt=True)
     discorso("ex_c2", "ex", COMPLICI, flirt=True)
     discorso("ex_d1", "ex", INTIMI, flirt=True)
@@ -614,6 +615,132 @@ label chat_ex_t4_3:
             return
         "[telefono_minuti_uscita]" if telefono_minuti_attivo():
             $ telefono_minuti_riprese[chat_aperta] = "tel_chat_ex_t4_3_2"
+            $ telefono_minuti_chiudi = True
+            return
+    return
+
+
+## --- Guess who I ran into
+
+label chat_ex_t5:
+    label tel_chat_ex_t5_1:
+    if telefono_minuti_blocco("tel_chat_ex_t5_1", "invia", 1):
+        return
+    $ msg("sara", "Guess who I ran into at the market.")
+    return
+
+label chat_ex_t5_1:
+    label tel_chat_ex_t5_1_1:
+    if telefono_minuti_blocco("tel_chat_ex_t5_1_1", "ricevi", 2):
+        return
+    $ msg("ex", "go on")
+    $ msg("ex", "tell me it was someone embarrassing")
+    label tel_chat_ex_t5_1_2:
+    if telefono_minuti_blocco("tel_chat_ex_t5_1_2", "scelta"):
+        return
+    menu (screen="scelta_telefono"):
+        "«Tess. From the gigs. She thinks we're still together.»":
+            label tel_chat_ex_t5_1_3:
+            if telefono_minuti_blocco("tel_chat_ex_t5_1_3", "invia", 1):
+                return
+            $ msg("sara", "Tess. From the gigs. She thinks we're still together.")
+            $ caldo()
+            $ segna("ep2_d27_detto_jacob")
+            label tel_chat_ex_t5_1_4:
+            if telefono_minuti_blocco("tel_chat_ex_t5_1_4", "ricevi", 3):
+                return
+            $ msg("ex", "no")
+            $ msg("ex", "tess with the forearms? tess who wouldn't take my money for a year?")
+            $ msg("ex", "what did you say")
+            sp "He's laughing. I can hear him laughing through the screen."
+        "«Nobody. Forget it.»":
+            label tel_chat_ex_t5_1_5:
+            if telefono_minuti_blocco("tel_chat_ex_t5_1_5", "invia", 1):
+                return
+            $ msg("sara", "Nobody. Forget it.")
+            label tel_chat_ex_t5_1_6:
+            if telefono_minuti_blocco("tel_chat_ex_t5_1_6", "ricevi", 2):
+                return
+            $ msg("ex", "nobody. at a market. on a saturday")
+            $ msg("ex", "ok. nobody it is")
+        "Back to messages." if telefono_minuti_attivo():
+            $ telefono_minuti_riprese[chat_aperta] = "tel_chat_ex_t5_1_2"
+            return
+        "[telefono_minuti_uscita]" if telefono_minuti_attivo():
+            $ telefono_minuti_riprese[chat_aperta] = "tel_chat_ex_t5_1_2"
+            $ telefono_minuti_chiudi = True
+            return
+    return
+
+label chat_ex_t5_2:
+    label tel_chat_ex_t5_2_1:
+    if telefono_minuti_blocco("tel_chat_ex_t5_2_1", "ricevi", 1):
+        return
+    $ msg("ex", "she always liked you better than me")
+    label tel_chat_ex_t5_2_2:
+    if telefono_minuti_blocco("tel_chat_ex_t5_2_2", "scelta"):
+        return
+    menu (screen="scelta_telefono"):
+        "«Everybody liked me better than you.»":
+            label tel_chat_ex_t5_2_3:
+            if telefono_minuti_blocco("tel_chat_ex_t5_2_3", "invia", 1):
+                return
+            $ msg("sara", "Everybody liked me better than you.")
+            label tel_chat_ex_t5_2_4:
+            if telefono_minuti_blocco("tel_chat_ex_t5_2_4", "ricevi", 1):
+                return
+            $ msg("ex", "that's fair. that's in the files")
+        "«She asked after your hair.»":
+            label tel_chat_ex_t5_2_5:
+            if telefono_minuti_blocco("tel_chat_ex_t5_2_5", "invia", 1):
+                return
+            $ msg("sara", "She asked after your hair.")
+            label tel_chat_ex_t5_2_6:
+            if telefono_minuti_blocco("tel_chat_ex_t5_2_6", "ricevi", 1):
+                return
+            $ msg("ex", "she would. she cut it once. badly. that's how it started going")
+        "Back to messages." if telefono_minuti_attivo():
+            $ telefono_minuti_riprese[chat_aperta] = "tel_chat_ex_t5_2_2"
+            return
+        "[telefono_minuti_uscita]" if telefono_minuti_attivo():
+            $ telefono_minuti_riprese[chat_aperta] = "tel_chat_ex_t5_2_2"
+            $ telefono_minuti_chiudi = True
+            return
+    return
+
+label chat_ex_t5_3:
+    label tel_chat_ex_t5_3_1:
+    if telefono_minuti_blocco("tel_chat_ex_t5_3_1", "ricevi", 2):
+        return
+    $ msg("ex", "so somewhere in this city there's a woman who thinks we're still a thing")
+    $ msg("ex", "I'm not going to correct her")
+    label tel_chat_ex_t5_3_2:
+    if telefono_minuti_blocco("tel_chat_ex_t5_3_2", "scelta"):
+        return
+    menu (screen="scelta_telefono"):
+        "«Jacob.»":
+            label tel_chat_ex_t5_3_3:
+            if telefono_minuti_blocco("tel_chat_ex_t5_3_3", "invia", 1):
+                return
+            $ msg("sara", "Jacob.")
+            label tel_chat_ex_t5_3_4:
+            if telefono_minuti_blocco("tel_chat_ex_t5_3_4", "ricevi", 1):
+                return
+            $ msg("ex", "what. she's happy. I'm happy. it's a public service")
+        "«Goodnight, Jacob.»":
+            label tel_chat_ex_t5_3_5:
+            if telefono_minuti_blocco("tel_chat_ex_t5_3_5", "invia", 1):
+                return
+            $ msg("sara", "Goodnight, Jacob.")
+            label tel_chat_ex_t5_3_6:
+            if telefono_minuti_blocco("tel_chat_ex_t5_3_6", "ricevi", 1):
+                return
+            $ msg("ex", "night. say hi to nobody for me")
+        "Back to messages." if telefono_minuti_attivo():
+            $ telefono_minuti_riprese[chat_aperta] = "tel_chat_ex_t5_3_2"
+            return
+        "[telefono_minuti_uscita]" if telefono_minuti_attivo():
+            $ telefono_minuti_riprese[chat_aperta] = "tel_chat_ex_t5_3_2"
             $ telefono_minuti_chiudi = True
             return
     return
