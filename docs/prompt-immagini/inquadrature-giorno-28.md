@@ -56,7 +56,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 | ✅ | `d28_d3_josh_paura.webp` | **Biglietto detto.** Josh seduto sul bordo della scrivania tiene la mano di Sara fra le sue, spaventato per lei | D2, Josh, Sara |
 | ✅ | `d28_e1_inizio_sobrio.webp`, `_14.webp`, `_deciso.webp` (una per abito, come A1) | Tardo pomeriggio, luce arancione: Sara e Josh sul letto si baciano ridendo, Sara ancora con l'abito della domenica, gli occhiali di lui sul comodino | `casa_camera_mattina.webp`, Josh, Sara |
 | ✅ | `d28_e3_bordo_letto.webp` | Josh seduto sul bordo del letto di spalle, testa bassa, mano sugli occhi; Sara dietro fra le lenzuola | E1, Josh, Sara |
-| | `d28_e4_rassicura.webp` | Sara in ginocchio dietro Josh, le braccia sulle sue spalle, guancia contro la sua, sorride; la mano di lui sul suo polso | E3, Josh, Sara |
+| ✅ | `d28_e4_rassicura.webp` | Sara in ginocchio dietro Josh, le braccia sulle sue spalle, guancia contro la sua, sorride; la mano di lui sul suo polso | E3, Josh, Sara |
 | | `d28_e4_delusa.webp` | Sara seduta contro la testiera col lenzuolo al petto, guarda il soffitto; Josh si rimette la camicia ai piedi del letto | E3, Josh, Sara |
 | | `d28_f1_sola.webp` | Sara sola sul letto nella luce blu della sera, lenzuola sfatte, occhi socchiusi, sorriso privato | E1, Sara |
 | | `d28_f2_sara_sola.webp` | **18+, montaggio.** Sara sola si dà piacere sotto il lenzuolo, testa all'indietro sul cuscino, occhi chiusi, sorride; sensuale, illustrato (§7: sorride, nessun disagio) | F1, Sara |
