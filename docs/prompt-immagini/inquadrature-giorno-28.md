@@ -49,7 +49,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 | ✅ | `d28_b1_tavola_sobrio.webp`, `_14.webp`, `_deciso.webp` (una per abito, come A1) | Pranzo: Sally serve a capotavola, Andrew di fronte, Sara e Josh vicini | L1, Sally, Andrew, Josh, Sara |
 | ✅ | `d28_b2_giornalino_sobrio.webp`, `_14.webp`, `_deciso.webp` (una per abito, come A1) | Andrew racconta con le mani alzate, ridendo timido; Sara si copre il viso, Josh piegato dal ridere, Sally lo corregge | B1, Andrew, Sally, Josh, Sara |
 | ✅ | `d28_c1_lavello_sobrio.webp`, `_14.webp`, `_deciso.webp` (una per abito, come A1) | Sara e Sally al lavello, maniche arrotolate, Sara con lo strofinaccio | L2, Sally, Sara |
-| | `d28_c2_sally_guarda.webp` | **Solo fascia alta.** Sally si gira a guardare Sara davvero, un piatto bagnato dimenticato in mano; non disapprova, quasi curiosa | C1, Sally, Sara |
+| ✅ | `d28_c2_sally_guarda.webp` | **Solo fascia alta.** Sally si gira a guardare Sara davvero, un piatto bagnato dimenticato in mano; non disapprova, quasi curiosa | C1, Sally, Sara |
 | | `d28_d1_scrive_gentile.webp` | **Brava ragazza.** Sara alla scrivania, pagina ordinata, espressione un po' dubbiosa | `casa_soggiorno_sera.webp`, Sara |
 | | `d28_d1_scrive_audace.webp` | **Altrimenti.** Sara scrive veloce, protesa verso lo schermo, sorpresa delle proprie parole, matita fra i denti | `casa_soggiorno_sera.webp`, Sara |
 | | `d28_d2_josh_tazze.webp` | **Solo col biglietto.** Josh sulla porta dello studio con due tazze di tè; Sara alla scrivania, la mano sul taccuino chiuso | D1 audace, Josh, Sara |
