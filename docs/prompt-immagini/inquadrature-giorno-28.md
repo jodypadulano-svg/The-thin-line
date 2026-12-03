@@ -33,7 +33,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 
 ## Abiti
 
-- **Sara, mattina e pranzo** (stesso abito per A1, B1–C2, E1–E4): fascia bassa o «brava ragazza» → abito blu scuro col collo alto e cardigan; fascia intermedia → **l'abito della domenica del 14** (allegare `ep2/d14_04_vestito.webp`); fascia alta → **abito nero aderente in maglia, scollo quadrato, sopra il ginocchio** (richiama la Sara in nero dello specchio del 27; il vinaccia a portafoglio è già l'abito del 14). **Nel codice A1, A2, B1, B2 e C1 hanno tre varianti; C2 ed E1–E4 sono una sola immagine per tutte le fasce:** generarle con l'abito del 14 (intermedio); le varianti per fascia restano un'aggiunta da decidere (vedi domanda in fondo). **Pomeriggio e sera:** maglione crema e jeans del foglio v2. **A letto:** maglietta larga.
+- **Sara, mattina e pranzo** (stesso abito per A1, B1–C2, E1–E4): fascia bassa o «brava ragazza» → abito blu scuro col collo alto e cardigan; fascia intermedia → **l'abito della domenica del 14** (allegare `ep2/d14_04_vestito.webp`); fascia alta → **abito nero aderente in maglia, scollo quadrato, sopra il ginocchio** (richiama la Sara in nero dello specchio del 27; il vinaccia a portafoglio è già l'abito del 14). **Nel codice A1, A2, B1, B2, C1 ed E1 hanno tre varianti; C2 (solo fascia alta, abito nero) ed E1–E4 sono una sola immagine per tutte le fasce:** generarle con l'abito del 14 (intermedio); le varianti per fascia restano un'aggiunta da decidere (vedi domanda in fondo). **Pomeriggio e sera:** maglione crema e jeans del foglio v2. **A letto:** maglietta larga.
 - **Josh:** camicia azzurra e maglione blu per il pranzo; in casa maglietta grigia. **Sally:** camicetta e gonna sobrie, filo di perle. **Andrew:** gilet di lana sopra la camicia.
 
 ## CG
@@ -54,7 +54,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 | ✅ | `d28_d1_scrive_audace.webp` | **Altrimenti.** Sara scrive veloce, protesa verso lo schermo, sorpresa delle proprie parole, matita fra i denti | `casa_soggiorno_sera.webp`, Sara |
 | ✅ | `d28_d2_josh_tazze.webp` | **Solo col biglietto.** Josh sulla porta dello studio con due tazze di tè; Sara alla scrivania, la mano sul taccuino chiuso | D1 audace, Josh, Sara |
 | ✅ | `d28_d3_josh_paura.webp` | **Biglietto detto.** Josh seduto sul bordo della scrivania tiene la mano di Sara fra le sue, spaventato per lei | D2, Josh, Sara |
-| | `d28_e1_inizio.webp` | Tardo pomeriggio, luce arancione: Sara e Josh sul letto si baciano ridendo, l'abito di lei aperto a metà, gli occhiali di lui sul comodino | `casa_camera_mattina.webp`, Josh, Sara |
+| ✅ | `d28_e1_inizio_sobrio.webp`, `_14.webp`, `_deciso.webp` (una per abito, come A1) | Tardo pomeriggio, luce arancione: Sara e Josh sul letto si baciano ridendo, Sara ancora con l'abito della domenica, gli occhiali di lui sul comodino | `casa_camera_mattina.webp`, Josh, Sara |
 | | `d28_e3_bordo_letto.webp` | Josh seduto sul bordo del letto di spalle, testa bassa, mano sugli occhi; Sara dietro fra le lenzuola | E1, Josh, Sara |
 | | `d28_e4_rassicura.webp` | Sara in ginocchio dietro Josh, le braccia sulle sue spalle, guancia contro la sua, sorride; la mano di lui sul suo polso | E3, Josh, Sara |
 | | `d28_e4_delusa.webp` | Sara seduta contro la testiera col lenzuolo al petto, guarda il soffitto; Josh si rimette la camicia ai piedi del letto | E3, Josh, Sara |
@@ -121,7 +121,7 @@ Ogni prompt va preceduto dalla frase fissa sopra; dove compare «Sara», «Josh�
 ### D3 · `d28_d3_josh_paura.webp`
 > Same room. Josh sits on the edge of the desk, the mugs forgotten beside the laptop, holding Sara's hand in both of his, frightened for her; Sara looks up at him, serious. Close two-shot.
 
-### E1 · `d28_e1_inizio.webp`
+### E1 · `d28_e1_inizio_sobrio.webp` · `_14` · `_deciso`
 > The couple's bedroom from the reference in low orange late-afternoon light. Sara and Josh on the bed kissing and laughing, her Sunday dress half unzipped at the back, his glasses folded on the bedside table. Tender, playful, intimate, nothing explicit.
 
 ### E3 · `d28_e3_bordo_letto.webp`
@@ -180,5 +180,5 @@ Ogni prompt va preceduto dalla frase fissa sopra; dove compare «Sara», «Josh�
 Dal codice (`D28_VOLTI`): Josh `ep2/d23_g2_josh`, Simon `ep1/d2_14_simon_sorride`, Jacob `ep2/d19_23_jacob`, Darius `ep2/d14_09_caffe_darius`, Daniel `ep1/d13_10c_daniel_pp`, Joanie `ep1/d2_15_joanie_sussurra`, Magnus `ep1/d13_08_magnus`, Howard `ep2/howard_aiuto_normale`, Barbara `ep1/d1_04c_barbara_ride`, Hugo `ep2/d26_g1_hugo`, Roberta `ep1/d1_05b_roberta_sguardo`, Jessica `ep1/d1_06c_jessica_sognante`, Mark `ep2/d16_03_arrivo_mark`, Samantha e Andrew `ep2/d14_02_tavola`, Sally `ep2/d14_06_cucina`, Tess `ep2/d27_c1_tess`, Emma `ep1/d3_18_emma`, Dawn `ep2/d22_b2_dawn_arriva`. Oggi si mostrano intere; il ritaglio sul volto si aggiunge nel codice quando Jody avrà scelto le aree.
 
 ## Da decidere con Jody
-- C2 ed E1–E4 con l'abito della fascia (tre varianti ciascuna) o un solo abito per tutti (oggi l'intermedio)?
+- E3–E4 con l'abito della fascia (tre varianti ciascuna) o un solo abito per tutti (oggi l'intermedio)?
 - Volti: va bene mostrare le CG intere, o preferisci che li ritagli sul volto (con zoom come gli «sguardi»)?

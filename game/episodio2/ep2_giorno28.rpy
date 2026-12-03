@@ -234,7 +234,7 @@ default ep2_d28_motivo_josh = "daniel"
 label ep2_d28_intimita:
     $ vai("camera", "The bedroom — Sunday, 6 p.m.")
     $ musica("casa")
-    $ cg("Late afternoon light in the bedroom: Sara and Josh on the bed kissing, laughing, her Sunday dress half unzipped, his glasses on the bedside table", "images/cg/ep2/d28_e1_inizio.webp")
+    $ cg("Late afternoon light in the bedroom: Sara and Josh on the bed kissing, laughing, still in her Sunday dress, his glasses on the bedside table", "images/cg/ep2/d28_e1_inizio_" + _abito + ".webp")
     n "It starts the way the nice ones start: a joke about Penelope Quill, a kiss that was meant to be short, the zip of the Sunday dress, his glasses on the bedside table."
     n "The light is orange and low. Sara is smiling into his mouth."
     $ via_cg()
