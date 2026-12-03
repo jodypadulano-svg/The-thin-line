@@ -65,8 +65,8 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 | ✅ | `d28_g2_film.webp` | Divano al buio sotto una coperta, la luce della TV sui volti; Josh guarda di lato Sara per vedere se riconosce il film | `casa_soggiorno_sera.webp`, Josh, Sara |
 | ✅ | `d28_g3_abbraccio.webp` | **Senza «non come prima».** Sara rannicchiata contro Josh, il mento di lui sulla sua testa, ciotola di popcorn spostata, sorridono | G2, Josh, Sara |
 | ✅ | `d28_h1_dorme.webp` | Notte: Sara si addormenta su un fianco, Josh già addormentato, tende un po' aperte. **Stessa camera e stesso letto che vedrà il monitor** | `casa_camera_mattina.webp`, Josh, Sara |
-| | `d28_m1_magnus_parete.webp` | **Montaggio.** Magnus solo nello studio buio, immobile davanti a una parete spoglia, sguardo quasi predatorio | Magnus |
-| | `d28_m2_foto_cerchiata.webp` | **Montaggio.** Primo piano: un'unica foto di Sara puntata alla parete, cerchiata col pennarello rosso | M1, Sara |
+| | `d28_m1_magnus_parete.webp` | **Montaggio.** Magnus solo nello studio buio, immobile davanti a una parete coperta di foto in bianco e nero, tutte sfocate; sguardo quasi predatorio (Jody 03/12) | Magnus |
+| | `d28_m2_foto_cerchiata.webp` | **Montaggio.** Primo piano: fra le foto sfocate in bianco e nero, l'unica a fuoco e a colori è quella di Sara, cerchiata col pennarello rosso (Jody 03/12) | M1, Sara |
 | | `d28_m3_jacob_guida.webp` | **Montaggio.** Jacob guida da solo di notte, luci della città sul parabrezza. Nient'altro (niente telefono, niente anello) | `auto_notte.webp`, Jacob |
 | | `d28_m4_darius_legge.webp` | **Montaggio.** Darius in poltrona sotto una lampada legge un tascabile (*The Quiet Room*, titolo illeggibile), tazza accanto. Niente manoscritto | Darius, `ep2/d24_b1_darius_libro.webp` |
 | | `d28_m5_daniel_piano.webp` | **Montaggio.** Daniel solo nella villa di notte suona il pianoforte a coda con virtuosismo e abbandono, occhi chiusi, maniche arrotolate | `villa_daniel_salone.webp`, Daniel |
@@ -155,10 +155,10 @@ Ogni prompt va preceduto dalla frase fissa sopra; dove compare «Sara», «Josh�
 > The couple's bedroom from the reference at night, light, airy watercolor, NOT a dark digital painting. Sara in a loose T-shirt falls asleep on her side facing the camera, Josh already asleep behind her, curtains slightly open letting in a little street light. Peaceful.
 
 ### M1 · `d28_m1_magnus_parete.webp`
-> A dim private study at night, dark wood, one green-shaded lamp. Magnus stands very still in front of a bare plaster wall, seen in three-quarter profile, hands behind his back, staring at the wall with an almost predatory calm. Leave generous margins left and right (the image will pan slowly).
+> A dim private study at night, dark wood, one green-shaded lamp. Magnus stands very still in front of a plaster wall covered with dozens of pinned black-and-white photographs, every one of them out of focus, faces and places unreadable blurs; seen in three-quarter profile, hands behind his back, eyes fixed on one point of the wall with an almost predatory calm, a thin patient smile. Leave generous margins left and right (the image will pan slowly).
 
 ### M2 · `d28_m2_foto_cerchiata.webp`
-> Close-up of the same wall: a single photograph of Sara, smiling, pinned to the plaster and circled in red marker. Nothing else on the wall. Lamplight from the side.
+> Close-up of the same wall: among many pinned black-and-white photographs, all out of focus, one photograph is sharp and in colour: Sara, smiling, circled in red marker. Lamplight from the side.
 
 ### M3 · `d28_m3_jacob_guida.webp`
 > Jacob driving alone at night in the car from the reference, seen from the passenger side, city lights sliding across his face and the windscreen, hands on the wheel, expression unreadable. Nothing else: no phone, no ring. Generous side margins for a slow pan.

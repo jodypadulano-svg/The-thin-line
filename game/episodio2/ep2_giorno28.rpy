@@ -468,9 +468,9 @@ label ep2_d28_montaggio:
     $ musica("chiusura_ep2")
     call inizio_retroscena
     show screen salta_epilogo_ep2
-    $ quadro("Magnus alone in his dim study at night, standing very still in front of a bare wall, looking at it with an almost predatory stare", "images/cg/ep2/d28_m1_magnus_parete.webp", "destra")
+    $ quadro("Magnus alone in his dim study at night, standing very still in front of a wall of blurred black-and-white photographs, looking at it with an almost predatory stare", "images/cg/ep2/d28_m1_magnus_parete.webp", "destra")
     $ renpy.pause(7.0, hard=True)
-    $ quadro("Close-up: a single photograph of Sara pinned to the wall, circled in red marker", "images/cg/ep2/d28_m2_foto_cerchiata.webp", "sinistra", 5.0)
+    $ quadro("Close-up: among blurred black-and-white photographs, the only sharp one in colour is Sara's, circled in red marker", "images/cg/ep2/d28_m2_foto_cerchiata.webp", "sinistra", 5.0)
     $ renpy.pause(5.0, hard=True)
     $ quadro("Jacob driving alone at night, city lights sliding over his face through the windscreen", "images/cg/ep2/d28_m3_jacob_guida.webp", "destra")
     $ renpy.pause(8.0, hard=True)
