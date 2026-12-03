@@ -123,7 +123,7 @@ label ep2_d28_pranzo:
 
 label ep2_d28_cucina:
     $ vai("casa_genitori", "Sally and Andrew's — the kitchen, after lunch")
-    $ cg("Sara and Sally side by side at an old kitchen sink after lunch, sleeves rolled up, the dining room voices out of sight", "images/cg/ep2/d28_c1_lavello.webp")
+    $ cg("Sara and Sally side by side at an old kitchen sink after lunch, sleeves rolled up, the dining room voices out of sight", "images/cg/ep2/d28_c1_lavello_" + _abito + ".webp")
     n "In the kitchen her mother runs the water too hot, as always, and hands her the tea towel, as always."
     sally "Well. Did you make a plan of your own, then?"
     if ep2_d28_fascia() == "bassa":
