@@ -32,11 +32,11 @@ init python:
                            "Don't. Don't make it a thing.", _D24_TORNA],
         ## Simon: complimento, impegno in palestra, resta di più.
         "simon": [_D24_TIENI, "«It suits you. Really.»", "«Deal. I'll come more often.»", _D24_RESTA, _D24_SCUSA_J],
-        ## Daniel, tutto: top di Joanie, grembo, spalla, sfottò accettato, confessione (Corr 50, Daniel 32).
-        "daniel_pieno": [_D24_TIENI, "Joanie's black top.", "Sit on his knee.", "Rest her head on his shoulder.",
+        ## Daniel, tutto: abito verde fisso, grembo, spalla, sfottò accettato, confessione (Corr 50, Daniel 32).
+        "daniel_pieno": [_D24_TIENI, "Sit on his knee.", "Rest her head on his shoulder.",
                          "Stay in the spell and play along.", "Admit it.", _D24_RESTA, _D24_SCUSA_J],
         ## Daniel, soglie minime dello sfottò (Corr 40, Daniel 25): Sara difende Josh.
-        "daniel_difende": [_D24_TIENI, "The good grey dress.", "«I'll wait for the chair.»",
+        "daniel_difende": [_D24_TIENI, "«I'll wait for the chair.»",
                            "Rest her head on his shoulder.", "Defend [nome_compagno].", _D24_TORNA],
         ## Joanie: due confidenze, poi «That's everything.» (niente «One more…»).
         "amica": [_D24_TIENI, "Jacob wrote.", "Lunch with Darius.", "«That's everything.»"],
@@ -59,7 +59,7 @@ init python:
         "jacob_breve":    (0, 1, 0, 0, 0, 0, 0, 1, 0, 5),
         "jacob_fastidio": (2, 1, 0, 0, 0, 0, 0, 1, 2, 0),
         "simon":          (0, 1, 0, 4, 0, 0, 0, 1, 0, 2),
-        "daniel_pieno":   (0, 1, 0, 0, 17, 0, 0, 3, 0, 2),
+        "daniel_pieno":   (0, 1, 0, 0, 17, 0, 0, 2, 0, 2),
         "daniel_difende": (0, 1, 0, 0, 2, 0, 1, 1, 0, 0),
         "amica":          (0, 1, 0, 0, 0, 2, 0, 1, 0, 0),
         "amico":          (0, 5, 0, 0, 0, 0, 0, 1, 0, 0),
@@ -125,6 +125,8 @@ testsuite giorno24:
         assert eval bool(fatto("inchiesta_altra_vittima")) == (ramo == "romanzo")
         assert eval bool(fatto("ep2_d23_nadia_luogo_ritrovamento")) == (ramo in ("romanzo", "jacob_fastidio"))
         assert eval bool(fatto("simon_palestra_frequente")) == (ramo == "simon")
+        assert eval bool(fatto("ep2_d24_abito_verde")) == ramo.startswith("daniel")
+        assert eval not fatto("ep2_d24_abito_top") and not fatto("ep2_d24_abito_grigio")
         assert eval bool(fatto("ep2_d24_confessa_daniel")) == (ramo == "daniel_pieno")
         assert eval bool(fatto("ep2_d24_difende_josh")) == (ramo == "daniel_difende")
         assert eval bool(fatto("ep2_d24_howard_dorme")) == (ramo == "howard")

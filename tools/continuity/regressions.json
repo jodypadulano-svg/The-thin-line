@@ -786,6 +786,26 @@
       "id": "REV-157",
       "path": "game/percorsi/jacob_incontri.rpy",
       "forbid": "n \"He goes to the jukebox. He doesn't need to look at the list.\""
+    },
+    {
+      "id": "REV-158",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "\"Joanie's black top.\" if fatto(\"ep2_d17_top_ricevuto\"):"
+    },
+    {
+      "id": "REV-159",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "$ segna(\"ep2_d24_abito_grigio\")"
+    },
+    {
+      "id": "REV-160",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "$ segna(\"ep2_d24_abito_top\")"
+    },
+    {
+      "id": "REV-161",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "if fatto(\"ep2_d24_abito_top\"):"
     }
   ]
 }

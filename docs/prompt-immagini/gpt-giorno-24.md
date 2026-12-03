@@ -28,7 +28,7 @@ REGOLE FISSE PER LE IMMAGINI (non derogare mai)
 - Nessun testo leggibile, logo, watermark o interfaccia. Lascia il bordo basso tranquillo per i dialoghi.
 - Niente volti di persone reali.
 - I ricordi di Jacob (jacob1_r1…r4) si generano A COLORI: il gioco li vira in seppia da solo. Sara lì ha 23 anni, Jacob 27 con i capelli corti invece che rasati.
-- Con Daniel, Sara può avere tre abiti: si genera la base con l'abito verde scuro, poi le varianti grigio e top nero dalla stessa CG cambiando solo l'abito (suffissi _grigio e _top).
+- Con Daniel, Sara indossa sempre l'abito verde scuro già previsto per la base. Dal 03/12/2026 il menu è eliminato: niente varianti d'abito per CG o video.
 - d24_o5_finge: deve vedersi BENE Howard che finge di dormire con la guancia sul petto di Sara e un sorriso beato, un occhio appena aperto; Sara ignara guarda il film. Niente nudità.
 
 COME LAVORIAMO (le immagini)

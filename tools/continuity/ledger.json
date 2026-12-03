@@ -244,8 +244,19 @@
       "depends_on": [
         "day-22"
       ],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "facts": [
+        {
+          "fact": "ep2_d24_abito_verde; abito verde scuro fisso del primo appuntamento Daniel",
+          "condition": "ep2_d24_appuntamento == daniel; preparazione alle 19:25, prima dello specchio e del controllo Howard; nessun menu o Corruption extra",
+          "producer": "day-24",
+          "consumers": [
+            "day-24 (Howard sul pianerottolo; jazz club)",
+            "primo appuntamento Daniel modulare (da implementare)"
+          ],
+          "source": "docs/decisioni.md (revisione 03/12/2026)"
+        }
+      ],
+      "review": "wardrobe mapped 03/12/2026; remaining semantic mapping pending"
     },
     {
       "id": "day-25",

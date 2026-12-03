@@ -2,7 +2,7 @@
 
 Decisioni: [registro](../decisioni.md), «Giorno 24». Codice: `game/episodio2/ep2_giorno24.rpy` e `game/percorsi/jacob_incontri.rpy` (Jacob, incontro #1).
 **58 CG + 3 nuove dell'inchiesta + 3 video: 58 fatte, 12 da ritoccare (🔧):** 19 del giorno, 13 di Jacob #1, 3 di Simon, 11 di Daniel (+ 2 video, li fa Jody), 3 di Joanie, 3 di Darius, 6 di Howard. Ogni giocata ne vede solo una parte: le CG C1-C5 sono alternative (una per pista), H1-H3 pure, e si vede una sola uscita.
-**Varianti d'abito con Daniel:** Sara sceglie fra abito verde scuro, vestito grigio e top nero di Joanie. Si genera la base col verde; il grigio e il top si fanno **dalla CG originale cambiando solo l'abito** (stessa posa, luce e inquadratura), con suffisso `_grigio` / `_top`. Per ora il codice usa solo la base: le varianti si agganciano quando ci sono.
+**Abito fisso con Daniel (03/12/2026):** Sara indossa sempre l'abito verde scuro della base esistente. Non esiste più una scelta tra abiti; niente varianti `_grigio` / `_top` delle CG o dei video.
 
 Cartella base: `C:\Users\Jody\the-thin-line\`. I riferimenti sono in `C:\Users\Jody\the-thin-line\riferimenti\attori\` e `C:\Users\Jody\the-thin-line\riferimenti\luoghi\`.
 
@@ -110,7 +110,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. I riferimenti sono in `C:\Users\J
 
 | Fatto | File in `game/images/cg/ep2/` | Cosa mostra | Allega, in quest'ordine |
 |---|---|---|---|
-| ✅ | `d24_n0_armadio.webp` | Sara all'armadio aperto con gli abiti per la sera in mano, lo specchio del comò dietro | `casa_camera_mattina.webp` (di sera), Sara |
+| ✅ | `d24_n0_armadio.webp` | Sara all'armadio aperto durante la preparazione: indossa l'abito verde scuro senza menu, prima della scena allo specchio | `casa_camera_mattina.webp` (di sera), Sara |
 | ✅ | `d24_n1_jazz_arrivo.webp` | Piccolo jazz club elegante prima dello spettacolo: lampade basse, palco vuoto col contrabbasso sul cavalletto; Daniel scosta la sedia per Sara a un tavolo vicino al palco | `locale.webp` (tono), Daniel, Sara |
 | 🔧 | `d24_n2_flirt.webp` | Daniel e Sara al tavolino, due bicchieri, Sara ride, Daniel la guarda divertito | N1, Daniel, Sara |
 | ✅ | `d24_n3_sedia.webp` | Il club ormai pieno: Sara torna dal bagno e trova una signora anziana con le perle seduta al suo posto, Daniel appoggiato allo schienale, divertito | N1, Daniel, Sara |

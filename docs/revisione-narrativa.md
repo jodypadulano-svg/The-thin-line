@@ -343,7 +343,7 @@
 - **Classificazione:** contraddizione condizionale; priorità media.
 - **Evidenze:** righe 428–433: il top è disponibile se ricevuto il 17, ma il testo e la motivazione statistica presuppongono che Sara lo abbia già indossato con Daniel e con il blazer. Il pranzo del 18 e la scelta del top erano facoltativi.
 - **Correzione proposta:** distinguere primo utilizzo e riutilizzo.
-- **Stato:** sistemata. La scelta diventa «Joanie's black top.»; la narrazione distingue il primo utilizzo dal riutilizzo dopo il giorno 18. Aggiornati preset di debug e test_giorno24.
+- **Stato:** sistemata. La scelta diventa «Joanie's black top.»; la narrazione distingue il primo utilizzo dal riutilizzo dopo il giorno 18. Aggiornati preset di debug e test_giorno24. **03/12/2026:** questa variante è stata successivamente rimossa per decisione dell'autore; Sara indossa sempre il verde scuro.
 
 ### N-052 — Giorno 24: la serata è già terminata prima della scelta di prolungarla
 - **Classificazione:** incoerenza di sequenza; priorità media.
@@ -375,7 +375,7 @@
 - **Classificazione:** incoerenza di sequenza certa; priorità media.
 - **Evidenze:** giorno 24, righe 243–255 e 263–265: il controllo Howard può mostrare Sara sul pianerottolo alle 19:40. Solo dopo, nel ramo Daniel, righe 356–358 e 424–440, Sara torna in camera alle 19:35 per scegliere l'abito.
 - **Proposta:** chiamare la scelta dell'abito prima del controllo sul pianerottolo.
-- **Stato:** sistemata. Nel ramo Daniel la scelta dell'abito (19:35) avviene prima del controllo di Howard (19:40).
+- **Stato:** sistemata. Nel ramo Daniel la scelta dell'abito (19:35) avveniva prima del controllo di Howard (19:40). Dal 03/12/2026, preparazione con abito verde fisso alle 19:25, specchio alle 19:30 e controllo di Howard alle 19:40.
 
 ### N-057 — Giorno 24: Mark esce per birre durante la propria sessione
 - **Classificazione:** possibile raccordo mancante; priorità bassa.

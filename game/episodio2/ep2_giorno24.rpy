@@ -219,6 +219,8 @@ label ep2_d24_romanzo:
 label ep2_d24_uscita:
     $ _contatto = ep2_d24_appuntamento
     $ ep2_d24_coperta = _contatto == "amica"
+    if _contatto == "daniel":
+        call ep2_d24_daniel_abito
     $ vai("camera", "Home — 7:30 p.m.")
     $ musica("notte")
     $ cg("Sara in front of the bedroom mirror putting in an earring, dressed to go out, phone on the dresser", "images/cg/ep2/d24_g1_specchio.webp")
@@ -243,9 +245,7 @@ label ep2_d24_uscita:
     $ corruption(1, "Sara went out on Wednesday and kept it to herself.")
     $ segreto("ep2_d24_uscita", "Wednesday the 24th: out with {} while {} played D&D.".format(nome_percorso(percorso(_contatto)), nome_compagno), sospetto=0)
 
-    ## N-056: con Daniel l'abito si sceglie prima che Howard possa vederla uscire.
-    if _contatto == "daniel":
-        call ep2_d24_daniel_abito
+    ## N-056: con Daniel Sara ha già indossato l'abito verde prima che Howard possa vederla.
     if _contatto != "howard":
         if ep2_d24_tiro("howard", 0.5):
             call ep2_d24_howard_vede
@@ -361,7 +361,7 @@ label ep2_d24_uscita_simon:
 
 
 ## --- Daniel · jazz club (aggiornamento 27/11) ----------------------------------------------
-## Sara sceglie l'abito (solo con Daniel). Arrivano prima dello spettacolo, flirt; al ritorno dal
+## Sara indossa l'abito verde scuro fisso. Arrivano prima dello spettacolo, flirt; al ritorno dal
 ## bagno la sedia è presa: il grembo (Daniel +2). Spettacolo in video: la testa sulla spalla
 ## (Daniel +2) e il video del loro isolamento. Poi, con Corr 40 e Daniel 25, lo sfottò su Josh:
 ## stare al gioco (Daniel +2, Corr +1) o difenderlo (Josh +1). Con Corr 50 e Daniel 32, la
@@ -376,8 +376,6 @@ label ep2_d24_uscita_daniel:
     da "I like it before. You can hear people deciding what kind of evening it's going to be."
     s "And what kind is it going to be?"
     da "That depends on you. It usually does."
-    if fatto("ep2_d24_abito_top"):
-        n "His eyes go to the black top once. Only once. He's very good at once."
     $ via_cg()
     $ cg("Daniel and Sara at their small table, two glasses, Sara laughing at something he said, Daniel watching her with open amusement", "images/cg/ep2/d24_n2_flirt.webp")
     da "What would you be doing tonight, if you weren't here?"
@@ -436,25 +434,10 @@ label ep2_d24_uscita_daniel:
     return True
 
 label ep2_d24_daniel_abito:
-    $ vai("camera", "Home — 7:35 p.m.")
+    $ vai("camera", "Home — 7:25 p.m.")
     $ cg("Sara at the open wardrobe holding up outfits for the evening, the dresser mirror behind her", "images/cg/ep2/d24_n0_armadio.webp")
-    menu:
-        sp "A jazz club. With Daniel. What on earth do you wear to that?"
-        "Joanie's black top." if fatto("ep2_d17_top_ricevuto"):
-            $ segna("ep2_d24_abito_top")
-            ## N-051: prima volta o riutilizzo, secondo il giorno 18.
-            if fatto("ep2_d18_top_nero"):
-                $ corruption(1, "Sara wore Joanie's sheer top for Daniel again.")
-                n "The black top. The two dark circles, the sleeves like smoke. Last time there was a blazer. Tonight there is no blazer."
-            else:
-                $ corruption(1, "Sara wore Joanie's sheer top for Daniel.")
-                n "The black top Joanie gave her. The two dark circles, the sleeves like smoke. It's been in the drawer since last Wednesday. Tonight there is no blazer."
-        "The good grey dress.":
-            $ segna("ep2_d24_abito_grigio")
-            n "The grey dress. Serious, and then a little more than serious, and she knows it."
-        "The dark green dress.":
-            $ segna("ep2_d24_abito_verde")
-            n "The dark green one. It's never been out of the wardrobe at night. It seems pleased about it."
+    $ segna("ep2_d24_abito_verde")
+    n "The dark green one. It's never been out of the wardrobe at night. It seems pleased about it."
     $ via_cg()
     return
 

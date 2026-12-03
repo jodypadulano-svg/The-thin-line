@@ -72,7 +72,7 @@ init python:
                 ## Giorno 24
                 "Keep them for now.", "Go home.", "Leave Joanie out of it.", "Keep the whole picture.",
                 "«Just a walk. I couldn't settle.»",
-                "«I've got so much on. And I come enough already.»", "The good grey dress.", "«I'll wait for the chair.»",
+                "«I've got so much on. And I come enough already.»", "«I'll wait for the chair.»",
                 "Stay where she is.", "Pass him the blanket and stay put.", "«Nothing, really. Tell me about you.»",
                 "Talk about the book.", "Wave and go.",
                 ## Giorno 25
@@ -145,7 +145,7 @@ init python:
                 ## Giorno 24
                 "Give him the fifty pages.", "Offer to help Howard.", "Text Joanie: «Cover for me tonight?»",
                 "Let herself remember them.", "Don't. Don't make it a thing.", "«One more…»", "«I was at Joanie's.»",
-                "«Deal. I'll come more often.»", "Joanie's black top.", "Sit on his knee.",
+                "«Deal. I'll come more often.»", "Sit on his knee.",
                 "Rest her head on his shoulder.", "Stay in the spell and play along.", "Admit it.",
                 "Share the blanket.", "Let it be.", "Let him sleep.", "Ask him about himself.", "Hug him goodbye.",
                 ## Giorno 25
@@ -218,7 +218,7 @@ init python:
                 ## Giorno 24
                 "Give him the fifty pages.", "Leave Joanie out of it.", "Let herself remember them.",
                 "Give him the point, and laugh it off.", "«I should get back.»", "«I was at Joanie's.»",
-                "«Deal. I'll come more often.»", "Joanie's black top.", "Sit on his knee.",
+                "«Deal. I'll come more often.»", "Sit on his knee.",
                 "Rest her head on his shoulder.", "Stay in the spell and play along.", "Admit it.",
                 "Share the blanket.", "Let it be.", "Let him sleep.", "Ask him about himself.", "Hug him goodbye.",
                 ## Giorno 25
