@@ -1,7 +1,7 @@
 # Inquadrature del giorno 28 — «Sunday Best»
 
 Decisioni: [registro](../decisioni.md), «Giorno 28» (03/12); [scheda](../narrative/giorno28-scheda-2026-12-03.md). Codice: `game/episodio2/ep2_giorno28.rpy`.
-**30 CG nuove, 2 riferimenti di luogo nuovi, 1 video. Fatte: 0/30.** Ogni giocata vede solo una parte: un solo abito della mattina (A1), C2 solo con Corruption ≥ 40, uno fra D1 «gentile» e «audace», D2–D3 solo con il biglietto (D3 solo se Sara lo racconta), uno fra E4 «rassicura» e «delusa», G3 solo senza «non come prima». Il montaggio della masturbazione riusa i **volti già esistenti** (Jody 03/12, elenco in fondo): nessuna CG nuova per quelli. Il montaggio finale (M1–M7) è per tutti.
+**30 CG nuove, 2 riferimenti di luogo nuovi, 1 video. Fatte: 0/30 CG, 1/2 riferimenti (L1 il 03/12: tavola apparecchiata per sei, la cucina si intravede dalla porta con mobili di legno chiaro e piastrelle bianche).** Ogni giocata vede solo una parte: un solo abito della mattina (A1), C2 solo con Corruption ≥ 40, uno fra D1 «gentile» e «audace», D2–D3 solo con il biglietto (D3 solo se Sara lo racconta), uno fra E4 «rassicura» e «delusa», G3 solo senza «non come prima». Il montaggio della masturbazione riusa i **volti già esistenti** (Jody 03/12, elenco in fondo): nessuna CG nuova per quelli. Il montaggio finale (M1–M7) è per tutti.
 
 Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del giorno 24](inquadrature-giorno-24.md#come-si-lavora-vale-per-qualunque-assistente): una immagine alla volta, riferimenti allegati in ordine, percentuale a ogni immagine, niente «adult» né «mature», 16:9 almeno 1344×768, `.webp` in `game/images/cg/ep2/`. Lezioni del 26–27: di notte «light, airy watercolor… NOT a dark digital painting»; Joanie senza lentiggini; «no comic symbols, no manga motion lines».
 
@@ -40,7 +40,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 
 | Fatto | File | Cosa mostra | Allega, in quest'ordine |
 |---|---|---|---|
-| | `casa_genitori_sala.webp` (L1, in `riferimenti/luoghi/`) | Sala da pranzo piccola e ordinata, tende di pizzo, orologio a muro, tavola per quattro | — |
+| ✅ | `casa_genitori_sala.webp` (L1, in `riferimenti/luoghi/`) | Sala da pranzo piccola e ordinata, tende di pizzo, orologio a muro, tavola per quattro | — |
 | | `casa_genitori_cucina.webp` (L2, in `riferimenti/luoghi/`) | Cucina vecchiotta e pulitissima, lavello sotto la finestra | L1 |
 | | `d28_a1_abito_sobrio.webp` | Sara allo specchio della camera, abito blu col collo alto, cardigan sul braccio, si mette un orecchino | `casa_camera_mattina.webp`, Sara |
 | | `d28_a1_abito_14.webp` | Stessa posa, l'abito del 14, si liscia la scollatura con mezzo sorriso | A1 sobrio, `ep2/d14_04_vestito.webp`, Sara |
@@ -83,7 +83,7 @@ Ogni prompt va preceduto dalla frase fissa sopra; dove compare «Sara», «Josh�
 > Location reference, no people. The small dining room of a modest, carefully kept suburban house: a table for four with a white tablecloth and a gravy boat, lace curtains at a single window, a wall clock, a glass-fronted cabinet with good china, a door half open on a kitchen. Soft Sunday midday light, pastel palette, everything neat and slightly old-fashioned.
 
 ### L2 · `casa_genitori_cucina.webp`
-> Location reference, no people, same house as the attached dining room. A small old-fashioned kitchen, spotless: a ceramic sink under a window with a potted geranium, a draining rack, tea towels folded on a rail, a radio on the shelf. Afternoon light, pastel palette.
+> Location reference, no people, same house as the attached dining room: the kitchen glimpsed through its open door, with the same light honey-wood cabinets, small white wall tiles, glass jars on the shelves, a trailing plant and a bowl of oranges. A small old-fashioned kitchen, spotless: a ceramic sink under a window with lace café curtains and a potted geranium, a draining rack, tea towels folded on a rail, an old radio on the shelf. Afternoon light, pastel palette.
 
 ### A1 · `d28_a1_abito_sobrio.webp`
 > Late Sunday morning in the couple's bedroom from the reference. Medium shot: Sara stands at the mirror in a navy dress with a high collar and long sleeves, a cardigan over her arm, fastening a small earring, calm and slightly prim. Soft daylight, quiet pastel palette.
