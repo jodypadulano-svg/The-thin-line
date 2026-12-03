@@ -37,6 +37,8 @@
 
 ## Settimana 5 — giorni 29–35 (inizio Episodio 3)
 
+**Giorno 29 — verifica prioritaria di progettazione (03/12/2026, richiesta dell'autore):** prima di proseguire con l'inchiesta giornalistica, ripercorrerla dall'inizio in tutti i rami. Verificare che le scelte di accettazione/rifiuto e le successive diramazioni siano registrate e rispettate correttamente, che indizi, incontri, biglietto minatorio e dialoghi si attivino soltanto quando coerenti con le scelte effettive di Sara, e che non si presuma l'adesione all'inchiesta nei percorsi in cui non è stata scelta. Confrontare pianificazione e implementazione Ren'Py; segnalare le incongruenze prima di decidere le correzioni o nuovi sviluppi. Il sospetto di incongruenze è da verificare, non ancora un errore accertato. Promemoria di lavoro, non evento narrativo né modifica al codice.
+
 | Giorno | Fascia indicativa | Avvenimento | Condizioni / note |
 |---|---|---|---|
 | **29 lun** | Giorno, breve contatto | **Magnus:** propone a Sara di valutare uno pseudonimo per la pubblicazione. | Nuovo 10. Discussione sulla libertà creativa e sulla separazione fra identità pubblica e privata; la decisione spetta a Sara. Sera libera da nuovi eventi fissi. |
