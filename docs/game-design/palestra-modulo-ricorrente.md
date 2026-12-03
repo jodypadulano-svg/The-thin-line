@@ -2,14 +2,13 @@
 
 Decisione approvata dall'autore il 03/12/2026. Regola generale di game design, non scena di Jessica. Da implementare.
 
-Ogni volta che Sara sceglie di andare in palestra dal giorno 29 in poi, la sessione usa un modulo riutilizzabile, articolato in:
+Ogni visita dal giorno 29 usa il seguente modulo ricorrente (chiarimento approvato 03/12):
 
-- Allenamento generico, con conteggio della sessione effettiva.
-- Un evento quotidiano generico a ogni visita, selezionato fra eventi compatibili con lo stato della storia: deve far percepire la palestra come un luogo vivo. Non deve necessariamente coinvolgere Simon o Joanie.
-- Possibilità di allenamento in coppia con Simon se l'intesa è sufficiente. Se il primo allenamento non è ancora avvenuto, mantenere le condizioni già approvate (almeno 8 sessioni e Interest Simon almeno 25); recuperare la prima occasione quando raggiunte le condizioni. Il montaggio del primo allenamento resta unico.
-- Se Sara si è già allenata in coppia con Simon, prevedere un nuovo evento che continui la progressione di quella relazione durante le successive occasioni di allenamento insieme, senza ripetere automaticamente il primo evento.
+1. **Evento quotidiano della palestra**, presente a ogni visita: una piccola situazione che renda vivo il luogo, indipendente dalla progressione di Simon, salvo eventuali eventi speciali compatibili con lo stato del gioco.
+2. **Primo allenamento in coppia**, se non ancora svolto, con almeno 8 sessioni e Interest Simon almeno 25, salvo il blocco dei rifiuti. Proporlo nelle visite utili; il montaggio del primo allenamento resta unico.
+3. **Allenamento effettivo:** se Sara ha già svolto il primo allenamento in coppia e prosegue quel percorso, usare un allenamento progressivo con Simon, di intensità crescente, organizzato per livelli sequenziali. Il livello 1 è il primo sviluppo successivo all'allenamento iniziale; seguono il livello 2, 3 e così via, senza saltare tappe. In assenza dell'allenamento in coppia, utilizzare un allenamento generico da un piccolo ciclo di 3–5 varianti riutilizzabili, sempre le stesse in rotazione. Non ripetere il montaggio iniziale nella stessa visita né negli allenamenti successivi.
 
-La regola si applica a tutte le visite future, non soltanto al giorno 29. Allenamento generico, evento quotidiano e sviluppo con Simon sono componenti distinte, non tre alternative obbligatorie. Le probabilità, le soglie per gli sviluppi successivi, il contenuto del pool casuale e la gestione degli eventi già visti restano da definire. Nessuna modifica al codice con questa nota.
+Registrare una sola sessione effettiva per visita. La palestra senza progressione con Simon non produce automaticamente nuovi contenuti narrativi o ricompense di percorso: la varietà viene dagli eventi quotidiani ed eventuali eventi speciali. Resta il normale conteggio delle sessioni. Numero esatto di varianti generiche (3 o 5), esercizi, soglie dei livelli successivi, condizioni specifiche e contenuto degli eventi ancora da definire. Nessuna modifica al codice con questa nota.
 
 Riferimento: [giorno 25](../narrative/giorno25-scheda-2026-12-01.md).
 
@@ -24,3 +23,5 @@ Tutti i tapis roulant sono occupati. Sara può aspettare che se ne liberi uno op
 - Dopo due rifiuti consecutivi, **avvertire esplicitamente il giocatore prima di confermare il terzo** che rifiutare ancora renderà l'allenamento in coppia indisponibile per tutto il resto della partita. Esempio di testo UI inglese, da rifinire: «If you turn Simon down again, training together will no longer be available for the rest of this playthrough.»
 - Il terzo rifiuto consecutivo attiva un blocco permanente per l'allenamento in coppia nella partita corrente. Non riproporre l'invito, né permettere di aggirare il blocco con una richiesta spontanea di Sara. Non bloccare automaticamente gli altri eventi del percorso di Simon.
 - Nessuna implementazione in questa modifica; la presentazione esatta dell'avviso resta da definire.
+
+Nota dell'autore: il giorno 29 può arrivare al massimo la seconda proposta del primo allenamento in coppia; il blocco al terzo rifiuto riguarda le visite successive. Da rispettare nella progettazione, senza introdurre retroattivamente nuovi inviti.
