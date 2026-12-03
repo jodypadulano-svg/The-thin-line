@@ -495,7 +495,13 @@
         "game/episodio2/ep2_giorno28.rpy",
         "game/episodio2/ep2_flusso.rpy",
         "docs/nsfw/brief/d28_josh.md",
-        "docs/nsfw/brief/d28_sara_sola.md"
+        "docs/nsfw/brief/d28_sara_sola.md",
+        "game/nsfw/d28_josh.rpy",
+        "game/nsfw/d28_sara_sola.rpy",
+        "game/test/test_giorno28.rpy",
+        "game/core/debug.rpy",
+        "game/core/audio.rpy",
+        "game/core/presentazione.rpy"
       ],
       "depends_on": [
         "day-22",
