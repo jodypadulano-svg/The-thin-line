@@ -79,3 +79,8 @@ In `game/episodio2/ep2_giorno22.rpy` («Four Lines»): lettera anonima recapitat
 ## Da decidere prima della sceneggiatura completa
 
 Nome e schede del magnate, del detective e del cold case; nome e simbolo dell'organizzazione; come Nadia riconosce l'importanza dell'agenda, nascondiglio, eventuali terze persone, codice e contenuto; proprietario dell'auto e catena probatoria; versione ufficiale del decesso di Nadia; circostanze e data della morte del detective e suo eventuale incontro con Sara; indizi che fanno sospettare e poi scagionano Magnus; attività di indagine personale; presentazione pubblica indipendente del magnate; ritmo e conseguenze professionali. Nessun dettaglio di questi punti è ancora approvato. Nessuna modifica a Ren'Py con questo aggiornamento.
+
+
+## Aggiornamento di progettazione del 03/12/2026
+
+La [pianificazione dei giorni 29–30](calendario-giorni22-35-2026-11-25.md#Settimana-5--giorni-2935-inizio-Episodio-3) contiene la regola approvata delle tre opzioni, la revisione retrospettiva da effettuare prima di implementare il giorno 29 e le quattro nuove piste concordate (taxi e testimone del vecchio caso il 29; altro quotidiano e albergo il 30). Tale regola prevale sulle proposte tecniche incompatibili di questo documento. Non confondere la registrazione delle decisioni con una revisione o implementazione già completata.
