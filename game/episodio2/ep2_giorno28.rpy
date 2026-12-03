@@ -57,8 +57,8 @@ label ep2_d28_mattina:
         n "The dress from two weeks ago. The one her mother said she should save for an evening."
         sp "It's lunchtime. It's still a nice dress at lunchtime."
     else:
-        $ cg("Sara at the bedroom mirror in a fitted wrap dress, bolder than her usual Sunday clothes, checking herself with quiet confidence", "images/cg/ep2/d28_a1_abito_deciso.webp")
-        n "She tries the navy one, takes it off, and puts on the wrap dress instead. She doesn't ask the mirror's opinion."
+        $ cg("Sara at the bedroom mirror in a fitted black knit dress with a square neckline, bolder than her usual Sunday clothes, checking herself with quiet confidence", "images/cg/ep2/d28_a1_abito_deciso.webp")
+        n "She tries the navy one, takes it off, and puts on the black one instead. She doesn't ask the mirror's opinion."
     c "We're going to be late. Your mum'll have started counting the potatoes."
     $ via_cg()
     $ vai("pianerottolo", "The landing — Sunday, 11:40 a.m.")
@@ -80,7 +80,9 @@ label ep2_d28_mattina:
 label ep2_d28_pranzo:
     $ vai("casa_genitori", "Sally and Andrew's — Sunday lunch, 12:30 p.m.")
     $ musica("casa")
-    $ cg("Sunday lunch at Sara's parents': a small dining room with lace curtains, Sally serving at the head of the table, Andrew opposite her, Sara and Josh side by side", "images/cg/ep2/d28_b1_tavola.webp")
+    ## Tre varianti come A1 e A2 (Jody 03/12).
+    $ _abito = "sobrio" if (fatto("ep2_d27_brava_ragazza") or ep2_d28_fascia() == "bassa") else ("14" if ep2_d28_fascia() == "intermedia" else "deciso")
+    $ cg("Sunday lunch at Sara's parents': a small dining room with lace curtains, Sally serving at the head of the table, Andrew opposite her, Sara and Josh side by side", "images/cg/ep2/d28_b1_tavola_" + _abito + ".webp")
     n "Her parents' dining room hasn't changed since she was nine. The same lace at the window, the same clock that runs four minutes fast because her father once said he liked being early and her mother took him at his word."
     sally "Elbows, Andrew."
     andrew "Sorry, love."

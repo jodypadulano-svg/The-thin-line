@@ -33,7 +33,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 
 ## Abiti
 
-- **Sara, mattina e pranzo** (stesso abito per A1, B1–C2, E1–E4): fascia bassa o «brava ragazza» → abito blu scuro col collo alto e cardigan; fascia intermedia → **l'abito della domenica del 14** (allegare `ep2/d14_04_vestito.webp`); fascia alta → **abito nero aderente in maglia, scollo quadrato, sopra il ginocchio** (richiama la Sara in nero dello specchio del 27; il vinaccia a portafoglio è già l'abito del 14). **Nel codice B1–C2 ed E1–E4 sono una sola immagine per tutte le fasce:** generarle con l'abito del 14 (intermedio); le varianti per fascia restano un'aggiunta da decidere (vedi domanda in fondo). **Pomeriggio e sera:** maglione crema e jeans del foglio v2. **A letto:** maglietta larga.
+- **Sara, mattina e pranzo** (stesso abito per A1, B1–C2, E1–E4): fascia bassa o «brava ragazza» → abito blu scuro col collo alto e cardigan; fascia intermedia → **l'abito della domenica del 14** (allegare `ep2/d14_04_vestito.webp`); fascia alta → **abito nero aderente in maglia, scollo quadrato, sopra il ginocchio** (richiama la Sara in nero dello specchio del 27; il vinaccia a portafoglio è già l'abito del 14). **Nel codice A1, A2 e B1 hanno tre varianti; B2–C2 ed E1–E4 sono una sola immagine per tutte le fasce:** generarle con l'abito del 14 (intermedio); le varianti per fascia restano un'aggiunta da decidere (vedi domanda in fondo). **Pomeriggio e sera:** maglione crema e jeans del foglio v2. **A letto:** maglietta larga.
 - **Josh:** camicia azzurra e maglione blu per il pranzo; in casa maglietta grigia. **Sally:** camicetta e gonna sobrie, filo di perle. **Andrew:** gilet di lana sopra la camicia.
 
 ## CG
@@ -42,12 +42,12 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 |---|---|---|---|
 | ✅ | `casa_genitori_sala.webp` (L1, in `riferimenti/luoghi/`) | Sala da pranzo piccola e ordinata, tende di pizzo, orologio a muro, tavola per quattro | — |
 | ✅ | `casa_genitori_cucina.webp` (L2, in `riferimenti/luoghi/`) | Cucina vecchiotta e pulitissima, lavello sotto la finestra | L1 |
-| | `d28_a1_abito_sobrio.webp` | Sara allo specchio della camera, abito blu col collo alto, cardigan sul braccio, si mette un orecchino | `casa_camera_mattina.webp`, Sara |
-| | `d28_a1_abito_14.webp` | Stessa posa, l'abito del 14, si liscia la scollatura con mezzo sorriso | A1 sobrio, `ep2/d14_04_vestito.webp`, Sara |
-| | `d28_a1_abito_deciso.webp` | Stessa posa, abito nero aderente in maglia, scollo quadrato, sguardo sicuro | A1 sobrio, Sara |
-| | `d28_a2_scatoloni_sobrio.webp`, `_14.webp`, `_deciso.webp` (una per abito, come A1) | Pianerottolo: due scatoloni chiusi col nastro accanto alla porta verde di Howard; Josh li scavalca con le chiavi in mano, Sara dietro | `pianerottolo.webp`, Josh, Sara |
-| | `d28_b1_tavola.webp` | Pranzo: Sally serve a capotavola, Andrew di fronte, Sara e Josh vicini | L1, Sally, Andrew, Josh, Sara |
-| | `d28_b2_giornalino.webp` | Andrew racconta con le mani alzate, ridendo timido; Sara si copre il viso, Josh piegato dal ridere, Sally lo corregge | B1, Andrew, Sally, Josh, Sara |
+| ✅ | `d28_a1_abito_sobrio.webp` | Sara allo specchio della camera, abito blu col collo alto, cardigan sul braccio, si mette un orecchino | `casa_camera_mattina.webp`, Sara |
+| ✅ | `d28_a1_abito_14.webp` | Stessa posa, l'abito del 14, si liscia la scollatura con mezzo sorriso | A1 sobrio, `ep2/d14_04_vestito.webp`, Sara |
+| ✅ | `d28_a1_abito_deciso.webp` | Stessa posa, abito nero aderente in maglia, scollo quadrato, sguardo sicuro | A1 sobrio, Sara |
+| ✅ | `d28_a2_scatoloni_sobrio.webp`, `_14.webp`, `_deciso.webp` (una per abito, come A1) | Pianerottolo: due scatoloni chiusi col nastro accanto alla porta verde di Howard; Josh li scavalca con le chiavi in mano, Sara dietro | `pianerottolo.webp`, Josh, Sara |
+| ✅ | `d28_b1_tavola_sobrio.webp`, `_14.webp`, `_deciso.webp` (una per abito, come A1) | Pranzo: Sally serve a capotavola, Andrew di fronte, Sara e Josh vicini | L1, Sally, Andrew, Josh, Sara |
+| ✅ | `d28_b2_giornalino.webp` | Andrew racconta con le mani alzate, ridendo timido; Sara si copre il viso, Josh piegato dal ridere, Sally lo corregge | B1, Andrew, Sally, Josh, Sara |
 | | `d28_c1_lavello.webp` | Sara e Sally al lavello, maniche arrotolate, Sara con lo strofinaccio | L2, Sally, Sara |
 | | `d28_c2_sally_guarda.webp` | **Solo fascia alta.** Sally si gira a guardare Sara davvero, un piatto bagnato dimenticato in mano; non disapprova, quasi curiosa | C1, Sally, Sara |
 | | `d28_d1_scrive_gentile.webp` | **Brava ragazza.** Sara alla scrivania, pagina ordinata, espressione un po' dubbiosa | `casa_soggiorno_sera.webp`, Sara |
@@ -97,7 +97,7 @@ Ogni prompt va preceduto dalla frase fissa sopra; dove compare «Sara», «Josh�
 ### A2 · `d28_a2_scatoloni_sobrio.webp` · `_14` · `_deciso`
 > The building's landing from the reference, late morning. Two closed cardboard boxes sealed with brown tape are stacked against the wall beside a green apartment door. Josh, car keys in hand, steps round them with exaggerated care, mouth open in a sigh; Sara behind him in her Sunday dress and coat, amused. Nobody else; the green door is shut.
 
-### B1 · `d28_b1_tavola.webp`
+### B1 · `d28_b1_tavola_sobrio.webp` · `_14` · `_deciso`
 > Sunday lunch in the dining room of the attached reference. Wide shot of the table for four: Sally at the head serving roast with precise movements, Andrew opposite her with his elbows just lifted off the table, Sara and Josh side by side. The wall clock and lace curtains visible. Warm midday light, gentle and ordinary.
 
 ### B2 · `d28_b2_giornalino.webp`
@@ -180,5 +180,5 @@ Ogni prompt va preceduto dalla frase fissa sopra; dove compare «Sara», «Josh�
 Dal codice (`D28_VOLTI`): Josh `ep2/d23_g2_josh`, Simon `ep1/d2_14_simon_sorride`, Jacob `ep2/d19_23_jacob`, Darius `ep2/d14_09_caffe_darius`, Daniel `ep1/d13_10c_daniel_pp`, Joanie `ep1/d2_15_joanie_sussurra`, Magnus `ep1/d13_08_magnus`, Howard `ep2/howard_aiuto_normale`, Barbara `ep1/d1_04c_barbara_ride`, Hugo `ep2/d26_g1_hugo`, Roberta `ep1/d1_05b_roberta_sguardo`, Jessica `ep1/d1_06c_jessica_sognante`, Mark `ep2/d16_03_arrivo_mark`, Samantha e Andrew `ep2/d14_02_tavola`, Sally `ep2/d14_06_cucina`, Tess `ep2/d27_c1_tess`, Emma `ep1/d3_18_emma`, Dawn `ep2/d22_b2_dawn_arriva`. Oggi si mostrano intere; il ritaglio sul volto si aggiunge nel codice quando Jody avrà scelto le aree.
 
 ## Da decidere con Jody
-- B1–C2 ed E1–E4 con l'abito della fascia (tre varianti ciascuna) o un solo abito per tutti (oggi l'intermedio)?
+- B2–C2 ed E1–E4 con l'abito della fascia (tre varianti ciascuna) o un solo abito per tutti (oggi l'intermedio)?
 - Volti: va bene mostrare le CG intere, o preferisci che li ritagli sul volto (con zoom come gli «sguardi»)?
