@@ -59,7 +59,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 | ✅ | `d28_e4_rassicura.webp` | Sara in ginocchio dietro Josh, le braccia sulle sue spalle, guancia contro la sua, sorride; la mano di lui sul suo polso | E3, Josh, Sara |
 | ✅ | `d28_e4_delusa.webp` | Sara seduta contro la testiera col lenzuolo al petto, guarda il soffitto; Josh si rimette la camicia ai piedi del letto | E3, Josh, Sara |
 | ✅ | `d28_f1_sola.webp` | Sara sola sul letto nella luce blu della sera, lenzuola sfatte, occhi socchiusi, sorriso privato | E1, Sara |
-| | `d28_f2_sara_sola.webp` | **18+, montaggio.** Sara sola si dà piacere sotto il lenzuolo, testa all'indietro sul cuscino, occhi chiusi, sorride; sensuale, illustrato (§7: sorride, nessun disagio) | F1, Sara |
+| ✅ | `d28_f2_sara_sola.webp` | **18+, montaggio.** Sara sola si dà piacere sotto il lenzuolo, testa all'indietro sul cuscino, occhi chiusi, sorride; sensuale, illustrato (§7: sorride, nessun disagio) | F1, Sara |
 | ✅ | `d28_f3_dopo.webp` | Dopo: Sara sdraiata sui cuscini, accaldata, ride piano col braccio sugli occhi | F1, Sara |
 | ✅ | `d28_g1_cena.webp` | Cucina di sera: Sara e Josh a tavola, pasta semplice, radio bassa, chiacchierano tranquilli | `casa_cucina.webp`, Josh, Sara |
 | ✅ | `d28_g2_film.webp` | Divano al buio sotto una coperta, la luce della TV sui volti; Josh guarda di lato Sara per vedere se riconosce il film | `casa_soggiorno_sera.webp`, Josh, Sara |
