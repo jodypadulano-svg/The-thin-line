@@ -6,7 +6,7 @@ init python:
     discorso("ex_t2", "ex", ESTRANEI, argomento="What I said to you", se="fatto('ep2_d19_detto_tradimento')")
     discorso("ex_t3", "ex", ESTRANEI, argomento="One song", se="fatto('ep2_d19_ballo_jacob')")
     discorso("ex_t4", "ex", ESTRANEI, argomento="Eleven coffees", se="fatto('ep2_d19_jacob_risata')")
-    discorso("ex_t5", "ex", ESTRANEI, argomento="Guess who I ran into", se="giorno in (27, 28) and fatto('ep2_d27_tess')", scade="giorno > 28")
+    discorso("ex_t5", "ex", ESTRANEI, argomento="Guess who I ran into", se="27 <= giorno <= 30 and fatto('ep2_d27_tess')", scade="giorno > 30")
     discorso("ex_c1", "ex", COMPLICI, flirt=True)
     discorso("ex_c2", "ex", COMPLICI, flirt=True)
     discorso("ex_d1", "ex", INTIMI, flirt=True)

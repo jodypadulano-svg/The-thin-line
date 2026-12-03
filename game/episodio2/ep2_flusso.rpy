@@ -19,4 +19,17 @@ label ep2_inizio:
     call ep2_d25
     call ep2_d26
     call ep2_d27
+    call ep2_d28
+    call ep2_d28_montaggio
+    jump ep2_fine
+
+
+## Fine dell'Episodio 2 (giorno 28): il taglio a nero del monitor chiude l'episodio, senza teaser
+## (Jody, 03/12). Il salvataggio porta le scelte nell'Episodio 3.
+label ep2_fine:
+    $ musica(None, dissolvenza=0)
+    $ luogo_corrente = ""
+    scene bg nero with fade
+    n "{size=+20}End of Episode 2{/size}"
+    n "Thank you for playing. Keep your save to carry your choices into Episode 3."
     return

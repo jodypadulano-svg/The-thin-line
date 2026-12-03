@@ -114,7 +114,7 @@ Per il 22–24 valgono anche le condizioni e gli incontri dinamici della [scheda
 |  | Sera | Palestra | Simon | ★ **Dopo l'allenamento:** Andare a casa → Simon +2 · 🔒 Corr 15 Restare dopo la chiusura → Simon +5, Corr +3, Susp +1 |
 | **26 Ven** | Sera | Howard ha visto Sara uscire elegante mercoledì, **solo se è uscita** (I19): se Interest Howard 5+, tace e lo fa capire a Sara; altrimenti lo dice a Josh «per caso» | Howard, Josh | **Esito (non sceglie il giocatore):** Howard tace → Howard +2 · Howard parla a Josh → Susp +3<br>**Dopo:** Serata a casa → — · Aiutare Howard a sistemare la cucina → Howard +2 |
 | **27 Sab** | Sera | Uscita a quattro con Joanie e Mark; Mark tranquillizza Josh (I13) | Joanie, Mark, Josh | **Effetto di Mark (automatico):** Josh si calma → Susp -3<br>**In bagno con Joanie:** Parlare d'altro → — · Raccontarle di Jacob → Joanie +2, Corr +1 |
-| **28 Dom** | Sera | Finale dell'Episodio 2: se Susp 8+, Josh le chiede del telefono; altrimenti Magnus la invita nella sua villa | Josh / Magnus | ★ **Se c'è il confronto:** Mentire bene → Corr +2 · Confessare una parte → Josh -2, Susp -5 |
+| **28 Dom** | Giornata | **Superato (28/11 e 03/12):** confronto spostato al giorno 42, villa di Magnus verso il 65. Pranzo dai genitori di Sara, intimità mancata, film e montaggio finale: vedi la [scheda del 28](narrative/giorno28-scheda-2026-12-03.md) | Josh, Sally, Andrew | Vedi scheda |
 
 ## 6. Valori a fine mese (calcolati)
 

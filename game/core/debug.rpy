@@ -392,3 +392,28 @@ label debug_d27:
     call ep2_d27
     $ renpy.notify("DEBUG: fine del giorno 27")
     return
+
+## Dalla console: jump debug_d28
+## Giorno 28 nel ramo più ricco: Corruption alta (pranzo «alta»), inchiesta accettata e ancora attiva
+## (biglietto, Josh chiede di smettere), Barbara informata, Daniel sopra 25, Josh consolato il 22,
+## «non come prima» il 27, Suspicion 3. Poi il montaggio e la fine dell'episodio.
+label debug_d28:
+    python:
+        debug_azzera_stato()
+        episodio = 2
+        for _f in ("ep2_d22_inchiesta_accettata", "ep2_d26_busta_detta_barbara", "ep2_d22_consola_josh",
+                   "ep2_d27_josh_non_come_prima", "ep2_d27_tess"):
+            segna(_f)
+        sara_corruption = 45
+        josh_suspicion = 3
+        interest_josh = 45
+        for _k, _v in (("daniel", 30), ("ex", 22), ("simon", 15), ("amico", 10), ("editore", 12),
+                       ("capa", 8), ("howard", 25), ("amica", 24)):
+            percorso(_k).incontrato = True
+            percorso(_k).interest = _v
+            if _k not in rubrica:
+                rubrica.append(_k)
+    call ep2_d28
+    call ep2_d28_montaggio
+    $ renpy.notify("DEBUG: fine del giorno 28")
+    return

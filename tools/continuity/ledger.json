@@ -423,7 +423,6 @@
           "condition": "percorso aperto e (Interest >= 20 o ep2_d24_appuntamento / ep2_d31_appuntamento == chiave); Barbara solo con sara_stagista; Howard col Complesso: -10 grigio",
           "producer": "day-27",
           "consumers": [
-            "day-28 (da scrivere)",
             "episodio 3"
           ],
           "source": "docs/decisioni.md (Giorno 27 02/12)"
@@ -433,7 +432,7 @@
           "condition": "sempre, testo secondo interest_josh",
           "producer": "day-27",
           "consumers": [
-            "day-28 (sorpresa di Josh)"
+            "day-28 (film, ep2_d27_josh_non_come_prima)"
           ],
           "source": "docs/decisioni.md (Giorno 27 02/12)"
         },
@@ -442,7 +441,7 @@
           "condition": "specchio, sempre",
           "producer": "day-27",
           "consumers": [
-            "day-28",
+            "day-28 (abito e fasce del pranzo)",
             "soglie SOGLIA_CORRUPTION"
           ],
           "source": "docs/decisioni.md (Giorno 27 02/12)"
@@ -459,7 +458,7 @@
         },
         {
           "fact": "ex_t5 «Guess who I ran into», ep2_d27_detto_jacob ([caldo] Jacob +1)",
-          "condition": "giorno in (27, 28) e ep2_d27_tess; scade dopo il 28",
+          "condition": "27 <= giorno <= 30 e ep2_d27_tess; scade dopo il 30 (Jody 03/12: il 28 niente telefono)",
           "producer": "phone-ex",
           "consumers": [],
           "source": "tools/telefono/ex.txt"
@@ -469,7 +468,7 @@
           "condition": "josh_suspicion > 0; scuse per il 24 se ep2_d24_mark_parla",
           "producer": "day-27",
           "consumers": [
-            "day-28 (confronto se Suspicion >= 8)"
+            "day-42 (confronto, soglia da rivedere)"
           ],
           "source": "docs/decisioni.md (I13; Giorno 27 02/12)"
         },
@@ -489,6 +488,86 @@
         }
       ],
       "review": "mapped 02/12/2026"
+    },
+    {
+      "id": "day-28",
+      "files": [
+        "game/episodio2/ep2_giorno28.rpy",
+        "game/episodio2/ep2_flusso.rpy",
+        "docs/nsfw/brief/d28_josh.md",
+        "docs/nsfw/brief/d28_sara_sola.md"
+      ],
+      "depends_on": [
+        "day-22",
+        "day-26",
+        "day-27",
+        "phone-ex"
+      ],
+      "facts": [
+        {
+          "fact": "ep2_d28_sally_fascia / ep2_d28_sally_risposta (minimizza/scherza/apre), ep2_d28_sally_aperta (Confidence +1)",
+          "condition": "fasce Corruption <20 / 20-39 / >=40; nessun indizio su Hugo",
+          "producer": "day-28",
+          "consumers": [
+            "episodio 3 (Sally, I7)"
+          ],
+          "source": "docs/narrative/giorno28-scheda-2026-12-03.md"
+        },
+        {
+          "fact": "ep2_d28_penelope_quill",
+          "condition": "sempre (giornalino d'infanzia firmato con un nome inventato)",
+          "producer": "day-28",
+          "consumers": [
+            "day-29 (pseudonimo di Magnus, da scrivere)"
+          ],
+          "source": "scheda del 28"
+        },
+        {
+          "fact": "ep2_d28_busta_detta_josh (Josh +1) / ep2_d28_busta_taciuta; ep2_d28_josh_chiede_smettere",
+          "condition": "solo con ep2_d22_inchiesta_accettata; richiesta di smettere solo se l'inchiesta non e' abbandonata",
+          "producer": "day-28",
+          "consumers": [
+            "day-29",
+            "day-30 (cena)"
+          ],
+          "source": "decisioni 28 (29/11); Q&A 03/12"
+        },
+        {
+          "fact": "ep2_d28_motivo_josh (busta/daniel), ep2_d28_intimita (rassicura: Josh +3 / delusa: Josh -3, Corruption +1)",
+          "condition": "sempre; Josh non raggiunge l'erezione in tutti i rami",
+          "producer": "day-28",
+          "consumers": [
+            "day-42 (confronto)"
+          ],
+          "source": "decisioni 28 (29/11); Q&A 03/12"
+        },
+        {
+          "fact": "ep2_d28_pensa (chiave o nessuno): Interest +5; Hugo +5 nascosto; personaggi senza percorso nessun effetto",
+          "condition": "Sara da sola dopo l'intimita'",
+          "producer": "day-28",
+          "consumers": [],
+          "source": "Q&A 03/12"
+        },
+        {
+          "fact": "scatoloni accanto alla porta di Howard",
+          "condition": "sempre, Howard non compare",
+          "producer": "day-28",
+          "consumers": [
+            "day-30 (pianerottolo, da scrivere)"
+          ],
+          "source": "scheda del 28"
+        },
+        {
+          "fact": "monitor in diretta sulla camera di Sara (cliffhanger), Magnus e la foto cerchiata",
+          "condition": "sempre; chi guarda non si mostra",
+          "producer": "day-28",
+          "consumers": [
+            "episodio 3 (mistero della telecamera)"
+          ],
+          "source": "decisioni 28 (29/11)"
+        }
+      ],
+      "review": "mapped 03/12/2026"
     },
     {
       "id": "inquiry-grid",

@@ -25,6 +25,7 @@ image bg negozio = Solid("#2b2428")
 image bg casa_joanie = Solid("#2b2026")
 image bg strip_club = Solid("#2b1620")
 image bg casa_editrice = Solid("#241f1a")
+image bg casa_genitori = Solid("#2b2624")   ## casa di Sally e Andrew (giorno 28)
 
 
 ## Cartello del luogo (in alto a sinistra) -------------------------------------

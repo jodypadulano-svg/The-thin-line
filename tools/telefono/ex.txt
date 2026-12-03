@@ -122,7 +122,7 @@
 < yeah. it's always only something
 < night
 
-@ ex_t5 | ESTRANEI | Guess who I ran into | giorno in (27, 28) and fatto('ep2_d27_tess') | giorno > 28
+@ ex_t5 | ESTRANEI | Guess who I ran into | 27 <= giorno <= 30 and fatto('ep2_d27_tess') | giorno > 30
 > Guess who I ran into at the market.
 ---
 < go on

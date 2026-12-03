@@ -32,8 +32,8 @@
 | **27 sab** | Mattina | **Hugo:** chiede direttamente a Sara un piccolo favore, anziché rivolgersi a Josh. | Nuovo 7. Evento quotidiano, senza sottintesi romantici; natura del favore da definire. |
 | 27 | Pomeriggio | **Jacob:** Sara incontra casualmente una vecchia conoscenza comune che crede che lei e Jacob stiano ancora insieme. | Nuovo 8. Sblocca un argomento telefonico temporaneo, anche nel registro neutro; Sara può raccontare l'episodio senza flirt o non raccontarlo. Jacob può leggere l'iniziativa come un segnale che lei pensa ancora a lui; ciò non determina l'interesse reale di Sara. |
 | 27 | Sera | Uscita a quattro con Joanie e Mark; Mark tranquillizza Josh. | Preesistente; adattare il dialogo ai fatti. |
-| **28 dom** | Pomeriggio | **Josh:** organizza una sorpresa romantica legata al loro primo appuntamento. | Nuovo 9. Spostato qui per salvaguardare la serata libera del 22 (poi sostituita dal mercoledì di Josh). Reazioni e dettagli da sviluppare in base al rapporto. |
-| 28 | Sera | Finale Episodio 2: confronto di Josh sul telefono se Suspicion è alta, altrimenti invito di Magnus alla villa. | Preesistente, da verificare quando si scriverà il finale. L'invito non equivale ad accettazione. |
+| **28 dom** | Sera, dopo cena | **Josh:** organizza una sorpresa romantica legata al loro primo appuntamento: **(03/12) diventa il film del primo appuntamento dopo cena** ([scheda del 28](giorno28-scheda-2026-12-03.md)). | Nuovo 9. Spostato qui per salvaguardare la serata libera del 22 (poi sostituita dal mercoledì di Josh). Reazioni e dettagli da sviluppare in base al rapporto. |
+| 28 | Sera | ~~Finale Episodio 2: confronto di Josh sul telefono se Suspicion è alta, altrimenti invito di Magnus alla villa.~~ **Superato (28/11):** confronto al 42, villa verso il 65; finale con montaggio e monitor. | Preesistente, da verificare quando si scriverà il finale. L'invito non equivale ad accettazione. |
 
 ## Settimana 5 — giorni 29–35 (inizio Episodio 3)
 

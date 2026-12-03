@@ -4,6 +4,17 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 28 · Scheda approvata (Jody, 03/12/2026)
+
+**Stato: scheda [giorno28-scheda-2026-12-03.md](narrative/giorno28-scheda-2026-12-03.md) chiusa nel Q&A del 03/12; codice scritto il 03/12 in `ep2_giorno28.rpy` (`call ep2_d28` e `call ep2_d28_montaggio` in `ep2_flusso.rpy`, poi `ep2_fine`), sfondo `casa_genitori`, `jump debug_d28`, test `giorno28` (non eseguito), brief [d28_josh](nsfw/brief/d28_josh.md) e [d28_sara_sola](nsfw/brief/d28_sara_sola.md), ledger `day-28`. Inquadrature, canzone `chiusura_ep2` (testo da proporre) e video del monitor da fare.** Titolo «Sunday Best». Le righe [PROPOSTA] della scheda non passate dal Q&A (scatoloni, Penelope Quill, battute di Sally, regia del monitor) sono nel codice come bozza, da confermare.
+- **Pranzo dai genitori di Sara:** fasce di Corruption < 20 / 20–39 / ≥ 40, anche per l'abito della mattina (con «brava ragazza» sempre sobrio). In cucina Sally: minimizzare e scherzare nessun effetto, aprirsi Confidence +1. Nessun indizio su Hugo.
+- **Romanzo:** CG e due righe secondo lo specchio del 27; riscrittura ancora rinviata.
+- **Biglietto** (solo con l'inchiesta accettata): dirlo Josh +1; con l'inchiesta attiva Josh le chiede di smettere, senza scelta. Tacerlo nessun effetto.
+- **Intimità:** Josh non ci riesce in tutti i rami (motivo: la busta o la riunione del 22 con Daniel). Rassicurarlo (Josh 30) Josh +3 · disappunto Josh −3, Corruption +1. Parte esplicita in LM Studio: preliminari orali, Sara lo prende in mano, nessuna erezione; poi Sara da sola. A chi pensa: [nome_compagno], nessuno o un nome scritto a tastiera; +5 a quella persona (Hugo nascosto; personaggi senza percorso solo il volto; nomi sconosciuti ripetono la domanda); montaggio alternato Sara / volto con CG esistenti, sempre più veloce.
+- **Cena e film** del primo appuntamento (recupera la sorpresa di Josh, Nuovo 9). Niente mercoledì 24. **Niente telefono il 28**; `ex_t5` resta aperto fino al 30.
+- **Epilogo:** Sara si addormenta, poi montaggio con Magnus per primo (foto cerchiata), Jacob, Darius (*The Quiet Room*), Daniel al piano muto, Roberta, Joanie e Simon; video del monitor in diretta; canzone nuova con testo che continua sul video. Niente teaser.
+- **Umiliazione di Josh:** è la riunione del 22 (scheda di D&D letta da Daniel), non una serata di D&D.
+
 ### Giorno 27 · Scheda approvata (Jody, 02/12/2026)
 
 **Stato: scheda [giorno27-scheda-2026-12-02.md](narrative/giorno27-scheda-2026-12-02.md) approvata nel Q&A del 02/12; codice scritto il 02/12 in `ep2_giorno27.rpy` (`call ep2_d27` in `ep2_flusso.rpy`), argomento `ex_t5` in `tools/telefono/ex.txt` (inserito a mano in `argomenti_ex.rpy` per non perdere le correzioni del file generato), `jump debug_d27`, test `giorno27` (4 su 4 passati il 03/12), ledger `day-27`; [inquadrature](prompt-immagini/inquadrature-giorno-27.md) con 15 CG fatte il 03/12 (nuovo riferimento `riferimenti/attori/tess_acquerello_riferimento.webp`).** Titolo «Double Exposure». Nei flash Darius è incluso fra gli otto percorsi (scheda approvata), anche se il piano del 28/11 non lo nominava.
