@@ -24,14 +24,17 @@ init python:
                 return percorso
         return None
 
-    def musica(nome, dissolvenza=1.5):
+    def musica(nome, dissolvenza=1.5, loop=True, da=None):
+        """loop=False per le canzoni di chiusura; da=secondi per partire a metà brano."""
         if nome is None:
             renpy.music.stop(channel="music", fadeout=dissolvenza)
             return
         f = _file_audio("musica", nome)
         if f:
-            renpy.music.play(f, channel="music", loop=True, fadeout=dissolvenza,
-                             fadein=dissolvenza, if_changed=True)
+            if da is not None:
+                f = "<from %.2f>%s" % (da, f)
+            renpy.music.play(f, channel="music", loop=loop, fadeout=dissolvenza,
+                             fadein=dissolvenza, if_changed=(da is None))
 
     def ambiente(nome, dissolvenza=1.0):
         if nome is None:

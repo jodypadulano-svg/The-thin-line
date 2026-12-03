@@ -15,6 +15,7 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 - **Epilogo:** Sara si addormenta, poi montaggio con Magnus per primo (foto cerchiata), Jacob, Darius (*The Quiet Room*), Daniel al piano muto, Roberta, Joanie e Simon; video del monitor in diretta; canzone nuova con testo che continua sul video. Niente teaser.
 - **Aspetto di Sally (03/12):** nuovo riferimento `sally_acquerello_riferimento.webp`, sostituisce il candidato; Sara ha preso dalla madre (seno molto grande, figura formosa). Dettagli in [madre-sara.md](personaggi/madre-sara.md).
 - **Parete di Magnus (03/12):** non più un'unica foto: tante foto in bianco e nero, tutte sfocate; l'unica a fuoco e a colori è quella di Sara, cerchiata di rosso (M1–M2).
+- **Canzone di chiusura (03/12):** non malinconica (niente copia dell'Episodio 1); «Episode II» di Jody, 2:31, una volta sola. Montaggio allungato a ~132 s (Daniel resta breve, 12 s) e sincronizzato perché il brano finisca durante il video del monitor (15 s).
 - **Umiliazione di Josh:** è la riunione del 22 (scheda di D&D letta da Daniel), non una serata di D&D.
 
 ### Giorno 31 · Secondi appuntamenti (03/12/2026)

@@ -462,26 +462,44 @@ screen salta_epilogo_ep2():
         text_hover_color "#ffffff"
         action Jump("ep2_d28_montaggio_fine")
 
+init python:
+    ## Secondo del brano a cui deve partire il nero prima del video: 151,5 s di canzone,
+    ## 2,5 s di nero e il video di 15 s, così la canzone finisce verso il 13° secondo del video.
+    D28_CANZONE_VIDEO = 136.0
+
+    def ep2_d28_attendi_canzone():
+        pos = renpy.music.get_pos("music")
+        if pos is not None and pos < D28_CANZONE_VIDEO:
+            renpy.pause(min(D28_CANZONE_VIDEO - pos, 20.0), hard=True)
+
+    def ep2_d28_riallinea_canzone():
+        pos = renpy.music.get_pos("music")
+        if pos is None or pos < D28_CANZONE_VIDEO - 6.0:
+            musica("chiusura_ep2", dissolvenza=1.0, loop=False, da=D28_CANZONE_VIDEO)
+
 label ep2_d28_montaggio:
     $ luogo_corrente = ""
     scene bg nero with fade
-    $ musica("chiusura_ep2")
+    ## «Episode II» (Mureka, 2:31, Jody 03/12): suona una volta sola e deve finire durante il video
+    ## del monitor (15 s). I quadri durano in tutto ~132 s; ep2_d28_attendi_canzone corregge lo scarto.
+    $ musica("chiusura_ep2", loop=False)
     call inizio_retroscena
     show screen salta_epilogo_ep2
-    $ quadro("Magnus alone in his dim study at night, standing very still in front of a wall of blurred black-and-white photographs, looking at it with an almost predatory stare", "images/cg/ep2/d28_m1_magnus_parete.webp", "destra")
-    $ renpy.pause(7.0, hard=True)
-    $ quadro("Close-up: among blurred black-and-white photographs, the only sharp one in colour is Sara's, circled in red marker", "images/cg/ep2/d28_m2_foto_cerchiata.webp", "sinistra", 5.0)
-    $ renpy.pause(5.0, hard=True)
-    $ quadro("Jacob driving alone at night, city lights sliding over his face through the windscreen", "images/cg/ep2/d28_m3_jacob_guida.webp", "destra")
-    $ renpy.pause(8.0, hard=True)
-    $ quadro("Darius at home in an armchair under a reading lamp, reading a paperback, The Quiet Room, a mug beside him", "images/cg/ep2/d28_m4_darius_legge.webp", "sinistra")
-    $ renpy.pause(8.0, hard=True)
-    $ quadro("Daniel alone in his villa at night playing the grand piano with virtuosity and abandon, eyes closed, sleeves rolled up", "images/cg/ep2/d28_m5_daniel_piano.webp", "destra", 10.0)
-    $ renpy.pause(10.0, hard=True)
-    $ quadro("Roberta at night in her bedroom, serenely unbuckling a leather collar from her neck and laying it on the bedside table, reaching for the lamp", "images/cg/ep2/d28_m6_roberta_collare.webp", "sinistra")
-    $ renpy.pause(8.0, hard=True)
-    $ quadro("Joanie and Simon together in the empty gym after hours, an intimate moment under a single light", "images/cg/ep2/d28_m7_joanie_simon.webp", "destra")
-    $ renpy.pause(8.0, hard=True)
+    $ quadro("Magnus alone in his dim study at night, standing very still in front of a wall of blurred black-and-white photographs, looking at it with an almost predatory stare", "images/cg/ep2/d28_m1_magnus_parete.webp", "destra", 22.0)
+    $ renpy.pause(22.0, hard=True)
+    $ quadro("Close-up: among blurred black-and-white photographs, the only sharp one in colour is Sara's, circled in red marker", "images/cg/ep2/d28_m2_foto_cerchiata.webp", "sinistra", 14.0)
+    $ renpy.pause(14.0, hard=True)
+    $ quadro("Jacob driving alone at night, city lights sliding over his face through the windscreen", "images/cg/ep2/d28_m3_jacob_guida.webp", "destra", 21.0)
+    $ renpy.pause(21.0, hard=True)
+    $ quadro("Darius at home in an armchair under a reading lamp, reading a paperback, The Quiet Room, a mug beside him", "images/cg/ep2/d28_m4_darius_legge.webp", "sinistra", 21.0)
+    $ renpy.pause(21.0, hard=True)
+    $ quadro("Daniel alone in his villa at night playing the grand piano with virtuosity and abandon, eyes closed, sleeves rolled up", "images/cg/ep2/d28_m5_daniel_piano.webp", "destra", 12.0)
+    $ renpy.pause(12.0, hard=True)
+    $ quadro("Roberta at night in her bedroom, serenely unbuckling a leather collar from her neck and laying it on the bedside table, reaching for the lamp", "images/cg/ep2/d28_m6_roberta_collare.webp", "sinistra", 21.0)
+    $ renpy.pause(21.0, hard=True)
+    $ quadro("Joanie and Simon together in the empty gym after hours, an intimate moment under a single light", "images/cg/ep2/d28_m7_joanie_simon.webp", "destra", 21.0)
+    $ renpy.pause(21.0, hard=True)
+    $ ep2_d28_attendi_canzone()
     hide screen salta_epilogo_ep2
     call fine_retroscena
 
@@ -489,6 +507,8 @@ label ep2_d28_montaggio_fine:
     hide screen salta_epilogo_ep2
     if in_retroscena:
         call fine_retroscena
+    ## Con «Skip epilogue» la canzone salta al suo finale, così chiude comunque sul video.
+    $ ep2_d28_riallinea_canzone()
     $ via_cg()
     scene bg nero with fade
     $ renpy.pause(1.5, hard=True)
@@ -498,7 +518,7 @@ label ep2_d28_montaggio_fine:
         $ filmato("images/video/ep2/d28_monitor_live.webm", stop_music=False)
     else:
         $ cg("A dark room; the only light is a monitor showing a grainy live feed from a high corner of Sara's bedroom: Sara asleep in her bed, breathing, turning in her sleep", "images/video/ep2/d28_monitor_live.webm")
-        $ renpy.pause(4.0, hard=True)
+        $ renpy.pause(15.0, hard=True)
         $ via_cg()
     scene bg nero
     $ musica(None, dissolvenza=4.0)
