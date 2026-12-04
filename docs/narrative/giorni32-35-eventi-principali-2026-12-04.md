@@ -5,7 +5,7 @@ Stato: schema narrativo, non implementazione. «Master» nella richiesta corrisp
 ## Giovedì 32
 - Le attività d'inchiesta seguono le regole modulari già stabilite.
 - **Pausa pranzo — varianti mutuamente esclusive:** se Sara è uscita con Jacob mercoledì 31 sera, Daniel le chiede un parere professionale; se NON è uscita con Jacob, evento relativo a Jacob, da sviluppare. Evitare un incontro con Jacob immediatamente dopo l'uscita del mercoledì.
-- Durante la giornata è previsto un **award** (definizione e collocazione precisa da chiarire).
+- **Durante la giornata — Howard:** prosecuzione del suo percorso, secondo lo step effettivamente raggiunto e le condizioni già stabilite, senza ripetere o saltare tappe.
 - **Sera:** possibile appuntamento con Joanie, solo se Sara NON è uscita con Joanie mercoledì 31 e se le altre condizioni del percorso sono soddisfatte. Non duplicare un appuntamento in serate consecutive.
 
 ## Venerdì 33
