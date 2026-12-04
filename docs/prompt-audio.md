@@ -318,3 +318,4 @@ Of the girl I'm training for
 | `applausi_jazz` | G24, fine della canzone | *Applauso caldo di una trentina di persone in un piccolo club.* ✅ |
 | `carta_hamburger` | G24, Simon | *Sacchetto di carta e hamburger scartato all'aperto.* ✅ |
 | `serranda` | Jacob #1, uscita | *Serranda metallica abbassata a mano, il colpo finale, il lucchetto.* ✅ |
+| `gemito_sara` | G28, culmine di Sara da sola (con la CG F2b) | *A young woman's breathy moan of pleasure, rising and catching, ending in a short delighted cry that melts into a soft breathless laugh. Intimate, close, warm, joyful, no words, no music, 3 seconds.* (Jody 04/12) ✅ |

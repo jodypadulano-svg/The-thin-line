@@ -184,7 +184,8 @@
     {
       "id": "day-19",
       "files": [
-        "game/episodio2/ep2_giorno19.rpy"
+        "game/episodio2/ep2_giorno19.rpy",
+        "game/nsfw/d19_the_wink.rpy"
       ],
       "depends_on": [
         "day-17",

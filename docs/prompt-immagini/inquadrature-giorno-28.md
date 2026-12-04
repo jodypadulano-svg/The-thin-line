@@ -1,7 +1,7 @@
 # Inquadrature del giorno 28 — «Sunday Best»
 
 Decisioni: [registro](../decisioni.md), «Giorno 28» (03/12); [scheda](../narrative/giorno28-scheda-2026-12-03.md). Codice: `game/episodio2/ep2_giorno28.rpy`.
-**30 CG nuove, 2 riferimenti di luogo nuovi, 1 video. Fatte: 0/30 CG, 2/2 riferimenti (L2 il 03/12: stessa lampada a cupola della sala, tavolino con due sedie a sinistra; L1 il 03/12: tavola apparecchiata per sei, la cucina si intravede dalla porta con mobili di legno chiaro e piastrelle bianche).** Ogni giocata vede solo una parte: un solo abito della mattina (A1), C2 solo con Corruption ≥ 40, uno fra D1 «gentile» e «audace», D2–D3 solo con il biglietto (D3 solo se Sara lo racconta), uno fra E4 «rassicura» e «delusa», G3 solo senza «non come prima». Il montaggio della masturbazione riusa i **volti già esistenti** (Jody 03/12, elenco in fondo): nessuna CG nuova per quelli. Il montaggio finale (M1–M7) è per tutti.
+**35 CG nuove (5 aggiunte il 04/12: E2a–E2d nella scena con Josh, F2b il culmine), 2 riferimenti di luogo nuovi, 1 video. Fatte: 0/30 CG, 2/2 riferimenti (L2 il 03/12: stessa lampada a cupola della sala, tavolino con due sedie a sinistra; L1 il 03/12: tavola apparecchiata per sei, la cucina si intravede dalla porta con mobili di legno chiaro e piastrelle bianche).** Ogni giocata vede solo una parte: un solo abito della mattina (A1), C2 solo con Corruption ≥ 40, uno fra D1 «gentile» e «audace», D2–D3 solo con il biglietto (D3 solo se Sara lo racconta), uno fra E4 «rassicura» e «delusa», G3 solo senza «non come prima». Il montaggio della masturbazione riusa i **volti già esistenti** (Jody 03/12, elenco in fondo): nessuna CG nuova per quelli. Il montaggio finale (M1–M7) è per tutti.
 
 Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del giorno 24](inquadrature-giorno-24.md#come-si-lavora-vale-per-qualunque-assistente): una immagine alla volta, riferimenti allegati in ordine, percentuale a ogni immagine, niente «adult» né «mature», 16:9 almeno 1344×768, `.webp` in `game/images/cg/ep2/`. Lezioni del 26–27: di notte «light, airy watercolor… NOT a dark digital painting»; Joanie senza lentiggini; «no comic symbols, no manga motion lines».
 
@@ -54,12 +54,17 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 | ✅ | `d28_d1_scrive_audace.webp` | **Altrimenti.** Sara scrive veloce, protesa verso lo schermo, sorpresa delle proprie parole, matita fra i denti | `casa_soggiorno_sera.webp`, Sara |
 | ✅ | `d28_d2_josh_tazze.webp` | **Solo col biglietto.** Josh sulla porta dello studio con due tazze di tè; Sara alla scrivania, la mano sul taccuino chiuso | D1 audace, Josh, Sara |
 | ✅ | `d28_d3_josh_paura.webp` | **Biglietto detto.** Josh seduto sul bordo della scrivania tiene la mano di Sara fra le sue, spaventato per lei | D2, Josh, Sara |
-| ✅ | `d28_e1_inizio_sobrio.webp`, `_14.webp`, `_deciso.webp` (una per abito, come A1) | Tardo pomeriggio, luce arancione: Sara e Josh sul letto si baciano ridendo, Sara ancora con l'abito della domenica, gli occhiali di lui sul comodino | `casa_camera_mattina.webp`, Josh, Sara |
+| ✅ | `d28_e1_inizio.webp` (**una sola per tutte le fasce, Jody 04/12**; le tre varianti `_sobrio`, `_14`, `_deciso` non si usano più) | Tardo pomeriggio, luce arancione: Sara in intimo sopra Josh (maglietta grigia, boxer), ridono baciandosi, gli occhiali di lui sul comodino; l'abito è già a terra | `casa_camera_mattina.webp`, Josh, Sara |
+| ✅ | `d28_e2a_spogliarsi.webp` | **Jody 04/12.** Sara in intimo seduta sul letto ride con la mano all'orecchio; Josh senza occhiali le libera l'orecchino | `d28_e1_inizio.webp`, Josh, Sara |
+| ✅ | `d28_e2b_preliminari.webp` | **18+.** Sara nuda sdraiata, sorride al soffitto, la mano nei capelli di Josh che la bacia fra le cosce (volto di lui nascosto) | E2a, Josh, Sara |
+| ✅ | `d28_e2c_vieni_qui.webp` | Josh (nudo come nella E2b; Jody 04/12: nudo in tutte le E2 dalla E2b) accanto a lei sui cuscini, rosso, senza occhiali, sorride fiero; Sara ride nel bacio, la mano che scende sul suo ventre (nulla di esplicito su di lui, F3) | E2b, Josh, Sara |
+| ✅ | `d28_e2d_soffitto.webp` | **Tenuta senza lenzuolo e con una seconda finestra (Jody 04/12, eccezione F3).** Sdraiati fianco a fianco, staccati, guardano il soffitto; luce che passa dall'arancione al pallido | E2c, Josh, Sara |
 | ✅ | `d28_e3_bordo_letto.webp` | Josh seduto sul bordo del letto di spalle, testa bassa, mano sugli occhi; Sara dietro fra le lenzuola | E1, Josh, Sara |
 | ✅ | `d28_e4_rassicura.webp` | Sara in ginocchio dietro Josh, le braccia sulle sue spalle, guancia contro la sua, sorride; la mano di lui sul suo polso | E3, Josh, Sara |
 | ✅ | `d28_e4_delusa.webp` | Sara seduta contro la testiera col lenzuolo al petto, guarda il soffitto; Josh si rimette la camicia ai piedi del letto | E3, Josh, Sara |
 | ✅ | `d28_f1_sola.webp` | Sara sola sul letto nella luce blu della sera, lenzuola sfatte, occhi socchiusi, sorriso privato | E1, Sara |
 | ✅ | `d28_f2_sara_sola.webp` | **18+, montaggio.** Sara sola si dà piacere sotto il lenzuolo, testa all'indietro sul cuscino, occhi chiusi, sorride; sensuale, illustrato (§7: sorride, nessun disagio) | F1, Sara |
+| ✅ | `d28_f2b_culmine.webp` | **18+, Jody 04/12.** Il culmine dopo il montaggio: schiena inarcata, testa all'indietro, occhi chiusi, bocca aperta in un grido che diventa risata; parte insieme al suono `gemito_sara` | F2, Sara |
 | ✅ | `d28_f3_dopo.webp` | Dopo: Sara sdraiata sui cuscini, accaldata, ride piano col braccio sugli occhi | F1, Sara |
 | ✅ | `d28_g1_cena.webp` | Cucina di sera: Sara e Josh a tavola, pasta semplice, radio bassa, chiacchierano tranquilli | `casa_cucina.webp`, Josh, Sara |
 | ✅ | `d28_g2_film.webp` | Divano al buio sotto una coperta, la luce della TV sui volti; Josh guarda di lato Sara per vedere se riconosce il film | `casa_soggiorno_sera.webp`, Josh, Sara |
@@ -124,6 +129,18 @@ Ogni prompt va preceduto dalla frase fissa sopra; dove compare «Sara», «Josh�
 ### E1 · `d28_e1_inizio_sobrio.webp` · `_14` · `_deciso`
 > The couple's bedroom from the reference in low orange late-afternoon light. Sara and Josh on the bed kissing and laughing, her Sunday dress half unzipped at the back, his glasses folded on the bedside table. Tender, playful, intimate, nothing explicit.
 
+### E2a · `d28_e2a_spogliarsi.webp`
+> The couple's bedroom from the reference in low orange late-afternoon light, a moment after the attached image. Sara sits up on the rumpled bed in a simple cream bra and knickers, laughing, one hand at her ear; Josh in his grey T-shirt and boxers, without his glasses, kneels beside her carefully freeing her earring from her hair, both laughing. Tender, playful, intimate.
+
+### E2b · `d28_e2b_preliminari.webp`
+> Same bedroom and orange light as the attached image. Sara lies back naked on the tangled sheets, head on the pillow, smiling up at the ceiling with real pleasure, lips parted, one hand buried in Josh's messy hair; Josh, naked, lies between her thighs kissing her. Seen from the side at bed height; sensual and joyful, tasteful illustrated nudity.
+
+### E2c · `d28_e2c_vieni_qui.webp`
+> Same bedroom, the orange light softer. Josh lies beside Sara on the pillows, flushed, blinking without his glasses, grinning proudly; Sara, naked, half turned towards him, laughs into a kiss, Josh is naked like her; her hand slides down over his stomach and covers his groin. Warm, tender, playful; nothing explicit of him.
+
+### E2d · `d28_e2d_soffitto.webp`
+> Same bedroom, the light turning from orange to a paler, cooler tone. Sara and Josh lie side by side on their backs on the rumpled bed, a little apart, not touching, both looking up at the ceiling; the sheet across Sara's chest and over Josh's hips; Josh is naked under it. A quiet, suspended moment, no drama. Wide shot from the foot of the bed.
+
 ### E3 · `d28_e3_bordo_letto.webp`
 > Same bedroom, the light starting to fade. Josh in his T-shirt sits on the edge of the bed with his back to Sara, head down, one hand over his eyes; Sara behind him among tangled sheets, sheet held to her chest, looking at his back. Quiet, nothing explicit.
 
@@ -138,6 +155,9 @@ Ogni prompt va preceduto dalla frase fissa sopra; dove compare «Sara», «Josh�
 
 ### F2 · `d28_f2_sara_sola.webp`
 > Same bedroom and light as the attached image. Sara alone, lying back on the pillows with her head tilted back, eyes closed, lips parted in a smile, one hand slipping beneath the sheet between her thighs, touching herself; sensual and joyful, tasteful illustrated nudity. Close medium shot.
+
+### F2b · `d28_f2b_culmine.webp`
+> Same bedroom and blue evening light as the attached image. Sara alone at the peak of pleasure: back arched off the tangled sheets, head thrown back into the pillow, eyes shut, mouth open in a cry that turns into a laugh, one hand gripping the sheet, skin flushed; joyful, ecstatic and sensual, tasteful illustrated nudity. Close medium shot.
 
 ### F3 · `d28_f3_dopo.webp`
 > Same bedroom. Sara lies back on the pillows afterwards, flushed and glowing, laughing softly to herself with one arm over her eyes, the sheet drawn up.

@@ -234,8 +234,9 @@ default ep2_d28_motivo_josh = "daniel"
 label ep2_d28_intimita:
     $ vai("camera", "The bedroom — Sunday, 6 p.m.")
     $ musica("casa")
-    $ cg("Late afternoon light in the bedroom: Sara and Josh on the bed kissing, laughing, still in her Sunday dress, his glasses on the bedside table", "images/cg/ep2/d28_e1_inizio_" + _abito + ".webp")
-    n "It starts the way the nice ones start: a joke about Penelope Quill, a kiss that was meant to be short, the zip of the Sunday dress, his glasses on the bedside table."
+    ## Una sola E1 per tutte le fasce, già senza abito (Jody 04/12).
+    $ cg("Late afternoon light in the bedroom: Sara in her underwear on top of Josh on the bed, both laughing into a kiss, his glasses on the bedside table", "images/cg/ep2/d28_e1_inizio.webp")
+    n "It starts the way the nice ones start: a joke about Penelope Quill, a kiss that was meant to be short, the Sunday dress in a heap on the floor, his glasses on the bedside table."
     n "The light is orange and low. Sara is smiling into his mouth."
     $ via_cg()
     call scena_nsfw("d28_josh")
@@ -394,6 +395,11 @@ label ep2_d28_sola:
     if _pensa != "nessuno":
         $ ep2_d28_pensa_a(_pensa)
     $ ep2_d28_alterna(None if _pensa == "nessuno" else D28_VOLTI[_pensa][1])
+    ## Il culmine (Jody 04/12): CG di Sara che gode e il gemito, poi il «dopo».
+    $ renpy.hide_screen("segnaposto_cg")
+    $ suono("gemito_sara")
+    $ cg("Sara at the peak: back arched off the sheets, head thrown back, eyes shut, mouth open in a cry that is half a laugh", "images/cg/ep2/d28_f2b_culmine.webp")
+    $ renpy.pause(3.0, hard=True)
     $ via_cg()
     $ cg("Sara lying back on the pillows afterwards, flushed, laughing softly to herself, one arm over her eyes", "images/cg/ep2/d28_f3_dopo.webp")
     n "Afterwards she lies there laughing at nothing, very quietly, with her arm over her eyes, until the smell of onions comes under the door."
