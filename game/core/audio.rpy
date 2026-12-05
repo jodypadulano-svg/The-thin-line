@@ -58,6 +58,17 @@ init python:
         if f:
             voice(f)
 
+## Il prologo abbassa la musica (renpy.music.set_volume): se il giocatore esce al menu o
+## carica un salvataggio a metà, il volume torna pieno.
+init python:
+    def _musica_volume_pieno(*args):
+        renpy.music.set_volume(1.0, channel="music")
+    config.after_load_callbacks.append(_musica_volume_pieno)
+
+label before_main_menu:
+    $ _musica_volume_pieno()
+    return
+
 ## Musica del menu iniziale (se il file esiste).
 init 1 python:
     _tema = _file_audio("musica", "tema_principale")

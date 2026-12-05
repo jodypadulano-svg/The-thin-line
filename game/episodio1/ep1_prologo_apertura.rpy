@@ -29,7 +29,9 @@ init python:
 label prologo_apertura:
     $ luogo_corrente = ""
     scene bg nero with fade
-    $ musica(None)
+    ## Musica del flash-forward, a volume basso (Jody 05/12): sfuma nella pausa prima di «Oh, well...».
+    $ renpy.music.set_volume(0.35, channel="music")
+    $ musica("prologo_intro", dissolvenza=2.0)
     $ renpy.pause(1.0, hard=True)
 
     ## --- 1 · Il flash-forward (allegorico: nessun luogo, persona o momento reale) ---
@@ -63,8 +65,10 @@ label prologo_apertura:
 
     ## --- 2 · La pausa e la voce maliziosa -----------------------------------------
     $ via_cg()
+    $ musica(None, dissolvenza=2.5)
     scene bg nero with dissolve
     $ renpy.pause(2.5, hard=True)
+    $ renpy.music.set_volume(1.0, channel="music")
     $ prologo_cg("images/cg/prologo/p05_sorriso.webp")
     $ voce("prologo_11")
     spm "Oh, well..."
