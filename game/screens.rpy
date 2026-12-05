@@ -684,6 +684,12 @@ screen load():
 screen file_slots(title):
 
     default page_name_value = FilePageNameInputValue(pattern=_("Page {}"), auto=_("Automatic saves"), quick=_("Quick saves"))
+    ## Salvataggi automatici sfogliabili (Jody 05/12): Ren'Py ne mostra solo una pagina,
+    ## qui si va indietro fino a config.autosave_slots. 0 = i più recenti.
+    default pagina_auto = 0
+    $ _per_pagina = gui.file_slot_cols * gui.file_slot_rows
+    $ _pagine_auto = max(1, (config.autosave_slots + _per_pagina - 1) // _per_pagina)
+    $ _scarto_auto = pagina_auto * _per_pagina if persistent._file_page == "auto" else 0
 
     use game_menu(title):
 
@@ -717,7 +723,7 @@ screen file_slots(title):
 
                 for i in range(gui.file_slot_cols * gui.file_slot_rows):
 
-                    $ slot = i + 1
+                    $ slot = i + 1 + _scarto_auto
 
                     button:
                         action FileAction(slot)
@@ -740,6 +746,14 @@ screen file_slots(title):
 
                 xalign 0.5
                 yalign 1.0
+
+                if persistent._file_page == "auto" and _pagine_auto > 1:
+                    hbox:
+                        xalign 0.5
+                        spacing gui.page_spacing
+                        textbutton _("« Newer") action SetScreenVariable("pagina_auto", max(0, pagina_auto - 1)) sensitive pagina_auto > 0
+                        text "[pagina_auto + 1] / [_pagine_auto]" style "page_button_text" yalign 0.5
+                        textbutton _("Older »") action SetScreenVariable("pagina_auto", min(_pagine_auto - 1, pagina_auto + 1)) sensitive pagina_auto < _pagine_auto - 1
 
                 hbox:
                     xalign 0.5
