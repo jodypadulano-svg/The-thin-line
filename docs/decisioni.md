@@ -4,6 +4,10 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Dist 0.2.1 · Versione e scena del giorno 20 (Jody, 05/12/2026)
+
+**Stato: applicato; testo della scena da rileggere.** Versione del gioco `0.2.1` in `options.rpy` (salvataggi invariati). Scena esplicita `d20_josh` scritta a mano dal brief (non con LM Studio) in `game/nsfw/d20_josh.rpy`, al posto del segnaposto: spogliarsi, l'errore che li fa ridere, il ramo `ep1_d7_josh_precoce` in cui lui stavolta resta, finale fronte contro fronte. Gli abiti di Sara restano generici nel testo (a cena camicetta e gonna, come da scheda delle inquadrature). Tre CG nuove, fatte e collegate il 05/12: E7a bottoni, E7b testiera, E7c insieme (18+). Capelli di Josh allineati al foglio ufficiale in E7a–E7c; E6 ed E7 restano coi ricci.
+
 ### Giorno 28 · Scheda approvata (Jody, 03/12/2026)
 
 **Stato: scheda [giorno28-scheda-2026-12-03.md](narrative/giorno28-scheda-2026-12-03.md) chiusa nel Q&A del 03/12; codice scritto il 03/12 in `ep2_giorno28.rpy` (`call ep2_d28` e `call ep2_d28_montaggio` in `ep2_flusso.rpy`, poi `ep2_fine`), sfondo `casa_genitori`, `jump debug_d28`, test `giorno28` (non eseguito), brief [d28_josh](nsfw/brief/d28_josh.md) e [d28_sara_sola](nsfw/brief/d28_sara_sola.md), ledger `day-28`. Inquadrature, canzone `chiusura_ep2` (testo da proporre) e video del monitor da fare.** Titolo «Sunday Best». Le righe [PROPOSTA] della scheda non passate dal Q&A (scatoloni, Penelope Quill, battute di Sally, regia del monitor) sono nel codice come bozza, da confermare.

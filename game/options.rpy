@@ -24,7 +24,7 @@ define gui.show_name = False  # il titolo è disegnato in gui/main_menu.png
 
 ## La versione del gioco.
 
-define config.version = "0.1.0"
+define config.version = "0.2.1"
 
 
 ## Testo che viene inserito nella schermata informazioni del gioco. Inserisci il

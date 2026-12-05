@@ -1,12 +1,17 @@
 init python:
+    ## Funzioni di primo livello: Ren'Py deve poterle salvare (autosave).
+    _test_scelte_giorno15 = []
+
+    def _test_scegli_giorno15(items, **kwargs):
+        voluta = store._test_scelte_giorno15.pop(0)
+        for testo, azione in items:
+            if testo == voluta and azione is not None:
+                return getattr(azione, "value", azione)
+        raise AssertionError("Missing day 15 choice: " + voluta)
+
     def _test_menu_giorno15(scelte):
-        def scegli(items, **kwargs):
-            voluta = scelte.pop(0)
-            for testo, azione in items:
-                if testo == voluta and azione is not None:
-                    return getattr(azione, "value", azione)
-            raise AssertionError("Missing day 15 choice: " + voluta)
-        store.menu = scegli
+        store._test_scelte_giorno15 = scelte
+        store.menu = _test_scegli_giorno15
 
 label test_giorno15:
     call ep2_d15

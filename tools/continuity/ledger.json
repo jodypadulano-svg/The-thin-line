@@ -137,7 +137,8 @@
     {
       "id": "day-15",
       "files": [
-        "game/episodio2/ep2_giorno15.rpy"
+        "game/episodio2/ep2_giorno15.rpy",
+        "game/test/test_giorno15.rpy"
       ],
       "depends_on": [
         "day-13"
@@ -197,7 +198,9 @@
     {
       "id": "day-20",
       "files": [
-        "game/episodio2/ep2_giorno20.rpy"
+        "game/episodio2/ep2_giorno20.rpy",
+        "game/nsfw/d20_josh.rpy",
+        "docs/nsfw/brief/d20_josh.md"
       ],
       "depends_on": [
         "day-15",
@@ -907,10 +910,82 @@
       "id": "phone-engine",
       "files": [
         "game/core/telefono.rpy",
-        "game/core/telefono_temporizzato.rpy"
+        "game/core/telefono_temporizzato.rpy",
+        "game/test/test_telefono_tipi.rpy",
+        "game/test/test_episodio1.rpy"
       ],
       "depends_on": [],
       "facts": []
+    },
+    {
+      "id": "howard-housework",
+      "files": [
+        "game/percorsi/howard_faccende.rpy"
+      ],
+      "depends_on": [
+        "day-9",
+        "day-17",
+        "day-22",
+        "day-23",
+        "day-24",
+        "day-27",
+        "day-28"
+      ],
+      "facts": [
+        {
+          "fact": "faccende di Howard in divisa: rotazione di 20 richieste (howard_prossima_faccenda), tenuta per fasce di Corruption 0-99 classica, 100-199 sexy, 200-300 seminuda, oltre 300 nuda (fasce raddoppiate da Jody il 27/11)",
+          "condition": "complesso_crocerossina (giorno 9) e howard_puo_fare_faccenda",
+          "producer": "day-9",
+          "consumers": [
+            "day-17",
+            "day-22",
+            "day-23",
+            "day-24",
+            "day-27",
+            "day-28"
+          ],
+          "source": "game/percorsi/howard_faccende.rpy"
+        },
+        {
+          "fact": "senza Complesso della Crocerossina Sara dà solo un aiuto normale, senza divisa, e la rotazione non avanza (howard_aiuti_normali)",
+          "condition": "not complesso_crocerossina",
+          "producer": "howard-housework",
+          "consumers": [
+            "day-17",
+            "day-22",
+            "day-23",
+            "day-24",
+            "day-27",
+            "day-28"
+          ],
+          "source": "Jody, 27/11; game/percorsi/howard_faccende.rpy"
+        },
+        {
+          "fact": "howard_crocerossina_riattivata",
+          "condition": "Sara accetta la proposta di aiuto (howard_proposta_aiuto)",
+          "producer": "howard-housework",
+          "consumers": [],
+          "source": "game/percorsi/howard_faccende.rpy"
+        }
+      ],
+      "review": "conservative dependencies until audited"
+    },
+    {
+      "id": "build-config",
+      "files": [
+        "game/options.rpy"
+      ],
+      "depends_on": [],
+      "facts": [
+        {
+          "fact": "config.version 0.2.1 (dist dell'episodio 2); config.save_directory invariata per la compatibilità dei salvataggi",
+          "condition": "sempre",
+          "producer": "build-config",
+          "consumers": [],
+          "source": "docs/decisioni.md (Dist 0.2.1, 05/12)"
+        }
+      ],
+      "review": "configurazione, non narrativa"
     }
   ]
 }

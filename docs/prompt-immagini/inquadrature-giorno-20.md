@@ -86,7 +86,10 @@ Se un riferimento contraddice la frase (occhiali, barba), **vale il riferimento*
 | ☐ | `d20_e5_schermo.webp` | la luce del telefono sul viso di Sara; Josh dall'altra parte la guarda | E1, Sara, Josh |
 | ☐ | `d20_e6_porta.webp` | sulla porta della camera con le scarpe in mano, trattengono le risate | `casa_camera_mattina.webp`, Sara, Josh |
 | ☐ | `d20_e7_mano.webp` | seduti sul letto alla luce della lampada, la mano di lei aperta sul petto di lui. Vestiti, tenera | E6, Sara, Josh |
+| ✅ | `d20_e7a_bottoni.webp` | **Scena d20_josh (05/12).** In piedi accanto al letto, luce della lampada: lei gli sbottona la camicia azzurra dal basso, lui la camicetta di lei dall'alto, le mani si incontrano a metà e ridono | E7, Sara, Josh |
+| ✅ | `d20_e7b_testiera.webp` | Il pasticcio: Josh senza camicia si tiene la testa dopo aver sbattuto sulla testiera, Sara in intimo sdraiata ride con la mano sulla bocca | E7a, Sara, Josh |
+| ✅ | `d20_e7c_insieme.webp` | **18+.** Fanno l'amore, lui sopra appoggiato agli avambracci, lei gli tiene il viso fra le mani e sorride; nulla di esplicito su di lui (F3) | E7b, Sara, Josh |
 | ☐ | `d20_e8_dopo.webp` | dopo: fronte contro fronte, il piumone per terra, sorridono; inquadratura sobria, coperti dal lenzuolo | E7, Sara, Josh |
 | ☐ | `d20_f1_finestra.webp` | Josh dorme, la camicia sulla sedia; Sara alla finestra col telefono, luce della strada | E6, Sara, Josh |
 
-Tutte le CG: **35**. Con `d20_e3_romantica` si vedono E6-E8 (serata romantica); le due B6 e le due E5 sono alternative.
+Tutte le CG: **38** (E7a-E7c aggiunte il 05/12 per la scena `d20_josh`). Con `d20_e3_romantica` si vedono E6-E8 (serata romantica); le due B6 e le due E5 sono alternative.
