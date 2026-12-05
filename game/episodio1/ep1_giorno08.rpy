@@ -208,7 +208,7 @@ label ep1_d8_casa:
                 if fatto("ep1_d6_ride_simon"):
                     n "He says it lightly. Then he looks at his plate for a second longer than he needs to."
                 else:
-                    n "He says it lightly, and he means it."
+                    n "No joke hiding in it. He means it."
                 c "As long as he doesn't break you. I need you in one piece."
             "Don't mention it.":
                 $ corruption(1, "Sara keeps a small thing to herself.")

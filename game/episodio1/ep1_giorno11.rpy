@@ -57,7 +57,7 @@ label ep1_d11_pranzo:
             ro "Your horoscopes were lovely. Scorpio especially. Something lost that comes back... she read it out loud to me. Twice."
             s "She read my horoscopes out loud?"
             ro "She reads everything you write. She has a folder."
-            n "Roberta says it the way you'd mention someone's birthday. Kindly. As if it were the most normal thing in the world."
+            n "Roberta says it the way you'd mention someone's birthday. Kindly, and without lowering her voice."
             if fatto("ep1_d10_bottone_aperto"):
                 ro "And yesterday, your blouse. She noticed. She was so pleased with you."
                 sp "One button. She noticed one button. And she told Roberta."
@@ -162,7 +162,7 @@ label ep1_d11_chiavi:
             n "She saves him as «Howard (next door)». He looks over her shoulder at the screen and seems absurdly pleased with the brackets."
         "«I'll just knock, Howard. It's quicker.»" (rifiuto_howard=True):
             ho "Of course. Of course. Knock. Anytime."
-            n "He says it lightly. But his eyes go to the phone in her hand, and stay there a moment too long."
+            n "His voice is easy. His eyes aren't: they go to the phone in her hand and stay there a moment too long."
 
     ## La scala delle visite (21/11): ogni incontro, un invito. Qui il primo vero.
     ho "And... you said he's going to be an hour. Come in. Just for a coffee. To celebrate the keys."

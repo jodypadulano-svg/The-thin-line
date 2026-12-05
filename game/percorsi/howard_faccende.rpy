@@ -154,7 +154,7 @@ label howard_proposta_aiuto:
             ho "Next time, then."
         "«I could come by more often. Help you properly.»" (acceleratore=True):
             s "I could come by more often. Help you properly, with the house. Not just the shopping."
-            n "Howard looks at her for a long moment, as if he's afraid she'll take it back."
+            n "Howard doesn't move, in case she takes it back."
             ho "Would you? I wouldn't want to be a bother."
             s "You're not a bother. Somebody should."
             $ complesso_crocerossina = True

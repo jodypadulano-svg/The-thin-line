@@ -120,7 +120,7 @@ label ep2_d26_busta_barbara:
         "Keep going.":
             s "I want to keep going."
             ba "Of course you do. I'd have hired someone else otherwise."
-            n "She says it lightly. Her hand stays flat on the envelope for a long time after."
+            n "Her voice is fine. Her hand stays flat on the envelope for a long time after."
     return
 
 label ep2_d26_lavoro_ordinario:
@@ -307,7 +307,7 @@ label ep2_d26_joanie_daniel:
         ch "You're blushing at the word jazz."
     s "And yesterday I saw him in the street, holding a car door for a woman in a camel coat."
     ch "Then make him choose."
-    n "Joanie says it like it's the easiest thing in the world. Like Sara were one of the options, and the best one."
+    n "Joanie says it the way she'd order a coffee. Like Sara were one of the options, and the best one."
     menu:
         ch "So. Do you like him? Like-like?"
         "«Yes. I think I do.»":

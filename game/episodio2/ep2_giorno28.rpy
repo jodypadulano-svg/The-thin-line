@@ -130,7 +130,7 @@ label ep2_d28_cucina:
         sally "You look exactly the same. I'm glad. People change so quickly these days, as if it were a sport."
     elif ep2_d28_fascia() == "intermedia":
         sally "You're suddenly so sure of yourself. You came in and sat down as if you'd booked the table."
-        n "She says it lightly, with the corner of her mouth. It's the nearest Sally gets to teasing."
+        n "One corner of her mouth goes up. It's the nearest Sally gets to teasing."
     else:
         $ cg("Sally at the sink turning to look at Sara properly, a wet plate forgotten in her hands, not disapproving, almost curious", "images/cg/ep2/d28_c2_sally_guarda.webp")
         n "Sally stops with a plate in her hands and looks at her. Properly. A moment too long."

@@ -165,7 +165,7 @@ label ep2_d25_hugo:
         "Tell him it's stiff.":
             $ confidence(1, "Sara told Hugo his speech was stiff.")
             s "It's stiff. It's a list. It tells them what he did, not who he was while he did it. Nobody's going to cry about eleven per cent."
-            n "Hugo looks at her for a long moment. Sara holds it. It costs her something, and she pays it."
+            n "Hugo looks at her and doesn't look away. Neither does Sara, though her neck has gone hot."
             hugo "Fix it, then."
         "Polish it without changing it.":
             s "It's very clear. I'd change a few words. Maybe move the mergers further down."
@@ -383,7 +383,7 @@ label ep2_d25_joanie_simon:
             $ via_cg()
             $ filmato("images/video/ep2/d25_ufficio_joanie_simon.webm")
             $ cg("The darkened gym after closing seen from the entrance: only the light behind the reception office blinds still on, Sara's water bottle left on the bench by the mats", "images/cg/ep2/d25_i1_chiusura.webp")
-            n "Simon sits back in the desk chair, and Joanie slides down off the desk and kneels between his knees, unhurried, as if she had all the time in the world."
+            n "Simon sits back in the desk chair, and Joanie slides down off the desk and kneels between his knees, in no hurry at all."
             n "Sara should look away. She doesn't. She watches Joanie's head move slowly against him, and Simon's hand settle in her hair, and the smile he can't keep off his face."
             n "This time Sara doesn't think about Mark. She thinks about how different Simon looks with his eyes shut."
             n "She lets her hand fall from the counter, picks up the bottle and goes, quietly, the way she came."

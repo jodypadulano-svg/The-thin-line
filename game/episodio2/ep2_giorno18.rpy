@@ -322,7 +322,7 @@ label ep2_d18_dopo_conto:
         sp "He's waiting to hear what I'll say."
         "«Come on. Don't say that.»":
             s "Come on. Don't say that."
-            n "She says it lightly, with a little push to his arm. Daniel smiles as if he'd lost nothing at all."
+            n "She gives his arm a little push as she says it. Daniel smiles; whatever he's lost, it doesn't show."
             da "As you like."
         "Give him exactly what he wants.":
             call ep2_d18_premio
@@ -819,7 +819,7 @@ label ep2_d18_howard_macchia:
     s "Howard!"
     ho "Old eyes, my dear. They go where they like. I gave up arguing with them years ago."
     n "She laughs, because it's Howard. She rinses the blouse in his little sink, wrings it out, and lays it over the radiator by the window, smoothing the sleeves."
-    n "Then she sits down at his table in her bra, as if that were the most natural thing in the world. After a minute, it is."
+    n "Then she sits down at his table in her bra, as if that were the most natural thing in the world. Howard passes her the bread."
     $ segna("ep2_d18_cena_reggiseno")
     $ corruption(2, "Sara had dinner at Howard's in her bra.")
     $ interest("howard", 2, "Sara stayed for dinner in her bra.")

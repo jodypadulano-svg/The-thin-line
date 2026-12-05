@@ -276,7 +276,7 @@ label ep2_d27_pensa_josh:
             sp "I love him. Whatever else is going on in my head, that's still true. It's still mine."
         "«It's not like it used to be.»":
             $ segna("ep2_d27_josh_non_come_prima")
-            sp "It's not like it used to be. It's not anybody's fault. It's just not."
+            sp "It's not like it used to be. Nobody did anything. It just wore thin."
     $ via_cg()
     return
 

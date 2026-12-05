@@ -36,7 +36,7 @@ label nsfw_d28_josh:
     c "Hi."
     n "Nothing happens."
     n "She keeps going, unhurried, tender. She kisses his jaw and murmurs something silly about Penelope Quill, and he laughs, but it's a thin laugh."
-    sp "Give it a minute. It's fine. We've got all the time in the world."
+    sp "Give it a minute. It's fine. It's Sunday. Nobody's going anywhere."
     n "A minute passes. He stays soft in her hand. She can feel him starting to listen to himself instead of to her."
     c "Hang on. Just... hang on."
     n "He shifts his hips away, gently, and her hand slips free."
