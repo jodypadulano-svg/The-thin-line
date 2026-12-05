@@ -28,6 +28,7 @@ label start:
     $ nome = renpy.input("What is his name? (Press Enter for «Josh»)", default="Josh", length=20).strip()
     $ nome_compagno = nome if nome else "Josh"
 
+    call prologo_apertura
     jump ep1_inizio
 
 

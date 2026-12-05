@@ -50,6 +50,14 @@ init python:
         if f:
             renpy.sound.play(f, channel="sound")
 
+    def voce(nome):
+        """Battuta doppiata: audio/voce/<nome>, se esiste (Jody 05/12, prologo)."""
+        ## voice() (common/00voice.rpy) la lega alla battuta che segue: suonare direttamente sul canale
+        ## «voice» non basta, perché Ren'Py lo ferma all'inizio di ogni battuta.
+        f = _file_audio("voce", nome)
+        if f:
+            voice(f)
+
 ## Musica del menu iniziale (se il file esiste).
 init 1 python:
     _tema = _file_audio("musica", "tema_principale")

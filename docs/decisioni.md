@@ -4,6 +4,10 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Prologo d'apertura (Jody, 05/12/2026)
+
+**Stato: scritto in `ep1_prologo_apertura.rpy` (bozza da rileggere), chiamato da `start` dopo il nome del compagno; test `prologo`; 11 CG e 23 voci (mp3 in `audio/voce/`) fatte il 05/12; la 14 doppiata con «my boyfriend» ([scheda](prompt-immagini/inquadrature-prologo.md)).** Flash-forward **allegorico** (Jody: niente porte, luoghi o persone reali, così il giocatore non aspetta una scena precisa): la linea sottile, un tratto di matita fra il mondo pastello di Sara e un colore intenso senza forma; non ha mai tradito, ha sempre giudicato chi lo fa, con lui non va tutto come voleva, deve scegliere. L'altra persona non si vede mai (otto percorsi). Pausa, poi la voce maliziosa «Oh, well...». «Some weeks earlier»: Sara presenta casa, compagno, Joanie, lavoro e scrittura; per ora è tutto qui ed è sinceramente felice (manifesto §1). Chiude invitando il giocatore a seguirla. Jacob non è nominato (non anticipare A5). Voci: `voce()` in `core/audio.rpy`, file in `audio/voce/`; senza file la battuta resta scritta. CG mancanti: riserva dall'episodio 1 o nero, mai segnaposti.
+
 ### Dist 0.2.1 · Versione e scena del giorno 20 (Jody, 05/12/2026)
 
 **Stato: applicato; testo della scena da rileggere.** Versione del gioco `0.2.1` in `options.rpy` (salvataggi invariati). Scena esplicita `d20_josh` scritta a mano dal brief (non con LM Studio) in `game/nsfw/d20_josh.rpy`, al posto del segnaposto: spogliarsi, l'errore che li fa ridere, il ramo `ep1_d7_josh_precoce` in cui lui stavolta resta, finale fronte contro fronte. Gli abiti di Sara restano generici nel testo (a cena camicetta e gonna, come da scheda delle inquadrature). Tre CG nuove, fatte e collegate il 05/12: E7a bottoni, E7b testiera, E7c insieme (18+). Capelli di Josh allineati al foglio ufficiale in E7a–E7c; E6 ed E7 restano coi ricci.

@@ -986,6 +986,39 @@
         }
       ],
       "review": "configurazione, non narrativa"
+    },
+    {
+      "id": "prologue",
+      "files": [
+        "game/episodio1/ep1_prologo_apertura.rpy",
+        "game/test/test_prologo.rpy",
+        "game/script.rpy",
+        "game/core/audio.rpy",
+        "docs/prompt-immagini/inquadrature-prologo.md"
+      ],
+      "depends_on": [
+        "day-1"
+      ],
+      "facts": [
+        {
+          "fact": "flash-forward senza data e senza l'altra persona: Sara non ha mai tradito, ha sempre giudicato chi lo fa, con il compagno non va tutto come voleva; nessun flag",
+          "condition": "sempre, prima del giorno 1",
+          "producer": "prologue",
+          "consumers": [],
+          "source": "docs/decisioni.md (Prologo d'apertura, 05/12)"
+        },
+        {
+          "fact": "presentazione: romanzo bloccato sulla stessa porta da un mese (coerente col giorno 1); pagina della cultura 26; cucina di casa; Joanie migliore amica",
+          "condition": "sempre",
+          "producer": "prologue",
+          "consumers": [
+            "day-1",
+            "day-2"
+          ],
+          "source": "game/episodio1/ep1_prologo_apertura.rpy"
+        }
+      ],
+      "review": "bozza da rileggere"
     }
   ]
 }
