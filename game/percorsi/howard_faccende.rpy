@@ -37,9 +37,12 @@ init python:
         return "classica"
 
     def howard_puo_fare_faccenda(giorno, fascia, libero, in_casa, altro_incontro, ultima_visita, interesse):
+        ## Interest sopra 50, oppure il Complesso della Crocerossina: col complesso le
+        ## faccende si attivano a qualunque Interest, se il percorso non è chiuso (Jody, 05/12).
         return (
             giorno >= 17 and fascia == "sera" and libero and in_casa
-            and not altro_incontro and ultima_visita != giorno and interesse > 50
+            and not altro_incontro and ultima_visita != giorno
+            and (interesse > 50 or (store.complesso_crocerossina and not percorso("howard").chiuso))
         )
 
 ## Il calendario chiama questa label al rientro dal lavoro. Indica anche

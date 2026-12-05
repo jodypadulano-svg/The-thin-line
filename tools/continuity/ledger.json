@@ -920,7 +920,8 @@
     {
       "id": "howard-housework",
       "files": [
-        "game/percorsi/howard_faccende.rpy"
+        "game/percorsi/howard_faccende.rpy",
+        "game/test/test_howard_faccende.rpy"
       ],
       "depends_on": [
         "day-9",
@@ -934,7 +935,7 @@
       "facts": [
         {
           "fact": "faccende di Howard in divisa: rotazione di 20 richieste (howard_prossima_faccenda), tenuta per fasce di Corruption 0-99 classica, 100-199 sexy, 200-300 seminuda, oltre 300 nuda (fasce raddoppiate da Jody il 27/11)",
-          "condition": "complesso_crocerossina (giorno 9) e howard_puo_fare_faccenda",
+          "condition": "sera dei giorni 17, 22, 23, 24; Interest Howard > 50 OPPURE complesso_crocerossina con percorso non chiuso (Jody 05/12); howard_puo_fare_faccenda",
           "producer": "day-9",
           "consumers": [
             "day-17",

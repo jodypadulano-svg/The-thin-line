@@ -4,6 +4,10 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Howard · Faccende anche con la Crocerossina (Jody, 05/12/2026)
+
+**Stato: applicato in `howard_faccende.rpy` (`howard_puo_fare_faccenda`) e nei cancelli dei giorni 23 e 24.** La soglia Interest > 50 del 23/11 resta, ma con `complesso_crocerossina` (e percorso di Howard non chiuso) le faccende in divisa si attivano a qualunque Interest. Motivo: con i punti attuali Howard non supera 50 entro i giorni 17–24, quindi la modalità non partiva mai (segnalato da Jody giocando fino alle tende). Senza Crocerossina, sopra 50 resta l'aiuto normale.
+
 ### Prologo d'apertura (Jody, 05/12/2026)
 
 **Stato: scritto in `ep1_prologo_apertura.rpy` (bozza da rileggere), chiamato da `start` dopo il nome del compagno; test `prologo`; 11 CG e 23 voci (mp3 in `audio/voce/`) fatte il 05/12; la 14 doppiata con «my boyfriend» ([scheda](prompt-immagini/inquadrature-prologo.md)).** Flash-forward **allegorico** (Jody: niente porte, luoghi o persone reali, così il giocatore non aspetta una scena precisa): la linea sottile, un tratto di matita fra il mondo pastello di Sara e un colore intenso senza forma; non ha mai tradito, ha sempre giudicato chi lo fa, con lui non va tutto come voleva, deve scegliere. L'altra persona non si vede mai (otto percorsi). Pausa, poi la voce maliziosa «Oh, well...». «Some weeks earlier»: Sara presenta casa, compagno, Joanie, lavoro e scrittura; per ora è tutto qui ed è sinceramente felice (manifesto §1). Chiude invitando il giocatore a seguirla. Jacob non è nominato (non anticipare A5). Voci: `voce()` in `core/audio.rpy`, file in `audio/voce/`; senza file la battuta resta scritta. CG mancanti: riserva dall'episodio 1 o nero, mai segnaposti.

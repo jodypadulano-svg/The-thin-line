@@ -144,7 +144,8 @@ label ep2_d24_lavoro_ordinario:
 ## --- Rientro: eventuale faccenda di Howard (non se la sera esce con lui) -----------------
 
 label ep2_d24_rientro_lavoro:
-    if valore_interest("howard") <= 50 or percorso("howard").chiuso:
+    ## Col Complesso della Crocerossina basta essere in buoni rapporti (Jody, 05/12).
+    if (valore_interest("howard") <= 50 and not complesso_crocerossina) or percorso("howard").chiuso:
         return
     $ vai("pianerottolo", "The landing — After work")
     $ musica("casa")
