@@ -916,6 +916,26 @@ Scelte fatte da Claude per rendere il gioco giocabile, non ancora confermate da 
 
 ## Applicate
 
+### Telefono · Domande a Magnus (06/12/2026)
+
+Sara chiede direttamente a Magnus di cinema, libri da collezione e matrimonio. Magnus risponde senza richiamare una conversazione precedente con Daniel. Livelli di rapporto e numero di messaggi invariati.
+
+### Giorno 12 · Telefonate serali di Joanie (06/12/2026)
+
+Dopo le dieci Joanie di solito chiama perché detesta aspettare che le persone scrivano. L'abitudine lascia spazio al messaggio che Sara legge nella scena notturna del giorno 13.
+
+### Giorno 28 · Sally e l'abito del pranzo (06/12/2026)
+
+A tavola il primo sguardo di Sally segue l'abito effettivo di Sara. Se è sobrio, Sally nota il collo alto e passa il sugo in silenzio. In cucina la reazione alla sicurezza di Sara segue ancora la fascia di Corruption.
+
+### Giorno 24 · Il saluto di Simon rispetta la scelta di Sara (06/12/2026)
+
+Simon richiama il programma nel saluto solo se Sara ha accettato i tre allenamenti a settimana. Se rifiuta, si salutano senza fissare il prossimo allenamento.
+
+### Giorno 25 · Invio del discorso di Hugo (06/12/2026)
+
+Se Sara sceglie di finire a casa, Hugo legge l'apertura in ufficio. Alle 21:48 Sara gli manda il discorso completo con una nota sulla pausa dopo la battuta del canticchiare. Il ringraziamento di Hugo al giorno 26 vale in entrambi i rami.
+
 ### Giorno 1 · Tolta la scelta del bottone (Jody, 01/12/2026)
 
 Allo specchio Sara abbottona la camicetta fino al collo, senza scelta. Elimina l'incoerenza con le CG successive (N-025). La CG `d1_01c_un_bottone.webp` non è più usata; il Confidence +1 di quella scelta non esiste più.

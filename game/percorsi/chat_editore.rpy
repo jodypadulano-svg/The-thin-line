@@ -408,14 +408,14 @@ label chat_editore_a4:
     label tel_chat_editore_a4_1:
     if telefono_minuti_blocco("tel_chat_editore_a4_1", "invia", 1):
         return
-    $ msg("sara", "Do you prefer books or films? Daniel says you hate cinema.")
+    $ msg("sara", "Do you prefer books or films? I'm curious what you'd choose on a night off.")
     return
 
 label chat_editore_a4_1:
     label tel_chat_editore_a4_1_1:
     if telefono_minuti_blocco("tel_chat_editore_a4_1_1", "ricevi", 2):
         return
-    $ msg("editore", "Daniel exaggerates everything except his own virtues, which he understates by a small margin.")
+    $ msg("editore", "A film if I'm going out. A novel if I'm staying in. I so rarely stay in by accident.")
     $ msg("editore", "I love cinema. But a film shows you a woman. A book makes you become her. M.")
     label tel_chat_editore_a4_1_2:
     if telefono_minuti_blocco("tel_chat_editore_a4_1_2", "scelta"):
@@ -549,14 +549,14 @@ label chat_editore_a6:
     label tel_chat_editore_a6_1:
     if telefono_minuti_blocco("tel_chat_editore_a6_1", "invia", 1):
         return
-    $ msg("sara", "Daniel says your house is full of first editions. Is it a museum?")
+    $ msg("sara", "Do you collect books as well as publish them?")
     return
 
 label chat_editore_a6_1:
     label tel_chat_editore_a6_1_1:
     if telefono_minuti_blocco("tel_chat_editore_a6_1_1", "ricevi", 2):
         return
-    $ msg("editore", "Not a museum. A collection. A museum is for the public. A collection is private, and much more honest.")
+    $ msg("editore", "I do. People expect a publisher's shelves to be a museum. I prefer a private collection. It's much more honest.")
     $ msg("editore", "I collect first editions, letters, photographs. Things that remember someone. M.")
     label tel_chat_editore_a6_1_2:
     if telefono_minuti_blocco("tel_chat_editore_a6_1_2", "scelta"):
@@ -758,14 +758,14 @@ label chat_editore_b1:
     label tel_chat_editore_b1_1:
     if telefono_minuti_blocco("tel_chat_editore_b1_1", "invia", 1):
         return
-    $ msg("sara", "Daniel says you never married. Was it a choice?")
+    $ msg("sara", "Can I ask you something personal? Did you ever want to get married?")
     return
 
 label chat_editore_b1_1:
     label tel_chat_editore_b1_1_1:
     if telefono_minuti_blocco("tel_chat_editore_b1_1_1", "ricevi", 2):
         return
-    $ msg("editore", "Absolutely. Marriage asks a man to love one book forever. I have always preferred a library.")
+    $ msg("editore", "I never did. Marriage asks a man to love one book forever. I have always preferred a library.")
     $ msg("editore", "I have loved many women. None of them ever regretted it, I believe. Several still dine with me. M.")
     label tel_chat_editore_b1_1_2:
     if telefono_minuti_blocco("tel_chat_editore_b1_1_2", "scelta"):

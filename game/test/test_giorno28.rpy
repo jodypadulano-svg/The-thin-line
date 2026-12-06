@@ -49,8 +49,15 @@ testsuite giorno28:
         assert eval ep2_d28_fascia() == "bassa"
         $ sara_corruption = 20
         assert eval ep2_d28_fascia() == "intermedia"
+        $ segna("ep2_d27_brava_ragazza", False)
+        assert eval ep2_d28_abito() == "14"
+        $ segna("ep2_d27_brava_ragazza")
+        assert eval ep2_d28_abito() == "sobrio" and ep2_d28_fascia() == "intermedia"
         $ sara_corruption = 40
         assert eval ep2_d28_fascia() == "alta"
+        assert eval ep2_d28_abito() == "sobrio"
+        $ segna("ep2_d27_brava_ragazza", False)
+        assert eval ep2_d28_abito() == "deciso"
 
     testcase bivi:
         parameter ramo = ["alta", "bassa", "hugo"]

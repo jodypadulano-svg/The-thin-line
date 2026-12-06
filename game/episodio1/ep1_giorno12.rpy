@@ -409,7 +409,7 @@ label ep1_d12_telefonata:
     $ cg("The living room at night, one lamp on: Sara curled up on the sofa under a blanket in her pyjamas, on the phone, the newspaper on the cushion beside her", "images/cg/ep1/d12_11_telefonata.webp")
     n "By half past ten [nome_compagno] is asleep, done in by the contract and the curry. Sara takes the phone and the blanket to the sofa."
     $ suono("telefono_vibra")
-    n "Joanie, of course. Joanie never texts after ten. She calls."
+    n "Joanie, of course. After ten she usually calls. She hates waiting for people to type."
     ch "Is the famous journalist still awake, or does she need her beauty sleep now?"
     s "The famous journalist is on the sofa in her pyjamas."
     ch "Good. Tomorrow, ten o'clock, I'm picking you up. You're not going to the villa of the year in your interview dress."

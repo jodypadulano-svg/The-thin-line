@@ -39,6 +39,12 @@ init python:
             return "intermedia"
         return "bassa"
 
+    def ep2_d28_abito():
+        fascia = ep2_d28_fascia()
+        if fatto("ep2_d27_brava_ragazza") or fascia == "bassa":
+            return "sobrio"
+        return "14" if fascia == "intermedia" else "deciso"
+
 
 ## --- Mattina · l'abito e gli scatoloni -----------------------------------------------------------
 ## L'abito segue la fascia; con «brava ragazza» (27) sempre il sobrio. Gli scatoloni accanto alla
@@ -47,12 +53,13 @@ init python:
 label ep2_d28_mattina:
     $ vai("camera", "Home — Sunday, 11 a.m.")
     $ musica("casa")
-    if fatto("ep2_d27_brava_ragazza") or ep2_d28_fascia() == "bassa":
+    $ _abito = ep2_d28_abito()
+    if _abito == "sobrio":
         $ cg("Sara at the bedroom mirror in a modest Sunday dress, high neckline, cardigan over her arm, fastening a small earring", "images/cg/ep2/d28_a1_abito_sobrio.webp")
         n "The navy dress with the high collar. The one her mother bought her, two Christmases ago, with a look that said «finally»."
         if fatto("ep2_d27_brava_ragazza"):
             sp "Good girl. Starting with the dress."
-    elif ep2_d28_fascia() == "intermedia":
+    elif _abito == "14":
         $ cg("Sara at the bedroom mirror in the same Sunday dress she wore at the family lunch on day 14, smoothing the neckline, half a smile", "images/cg/ep2/d28_a1_abito_14.webp")
         n "The dress from two weeks ago. The one her mother said she should save for an evening."
         sp "It's lunchtime. It's still a nice dress at lunchtime."
@@ -63,7 +70,6 @@ label ep2_d28_mattina:
     $ via_cg()
     $ vai("pianerottolo", "The landing — Sunday, 11:40 a.m.")
     ## Tre varianti come l'abito della camera (Jody 03/12): _sobrio, _14, _deciso.
-    $ _abito = "sobrio" if (fatto("ep2_d27_brava_ragazza") or ep2_d28_fascia() == "bassa") else ("14" if ep2_d28_fascia() == "intermedia" else "deciso")
     $ cg("The landing: two taped cardboard boxes stacked beside Howard's green door, Josh stepping round them with the car keys in his hand", "images/cg/ep2/d28_a2_scatoloni_" + _abito + ".webp")
     n "Two cardboard boxes are stacked against the wall by Howard's door, taped shut, in the exact place where the pushchair from the third floor usually goes."
     c "Again?"
@@ -81,15 +87,15 @@ label ep2_d28_pranzo:
     $ vai("casa_genitori", "Sally and Andrew's — Sunday lunch, 12:30 p.m.")
     $ musica("casa")
     ## Tre varianti come A1 e A2 (Jody 03/12).
-    $ _abito = "sobrio" if (fatto("ep2_d27_brava_ragazza") or ep2_d28_fascia() == "bassa") else ("14" if ep2_d28_fascia() == "intermedia" else "deciso")
+    $ _abito = ep2_d28_abito()
     $ cg("Sunday lunch at Sara's parents': a small dining room with lace curtains, Sally serving at the head of the table, Andrew opposite her, Sara and Josh side by side", "images/cg/ep2/d28_b1_tavola_" + _abito + ".webp")
     n "Her parents' dining room hasn't changed since she was nine. The same lace at the window, the same clock that runs four minutes fast because her father once said he liked being early and her mother took him at his word."
     sally "Elbows, Andrew."
     andrew "Sorry, love."
     n "He moves them. [nome_compagno] moves his too, a second later, though nobody asked him."
-    if ep2_d28_fascia() == "bassa":
-        n "Sally looks across the table at her daughter the way she checks a tablecloth: corners straight, no stains. Satisfied."
-    elif ep2_d28_fascia() == "intermedia":
+    if _abito == "sobrio":
+        n "Sally glances at the high collar of the navy dress, then passes Sara the gravy without a word."
+    elif _abito == "14":
         n "Sally's eyes rest on the neckline of the dress for exactly as long as they did two weeks ago. This time she doesn't say anything. She passes the gravy instead."
     else:
         n "Sally looks at her daughter twice when she sits down. The second time is longer, and it isn't the dress she's looking at. It's the way Sara sat down."

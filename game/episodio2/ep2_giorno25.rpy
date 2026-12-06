@@ -35,6 +35,10 @@ label ep2_d25:
     if _return:
         call ep2_d25_palestra
     call ep2_d25_cena
+    if fatto("ep2_d25_hugo_scrive_a_casa"):
+        n "At nine forty-eight, Sara sends Hugo the finished speech. She's kept the line about the man humming when the queue gets long."
+        n "{i}Here’s the finished version. Give them a second after the line about the humming.{/i}"
+        $ segna("ep2_d25_hugo_discorso_inviato")
 
     $ fascia_corrente = FASCE.index("notte")
     call ep2_d25_notte
@@ -188,6 +192,7 @@ label ep2_d25_hugo:
             n "She uncaps his pen and writes. He stands behind her and doesn't say a word, and somehow that makes her write faster, and better."
             n "She hadn't expected to like it. Being told. Doing it well while he watched."
         "I'll send it to you tonight.":
+            $ segna("ep2_d25_hugo_scrive_a_casa")
             s "I write better at home. I'll send it to you tonight."
             hugo "Tonight, then. Before ten."
             n "He says it the way other people sign things. Sara writes the first two lines on her knee while he watches, just to show him she's started."

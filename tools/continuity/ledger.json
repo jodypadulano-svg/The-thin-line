@@ -108,7 +108,15 @@
         "game/episodio1/ep1_giorno12.rpy"
       ],
       "depends_on": [],
-      "facts": [],
+      "facts": [
+        {
+          "fact": "Joanie di solito telefona dopo le 22",
+          "condition": "Abitudine, compatibile con il messaggio «REPORT. NOW.» letto nella scena delle 01:12 del giorno 13.",
+          "producer": "day-12",
+          "consumers": ["day-13"],
+          "source": "docs/decisioni.md (telefonate serali di Joanie)"
+        }
+      ],
       "review": "pending semantic mapping"
     },
     {
@@ -243,7 +251,8 @@
     {
       "id": "day-24",
       "files": [
-        "game/episodio2/ep2_giorno24.rpy"
+        "game/episodio2/ep2_giorno24.rpy",
+        "game/test/test_giorno24.rpy"
       ],
       "depends_on": [
         "day-22"
@@ -258,6 +267,13 @@
             "primo appuntamento Daniel modulare (da implementare)"
           ],
           "source": "docs/decisioni.md (revisione 03/12/2026)"
+        },
+        {
+          "fact": "simon_palestra_frequente",
+          "condition": "Solo se Sara accetta i tre allenamenti a settimana. Il saluto di Simon parla del programma solo in quel ramo.",
+          "producer": "day-24",
+          "consumers": ["day-24", "day-25", "day-26"],
+          "source": "docs/decisioni.md (saluto di Simon)"
         }
       ],
       "review": "wardrobe mapped 03/12/2026; remaining semantic mapping pending"
@@ -266,6 +282,7 @@
       "id": "day-25",
       "files": [
         "game/episodio2/ep2_giorno25.rpy",
+        "game/test/test_giorno25.rpy",
         "game/percorsi/palestra_sessioni.rpy"
       ],
       "depends_on": [
@@ -322,6 +339,13 @@
           "producer": "day-25",
           "consumers": [],
           "source": "docs/narrative/giorno25-scheda-2026-12-01.md"
+        },
+        {
+          "fact": "ep2_d25_hugo_scrive_a_casa / ep2_d25_hugo_discorso_inviato",
+          "condition": "Solo nel ramo «I'll send it to you tonight.» Sara abbozza l'apertura in banca e invia il discorso completo a casa alle 21:48, prima della sessione telefonica. Il 26 Hugo la ringrazia in entrambi i rami.",
+          "producer": "day-25",
+          "consumers": ["day-26"],
+          "source": "docs/decisioni.md (invio del discorso di Hugo)"
         },
         {
           "fact": "Hugo direttore di filiale di banca; discorso per il pensionamento di un collega (venerdì 26 sera)",
@@ -516,7 +540,7 @@
       "facts": [
         {
           "fact": "ep2_d28_sally_fascia / ep2_d28_sally_risposta (minimizza/scherza/apre), ep2_d28_sally_aperta (Confidence +1)",
-          "condition": "fasce Corruption <20 / 20-39 / >=40; nessun indizio su Hugo",
+          "condition": "In cucina Sally reagisce alla sicurezza di Sara secondo le fasce Corruption <20 / 20-39 / >=40. A tavola il primo sguardo segue l'abito effettivo, sempre sobrio se è attivo ep2_d27_brava_ragazza. Nessun indizio su Hugo.",
           "producer": "day-28",
           "consumers": [
             "episodio 3 (Sally, I7)"
@@ -793,7 +817,15 @@
         "day-25",
         "phone-engine"
       ],
-      "facts": [],
+      "facts": [
+        {
+          "fact": "Magnus parla direttamente a Sara di cinema, collezionismo e matrimonio",
+          "condition": "Nelle chat editore_a4, editore_a6 e editore_b1 ai livelli di rapporto già previsti. Sara non attribuisce a Daniel informazioni che non ha ricevuto in gioco.",
+          "producer": "phone-editore",
+          "consumers": [],
+          "source": "docs/decisioni.md (domande a Magnus)"
+        }
+      ],
       "review": "conservative dependencies until audited"
     },
     {

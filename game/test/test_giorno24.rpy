@@ -32,6 +32,7 @@ init python:
                            "Don't. Don't make it a thing.", _D24_TORNA],
         ## Simon: complimento, impegno in palestra, resta di più.
         "simon": [_D24_TIENI, "«It suits you. Really.»", "«Deal. I'll come more often.»", _D24_RESTA, _D24_SCUSA_J],
+        "simon_rifiuta": [_D24_TIENI, "«It suits you. Really.»", "«I've got so much on. And I come enough already.»", _D24_RESTA, _D24_SCUSA_J],
         ## Daniel, tutto: abito verde fisso, grembo, spalla, sfottò accettato, confessione (Corr 50, Daniel 32).
         "daniel_pieno": [_D24_TIENI, "Sit on his knee.", "Rest her head on his shoulder.",
                          "Stay in the spell and play along.", "Admit it.", _D24_RESTA, _D24_SCUSA_J],
@@ -46,7 +47,7 @@ init python:
         "howard": [_D24_TIENI, "Share the blanket.", "Let it be.", "Let him sleep.", _D24_RESTA, _D24_SCUSA_J],
     }
     D24_APPUNTAMENTO = {"romanzo": None, "jacob_pieno": "ex", "jacob_breve": "ex", "jacob_fastidio": "ex",
-                        "simon": "simon", "daniel_pieno": "daniel", "daniel_difende": "daniel",
+                        "simon": "simon", "simon_rifiuta": "simon", "daniel_pieno": "daniel", "daniel_difende": "daniel",
                         "amica": "amica", "amico": "amico", "howard": "howard"}
     D24_TIRI = {"jacob_pieno": {"howard": True, "mark": True}, "jacob_breve": {"howard": True, "mark": True}}
     D24_CORRUPTION = {"daniel_pieno": 49, "daniel_difende": 39}
@@ -59,6 +60,7 @@ init python:
         "jacob_breve":    (0, 1, 0, 0, 0, 0, 0, 1, 0, 5),
         "jacob_fastidio": (2, 1, 0, 0, 0, 0, 0, 1, 2, 0),
         "simon":          (0, 1, 0, 4, 0, 0, 0, 1, 0, 2),
+        "simon_rifiuta":  (0, 1, 0, 2, 0, 0, 0, 1, 0, 2),
         "daniel_pieno":   (0, 1, 0, 0, 17, 0, 0, 2, 0, 2),
         "daniel_difende": (0, 1, 0, 0, 2, 0, 1, 1, 0, 0),
         "amica":          (0, 1, 0, 0, 0, 2, 0, 1, 0, 0),
@@ -73,7 +75,7 @@ init python:
 
 testsuite giorno24:
     testcase bivi:
-        parameter ramo = ["romanzo", "jacob_pieno", "jacob_breve", "jacob_fastidio", "simon",
+        parameter ramo = ["romanzo", "jacob_pieno", "jacob_breve", "jacob_fastidio", "simon", "simon_rifiuta",
                           "daniel_pieno", "daniel_difende", "amica", "amico", "howard"]
         $ debug_azzera_stato()
         $ _d24_scelte = list(D24_SCELTE[ramo])
@@ -121,7 +123,7 @@ testsuite giorno24:
         assert eval bool(fatto("ep2_d24_howard_tace")) == (ramo == "jacob_pieno")
         assert eval bool(fatto("ep2_d24_howard_dice")) == (ramo == "jacob_breve")
         assert eval bool(fatto("ep2_d24_mark_parla")) == (ramo == "jacob_breve")
-        assert eval bool(fatto("ep2_d24_tardi")) == (ramo in ("jacob_pieno", "simon", "daniel_pieno", "howard"))
+        assert eval bool(fatto("ep2_d24_tardi")) == (ramo in ("jacob_pieno", "simon", "simon_rifiuta", "daniel_pieno", "howard"))
         assert eval bool(fatto("inchiesta_altra_vittima")) == (ramo == "romanzo")
         assert eval bool(fatto("ep2_d23_nadia_luogo_ritrovamento")) == (ramo in ("romanzo", "jacob_fastidio"))
         assert eval bool(fatto("simon_palestra_frequente")) == (ramo == "simon")
