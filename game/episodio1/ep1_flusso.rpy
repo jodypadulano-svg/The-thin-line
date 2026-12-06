@@ -35,5 +35,4 @@ label ep1_fine:
     $ luogo_corrente = ""
     scene bg nero with fade
     n "{size=+20}End of Episode 1{/size}"
-    n "Thank you for playing. Keep your save to carry your choices into Episode 2."
     jump ep2_inizio

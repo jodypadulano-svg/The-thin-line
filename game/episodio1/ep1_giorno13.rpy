@@ -792,6 +792,11 @@ init python:
 ## L'epilogo si può saltare (Jody, 25/11): un pulsante discreto, sempre visibile.
 ## Va mostrato dopo inizio_retroscena e tolto prima di fine_retroscena, perché il
 ## salto dentro quelle chiamate lascerebbe il ritorno nel punto sbagliato.
+init python:
+    ## Nei test automatici gli epiloghi (pause «hard» di minuti) si saltano da soli;
+    ## la suite «epilogo» lo mette a True per provare il pulsante (Jody 06/12).
+    test_guarda_epilogo = False
+
 screen salta_epilogo():
     zorder 70
     textbutton "Skip epilogue":
@@ -810,6 +815,8 @@ label ep1_d13_montaggio:
     $ musica("chiusura_ep1")
     call inizio_retroscena
     show screen salta_epilogo
+    if renpy.is_in_test() and not test_guarda_epilogo:
+        jump ep1_d13_montaggio_fine
     $ quadro("Sara in bed in the dark, her phone on her chest, smiling to herself, Josh asleep beside her", "images/cg/ep1/d13_m01_sara.webp", "destra")
     $ renpy.pause(8.0, hard=True)
     $ quadro("Howard's hand in the yellow lamplight, holding a pair of pale pink lace panties, the drawer open, the brass key beside it", "images/cg/ep1/d13_m02_howard.webp", "sinistra")

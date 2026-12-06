@@ -74,6 +74,7 @@ testsuite epilogo:
     testcase salta:
         $ debug_azzera_stato()
         $ segna("test_epilogo_finito", False)
+        $ test_guarda_epilogo = True
         run Jump("test_epilogo")
         advance until screen "salta_epilogo" timeout 15.0
         pause 2.0
