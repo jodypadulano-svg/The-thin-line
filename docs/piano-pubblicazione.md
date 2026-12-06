@@ -87,16 +87,17 @@ Pochi e chiari, al massimo tre:
 
 ## 8. Lista di controllo prima del lancio
 
-- [ ] ⛔ **Dist 0.2.1 bloccata da Jody (05/12/2026)** finché non sono risolti i sette punti elencati in [decisioni.md](decisioni.md), «Dist 0.2.1 BLOCCATA». Non costruire né pubblicare build prima.
+- [x] ~~Dist 0.2.1 bloccata~~: i sette punti di [decisioni.md](decisioni.md) chiusi da Jody il 06/12/2026.
 - [ ] Episodio 1 completo: testo, immagini, audio, teaser dell'Episodio 2.
 - [ ] Episodio 2 almeno al giorno 20, con le immagini del teaser pronte.
 - [ ] Rilettura dell'inglese (meglio con 1-2 lettori di prova madrelingua o molto bravi).
-- [ ] Test completi (`tools/test.sh --completo`) e una partita a mano per ogni percorso principale.
+- [ ] Test completi (`tools/test.sh --completo`) e una partita a mano per ogni percorso principale. *Test completi ✅ il 07/12 (31 suite, compresi `episodio2` e `gioco_completo`); manca la partita a mano.*
 - [ ] Build Windows, Mac, Android; peso dei file sotto controllo.
-- [ ] Salvataggi compatibili con l'Episodio 2 (vedi [sistema di gioco](sistema-di-gioco.md), sezione 8).
-- [ ] Avviso 18+ all'avvio del gioco; tutti i personaggi adulti.
+- [x] Salvataggi compatibili con l'Episodio 2 (vedi [sistema di gioco](sistema-di-gioco.md), sezione 8). *Provato il 07/12: 8 salvataggi veri della 0.1.0 (giorni 2-13, epilogo, teaser, schermata finale) si caricano nella 0.2.1 e arrivano al giorno 28.*
+- [x] Avviso 18+ all'avvio del gioco; tutti i personaggi adulti.
 - [ ] Pagina itch pronta, post di lancio su Patreon, F95 (thread del gioco), Discord, DeviantArt.
 - [ ] Canale per segnalare i bug.
+- [ ] Licenze: 45 file audio da registrare in [licenze-audio.md](licenze-audio.md), 22 effetti ElevenLabs col piano a pagamento da confermare, 2 certificati Mureka (`magnus`, `the_wink`); licenza commerciale dei modelli d'immagine (Mage, FLUX 3 Klein in locale).
 
 ## 9. Calendario indicativo
 
