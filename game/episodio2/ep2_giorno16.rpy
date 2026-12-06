@@ -78,6 +78,7 @@ label ep2_d16_hugo:
                         $ cg("Sara sits exactly where Hugo indicated", "images/cg/ep2/d16_02b_sara_obbedisce.webp")
                         n "Sara slips the bag off her shoulder at once. She sets it beside her feet, sits exactly where Hugo indicated and places both hands in her lap."
                         s "Yes, Hugo."
+                        n "His hand settles on her shoulder for a moment, heavy and approving."
                         $ interest_hugo += 2
                         n "She looks up and waits for him to speak. She hadn't expected to like the feeling of doing exactly as he asked."
                         hugo "You told him straight. Good."

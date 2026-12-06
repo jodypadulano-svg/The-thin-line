@@ -28,6 +28,9 @@ define HOWARD_FACCENDE = (
 init python:
     def howard_tenuta_faccende(corruzione):
         ## Fasce raddoppiate da Jody il 27/11: 0-99, 100-199, 200-300, oltre 300.
+        ## Nell'Episodio 2 al massimo la divisa sexy (Jody 06/12): seminuda e nuda dall'Episodio 3.
+        if store.episodio <= 2:
+            return "sexy" if corruzione >= 100 else "classica"
         if corruzione > 300:
             return "nuda"
         if corruzione >= 200:

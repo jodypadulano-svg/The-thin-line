@@ -103,6 +103,9 @@ Stessa posa di 08, lui dietro; la mano di Daniel visibile sulla rete al fianco.
 
 > The instant after: Sara has turned her face over her shoulder to meet his mouth, but Daniel has drawn back an inch, smiling, teasing. Her eyes just opening, half laughing at being caught.
 
+### 09d · `d18_09d_mascella.webp` e 09e · `d18_09e_angolo_bocca.webp` (Jody 06/12)
+Generate in locale (ComfyUI FLUX 3 Klein) per mostrare il percorso del bacio ai secondi 156 e 161: le labbra di Daniel lungo la mascella, poi all'angolo della bocca mentre Sara si gira. Rifatta in locale anche `d18_09b_si_ferma` (lei girata, lui a un pollice che sorride). **Da correggere su Mage: i capelli di Sara (ramato-arancio) in tutta la sequenza, vedi sotto.**
+
 ### 09c · `d18_09c_orecchio.webp` — ramo primo bacio sull'orecchio
 
 > Close-up while they sway, Daniel behind her: he kisses Sara lightly just below the ear; she tilts her head to the side, offering her neck, eyes closed, smiling.
