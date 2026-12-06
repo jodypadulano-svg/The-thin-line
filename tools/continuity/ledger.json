@@ -113,7 +113,9 @@
           "fact": "Joanie di solito telefona dopo le 22",
           "condition": "Abitudine, compatibile con il messaggio «REPORT. NOW.» letto nella scena delle 01:12 del giorno 13.",
           "producer": "day-12",
-          "consumers": ["day-13"],
+          "consumers": [
+            "day-13"
+          ],
           "source": "docs/decisioni.md (telefonate serali di Joanie)"
         }
       ],
@@ -272,7 +274,11 @@
           "fact": "simon_palestra_frequente",
           "condition": "Solo se Sara accetta i tre allenamenti a settimana. Il saluto di Simon parla del programma solo in quel ramo.",
           "producer": "day-24",
-          "consumers": ["day-24", "day-25", "day-26"],
+          "consumers": [
+            "day-24",
+            "day-25",
+            "day-26"
+          ],
           "source": "docs/decisioni.md (saluto di Simon)"
         }
       ],
@@ -344,7 +350,9 @@
           "fact": "ep2_d25_hugo_scrive_a_casa / ep2_d25_hugo_discorso_inviato",
           "condition": "Solo nel ramo «I'll send it to you tonight.» Sara abbozza l'apertura in banca e invia il discorso completo a casa alle 21:48, prima della sessione telefonica. Il 26 Hugo la ringrazia in entrambi i rami.",
           "producer": "day-25",
-          "consumers": ["day-26"],
+          "consumers": [
+            "day-26"
+          ],
           "source": "docs/decisioni.md (invio del discorso di Hugo)"
         },
         {
@@ -1007,7 +1015,8 @@
       "id": "build-config",
       "files": [
         "game/options.rpy",
-        "game/screens.rpy"
+        "game/screens.rpy",
+        "game/script.rpy"
       ],
       "depends_on": [],
       "facts": [
@@ -1017,6 +1026,13 @@
           "producer": "build-config",
           "consumers": [],
           "source": "docs/decisioni.md (Dist 0.2.1, 05/12)"
+        },
+        {
+          "fact": "logo «Laura Fatal» (images/video/logo_laura_fatal.webm, 9 s) a ogni avvio, prima dell'avviso 18+, saltabile",
+          "condition": "sempre, non nei test",
+          "producer": "build-config",
+          "consumers": [],
+          "source": "Jody 06/12"
         }
       ],
       "review": "configurazione, non narrativa"
