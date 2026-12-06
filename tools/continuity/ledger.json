@@ -1021,6 +1021,30 @@
         }
       ],
       "review": "bozza da rileggere"
+    },
+    {
+      "id": "ep2-teaser",
+      "files": [
+        "game/episodio2/ep2_teaser.rpy",
+        "game/episodio2/ep2_flusso.rpy",
+        "game/test/test_ep2_teaser.rpy"
+      ],
+      "depends_on": [
+        "day-24",
+        "day-28"
+      ],
+      "facts": [
+        {
+          "fact": "teaser dell'Episodio 3: anticipa giorni 30 (pianerottolo, Barbara, albergo), 31 (secondi appuntamenti), 34 (serata di Josh); nessun flag impostato",
+          "condition": "fine Episodio 2",
+          "producer": "ep2-teaser",
+          "consumers": [
+            "episodio 3"
+          ],
+          "source": "docs/decisioni.md (Teaser Ep. 3, 06/12)"
+        }
+      ],
+      "review": "il teaser promette scene: l'Episodio 3 deve mantenerle"
     }
   ]
 }

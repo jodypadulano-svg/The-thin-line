@@ -4,6 +4,10 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Teaser dell'Episodio 3 alla fine dell'Episodio 2 (Jody, 06/12/2026)
+
+**Stato: applicato in `episodio2/ep2_teaser.rpy`, chiamato in `ep2_flusso` dopo il montaggio del 28; test `ep2_teaser`.** Cambia la decisione del 03/12 (fine senza teaser). Stile dei teaser dell'Episodio 1: schizzi a matita, solo oggetti e luoghi, nessun volto; 8 immagini generate in locale in `images/cg/ep3/teaser_*.webp`. Scena per tutti: gli scatoloni sul pianerottolo (giorno 30). Fino a due anteprime: il percorso più forte fra Jacob, Darius (solo con `ep2_d24_darius_pagine`), Joanie e Simon (incontrato, non chiuso, Interest ≥ 10); l'albergo se l'inchiesta è attiva; il contratto di Barbara se Sara non è stagista. Josh (serata letteraria, giorno 34) per chi non ne ha nessuna. Hugo escluso (percorso segreto). Chiusura: «The line is still there. It's just a little closer now.»
+
 ### Immagini generate anche in locale (Jody, 06/12/2026)
 
 **Stato: in uso.** Oltre a Mage (crediti), Claude può generare le CG in locale con **ComfyUI** (`C:\Users\Jody\ComfyUI`, porta 8188) e il workflow di Jody «FLUX 3 img-to-img multireferenza» (FLUX 3 Image Klein, fino a 3 riferimenti, 15 passi `er_sde`, cfg 1, 1344×768). Prima prova: `d28_volto_darius` (49 s), approvata. Regole invariate: stesso stile acquerello e matita, riferimenti ufficiali, Jody approva ogni immagine prima che entri nel gioco. Prima di generare, chiudere LM Studio o altri programmi pesanti (RAM).
