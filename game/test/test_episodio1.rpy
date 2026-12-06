@@ -32,7 +32,7 @@ init python:
         store._test_scelte_stato = {"strategia": strategia, "contatore": 0}
         store.menu = _test_scegli
 
-    _test_esito = {"fine": False, "label": []}
+    _test_esito = {"fine": False, "fine_ep2": False, "label": []}
     _test_esito_telefono = {"fine": False}
 
     def _test_traccia(nome, abnormal):
@@ -40,6 +40,8 @@ init python:
             _test_esito["label"].append(nome)
             if nome == "ep1_fine":
                 _test_esito["fine"] = True
+            if nome == "ep2_fine":
+                _test_esito["fine_ep2"] = True
             if nome == "telefono_prova_fine":
                 _test_esito_telefono["fine"] = True
     config.label_callbacks.append(_test_traccia)

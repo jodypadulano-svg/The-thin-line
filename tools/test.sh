@@ -6,8 +6,8 @@
 ## Uso (dalla cartella del gioco):
 ##   tools/test.sh                      mostra l'uso, non lancia test
 ##   tools/test.sh segreto              solo il bivio del giorno 2
-##   tools/test.sh --completo           lint + episodio1 + debug_salta + telefono + Episodio 2
-##   tools/test.sh --ep2                solo le suite dell'Episodio 2
+##   tools/test.sh --completo           tutto, a chiusura episodio: Ep. I, Ep. II e gioco_completo (~10 min)
+##   tools/test.sh --ep2                i giorni 14-28 e la partita intera dell'Episodio 2
 ##   tools/test.sh --modificati         lint + solo le suite dei file non ancora committati
 ##   tools/test.sh lint                 solo il lint
 ## Variabile RENPY per un SDK diverso. Esce con 1 se qualcosa fallisce.
@@ -21,13 +21,14 @@ if [ $# -eq 0 ] || [ "$1" = "--help" ]; then
     exit 0
 fi
 
-## Suite dell'Episodio 2, un giorno ciascuna (i giorni 14 e 17 non hanno ancora una suite).
-EP2="giorno15 giorno16 giorno18 giorno19 giorno20 giorno21 giorno22 giorno23 giorno24 giorno25 giorno26 giorno27 giorno28 ep2_teaser darius_domenica howard_faccende howard_faccende_flusso"
+## Suite dell'Episodio 2, un giorno ciascuna.
+EP2="giorno14 giorno15 giorno16 giorno17 giorno18 giorno19 giorno20 giorno21 giorno22 giorno23 giorno24 giorno25 giorno26 giorno27 giorno28 ep2_teaser darius_domenica howard_faccende howard_faccende_flusso"
 
 if [ "$1" = "--completo" ] && [ $# -eq 1 ]; then
-    set -- lint episodio1 debug_salta telefono $EP2
+    ## Chiusura di un episodio: anche le partite intere dell'Ep. II e del gioco di fila.
+    set -- lint episodio1 debug_salta telefono $EP2 episodio2 gioco_completo
 elif [ "$1" = "--ep2" ] && [ $# -eq 1 ]; then
-    set -- $EP2
+    set -- $EP2 episodio2
 elif [ "$1" = "--modificati" ] && [ $# -eq 1 ]; then
     ## Solo le suite toccate dai file cambiati dall'ultimo commit (modifiche e file nuovi).
     ## Immagini e audio da soli: basta il lint. core/, script, schermate: tutto.
@@ -79,10 +80,10 @@ for suite in "$@"; do
     "$RENPY" . test "$suite" > "$log" 2>&1 &
     pid=$!
     winpid="$(cat /proc/$pid/winpid 2>/dev/null)"
-    ## Aspetta il riepilogo (o la fine del processo), al massimo 10 minuti.
+    ## Aspetta il riepilogo (o la fine del processo), al massimo 30 minuti (gioco_completo).
     while kill -0 "$pid" 2>/dev/null && ! grep -q "Status:" "$log"; do
-        if [ $((SECONDS - inizio)) -gt 600 ]; then
-            echo "TIMEOUT dopo 10 minuti"
+        if [ $((SECONDS - inizio)) -gt 1800 ]; then
+            echo "TIMEOUT dopo 30 minuti"
             esito=1
             break
         fi
