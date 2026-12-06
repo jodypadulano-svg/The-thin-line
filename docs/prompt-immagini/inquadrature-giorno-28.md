@@ -199,6 +199,20 @@ Ogni prompt va preceduto dalla frase fissa sopra; dove compare «Sara», «Josh�
 
 Dal codice (`D28_VOLTI`): Josh `ep2/d23_g2_josh`, Simon `ep1/d2_14_simon_sorride`, Jacob `ep2/d19_23_jacob`, Darius `ep2/d14_09_caffe_darius`, Daniel `ep1/d13_10c_daniel_pp`, Joanie `ep1/d2_15_joanie_sussurra`, Magnus `ep1/d13_08_magnus`, Howard `ep2/howard_aiuto_normale`, Barbara `ep1/d1_04c_barbara_ride`, Hugo `ep2/d26_g1_hugo`, Roberta `ep1/d1_05b_roberta_sguardo`, Jessica `ep1/d1_06c_jessica_sognante`, Mark `ep2/d16_03_arrivo_mark`, Samantha e Andrew `ep2/d14_02_tavola`, Sally `ep2/d14_06_cucina`, Tess `ep2/d27_c1_tess`, Emma `ep1/d3_18_emma`, Dawn `ep2/d22_b2_dawn_arriva`. Oggi si mostrano intere; il ritaglio sul volto si aggiunge nel codice quando Jody avrà scelto le aree.
 
+## Volti dedicati del montaggio (Jody 06/12)
+
+Sette volti riusati non funzionano (il personaggio è piccolo, in gruppo o assente): si rifanno come CG dedicate `game/images/cg/ep2/d28_volto_<chiave>.webp`. Il codice (`ep2_d28_volto`) usa la dedicata appena esiste, altrimenti quella di `D28_VOLTI`. Ritratto del solo personaggio, vestito, a mezzo busto, che guarda verso chi guarda con un'espressione calda e intima, come Sara lo immagina; luce calda soffusa; nessun altro.
+
+| Fatto | File | Chi |
+|---|---|---|
+| ✅ | `d28_volto_darius.webp` | Darius (generato in locale, ComfyUI FLUX 3 Klein, 06/12) |
+| ✅ | `d28_volto_joanie.webp` | Joanie (locale, 06/12) |
+| ✅ | `d28_volto_magnus.webp` | Magnus (locale, 06/12) |
+| ✅ | `d28_volto_howard.webp` | Howard (locale, 06/12) |
+| ✅ | `d28_volto_hugo.webp` | Hugo (locale, 06/12) |
+| ✅ | `d28_volto_samantha.webp` | Samantha (locale, 06/12) |
+| ✅ | `d28_volto_andrew.webp` | Andrew (locale, 06/12) |
+
 ## Da decidere con Jody
 - E3–E4 con l'abito della fascia (tre varianti ciascuna) o un solo abito per tutti (oggi l'intermedio)?
 - Volti: va bene mostrare le CG intere, o preferisci che li ritagli sul volto (con zoom come gli «sguardi»)?

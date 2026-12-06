@@ -356,6 +356,12 @@ init python:
             else:
                 interest(k, 5, "Sara thought of them.")
 
+    def ep2_d28_volto(chiave):
+        """Il volto pensato: la CG dedicata d28_volto_<chiave> se esiste (Jody 06/12),
+        altrimenti la CG riusata di D28_VOLTI."""
+        dedicato = "images/cg/ep2/d28_volto_%s.webp" % chiave
+        return dedicato if renpy.loadable(dedicato) else D28_VOLTI[chiave][1]
+
     def ep2_d28_alterna(volto):
         """Montaggio sempre più veloce: Sara e il volto pensato, fino al punto."""
         sara = "images/cg/ep2/d28_f2_sara_sola.webp"
@@ -394,7 +400,7 @@ label ep2_d28_sola:
     call scena_nsfw("d28_sara_sola")
     if _pensa != "nessuno":
         $ ep2_d28_pensa_a(_pensa)
-    $ ep2_d28_alterna(None if _pensa == "nessuno" else D28_VOLTI[_pensa][1])
+    $ ep2_d28_alterna(None if _pensa == "nessuno" else ep2_d28_volto(_pensa))
     ## Il culmine (Jody 04/12): CG di Sara che gode e il gemito, poi il «dopo».
     $ renpy.hide_screen("segnaposto_cg")
     $ suono("gemito_sara")

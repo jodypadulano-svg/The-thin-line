@@ -4,6 +4,22 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Immagini generate anche in locale (Jody, 06/12/2026)
+
+**Stato: in uso.** Oltre a Mage (crediti), Claude può generare le CG in locale con **ComfyUI** (`C:\Users\Jody\ComfyUI`, porta 8188) e il workflow di Jody «FLUX 3 img-to-img multireferenza» (FLUX 3 Image Klein, fino a 3 riferimenti, 15 passi `er_sde`, cfg 1, 1344×768). Prima prova: `d28_volto_darius` (49 s), approvata. Regole invariate: stesso stile acquerello e matita, riferimenti ufficiali, Jody approva ogni immagine prima che entri nel gioco. Prima di generare, chiudere LM Studio o altri programmi pesanti (RAM).
+
+### ⛔ Dist 0.2.1 BLOCCATA finché questi punti non sono risolti (Jody, 05/12/2026)
+
+**Nessuna AI deve preparare, costruire o pubblicare la dist dell'Episodio 2 (Build Distributions, pacchetti in `dist/`) finché Jody non dichiara risolti tutti e sette i punti.** Se Jody chiede la dist prima, ricordargli questo elenco e chiedere conferma esplicita.
+
+1. ☐ **Josh coerente nelle CG:** non sempre lo è (capelli, viso, corporatura rispetto al foglio ufficiale `Josh_character_sheet_ufficiale.webp`). Censire le CG da rifare. Sostituite: `ep1/d1_02_bacio_tempia`, `ep1/d1_02b_love_you_scale`, `ep1/d1_09_josh_rientra`, `ep1/d1_09b_josh_legge`, `ep1/d1_10b_scrive_te`, `ep1/d1_10c_risotto`, `ep1/d1_10_divano_pasta` (05-06/12; quest'ultima oggi non è usata nel gioco, Jody la tiene per riusarla in futuro).
+2. ☐ **Sara coerente nelle CG:** poche immagini da cambiare rispetto al foglio ufficiale v2. Censire quali. Sostituite: `ep1/d3_13_brindisi` e `ep1/d3_14_auto` nelle tre varianti (base, `_nero`, `_audace`) (06/12). Poi `ep1/d3_17_bagno` (solo la base viola), `ep1/d4_09_sara_bar`, `ep1/d4_09b_sara_ride`, `ep1/d4_notte_rientro_aperitivo`, `ep2/d14_02_tavola`, `ep2/d14_04_vestito` (in entrambe Josh ancora coi ricci). In `d3_14_auto` Josh ha ancora i ricci (punto 1).
+3. ☐ **Giorno 27, Sara pensa a Howard:** si vede in divisa da cameriera (`howard_faccenda_01_classica`) anche quando non ci è mai arrivata. Oggi la condizione è solo `complesso_crocerossina` (`ep2_d27_pensa_howard`); va legata alle faccende davvero fatte (es. `sara_cameriera` o rotazione avanzata).
+4. ✅ **Immagini della masturbazione da sistemare** (giorno 28, scena di Sara da sola e montaggio). Fatto il 06/12: sette volti dedicati `d28_volto_*` (Darius, Joanie, Magnus, Howard, Hugo, Samantha, Andrew), generati in locale. F2b (`d28_f2b_culmine`) resta com'è: approvata da Jody il 06/12.
+5. ☐ **Nessuna faccenda da Howard in partita**, né l'aiuto normale né quelle da cameriera: va capito perché. Il 05/12 la condizione è stata estesa alla Crocerossina (commit 0bba26e), ma anche l'aiuto normale non è mai partito: verificare gli altri requisiti (sera, Howard in casa, altri incontri, giorni 17/22/23/24, percorso chiuso).
+6. ☐ **Niente Sara seminuda da Howard nell'Episodio 2:** la tenuta `seminuda` (Corruption 200+) non deve poter capitare entro il giorno 28; limitare la tenuta a classica/sexy nell'Episodio 2.
+7. ☐ **CG per il quasi bacio al ristorante con Daniel:** proporre le inquadrature e i prompt.
+
 ### Howard · Faccende anche con la Crocerossina (Jody, 05/12/2026)
 
 **Stato: applicato in `howard_faccende.rpy` (`howard_puo_fare_faccenda`) e nei cancelli dei giorni 23 e 24.** La soglia Interest > 50 del 23/11 resta, ma con `complesso_crocerossina` (e percorso di Howard non chiuso) le faccende in divisa si attivano a qualunque Interest. Motivo: con i punti attuali Howard non supera 50 entro i giorni 17–24, quindi la modalità non partiva mai (segnalato da Jody giocando fino alle tende). Senza Crocerossina, sopra 50 resta l'aiuto normale.

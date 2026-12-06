@@ -974,7 +974,8 @@
     {
       "id": "build-config",
       "files": [
-        "game/options.rpy"
+        "game/options.rpy",
+        "game/screens.rpy"
       ],
       "depends_on": [],
       "facts": [
