@@ -7,27 +7,32 @@
 ##   lib\py3-windows-x86_64\python.exe renpy.py <cartella del gioco> test episodio1
 
 init python:
+    ## Funzioni di primo livello: Ren'Py deve poterle salvare (autosave).
+    _test_scelte_stato = {"strategia": "prima", "contatore": 0}
+
+    def _test_scegli(items, **kwargs):
+        stato = store._test_scelte_stato
+        opzioni = [v for (t, v) in items if v is not None]
+        ## Come il giocatore: le frasi bloccate (A3) non si possono scegliere.
+        opzioni = [v for v in opzioni if not getattr(v, "kwargs", None) or requisiti_ok(v.kwargs)]
+        ## I segreti dei dev non si trovano per caso.
+        opzioni = [v for v in opzioni if not (getattr(v, "kwargs", None) or {}).get("segreto")]
+        stato["contatore"] += 1
+        if stato["strategia"] == "prima":
+            i = 0
+        elif stato["strategia"] == "ultima":
+            i = len(opzioni) - 1
+        else:
+            i = stato["contatore"] % len(opzioni)
+        scelta = opzioni[i]
+        return getattr(scelta, "value", scelta)
+
     def _test_scelte(strategia):
         """Sostituisce il menu con uno che sceglie da solo."""
-        contatore = [0]
-        def scegli(items, **kwargs):
-            opzioni = [v for (t, v) in items if v is not None]
-            ## Come il giocatore: le frasi bloccate (A3) non si possono scegliere.
-            opzioni = [v for v in opzioni if not getattr(v, "kwargs", None) or requisiti_ok(v.kwargs)]
-            ## I segreti dei dev non si trovano per caso.
-            opzioni = [v for v in opzioni if not (getattr(v, "kwargs", None) or {}).get("segreto")]
-            contatore[0] += 1
-            if strategia == "prima":
-                i = 0
-            elif strategia == "ultima":
-                i = len(opzioni) - 1
-            else:
-                i = contatore[0] % len(opzioni)
-            scelta = opzioni[i]
-            return getattr(scelta, "value", scelta)
-        store.menu = scegli
+        store._test_scelte_stato = {"strategia": strategia, "contatore": 0}
+        store.menu = _test_scegli
 
-    _test_esito = {"fine": False, "label": []}
+    _test_esito = {"fine": False, "fine_ep2": False, "label": []}
     _test_esito_telefono = {"fine": False}
 
     def _test_traccia(nome, abnormal):
@@ -35,6 +40,8 @@ init python:
             _test_esito["label"].append(nome)
             if nome == "ep1_fine":
                 _test_esito["fine"] = True
+            if nome == "ep2_fine":
+                _test_esito["fine_ep2"] = True
             if nome == "telefono_prova_fine":
                 _test_esito_telefono["fine"] = True
     config.label_callbacks.append(_test_traccia)
@@ -69,6 +76,7 @@ testsuite epilogo:
     testcase salta:
         $ debug_azzera_stato()
         $ segna("test_epilogo_finito", False)
+        $ test_guarda_epilogo = True
         run Jump("test_epilogo")
         advance until screen "salta_epilogo" timeout 15.0
         pause 2.0
@@ -215,16 +223,16 @@ testsuite telefono:
         $ _test_esito_telefono["fine"] = False
         run Jump("telefono_prova")
         advance until eval _test_esito_telefono["fine"] timeout 120.0
+        $ print("TELEFONO", strategia, scelte, _foto_telefono)
         ## Il telefono si è acceso e i numeri ci sono.
         assert eval _foto_telefono["libero"] and "daniel" in _foto_telefono["rubrica"] and "amica" in _foto_telefono["rubrica"]
-        ## Chi non scrive mai finisce solo i discorsi aperti dagli altri (Daniel e Magnus scrivono per primi).
-        assert eval strategia != "nessuno" or set(_foto_telefono["passi"]) <= {"daniel", "editore"}
+        ## Chi non scrive mai parla solo con chi le ha scritto per primo (una chat con l'entrata).
+        assert eval strategia != "nessuno" or set(_foto_telefono["passi"]) <= set(DISCORSI[i].chiave for i in _foto_telefono["fatti"] if renpy.has_label("chat_%s_entrata" % i))
         assert eval strategia not in ("daniel", "simon") or _foto_telefono["passi"].get(strategia, 0) >= 2
         ## Chi ha finito la chat introduttiva senza frenare è almeno conoscente (A).
         assert eval strategia != "daniel" or _foto_telefono["interest"]["daniel"] >= 3
         ## Nessun discorso si ripete.
         assert eval len(_foto_telefono["fatti"]) == len(set(_foto_telefono["fatti"]))
-        $ print("TELEFONO", strategia, scelte, _foto_telefono)
 
 
 ## Partenza di debug: i giorni prima del 4 si giocano da soli col preset, poi

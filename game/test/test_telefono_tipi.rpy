@@ -22,6 +22,7 @@ init python:
     _dm_vero = renpy.display_menu
     _ttipi_k = "howard"
     _ttipi_se = {}
+    _ttipi_scade = {}
     _ttipi_arrivo = _telefono_arrivo_minuti
 
     def _ttipi_menu_telefono(items, **kwargs):
@@ -69,6 +70,9 @@ init python:
         for i, se in _ttipi_se.items():
             DISCORSI[i].se = se
         _ttipi_se.clear()
+        for i, scade in _ttipi_scade.items():
+            DISCORSI[i].scade = scade
+        _ttipi_scade.clear()
         store._telefono_arrivo_minuti = _ttipi_arrivo
 
     def _ttipi_subito(k):
@@ -90,6 +94,9 @@ init python:
             store.anteprime_chat[(d.chiave, d.tipo)] = (store.giorno, id)
         _ttipi_se[id] = d.se
         d.se = None
+        ## Anche le scadenze sono trama: il test gira al giorno 18.
+        _ttipi_scade[id] = d.scade
+        d.scade = None
         store._telefono_arrivo_minuti = _ttipi_subito
 
 testsuite telefono_tipi:

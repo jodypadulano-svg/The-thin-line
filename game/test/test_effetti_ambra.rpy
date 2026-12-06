@@ -20,4 +20,6 @@ testsuite effetti_ambra:
         click "An amber choice."
         advance until eval fatto("test_ambra_finito") timeout 10.0
         assert eval not _ambra_attiva and not _ambra_scelta
+        ## Il battito si spegne in dissolvenza (0,4 s): si controlla a sfumatura finita.
+        pause 1.0
         assert eval not renpy.music.is_playing(channel="battito")

@@ -38,6 +38,7 @@ Bozza di lavoro | 17 novembre 2026 · Musica generata con **Mureka** (piano con 
 | `the_wink` | Giorno 19, finale forzato «The Wink»: mesi dopo e cartello finale. | ✅ |
 | `inchiesta` | Tema dell'inchiesta: dal giorno 22, l'incontro con Dawn al fiume; da riusare nelle scene dell'indagine. | ✅ |
 | `jazz_club` | Giorno 24, Daniel al jazz club (prima e dopo lo spettacolo) | ✅ |
+| `chiusura_ep2` | Giorno 28, montaggio finale dell'Episodio 2 e video del monitor. **Canzone con voce, non malinconica** (Jody, 03/12): «Episode II», 2:31, una volta sola, finisce durante il video | ✅ |
 | `simon_coppia` | Giorno 25, montaggio del primo allenamento in coppia con Simon (5 CG + 2 video, circa 30 s). **Canzone disco/techno con voce femminile** (Jody, 28/11 e 01/12) | ✅ |
 | `jacob_ricordi` | Jacob, incontro #1: il suo locale vuoto e i ricordi in seppia | ✅ |
 | `film_howard` | Giorno 24, il vecchio melodramma in TV da Howard | ✅ |
@@ -317,3 +318,4 @@ Of the girl I'm training for
 | `applausi_jazz` | G24, fine della canzone | *Applauso caldo di una trentina di persone in un piccolo club.* ✅ |
 | `carta_hamburger` | G24, Simon | *Sacchetto di carta e hamburger scartato all'aperto.* ✅ |
 | `serranda` | Jacob #1, uscita | *Serranda metallica abbassata a mano, il colpo finale, il lucchetto.* ✅ |
+| `gemito_sara` | G28, culmine di Sara da sola (con la CG F2b) | *A young woman's breathy moan of pleasure, rising and catching, ending in a short delighted cry that melts into a soft breathless laugh. Intimate, close, warm, joyful, no words, no music, 3 seconds.* (Jody 04/12) ✅ |

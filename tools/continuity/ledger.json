@@ -108,7 +108,17 @@
         "game/episodio1/ep1_giorno12.rpy"
       ],
       "depends_on": [],
-      "facts": [],
+      "facts": [
+        {
+          "fact": "Joanie di solito telefona dopo le 22",
+          "condition": "Abitudine, compatibile con il messaggio «REPORT. NOW.» letto nella scena delle 01:12 del giorno 13.",
+          "producer": "day-12",
+          "consumers": [
+            "day-13"
+          ],
+          "source": "docs/decisioni.md (telefonate serali di Joanie)"
+        }
+      ],
       "review": "pending semantic mapping"
     },
     {
@@ -137,7 +147,8 @@
     {
       "id": "day-15",
       "files": [
-        "game/episodio2/ep2_giorno15.rpy"
+        "game/episodio2/ep2_giorno15.rpy",
+        "game/test/test_giorno15.rpy"
       ],
       "depends_on": [
         "day-13"
@@ -184,7 +195,8 @@
     {
       "id": "day-19",
       "files": [
-        "game/episodio2/ep2_giorno19.rpy"
+        "game/episodio2/ep2_giorno19.rpy",
+        "game/nsfw/d19_the_wink.rpy"
       ],
       "depends_on": [
         "day-17",
@@ -196,7 +208,9 @@
     {
       "id": "day-20",
       "files": [
-        "game/episodio2/ep2_giorno20.rpy"
+        "game/episodio2/ep2_giorno20.rpy",
+        "game/nsfw/d20_josh.rpy",
+        "docs/nsfw/brief/d20_josh.md"
       ],
       "depends_on": [
         "day-15",
@@ -239,7 +253,8 @@
     {
       "id": "day-24",
       "files": [
-        "game/episodio2/ep2_giorno24.rpy"
+        "game/episodio2/ep2_giorno24.rpy",
+        "game/test/test_giorno24.rpy"
       ],
       "depends_on": [
         "day-22"
@@ -254,6 +269,17 @@
             "primo appuntamento Daniel modulare (da implementare)"
           ],
           "source": "docs/decisioni.md (revisione 03/12/2026)"
+        },
+        {
+          "fact": "simon_palestra_frequente",
+          "condition": "Solo se Sara accetta i tre allenamenti a settimana. Il saluto di Simon parla del programma solo in quel ramo.",
+          "producer": "day-24",
+          "consumers": [
+            "day-24",
+            "day-25",
+            "day-26"
+          ],
+          "source": "docs/decisioni.md (saluto di Simon)"
         }
       ],
       "review": "wardrobe mapped 03/12/2026; remaining semantic mapping pending"
@@ -262,6 +288,7 @@
       "id": "day-25",
       "files": [
         "game/episodio2/ep2_giorno25.rpy",
+        "game/test/test_giorno25.rpy",
         "game/percorsi/palestra_sessioni.rpy"
       ],
       "depends_on": [
@@ -318,6 +345,15 @@
           "producer": "day-25",
           "consumers": [],
           "source": "docs/narrative/giorno25-scheda-2026-12-01.md"
+        },
+        {
+          "fact": "ep2_d25_hugo_scrive_a_casa / ep2_d25_hugo_discorso_inviato",
+          "condition": "Solo nel ramo «I'll send it to you tonight.» Sara abbozza l'apertura in banca e invia il discorso completo a casa alle 21:48, prima della sessione telefonica. Il 26 Hugo la ringrazia in entrambi i rami.",
+          "producer": "day-25",
+          "consumers": [
+            "day-26"
+          ],
+          "source": "docs/decisioni.md (invio del discorso di Hugo)"
         },
         {
           "fact": "Hugo direttore di filiale di banca; discorso per il pensionamento di un collega (venerdì 26 sera)",
@@ -423,7 +459,6 @@
           "condition": "percorso aperto e (Interest >= 20 o ep2_d24_appuntamento / ep2_d31_appuntamento == chiave); Barbara solo con sara_stagista; Howard col Complesso: -10 grigio",
           "producer": "day-27",
           "consumers": [
-            "day-28 (da scrivere)",
             "episodio 3"
           ],
           "source": "docs/decisioni.md (Giorno 27 02/12)"
@@ -433,7 +468,7 @@
           "condition": "sempre, testo secondo interest_josh",
           "producer": "day-27",
           "consumers": [
-            "day-28 (sorpresa di Josh)"
+            "day-28 (film, ep2_d27_josh_non_come_prima)"
           ],
           "source": "docs/decisioni.md (Giorno 27 02/12)"
         },
@@ -442,7 +477,7 @@
           "condition": "specchio, sempre",
           "producer": "day-27",
           "consumers": [
-            "day-28",
+            "day-28 (abito e fasce del pranzo)",
             "soglie SOGLIA_CORRUPTION"
           ],
           "source": "docs/decisioni.md (Giorno 27 02/12)"
@@ -459,7 +494,7 @@
         },
         {
           "fact": "ex_t5 «Guess who I ran into», ep2_d27_detto_jacob ([caldo] Jacob +1)",
-          "condition": "giorno in (27, 28) e ep2_d27_tess; scade dopo il 28",
+          "condition": "27 <= giorno <= 30 e ep2_d27_tess; scade dopo il 30 (Jody 03/12: il 28 niente telefono)",
           "producer": "phone-ex",
           "consumers": [],
           "source": "tools/telefono/ex.txt"
@@ -469,7 +504,7 @@
           "condition": "josh_suspicion > 0; scuse per il 24 se ep2_d24_mark_parla",
           "producer": "day-27",
           "consumers": [
-            "day-28 (confronto se Suspicion >= 8)"
+            "day-42 (confronto, soglia da rivedere)"
           ],
           "source": "docs/decisioni.md (I13; Giorno 27 02/12)"
         },
@@ -489,6 +524,92 @@
         }
       ],
       "review": "mapped 02/12/2026"
+    },
+    {
+      "id": "day-28",
+      "files": [
+        "game/episodio2/ep2_giorno28.rpy",
+        "game/episodio2/ep2_flusso.rpy",
+        "docs/nsfw/brief/d28_josh.md",
+        "docs/nsfw/brief/d28_sara_sola.md",
+        "game/nsfw/d28_josh.rpy",
+        "game/nsfw/d28_sara_sola.rpy",
+        "game/test/test_giorno28.rpy",
+        "game/core/debug.rpy",
+        "game/core/audio.rpy",
+        "game/core/presentazione.rpy"
+      ],
+      "depends_on": [
+        "day-22",
+        "day-26",
+        "day-27",
+        "phone-ex"
+      ],
+      "facts": [
+        {
+          "fact": "ep2_d28_sally_fascia / ep2_d28_sally_risposta (minimizza/scherza/apre), ep2_d28_sally_aperta (Confidence +1)",
+          "condition": "In cucina Sally reagisce alla sicurezza di Sara secondo le fasce Corruption <20 / 20-39 / >=40. A tavola il primo sguardo segue l'abito effettivo, sempre sobrio se è attivo ep2_d27_brava_ragazza. Nessun indizio su Hugo.",
+          "producer": "day-28",
+          "consumers": [
+            "episodio 3 (Sally, I7)"
+          ],
+          "source": "docs/narrative/giorno28-scheda-2026-12-03.md"
+        },
+        {
+          "fact": "ep2_d28_penelope_quill",
+          "condition": "sempre (giornalino d'infanzia firmato con un nome inventato)",
+          "producer": "day-28",
+          "consumers": [
+            "day-29 (pseudonimo di Magnus, da scrivere)"
+          ],
+          "source": "scheda del 28"
+        },
+        {
+          "fact": "ep2_d28_busta_detta_josh (Josh +1) / ep2_d28_busta_taciuta; ep2_d28_josh_chiede_smettere",
+          "condition": "solo con ep2_d22_inchiesta_accettata; richiesta di smettere solo se l'inchiesta non e' abbandonata",
+          "producer": "day-28",
+          "consumers": [
+            "day-29",
+            "day-30 (cena)"
+          ],
+          "source": "decisioni 28 (29/11); Q&A 03/12"
+        },
+        {
+          "fact": "ep2_d28_motivo_josh (busta/daniel), ep2_d28_intimita (rassicura: Josh +3 / delusa: Josh -3, Corruption +1)",
+          "condition": "sempre; Josh non raggiunge l'erezione in tutti i rami",
+          "producer": "day-28",
+          "consumers": [
+            "day-42 (confronto)"
+          ],
+          "source": "decisioni 28 (29/11); Q&A 03/12"
+        },
+        {
+          "fact": "ep2_d28_pensa (chiave o nessuno): Interest +5; Hugo +5 nascosto; personaggi senza percorso nessun effetto",
+          "condition": "Sara da sola dopo l'intimita'",
+          "producer": "day-28",
+          "consumers": [],
+          "source": "Q&A 03/12"
+        },
+        {
+          "fact": "scatoloni accanto alla porta di Howard",
+          "condition": "sempre, Howard non compare",
+          "producer": "day-28",
+          "consumers": [
+            "day-30 (pianerottolo, da scrivere)"
+          ],
+          "source": "scheda del 28"
+        },
+        {
+          "fact": "monitor in diretta sulla camera di Sara (cliffhanger), Magnus e la foto cerchiata",
+          "condition": "sempre; chi guarda non si mostra",
+          "producer": "day-28",
+          "consumers": [
+            "episodio 3 (mistero della telecamera)"
+          ],
+          "source": "decisioni 28 (29/11)"
+        }
+      ],
+      "review": "mapped 03/12/2026"
     },
     {
       "id": "inquiry-grid",
@@ -704,7 +825,15 @@
         "day-25",
         "phone-engine"
       ],
-      "facts": [],
+      "facts": [
+        {
+          "fact": "Magnus parla direttamente a Sara di cinema, collezionismo e matrimonio",
+          "condition": "Nelle chat editore_a4, editore_a6 e editore_b1 ai livelli di rapporto già previsti. Sara non attribuisce a Daniel informazioni che non ha ricevuto in gioco.",
+          "producer": "phone-editore",
+          "consumers": [],
+          "source": "docs/decisioni.md (domande a Magnus)"
+        }
+      ],
       "review": "conservative dependencies until audited"
     },
     {
@@ -821,10 +950,149 @@
       "id": "phone-engine",
       "files": [
         "game/core/telefono.rpy",
-        "game/core/telefono_temporizzato.rpy"
+        "game/core/telefono_temporizzato.rpy",
+        "game/test/test_telefono_tipi.rpy",
+        "game/test/test_episodio1.rpy"
       ],
       "depends_on": [],
       "facts": []
+    },
+    {
+      "id": "howard-housework",
+      "files": [
+        "game/percorsi/howard_faccende.rpy",
+        "game/test/test_howard_faccende.rpy"
+      ],
+      "depends_on": [
+        "day-9",
+        "day-17",
+        "day-22",
+        "day-23",
+        "day-24",
+        "day-27",
+        "day-28"
+      ],
+      "facts": [
+        {
+          "fact": "faccende di Howard in divisa: rotazione di 20 richieste (howard_prossima_faccenda), tenuta per fasce di Corruption 0-99 classica, 100-199 sexy, 200-300 seminuda, oltre 300 nuda (fasce raddoppiate da Jody il 27/11); nell'Episodio 2 la tenuta resta classica o sexy (Jody 06/12)",
+          "condition": "sera dei giorni 17, 22, 23, 24; Interest Howard > 50 OPPURE complesso_crocerossina con percorso non chiuso (Jody 05/12); howard_puo_fare_faccenda",
+          "producer": "day-9",
+          "consumers": [
+            "day-17",
+            "day-22",
+            "day-23",
+            "day-24",
+            "day-27",
+            "day-28"
+          ],
+          "source": "game/percorsi/howard_faccende.rpy"
+        },
+        {
+          "fact": "senza Complesso della Crocerossina Sara dà solo un aiuto normale, senza divisa, e la rotazione non avanza (howard_aiuti_normali)",
+          "condition": "not complesso_crocerossina",
+          "producer": "howard-housework",
+          "consumers": [
+            "day-17",
+            "day-22",
+            "day-23",
+            "day-24",
+            "day-27",
+            "day-28"
+          ],
+          "source": "Jody, 27/11; game/percorsi/howard_faccende.rpy"
+        },
+        {
+          "fact": "howard_crocerossina_riattivata",
+          "condition": "Sara accetta la proposta di aiuto (howard_proposta_aiuto)",
+          "producer": "howard-housework",
+          "consumers": [],
+          "source": "game/percorsi/howard_faccende.rpy"
+        }
+      ],
+      "review": "conservative dependencies until audited"
+    },
+    {
+      "id": "build-config",
+      "files": [
+        "game/options.rpy",
+        "game/screens.rpy",
+        "game/script.rpy"
+      ],
+      "depends_on": [],
+      "facts": [
+        {
+          "fact": "config.version 0.2.1 (dist dell'episodio 2); config.save_directory invariata per la compatibilità dei salvataggi",
+          "condition": "sempre",
+          "producer": "build-config",
+          "consumers": [],
+          "source": "docs/decisioni.md (Dist 0.2.1, 05/12)"
+        },
+        {
+          "fact": "logo «Laura Fatal» (images/video/logo_laura_fatal.webm, 9 s) a ogni avvio, prima dell'avviso 18+, saltabile",
+          "condition": "sempre, non nei test",
+          "producer": "build-config",
+          "consumers": [],
+          "source": "Jody 06/12"
+        }
+      ],
+      "review": "configurazione, non narrativa"
+    },
+    {
+      "id": "prologue",
+      "files": [
+        "game/episodio1/ep1_prologo_apertura.rpy",
+        "game/test/test_prologo.rpy",
+        "game/script.rpy",
+        "game/core/audio.rpy",
+        "docs/prompt-immagini/inquadrature-prologo.md"
+      ],
+      "depends_on": [
+        "day-1"
+      ],
+      "facts": [
+        {
+          "fact": "flash-forward senza data e senza l'altra persona: Sara non ha mai tradito, ha sempre giudicato chi lo fa, con il compagno non va tutto come voleva; nessun flag",
+          "condition": "sempre, prima del giorno 1",
+          "producer": "prologue",
+          "consumers": [],
+          "source": "docs/decisioni.md (Prologo d'apertura, 05/12)"
+        },
+        {
+          "fact": "presentazione: romanzo bloccato sulla stessa porta da un mese (coerente col giorno 1); pagina della cultura 26; cucina di casa; Joanie migliore amica",
+          "condition": "sempre",
+          "producer": "prologue",
+          "consumers": [
+            "day-1",
+            "day-2"
+          ],
+          "source": "game/episodio1/ep1_prologo_apertura.rpy"
+        }
+      ],
+      "review": "bozza da rileggere"
+    },
+    {
+      "id": "ep2-teaser",
+      "files": [
+        "game/episodio2/ep2_teaser.rpy",
+        "game/episodio2/ep2_flusso.rpy",
+        "game/test/test_ep2_teaser.rpy"
+      ],
+      "depends_on": [
+        "day-24",
+        "day-28"
+      ],
+      "facts": [
+        {
+          "fact": "teaser dell'Episodio 3: anticipa giorni 30 (pianerottolo, Barbara, albergo), 31 (secondi appuntamenti), 34 (serata di Josh); nessun flag impostato",
+          "condition": "fine Episodio 2",
+          "producer": "ep2-teaser",
+          "consumers": [
+            "episodio 3"
+          ],
+          "source": "docs/decisioni.md (Teaser Ep. 3, 06/12)"
+        }
+      ],
+      "review": "il teaser promette scene: l'Episodio 3 deve mantenerle"
     }
   ]
 }

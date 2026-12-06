@@ -24,14 +24,17 @@ init python:
                 return percorso
         return None
 
-    def musica(nome, dissolvenza=1.5):
+    def musica(nome, dissolvenza=1.5, loop=True, da=None):
+        """loop=False per le canzoni di chiusura; da=secondi per partire a metà brano."""
         if nome is None:
             renpy.music.stop(channel="music", fadeout=dissolvenza)
             return
         f = _file_audio("musica", nome)
         if f:
-            renpy.music.play(f, channel="music", loop=True, fadeout=dissolvenza,
-                             fadein=dissolvenza, if_changed=True)
+            if da is not None:
+                f = "<from %.2f>%s" % (da, f)
+            renpy.music.play(f, channel="music", loop=loop, fadeout=dissolvenza,
+                             fadein=dissolvenza, if_changed=(da is None))
 
     def ambiente(nome, dissolvenza=1.0):
         if nome is None:
@@ -46,6 +49,25 @@ init python:
         f = _file_audio("suoni", nome)
         if f:
             renpy.sound.play(f, channel="sound")
+
+    def voce(nome):
+        """Battuta doppiata: audio/voce/<nome>, se esiste (Jody 05/12, prologo)."""
+        ## voice() (common/00voice.rpy) la lega alla battuta che segue: suonare direttamente sul canale
+        ## «voice» non basta, perché Ren'Py lo ferma all'inizio di ogni battuta.
+        f = _file_audio("voce", nome)
+        if f:
+            voice(f)
+
+## Il prologo abbassa la musica (renpy.music.set_volume): se il giocatore esce al menu o
+## carica un salvataggio a metà, il volume torna pieno.
+init python:
+    def _musica_volume_pieno(*args):
+        renpy.music.set_volume(1.0, channel="music")
+    config.after_load_callbacks.append(_musica_volume_pieno)
+
+label before_main_menu:
+    $ _musica_volume_pieno()
+    return
 
 ## Musica del menu iniziale (se il file esiste).
 init 1 python:

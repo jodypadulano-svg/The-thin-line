@@ -4,6 +4,53 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Teaser dell'Episodio 3 alla fine dell'Episodio 2 (Jody, 06/12/2026)
+
+**Stato: applicato in `episodio2/ep2_teaser.rpy`, chiamato in `ep2_flusso` dopo il montaggio del 28; test `ep2_teaser`.** Cambia la decisione del 03/12 (fine senza teaser). Stile dei teaser dell'Episodio 1: schizzi a matita, solo oggetti e luoghi, nessun volto; 8 immagini generate in locale in `images/cg/ep3/teaser_*.webp`. Scena per tutti: gli scatoloni sul pianerottolo (giorno 30). Fino a due anteprime: il percorso più forte fra Jacob, Darius (solo con `ep2_d24_darius_pagine`), Joanie e Simon (incontrato, non chiuso, Interest ≥ 10); l'albergo se l'inchiesta è attiva; il contratto di Barbara se Sara non è stagista. Josh (serata letteraria, giorno 34) per chi non ne ha nessuna. Hugo escluso (percorso segreto). Chiusura: «The line is still there. It's just a little closer now.»
+
+### Immagini generate anche in locale (Jody, 06/12/2026)
+
+**Stato: in uso.** Oltre a Mage (crediti), Claude può generare le CG in locale con **ComfyUI** (`C:\Users\Jody\ComfyUI`, porta 8188) e il workflow di Jody «FLUX 3 img-to-img multireferenza» (FLUX 3 Image Klein, fino a 3 riferimenti, 15 passi `er_sde`, cfg 1, 1344×768). Prima prova: `d28_volto_darius` (49 s), approvata. Regole invariate: stesso stile acquerello e matita, riferimenti ufficiali, Jody approva ogni immagine prima che entri nel gioco. Prima di generare, chiudere LM Studio o altri programmi pesanti (RAM).
+
+### ✅ Dist 0.2.1 sbloccata il 06/12/2026 (era: BLOCCATA finché questi punti non sono risolti, Jody 05/12/2026)
+
+**Nessuna AI deve preparare, costruire o pubblicare la dist dell'Episodio 2 (Build Distributions, pacchetti in `dist/`) finché Jody non dichiara risolti tutti e sette i punti.** Se Jody chiede la dist prima, ricordargli questo elenco e chiedere conferma esplicita.
+
+1. ✅ **Josh coerente nelle CG:** non sempre lo è (capelli, viso, corporatura rispetto al foglio ufficiale `Josh_character_sheet_ufficiale.webp`). Censire le CG da rifare. Sostituite: `ep1/d1_02_bacio_tempia`, `ep1/d1_02b_love_you_scale`, `ep1/d1_09_josh_rientra`, `ep1/d1_09b_josh_legge`, `ep1/d1_10b_scrive_te`, `ep1/d1_10c_risotto`, `ep1/d1_10_divano_pasta` (05-06/12; quest'ultima oggi non è usata nel gioco, Jody la tiene per riusarla in futuro).
+2. ✅ **Sara coerente nelle CG:** poche immagini da cambiare rispetto al foglio ufficiale v2. Censire quali. Sostituite: `ep1/d3_13_brindisi` e `ep1/d3_14_auto` nelle tre varianti (base, `_nero`, `_audace`) (06/12). Poi `ep1/d3_17_bagno` (solo la base viola), `ep1/d4_09_sara_bar`, `ep1/d4_09b_sara_ride`, `ep1/d4_notte_rientro_aperitivo`, `ep2/d14_02_tavola` (rifatta il 06/12: Hugo prende il coltello), `ep2/d14_04_vestito`, `ep2/d14_06_cucina`, `ep2/d14_07_telefono`, `ep2/d14_08a_latte_finito`, `ep2/d14_08_supermercato`, `ep2/d16_02b_sara_obbedisce`, `ep2/d16_05_confidenza_joanie` (Joanie con le lentiggini, da togliere), `ep2/d18_11_ritratti`, `ep2/d18_uscita_ristorante_sara`, `ep2/d18_divano_telefono_libero` (Josh ancora coi ricci in tavola, vestito e latte; seno esagerato in tavola e cucina). In `d3_14_auto` Josh ha ancora i ricci (punto 1). Il 06/12 rifatte anche `ep2/d18_03_pranzo_scrivania`, `ep2/d18_10_barbara`, `ep2/d18_11_ritratti_glamour` (Sara) e le sei `ep2/d22_c*` (Josh). **Chiuso da Jody il 06/12: le immagini sono sistemate abbastanza per la dist; i residui elencati restano migliorabili in seguito.**
+3. ✅ **Giorno 27, Sara pensa a Howard:** si vede in divisa da cameriera (`howard_faccenda_01_classica`) anche quando non ci è mai arrivata. Oggi la condizione è solo `complesso_crocerossina` (`ep2_d27_pensa_howard`); va legata alle faccende davvero fatte (es. `sara_cameriera` o rotazione avanzata). Fatto il 06/12: la CG in divisa compare solo con `sara_cameriera` (almeno una faccenda fatta).
+4. ✅ **Immagini della masturbazione da sistemare** (giorno 28, scena di Sara da sola e montaggio). Fatto il 06/12: sette volti dedicati `d28_volto_*` (Darius, Joanie, Magnus, Howard, Hugo, Samantha, Andrew), generati in locale. F2b (`d28_f2b_culmine`) resta com'è: approvata da Jody il 06/12.
+5. ✅ **Nessuna faccenda da Howard in partita**, né l'aiuto normale né quelle da cameriera: va capito perché. Il 05/12 la condizione è stata estesa alla Crocerossina (commit 0bba26e), ma anche l'aiuto normale non è mai partito: verificare gli altri requisiti (sera, Howard in casa, altri incontri, giorni 17/22/23/24, percorso chiuso). Chiarito il 06/12: la causa era la soglia Interest > 50, che bloccava anche chi aveva la Crocerossina; corretta il 05/12. L'aiuto normale resta solo senza Crocerossina e sopra 50 (scelta di Jody). Test `howard_faccende_flusso`: con Crocerossina e Interest 8 la faccenda parte e arriva in fondo.
+6. ✅ **Niente Sara seminuda da Howard nell'Episodio 2:** la tenuta `seminuda` (Corruption 200+) non deve poter capitare entro il giorno 28; limitare la tenuta a classica/sexy nell'Episodio 2. Fatto il 06/12: `howard_tenuta_faccende` restituisce al massimo «sexy» quando `episodio <= 2`; test `howard_faccende_flusso`.
+7. ✅ **CG per il quasi bacio al ristorante con Daniel:** proporre le inquadrature e i prompt. Fatto il 06/12 (versione A): `d18_09d_mascella` e `d18_09e_angolo_bocca` agganciate ai secondi 156 e 161, `d18_09b_si_ferma` rifatta. Resta: capelli di Sara nella sequenza del giorno 18 da correggere su Mage (punto 2). **Chiuso da Jody il 06/12 insieme ai punti 1 e 2.**
+
+### Howard · Faccende anche con la Crocerossina (Jody, 05/12/2026)
+
+**Stato: applicato in `howard_faccende.rpy` (`howard_puo_fare_faccenda`) e nei cancelli dei giorni 23 e 24.** La soglia Interest > 50 del 23/11 resta, ma con `complesso_crocerossina` (e percorso di Howard non chiuso) le faccende in divisa si attivano a qualunque Interest. Motivo: con i punti attuali Howard non supera 50 entro i giorni 17–24, quindi la modalità non partiva mai (segnalato da Jody giocando fino alle tende). Senza Crocerossina, sopra 50 resta l'aiuto normale.
+
+### Prologo d'apertura (Jody, 05/12/2026)
+
+**Stato: scritto in `ep1_prologo_apertura.rpy` (bozza da rileggere), chiamato da `start` dopo il nome del compagno; test `prologo`; 11 CG e 23 voci (mp3 in `audio/voce/`) fatte il 05/12; la 14 doppiata con «my boyfriend» ([scheda](prompt-immagini/inquadrature-prologo.md)).** Flash-forward **allegorico** (Jody: niente porte, luoghi o persone reali, così il giocatore non aspetta una scena precisa): la linea sottile, un tratto di matita fra il mondo pastello di Sara e un colore intenso senza forma; non ha mai tradito, ha sempre giudicato chi lo fa, con lui non va tutto come voleva, deve scegliere. L'altra persona non si vede mai (otto percorsi). Pausa, poi la voce maliziosa «Oh, well...». «Some weeks earlier»: Sara presenta casa, compagno, Joanie, lavoro e scrittura; per ora è tutto qui ed è sinceramente felice (manifesto §1). Chiude invitando il giocatore a seguirla. Jacob non è nominato (non anticipare A5). Voci: `voce()` in `core/audio.rpy`, file in `audio/voce/`; senza file la battuta resta scritta. CG mancanti: riserva dall'episodio 1 o nero, mai segnaposti.
+
+### Dist 0.2.1 · Versione e scena del giorno 20 (Jody, 05/12/2026)
+
+**Stato: applicato; testo della scena da rileggere.** Versione del gioco `0.2.1` in `options.rpy` (salvataggi invariati). Scena esplicita `d20_josh` scritta a mano dal brief (non con LM Studio) in `game/nsfw/d20_josh.rpy`, al posto del segnaposto: spogliarsi, l'errore che li fa ridere, il ramo `ep1_d7_josh_precoce` in cui lui stavolta resta, finale fronte contro fronte. Gli abiti di Sara restano generici nel testo (a cena camicetta e gonna, come da scheda delle inquadrature). Tre CG nuove, fatte e collegate il 05/12: E7a bottoni, E7b testiera, E7c insieme (18+). Capelli di Josh allineati al foglio ufficiale in E7a–E7c; E6 ed E7 restano coi ricci.
+
+### Giorno 28 · Scheda approvata (Jody, 03/12/2026)
+
+**Stato: scheda [giorno28-scheda-2026-12-03.md](narrative/giorno28-scheda-2026-12-03.md) chiusa nel Q&A del 03/12; codice scritto il 03/12 in `ep2_giorno28.rpy` (`call ep2_d28` e `call ep2_d28_montaggio` in `ep2_flusso.rpy`, poi `ep2_fine`), sfondo `casa_genitori`, `jump debug_d28`, test `giorno28` (non eseguito), brief [d28_josh](nsfw/brief/d28_josh.md) e [d28_sara_sola](nsfw/brief/d28_sara_sola.md), ledger `day-28`. Inquadrature, canzone `chiusura_ep2` (testo da proporre) e video del monitor da fare.** Titolo «Sunday Best». Le righe [PROPOSTA] della scheda non passate dal Q&A (scatoloni, Penelope Quill, battute di Sally, regia del monitor) sono nel codice come bozza, da confermare.
+- **Pranzo dai genitori di Sara:** fasce di Corruption < 20 / 20–39 / ≥ 40, anche per l'abito della mattina (con «brava ragazza» sempre sobrio). In cucina Sally: minimizzare e scherzare nessun effetto, aprirsi Confidence +1. Nessun indizio su Hugo.
+- **Romanzo:** CG e due righe secondo lo specchio del 27; riscrittura ancora rinviata.
+- **Biglietto** (solo con l'inchiesta accettata): dirlo Josh +1; con l'inchiesta attiva Josh le chiede di smettere, senza scelta. Tacerlo nessun effetto.
+- **Intimità:** Josh non ci riesce in tutti i rami (motivo: la busta o la riunione del 22 con Daniel). Rassicurarlo (Josh 30) Josh +3 · disappunto Josh −3, Corruption +1. Parte esplicita in LM Studio: preliminari orali, Sara lo prende in mano, nessuna erezione; poi Sara da sola. A chi pensa: [nome_compagno], nessuno o un nome scritto a tastiera; +5 a quella persona (Hugo nascosto; personaggi senza percorso solo il volto; nomi sconosciuti ripetono la domanda); montaggio alternato Sara / volto con CG esistenti, sempre più veloce.
+- **Cena e film** del primo appuntamento (recupera la sorpresa di Josh, Nuovo 9). Niente mercoledì 24. **Niente telefono il 28**; `ex_t5` resta aperto fino al 30.
+- **Epilogo:** Sara si addormenta, poi montaggio con Magnus per primo (foto cerchiata), Jacob, Darius (*The Quiet Room*), Daniel al piano muto, Roberta, Joanie e Simon; video del monitor in diretta; canzone nuova con testo che continua sul video. Niente teaser.
+- **Aspetto di Sally (03/12):** nuovo riferimento `sally_acquerello_riferimento.webp`, sostituisce il candidato; Sara ha preso dalla madre (seno molto grande, figura formosa). Dettagli in [madre-sara.md](personaggi/madre-sara.md).
+- **Parete di Magnus (03/12):** non più un'unica foto: tante foto in bianco e nero, tutte sfocate; l'unica a fuoco e a colori è quella di Sara, cerchiata di rosso (M1–M2).
+- **Canzone di chiusura (03/12):** non malinconica (niente copia dell'Episodio 1); «Episode II» di Jody, 2:31, una volta sola. Montaggio allungato a ~132 s (Daniel resta breve, 12 s) e sincronizzato perché il brano finisca durante il video del monitor (15 s).
+- **Umiliazione di Josh:** è la riunione del 22 (scheda di D&D letta da Daniel), non una serata di D&D.
+- **CG dell'intimità (Jody 04/12):** la scena con Josh aveva solo testo; ora ha quattro CG (E2a spogliarsi, E2b preliminari, E2c «come here», E2d il soffitto). Dopo il montaggio di Sara da sola, CG del culmine (F2b, Sara che gode, sorride/ride) con il gemito `gemito_sara`, 3 s, poi F3. Prompt in [inquadrature-giorno-28](prompt-immagini/inquadrature-giorno-28.md), audio in [prompt-audio](prompt-audio.md). Codice già applicato. **Eccezione (Jody 04/12):** F2b tenuta con l'espressione intensa, senza sorriso, nonostante il §7 delle regole di lavoro; vale solo per questa immagine. **Josh nudo** in E2b–E2d (testo adattato: niente boxer). **Eccezione F3 (Jody 04/12, Regola 0):** E2d tenuta con Josh nudo e scoperto, non «molto piccolo» come da canone, e con una seconda finestra; vale solo per questa immagine, la regola F3 resta.
+
 ### Giorno 31 · Secondi appuntamenti (03/12/2026)
 
 **Stato: decisioni narrative concordate in conversazione, da applicare in un lotto successivo.** Non modificare ancora Ren'Py. Conservare i requisiti di accesso e l'esclusività degli appuntamenti già stabiliti; verificare la continuità con le uscite precedenti realmente avvenute. Le ambientazioni e i bivi qui sotto riguardano i secondi appuntamenti individuali, non il recupero di un primo appuntamento saltato.
@@ -223,7 +270,7 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 - Joanie può essere **molto, molto ingorda**; per Sara è piacevolissimo, perché può buttarsi e **deresponsabilizzarsi**.
 - **I diciassette occhiolini (approvati da Jody, 24/11):** *bancone* 1 la mano sul petto, 2 il bicchiere, 3 il pollice (gli toglie una goccia di whisky dal labbro), 4 il sussurro all'orecchio, 5 la ciliegia · *pista* 6 balla di schiena, 7 capelli e bottone, 8 gli posa le mani sui fianchi · *divanetto* 9 in braccio, 10 la scarpa, 11 il reggiseno nella borsa di Joanie · *la porta* **12 il bacio (ambra, finale forzato)** · *strip club a locale chiuso* 13 il sedile di dietro, 14 il jukebox, 15 il palco, 16 i vestiti, 17 il letto di Jacob con Joanie in poltrona (brief LM Studio). Poi la mattina, mesi dopo, ultimo occhiolino; «Go back to the choice».
 - **Regole della serata (approvate):** i primi 11 restano in storia (niente baci); effetti una volta per momento (Joanie +2, Jacob +1, Corr +1, massimo 3 volte); per la porta servono almeno due occhiolini seguiti in ciascuno dei primi tre momenti; dopo la porta si può ancora saltare ma si arriva comunque al finale; Josh resta fuori fino alla mattina. **Dopo due salti di fila Joanie smette** di fare occhiolini, senza malus. **L'anello è stato tolto** (Jody, 24/11): costringeva a CG doppie con e senza. Nessun occhiolino deve lasciare tracce visibili nelle immagini seguenti.
-- **La scena del letto (25/11):** struttura sobria in `game/nsfw/d19_the_wink.rpy`, sei momenti; CG N01-N05 e testi espliciti a cura di Jody nei punti «TESTO DI JODY».
+- **La scena del letto (25/11):** struttura sobria in `game/nsfw/d19_the_wink.rpy`, sei momenti; CG N01-N05 e testi espliciti a cura di Jody nei punti «TESTO DI JODY». **04/12:** su richiesta di Jody i quattro punti li ha scritti Claude (eccezione al §7 delle regole di lavoro, solo per questa scena); testo approvato da Jody il 04/12.
 - **Immagini:** [inquadrature-giorno-19.md](prompt-immagini/inquadrature-giorno-19.md).
 - **Testo della serata (bozza da rivedere):** [giorno19-occhiolini](narrative/giorno19-occhiolini-2026-11-24.md), brief [d19_the_wink](nsfw/brief/d19_the_wink.md).
 - **Il finale «The Wink» (approvato da Jody, 24/11):** la mattina Sara legge i quattordici messaggi di Josh e decide di dirgli la verità, senza pentirsi; mesi dopo scrive per il locale di Jacob, il suo romanzo è pubblicato, Josh sta con un'altra ed è sereno; ultima inquadratura, l'occhiolino di Joanie. È una felicità soggettiva, come chiede la visione artistica (3). Magnus non compare.
@@ -868,6 +915,26 @@ Scelte fatte da Claude per rendere il gioco giocabile, non ancora confermate da 
 - **P5 — Valori scelti applicando il lotto A1-A10**: Confidence iniziale 20; soglia «gesti carini verso Josh» a Interest 30; quattro abiti iniziali sobri; Corruption +1 per guardare Joanie con Simon e +2 per tenere il segreto dell'editore; Confidence +2 scrivere, +3 entrare in palestra da sola; Suspicion +3 per ogni segreto; due frasi 🔒 di prova (Simon 5 con Corruption 15, editore con Confidence 25).
 
 ## Applicate
+
+### Telefono · Domande a Magnus (06/12/2026)
+
+Sara chiede direttamente a Magnus di cinema, libri da collezione e matrimonio. Magnus risponde senza richiamare una conversazione precedente con Daniel. Livelli di rapporto e numero di messaggi invariati.
+
+### Giorno 12 · Telefonate serali di Joanie (06/12/2026)
+
+Dopo le dieci Joanie di solito chiama perché detesta aspettare che le persone scrivano. L'abitudine lascia spazio al messaggio che Sara legge nella scena notturna del giorno 13.
+
+### Giorno 28 · Sally e l'abito del pranzo (06/12/2026)
+
+A tavola il primo sguardo di Sally segue l'abito effettivo di Sara. Se è sobrio, Sally nota il collo alto e passa il sugo in silenzio. In cucina la reazione alla sicurezza di Sara segue ancora la fascia di Corruption.
+
+### Giorno 24 · Il saluto di Simon rispetta la scelta di Sara (06/12/2026)
+
+Simon richiama il programma nel saluto solo se Sara ha accettato i tre allenamenti a settimana. Se rifiuta, si salutano senza fissare il prossimo allenamento.
+
+### Giorno 25 · Invio del discorso di Hugo (06/12/2026)
+
+Se Sara sceglie di finire a casa, Hugo legge l'apertura in ufficio. Alle 21:48 Sara gli manda il discorso completo con una nota sulla pausa dopo la battuta del canticchiare. Il ringraziamento di Hugo al giorno 26 vale in entrambi i rami.
 
 ### Giorno 1 · Tolta la scelta del bottone (Jody, 01/12/2026)
 

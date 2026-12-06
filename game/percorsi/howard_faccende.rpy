@@ -28,6 +28,9 @@ define HOWARD_FACCENDE = (
 init python:
     def howard_tenuta_faccende(corruzione):
         ## Fasce raddoppiate da Jody il 27/11: 0-99, 100-199, 200-300, oltre 300.
+        ## Nell'Episodio 2 al massimo la divisa sexy (Jody 06/12): seminuda e nuda dall'Episodio 3.
+        if store.episodio <= 2:
+            return "sexy" if corruzione >= 100 else "classica"
         if corruzione > 300:
             return "nuda"
         if corruzione >= 200:
@@ -37,9 +40,12 @@ init python:
         return "classica"
 
     def howard_puo_fare_faccenda(giorno, fascia, libero, in_casa, altro_incontro, ultima_visita, interesse):
+        ## Interest sopra 50, oppure il Complesso della Crocerossina: col complesso le
+        ## faccende si attivano a qualunque Interest, se il percorso non è chiuso (Jody, 05/12).
         return (
             giorno >= 17 and fascia == "sera" and libero and in_casa
-            and not altro_incontro and ultima_visita != giorno and interesse > 50
+            and not altro_incontro and ultima_visita != giorno
+            and (interesse > 50 or (store.complesso_crocerossina and not percorso("howard").chiuso))
         )
 
 ## Il calendario chiama questa label al rientro dal lavoro. Indica anche
@@ -154,7 +160,7 @@ label howard_proposta_aiuto:
             ho "Next time, then."
         "«I could come by more often. Help you properly.»" (acceleratore=True):
             s "I could come by more often. Help you properly, with the house. Not just the shopping."
-            n "Howard looks at her for a long moment, as if he's afraid she'll take it back."
+            n "Howard doesn't move, in case she takes it back."
             ho "Would you? I wouldn't want to be a bother."
             s "You're not a bother. Somebody should."
             $ complesso_crocerossina = True

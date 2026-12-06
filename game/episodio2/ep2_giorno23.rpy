@@ -273,7 +273,8 @@ label ep2_d23_palestra:
     return
 
 label ep2_d23_rientro:
-    if valore_interest("howard") <= 50 or percorso("howard").chiuso:
+    ## Col Complesso della Crocerossina basta essere in buoni rapporti (Jody, 05/12).
+    if (valore_interest("howard") <= 50 and not complesso_crocerossina) or percorso("howard").chiuso:
         return
     $ vai("pianerottolo", "The landing — After the gym")
     $ musica("casa")

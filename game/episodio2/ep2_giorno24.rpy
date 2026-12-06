@@ -144,7 +144,8 @@ label ep2_d24_lavoro_ordinario:
 ## --- Rientro: eventuale faccenda di Howard (non se la sera esce con lui) -----------------
 
 label ep2_d24_rientro_lavoro:
-    if valore_interest("howard") <= 50 or percorso("howard").chiuso:
+    ## Col Complesso della Crocerossina basta essere in buoni rapporti (Jody, 05/12).
+    if (valore_interest("howard") <= 50 and not complesso_crocerossina) or percorso("howard").chiuso:
         return
     $ vai("pianerottolo", "The landing — After work")
     $ musica("casa")
@@ -354,8 +355,12 @@ label ep2_d24_uscita_simon:
     ## N-107: il tempo passa, poi «One more…» e il saluto, come per Daniel, Darius e Howard.
     n "They stay on the wall long after the burgers are gone. He tells her about the man with the cat in the backpack again, and it's funnier the second time."
     call ep2_d24_tardi("simon")
-    si "Wednesday. Proper programme. Don't eat a whole burger before."
-    s "Too late."
+    if fatto("simon_palestra_frequente"):
+        si "Wednesday. Proper programme. Don't eat a whole burger before."
+        s "Too late."
+    else:
+        si "See you when I see you, then."
+        s "That sounds more like my schedule."
     $ via_cg()
     return True
 

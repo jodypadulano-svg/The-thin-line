@@ -104,6 +104,7 @@ testsuite giorno25:
         assert eval bool(fatto("inchiesta_roberta")) == (ramo == "rimandata")
         assert eval bool(fatto("inchiesta_foto_archivio")) == (ramo == "poche")
         assert eval bool(fatto("ep2_d25_palestra")) == (ramo != "brava")
+        assert eval bool(fatto("ep2_d25_hugo_discorso_inviato")) == (ramo in ("brava", "poche"))
         assert eval palestra_sessioni == {"pieno": 8, "brava": 4, "poche": 5, "rimandata": 8}[ramo]
         assert eval bool(fatto("simon_progressi_fatto")) == _tutte
         assert eval bool(fatto("simon_coppia_fatto")) == (ramo == "pieno")

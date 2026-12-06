@@ -8,7 +8,7 @@ Titolo: **«Double Exposure»** (il passato sovrapposto al presente: bilancio de
 
 ## Fatti in ingresso (Continuity Engine)
 
-- **Data:** sabato 27, niente lavoro né sessione d'inchiesta (registro, Inchiesta 28/11). Domani 28 sorpresa di Josh e finale dell'Episodio 2 (confronto sul telefono se Suspicion ≥ 8, altrimenti invito di Magnus).
+- **Data:** sabato 27, niente lavoro né sessione d'inchiesta (registro, Inchiesta 28/11). Domani 28 finale dell'Episodio 2 (vedi [scheda del 28](giorno28-scheda-2026-12-03.md); il confronto è spostato al 42, la villa verso il 65).
 - **Dal 26 (`ep2_giorno26.rpy`):** Sara la sera da Joanie, Josh a casa con la pizza; il discorso di Hugo era un evento di lavoro con Samantha; SMS di Hugo «They stood up. Your words.» (`interest_hugo` +1 se ha risposto; «You listen. Good.» se `ep2_d25_hugo_obbedito`). Flag: `ep2_d31_appuntamento` (chiave del contatto o `None`), `ep2_d26_interesse_detto` (si/forse/no), `ep2_d26_foto_reazione` (nostalgia/presente), `ep2_d26_busta_detta_barbara`, `inchiesta_abbandonata`, `inchiesta_dawn_cliente` (casella 4), `ep2_d26_visita_howard` / `ep2_d26_rifiuta_howard`, `howard_visite`.
 - **Dal 24:** `ep2_d24_appuntamento`, `ep2_d24_mark_parla` (Mark ha parlato a Josh, Susp +2), `ep2_d24_howard_dice` / `_tace`, `ep2_d24_tardi`. Se `ep2_d24_mark_parla`, la Suspicion di Josh è nata anche da una frase di Mark; il 27 Mark rassicura in buona fede (I13).
 - **Dal 21:** `ep2_d21_detto_josh` / `ep2_d21_taciuto_josh` (Josh sa o non sa del rincontro con Jacob).
@@ -37,7 +37,7 @@ Titolo: **«Double Exposure»** (il passato sovrapposto al presente: bilancio de
 - **[APPROVATO 28/11]** Sara incontra per caso una vecchia conoscenza comune sua e di Jacob, convinta che stiano ancora insieme. Sblocca un argomento telefonico temporaneo con Jacob, anche nel registro neutro; non determina l'interesse reale di Sara.
 - **[APPROVATO 02/12]** **Tess**, personaggio funzionale, barista del locale dei concerti ai tempi della foto rock del 26; al **mercatino del sabato**, Sara sola che compra qualcosa per la serata.
   - «We broke up. Years ago.» → **Confidence +1** (`ep2_d27_tess_corretta`) · lasciar correre → nessun effetto (se `jacob_1_rivalutato`, Tess: «Tell him he still owes me for a jukebox.»). Con `ep2_d26_foto_reazione == "nostalgia"`, una riga di pensiero in più.
-  - **Argomento telefonico** con Jacob (`ex`), dal 27 pomeriggio al 28 sera: raccontarlo ridendo → **Jacob +1** (`ep2_d27_detto_jacob`) · chiudere lì → nessun effetto. Se `ep2_d31_appuntamento == "ex"`, Jacob accenna a mercoledì.
+  - **Argomento telefonico** con Jacob (`ex`), dal 27 pomeriggio al 30 (prorogato il 03/12: il 28 niente telefono): raccontarlo ridendo → **Jacob +1** (`ep2_d27_detto_jacob`) · chiudere lì → nessun effetto. Se `ep2_d31_appuntamento == "ex"`, Jacob accenna a mercoledì.
 
 ### 3. Sera · uscita a quattro
 - **[APPROVATO]** Sara, Josh, Joanie e Mark escono insieme; **Mark rassicura Josh** in buona fede (I13).

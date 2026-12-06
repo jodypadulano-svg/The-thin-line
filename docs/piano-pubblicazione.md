@@ -87,6 +87,7 @@ Pochi e chiari, al massimo tre:
 
 ## 8. Lista di controllo prima del lancio
 
+- [ ] ⛔ **Dist 0.2.1 bloccata da Jody (05/12/2026)** finché non sono risolti i sette punti elencati in [decisioni.md](decisioni.md), «Dist 0.2.1 BLOCCATA». Non costruire né pubblicare build prima.
 - [ ] Episodio 1 completo: testo, immagini, audio, teaser dell'Episodio 2.
 - [ ] Episodio 2 almeno al giorno 20, con le immagini del teaser pronte.
 - [ ] Rilettura dell'inglese (meglio con 1-2 lettori di prova madrelingua o molto bravi).

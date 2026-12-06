@@ -28,6 +28,8 @@ Effetti e ambienti: **ElevenLabs** (Sound Effects). L'uso commerciale richiede u
 | `game/audio/musica/the_wink.mp3` | — | — | 26/11/2026 | ⚠️ certificato da scaricare e conservare |
 | `game/audio/musica/inchiesta.mp3` | Detective | 174144861765633 | 26/11/2026 | ✅ Ownership Certificate |
 | `game/audio/musica/simon_coppia.mp3` | Simon Training | 175085239468034 | 01/12/2026 | ✅ Ownership Certificate |
+| `game/audio/musica/prologo_intro.mp3` | Intro | 175774885806082 | 05/12/2026 | ✅ Ownership Certificate |
+| `game/audio/musica/chiusura_ep2.mp3` | Episode II | 175450095812609 | 03/12/2026 | ✅ Ownership Certificate |
 | `game/audio/ambienti/ufficio.ogg` | Open Plan | 172759739269121 | 19/11/2026 | ✅ Ownership Certificate (Mureka) |
 | `game/audio/ambienti/enoteca.ogg` | Bar NIght | 172760078811137 | 19/11/2026 | ✅ Ownership Certificate (Mureka) |
 | `game/audio/ambienti/locale.ogg` | Busy city bar on a S… (effetto) | — | 19/11/2026 | ElevenLabs (Sound Effects) — verificare piano a pagamento |

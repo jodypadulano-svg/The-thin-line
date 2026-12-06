@@ -24,7 +24,7 @@ define gui.show_name = False  # il titolo è disegnato in gui/main_menu.png
 
 ## La versione del gioco.
 
-define config.version = "0.1.0"
+define config.version = "0.2.1"
 
 
 ## Testo che viene inserito nella schermata informazioni del gioco. Inserisci il
@@ -55,6 +55,10 @@ define build.name = "TheThinLine"
 define config.has_sound = True
 define config.has_music = True
 define config.has_voice = True
+
+## Un salvataggio automatico a ogni bivio (predefinito in Ren'Py), 50 a rotazione invece
+## di 10 (Jody 05/12); la pagina «A» del caricamento si sfoglia con Newer / Older.
+define config.autosave_slots = 50
 
 
 ## Per consentire al giocatore di eseguire un test sonoro sui canali Suono o

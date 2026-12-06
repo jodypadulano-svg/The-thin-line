@@ -2,8 +2,12 @@
 ## THE THIN LINE — ingresso del gioco
 ## =============================================================================
 
-## Avviso iniziale, una volta per installazione.
+## Logo «Laura Fatal» a ogni avvio (Jody 06/12), si salta con un clic.
+## Poi l'avviso iniziale, una volta per installazione.
 label splashscreen:
+    if not renpy.is_in_test():
+        scene bg nero
+        $ filmato("images/video/logo_laura_fatal.webm")
     if not persistent.avviso_visto and not renpy.is_in_test():
         scene bg nero
         $ renpy.pause(0.5, hard=True)
@@ -28,6 +32,7 @@ label start:
     $ nome = renpy.input("What is his name? (Press Enter for «Josh»)", default="Josh", length=20).strip()
     $ nome_compagno = nome if nome else "Josh"
 
+    call prologo_apertura
     jump ep1_inizio
 
 

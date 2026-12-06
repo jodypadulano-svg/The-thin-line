@@ -172,7 +172,11 @@ label ep2_d17_rientro:
         ## Il corriere può lasciare il pacco a Sara o al vicino.
         $ segna("ep2_pacco_joanie_da_howard", renpy.random.choice((False, True)))
         if not fatto("ep2_pacco_joanie_da_howard"):
-            $ cg("Sara notices the parcel by her front door", "images/cg/ep2/d17_rientro_pacco.png")
+            ## Truccata solo dopo il servizio glamour (si strucca subito dopo); altrimenti al naturale (Jody 06/12).
+            if fatto("ep2_d17_glamour"):
+                $ cg("Sara notices the parcel by her front door", "images/cg/ep2/d17_rientro_pacco.png")
+            else:
+                $ cg("Sara notices the parcel by her front door", "images/cg/ep2/d17_rientro_pacco_naturale.png")
             n "A parcel is waiting by the front door. Sara recognizes the shop name from the link Joanie sent on Sunday."
             $ via_cg()
 

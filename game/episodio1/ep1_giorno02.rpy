@@ -181,7 +181,7 @@ label ep1_d2_segreto_fumo:
             n "Sara lets go as if the cigarette had burned her."
             s "No. No, sorry. I don't smoke."
             je "Not {i}yet{/i}!"
-            n "Jessica sings it, as if it were the funniest thing in the world."
+            n "Jessica sings it, very pleased with herself."
             return
         "Put it to your lips.":
             pass

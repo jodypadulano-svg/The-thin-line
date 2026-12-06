@@ -322,7 +322,7 @@ label ep2_d18_dopo_conto:
         sp "He's waiting to hear what I'll say."
         "«Come on. Don't say that.»":
             s "Come on. Don't say that."
-            n "She says it lightly, with a little push to his arm. Daniel smiles as if he'd lost nothing at all."
+            n "She gives his arm a little push as she says it. Daniel smiles; whatever he's lost, it doesn't show."
             da "As you like."
         "Give him exactly what he wants.":
             call ep2_d18_premio
@@ -555,7 +555,10 @@ label ep2_d18_ballo(a_tempo):
             ## Il passo in più: dall'orecchio alla bocca, senza arrivarci.
             righe += [
                 (149, "video", "images/video/ep2/d18_vd_mandibola.webm", ("images/cg/ep2/d18_09_mandibola.webp", "From behind, Daniel's lips trace from below Sara's ear down her jaw to the corner of her mouth; she turns her face back over her shoulder toward him", "images/cg/ep2/d18_09b_si_ferma.webp")),
+                ## Il percorso del bacio a immagini (Jody 06/12): mascella, angolo della bocca.
+                (156, "quadro", "images/cg/ep2/d18_09d_mascella.webp", "Daniel's lips trail down along Sara's jaw from behind; her head tilted back against his shoulder, eyes closed"),
                 (156, "pensiero", None, "Below my ear. Then lower. Then my jaw."),
+                (161, "quadro", "images/cg/ep2/d18_09e_angolo_bocca.webp", "Daniel's lips at the very corner of Sara's mouth; she begins to turn her face toward him, lips parted"),
                 (161, "pensiero", None, "The corner of my mouth. Turn. Just turn your head."),
                 (166, "quadro", "images/cg/ep2/d18_09b_si_ferma.webp", "Sara has turned her face over her shoulder to meet him; Daniel has already drawn back an inch, smiling"),
                 (167, "riga", "Daniel", "Not today."),
@@ -819,7 +822,7 @@ label ep2_d18_howard_macchia:
     s "Howard!"
     ho "Old eyes, my dear. They go where they like. I gave up arguing with them years ago."
     n "She laughs, because it's Howard. She rinses the blouse in his little sink, wrings it out, and lays it over the radiator by the window, smoothing the sleeves."
-    n "Then she sits down at his table in her bra, as if that were the most natural thing in the world. After a minute, it is."
+    n "Then she sits down at his table in her bra, as if that were the most natural thing in the world. Howard passes her the bread."
     $ segna("ep2_d18_cena_reggiseno")
     $ corruption(2, "Sara had dinner at Howard's in her bra.")
     $ interest("howard", 2, "Sara stayed for dinner in her bra.")

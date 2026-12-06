@@ -223,7 +223,8 @@ label ep2_d27_pensa_redazione:
     return
 
 label ep2_d27_pensa_howard:
-    if complesso_crocerossina:
+    ## In divisa solo se Sara ha fatto davvero almeno una faccenda da cameriera (Jody 06/12).
+    if sara_cameriera:
         $ cg("Sara helping Howard with the housework in her uniform", "images/cg/ep2/howard_faccenda_01_classica.webp")
         sp "Howard. The apron, the little jobs, the way he says 'thank you' as if nobody had said it to him in years."
         sp "Somebody has to look after him. And I like being the one he waits for. I like it more every time."
@@ -276,7 +277,7 @@ label ep2_d27_pensa_josh:
             sp "I love him. Whatever else is going on in my head, that's still true. It's still mine."
         "«It's not like it used to be.»":
             $ segna("ep2_d27_josh_non_come_prima")
-            sp "It's not like it used to be. It's not anybody's fault. It's just not."
+            sp "It's not like it used to be. Nobody did anything. It just wore thin."
     $ via_cg()
     return
 
