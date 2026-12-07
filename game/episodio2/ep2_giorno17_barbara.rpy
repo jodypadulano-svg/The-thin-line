@@ -5,7 +5,7 @@ label ep2_d17_foto_extra:
     $ ambiente(None, dissolvenza=0.5)
     $ musica("barbara_shooting")
     $ via_cg()
-    $ cg("Barbara whispers to Sara after the portrait", "images/cg/ep2/d17_barbara_sussurro.png")
+    $ cg("Barbara whispers to Sara after the portrait", "images/cg/ep2/d17_barbara_sussurro.webp")
     ba "That first portrait is the one for the company website. We have everything we need for that."
     ba "Since we have a professional photographer here today, why not take the opportunity to get some lovely pictures just for yourself?"
     s "Just for me?"
@@ -16,7 +16,7 @@ label ep2_d17_foto_extra:
         "The portrait's enough for me.":
             return
     $ interest("capa", 1, "Sara agreed to another photo for Barbara.")
-    $ cg("Sara looks back over her shoulder", "images/cg/ep2/d17_barbara_extra_01.png")
+    $ cg("Sara looks back over her shoulder", "images/cg/ep2/d17_barbara_extra_01.webp")
     $ suono("otturatore")
     n "Sara hooks her thumb into her waistband and looks back at the lens."
     ba "That was the warm-up. Want to give him something bolder?"
@@ -26,7 +26,7 @@ label ep2_d17_foto_extra:
         "Let's leave it there.":
             jump ep2_d17_foto_extra_fine
     $ interest("capa", 1, "Sara agreed to another photo for Barbara.")
-    $ cg("Sara poses on the desk with her blouse open", "images/cg/ep2/d17_barbara_extra_02.png")
+    $ cg("Sara poses on the desk with her blouse open", "images/cg/ep2/d17_barbara_extra_02.webp")
     $ suono("otturatore")
     n "Sara perches on the desk. The edge of her black lace bra catches the light."
     ba "How about the blouse off for this one? The black lace would look lovely in this light."
@@ -36,7 +36,7 @@ label ep2_d17_foto_extra:
         "I think we've got enough.":
             jump ep2_d17_foto_extra_fine
     $ interest("capa", 1, "Sara agreed to another photo for Barbara.")
-    $ cg("Sara poses in her black lace bra", "images/cg/ep2/d17_barbara_extra_03.png")
+    $ cg("Sara poses in her black lace bra", "images/cg/ep2/d17_barbara_extra_03.webp")
     $ suono("otturatore")
     n "Sara leaves her blouse on the chair and turns back into the light."
     ba "I could call it there. But I'd like one without the bra, if you're still enjoying yourself."
@@ -47,7 +47,7 @@ label ep2_d17_foto_extra:
             jump ep2_d17_foto_extra_fine
     $ interest("capa", 1, "Sara agreed to another photo for Barbara.")
     $ corruption(3, "Sara took off her bra for the photoshoot.")
-    $ cg("Sara poses beside the chair after removing her bra", "images/cg/ep2/d17_barbara_extra_04.png")
+    $ cg("Sara poses beside the chair after removing her bra", "images/cg/ep2/d17_barbara_extra_04.webp")
     $ suono("otturatore")
     n "Sara lays her bra on top of her blouse and gives the photographer a smile."
     s "You've got another idea, haven't you?"
@@ -58,7 +58,7 @@ label ep2_d17_foto_extra:
         "I like the one we just took. Let's keep that.":
             jump ep2_d17_foto_extra_fine
     $ interest("capa", 1, "Sara agreed to another photo for Barbara.")
-    $ cg("Sara looks back from the edge of the desk", "images/cg/ep2/d17_barbara_extra_05.png")
+    $ cg("Sara looks back from the edge of the desk", "images/cg/ep2/d17_barbara_extra_05.webp")
     $ suono("otturatore")
     n "Sara settles on the desk and looks up. The shutter clicks. So does Barbara's tongue, softly, just before she laughs."
     s "I heard that."
@@ -69,7 +69,7 @@ label ep2_d17_foto_extra:
         "I'm keeping these on.":
             jump ep2_d17_foto_extra_fine
     $ interest("capa", 1, "Sara agreed to another photo for Barbara.")
-    $ cg("Sara poses by the window and looks back over her shoulder", "images/cg/ep2/d17_barbara_extra_06.png")
+    $ cg("Sara poses by the window and looks back over her shoulder", "images/cg/ep2/d17_barbara_extra_06.webp")
     s "Now."
     $ suono("otturatore")
     n "The shutter clicks. Barbara barely waits for it."
@@ -81,7 +81,7 @@ label ep2_d17_foto_extra:
         "You'll have to make do with those.":
             jump ep2_d17_foto_extra_fine
     $ interest("capa", 1, "Sara agreed to another photo for Barbara.")
-    $ cg("Sara turns to face the photographer", "images/cg/ep2/d17_barbara_extra_07.png")
+    $ cg("Sara turns to face the photographer", "images/cg/ep2/d17_barbara_extra_07.webp")
     $ suono("otturatore")
     n "Sara laughs as she turns toward the lens. After the last click, the photographer lowers his camera."
     ba "Sara. Come to my office for a minute?"
@@ -103,7 +103,7 @@ label ep2_d17_barbara_ufficio:
     $ via_cg()
     ## Niente ambiente d'ufficio sopra la canzone dello shooting (24/11).
     $ vai("redazione", "Barbara's office — After the photoshoot")
-    $ cg("Sara and Barbara talk in private", "images/cg/ep2/d17_barbara_ufficio.png")
+    $ cg("Sara and Barbara talk in private", "images/cg/ep2/d17_barbara_ufficio.webp")
     n "Sara puts her clothes on the spare chair and sits down. Barbara shuts the door."
     s "You had another pose in mind every time he put the camera down."
     ba "Three, usually. I had to pick one."
@@ -147,13 +147,13 @@ label ep2_d17_barbara_firma:
     $ ambiente(None, dissolvenza=0)
     $ musica("barbara_firma", dissolvenza=0)
     $ via_cg()
-    $ cg("Barbara approaches Sara with the contract", "images/cg/ep2/d17_barbara_firma_01_avvicinamento.png")
+    $ cg("Barbara approaches Sara with the contract", "images/cg/ep2/d17_barbara_firma_01_avvicinamento.webp")
     s "I don't know I may have to think about it"
     n "Barbara crosses the room slowly, watching her. Sara stays where she is."
 
     $ filmato("images/video/ep2/d17_barbara_firma_01_penna.webm", stop_music=False)
     $ via_cg()
-    $ cg("Barbara leans close to Sara's ear", "images/cg/ep2/d17_barbara_firma_02_sussurro.png")
+    $ cg("Barbara leans close to Sara's ear", "images/cg/ep2/d17_barbara_firma_02_sussurro.webp")
     n "Barbara lays the contract flat, turns it toward Sara and puts the pen between her fingers. Sara closes her hand around it."
     ba "I know you want me to guide you."
     n "Sara's hand trembles. She looks down at the signature line and turns her wrist toward Barbara."
@@ -168,7 +168,7 @@ label ep2_d17_barbara_firma:
     $ interest("capa", 10, "Sara signed Barbara's special internship contract.")
     $ sara_stagista = True
     $ via_cg()
-    $ cg("Sara sets the pen down after signing", "images/cg/ep2/d17_barbara_firma_04_firmato.png")
+    $ cg("Sara sets the pen down after signing", "images/cg/ep2/d17_barbara_firma_04_firmato.webp")
     n "Sara sets down the pen. Her knees shift apart slightly. She glances down, suddenly aware of how wet she is. When she looks up, Barbara is smiling."
 
     n "Barbara takes Sara's chin in one hand and tilts it up."
@@ -205,25 +205,25 @@ label ep2_d17_barbara_firma_tempo:
     $ via_cg()
     $ luogo_corrente = ""
     $ d17_firma_inizia()
-    $ vc_a(0); vc_quadro("images/cg/ep2/d17_barbara_firma_01_avvicinamento.png", "Barbara approaches Sara with the contract")
+    $ vc_a(0); vc_quadro("images/cg/ep2/d17_barbara_firma_01_avvicinamento.webp", "Barbara approaches Sara with the contract")
     $ vc_a(1); vc_riga("Sara", "I don't know... I may have to think about it.", VC_SARA)
     $ vc_a(8); vc_riga(None, "Barbara crosses the room slowly, watching her. Sara stays where she is.")
-    $ vc_a(17); vc_video("images/video/ep2/d17_barbara_firma_01_penna.webm", "images/cg/ep2/d17_barbara_firma_01_avvicinamento.png", "Barbara brings the contract and hands it to Sara with the pen")
-    $ vc_a(23); vc_quadro("images/cg/ep2/d17_barbara_firma_02_sussurro.png", "Barbara leans close to Sara's ear while Sara holds the pen"); vc_riga(None, "Barbara lays the contract flat and puts the pen between her fingers. Sara closes her hand around it.")
+    $ vc_a(17); vc_video("images/video/ep2/d17_barbara_firma_01_penna.webm", "images/cg/ep2/d17_barbara_firma_01_avvicinamento.webp", "Barbara brings the contract and hands it to Sara with the pen")
+    $ vc_a(23); vc_quadro("images/cg/ep2/d17_barbara_firma_02_sussurro.webp", "Barbara leans close to Sara's ear while Sara holds the pen"); vc_riga(None, "Barbara lays the contract flat and puts the pen between her fingers. Sara closes her hand around it.")
     $ vc_a(29); vc_riga("Barbara", "I know you want me to guide you.", D17_BARBARA)
     $ vc_a(34); vc_riga(None, "Sara's hand trembles. She looks down at the signature line and turns her wrist toward Barbara.")
     $ vc_a(38); vc_riga("Sara", "Show me.", VC_SARA)
     $ vc_a(43); vc_riga("Barbara", "Sign.", D17_BARBARA)
-    $ vc_a(45); vc_video("images/video/ep2/d17_barbara_firma_02_polso.webm", "images/cg/ep2/d17_barbara_firma_02_sussurro.png", "Barbara guides Sara's wrist across the signature line")
+    $ vc_a(45); vc_video("images/video/ep2/d17_barbara_firma_02_polso.webm", "images/cg/ep2/d17_barbara_firma_02_sussurro.webp", "Barbara guides Sara's wrist across the signature line")
     $ corruption(10, "Sara signed Barbara's special internship contract.")
     $ interest("capa", 10, "Sara signed Barbara's special internship contract.")
     $ sara_stagista = True
-    $ vc_a(52); vc_quadro("images/cg/ep2/d17_barbara_firma_04_firmato.png", "Sara sets the pen down after signing")
+    $ vc_a(52); vc_quadro("images/cg/ep2/d17_barbara_firma_04_firmato.webp", "Sara sets the pen down after signing")
     $ vc_a(53); vc_riga(None, "Sara sets down the pen. Her knees shift apart slightly. She is suddenly aware of how wet she is.")
     $ vc_a(61); vc_riga(None, "When she looks up, Barbara is smiling. She takes Sara's chin in one hand and tilts it up.")
     $ vc_a(68); vc_riga("Barbara", "You're mine now.", D17_BARBARA)
-    $ vc_a(72); vc_video("images/video/ep2/d17_barbara_firma_04_bacio.webm", "images/cg/ep2/d17_barbara_firma_04_firmato.png", "Barbara kisses Sara briefly on the lips")
-    $ vc_a(77); vc_quadro("images/cg/ep2/d17_barbara_firma_04_firmato.png"); vc_riga(None, "Sara lifts her face to meet her. Barbara kisses her briefly on the lips and lets go.")
+    $ vc_a(72); vc_video("images/video/ep2/d17_barbara_firma_04_bacio.webm", "images/cg/ep2/d17_barbara_firma_04_firmato.webp", "Barbara kisses Sara briefly on the lips")
+    $ vc_a(77); vc_quadro("images/cg/ep2/d17_barbara_firma_04_firmato.webp"); vc_riga(None, "Sara lifts her face to meet her. Barbara kisses her briefly on the lips and lets go.")
     $ vc_a(84); vc_riga("Barbara", "Get dressed. You start tomorrow.", D17_BARBARA)
     $ vc_a(90); vc_via()
     $ musica(None, dissolvenza=3.0)

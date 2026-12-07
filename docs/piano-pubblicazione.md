@@ -92,7 +92,7 @@ Pochi e chiari, al massimo tre:
 - [ ] Episodio 2 almeno al giorno 20, con le immagini del teaser pronte.
 - [ ] Rilettura dell'inglese (meglio con 1-2 lettori di prova madrelingua o molto bravi).
 - [ ] Test completi (`tools/test.sh --completo`) e una partita a mano per ogni percorso principale. *Test completi ✅ il 07/12 (31 suite, compresi `episodio2` e `gioco_completo`); manca la partita a mano.*
-- [ ] Build Windows, Mac, Android; peso dei file sotto controllo.
+- [ ] Build Windows, Mac, Android; peso dei file sotto controllo. *Dal 07/12 le dist si fanno con `python tools/dist_leggera.py` (copia compressa: WebP 82, OGG q4; il progetto resta HQ). 0.2.1 win/mac/linux ~410 MB l'una; manca Android.*
 - [x] Salvataggi compatibili con l'Episodio 2 (vedi [sistema di gioco](sistema-di-gioco.md), sezione 8). *Provato il 07/12: 8 salvataggi veri della 0.1.0 (giorni 2-13, epilogo, teaser, schermata finale) si caricano nella 0.2.1 e arrivano al giorno 28.*
 - [x] Avviso 18+ all'avvio del gioco; tutti i personaggi adulti.
 - [ ] Pagina itch pronta, post di lancio su Patreon, F95 (thread del gioco), Discord, DeviantArt.

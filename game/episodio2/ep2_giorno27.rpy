@@ -207,7 +207,7 @@ label ep2_d27_pensa_magnus:
     return
 
 label ep2_d27_pensa_barbara:
-    $ cg("Barbara and Sara the moment the intern contract is signed", "images/cg/ep2/d17_barbara_firma_04_firmato.png")
+    $ cg("Barbara and Sara the moment the intern contract is signed", "images/cg/ep2/d17_barbara_firma_04_firmato.webp")
     sp "Barbara. Not the owner of the paper. Barbara, the person. The theatre, the 'darling', and underneath it, someone who notices everything."
     sp "I signed. I'm one of her girls now. I still don't know exactly what that means, and I still want to find out."
     call ep2_d27_troppo_vicina("capa", False)

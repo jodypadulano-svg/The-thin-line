@@ -21,7 +21,7 @@ label ep2_d19:
     call ep2_d19_lantern
     $ fascia_corrente = FASCE.index("notte")
     call ep2_d19_notte
-    $ cg("Sara checks her phone at home after The Lantern", "images/cg/ep2/d19_casa_telefono_libero.png")
+    $ cg("Sara checks her phone at home after The Lantern", "images/cg/ep2/d19_casa_telefono_libero.webp")
     call telefono_minuti_sessione(24 * 60 + 55, 24 * 60 + 85, "Go to bed")
     $ via_cg()
     $ musica(None)
@@ -540,12 +540,12 @@ label ep2_d19_lantern:
     if sara_bad_girl:
         call ep2_d19_occhiolini
         return
-    $ cg("Jacob offers to get Sara a drink at The Lantern", "images/cg/ep2/d19_jacob_offre_da_bere.png")
+    $ cg("Jacob offers to get Sara a drink at The Lantern", "images/cg/ep2/d19_jacob_offre_da_bere.webp")
     jacob "Let me get you one. For old times' sake. Or for new ones, I'm not fussy."
     call ep2_d19_drink
     call ep2_d19_parlano
     call ep2_d19_numero
-    $ cg("Sara and Joanie head for The Lantern exit arm in arm", "images/cg/ep2/d19_sara_joanie_uscita_lantern.png")
+    $ cg("Sara and Joanie head for The Lantern exit arm in arm", "images/cg/ep2/d19_sara_joanie_uscita_lantern.webp")
     ch "So."
     s "Don't."
     ch "I didn't say anything."
@@ -706,7 +706,7 @@ label ep2_d19_numero:
             jacob "Fair enough."
             $ via_cg()
             call inizio_retroscena
-            $ cg("Jacob checks the number Joanie sent him outside The Lantern", "images/cg/ep2/d19_jacob_riceve_numero.png")
+            $ cg("Jacob checks the number Joanie sent him outside The Lantern", "images/cg/ep2/d19_jacob_riceve_numero.webp")
             rs "Later, on the pavement, his phone lights up. Joanie. A number, and nothing else."
             $ retroscena("ex", "Joanie gave him Sara's number.")
             call fine_retroscena

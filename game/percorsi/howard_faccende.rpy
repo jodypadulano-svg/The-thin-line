@@ -75,7 +75,7 @@ label howard_faccende_dopo_lavoro(libero, howard_in_casa, altro_incontro_howard,
 
     if _tenuta_howard != "nuda" and _tenuta_howard not in howard_tenute_regalate:
         if _tenuta_howard == "classica":
-            $ cg("Howard gives Sara the classic maid uniform", "images/cg/ep2/howard_faccenda_regalo_classica.png")
+            $ cg("Howard gives Sara the classic maid uniform", "images/cg/ep2/howard_faccenda_regalo_classica.webp")
             ho "Here. I got you a dress and an apron to work in."
         elif _tenuta_howard == "sexy":
             if renpy.loadable("images/cg/ep2/howard_faccenda_regalo_sexy.webp"):

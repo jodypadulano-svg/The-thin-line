@@ -18,7 +18,7 @@ label ep2_d18:
     $ fascia_corrente = FASCE.index("sera")
     call ep2_d18_howard
     $ vai("casa", "Home — Thursday night")
-    $ cg("Sara checks her phone on the sofa on Thursday evening", "images/cg/ep2/d18_divano_telefono_libero.png")
+    $ cg("Sara checks her phone on the sofa on Thursday evening", "images/cg/ep2/d18_divano_telefono_libero.webp")
     call telefono_minuti_sessione(22 * 60, 23 * 60, "Go to bed")
     $ via_cg()
     $ musica(None)
@@ -74,7 +74,7 @@ label ep2_d18_annulla_pranzo:
     $ segna("ep2_d18_pranzo_annullato")
     $ confidence(1, "Sara cancelled lunch with Daniel on her own terms.")
     $ via_cg()
-    $ cg("Sara sits on the edge of her bed to cancel lunch with Daniel", "images/cg/ep2/d18_01c_annulla_pranzo.png")
+    $ cg("Sara sits on the edge of her bed to cancel lunch with Daniel", "images/cg/ep2/d18_01c_annulla_pranzo.webp")
     $ chat_aperta = "daniel"
     show screen telefono_chat("daniel")
     n "Sara sits on the edge of the bed with the phone in both hands. She types it three times before it sounds like nothing."
@@ -94,7 +94,7 @@ label ep2_d18_annulla_pranzo:
 
 label ep2_d18_avvisa_josh:
     $ segna("ep2_d18_josh_avvisato")
-    $ cg("Sara rereads Josh's reply beside the bus window", "images/cg/ep2/d18_autobus_avvisa_josh.png")
+    $ cg("Sara rereads Josh's reply beside the bus window", "images/cg/ep2/d18_autobus_avvisa_josh.webp")
     $ chat_aperta = "josh"
     show screen telefono_chat("josh")
     n "On the bus, she opens [nome_compagno]'s chat."
@@ -241,15 +241,15 @@ label ep2_d18_pranzo_daniel:
         if fatto("ep2_d18_top_nero"):
             n "Sara takes her blazer from the back of the chair. She doesn't put it on until the door."
         if fatto("ep2_d18_sfotto_josh"):
-            $ cg("Daniel walks Sara to the restaurant door with his hand on her back", "images/cg/ep2/d18_uscita_daniel_mano_schiena.png")
+            $ cg("Daniel walks Sara to the restaurant door with his hand on her back", "images/cg/ep2/d18_uscita_daniel_mano_schiena.webp")
             n "He walks her to the door of the restaurant with his hand at the small of her back, the whole way, as if the corridor belonged to him. She lets it stay there."
         else:
-            $ cg("Daniel walks beside Sara to the restaurant door without touching her", "images/cg/ep2/d18_uscita_daniel_senza_contatto.png")
+            $ cg("Daniel walks beside Sara to the restaurant door without touching her", "images/cg/ep2/d18_uscita_daniel_senza_contatto.webp")
             n "He walks her to the door of the restaurant and doesn't touch her again, not even to say goodbye. That is somehow worse."
         $ nota_sara("daniel", "We danced in a little room with a fig tree in the window. His song. He stopped before I wanted him to.")
     else:
         $ vai("strada", "Outside the restaurant — 2 p.m.")
-        $ cg("Sara catches herself smiling outside the restaurant", "images/cg/ep2/d18_uscita_ristorante_sara.png")
+        $ cg("Sara catches herself smiling outside the restaurant", "images/cg/ep2/d18_uscita_ristorante_sara.webp")
         n "Outside, the air is cold. She realizes she's smiling and stops, and then starts again on the bus."
     $ via_cg()
     return
@@ -634,7 +634,7 @@ label ep2_d18_barbara:
 
 label ep2_d18_howard:
     $ vai("pianerottolo", "The landing — Thursday evening")
-    $ cg("Sara checks her phone on the landing with her keys in hand", "images/cg/ep2/d18_pianerottolo_messaggio_josh.png")
+    $ cg("Sara checks her phone on the landing with her keys in hand", "images/cg/ep2/d18_pianerottolo_messaggio_josh.webp")
     $ musica("casa")
     if fatto("ep2_d18_josh_avvisato"):
         n "[nome_compagno] said nine. The flat will be dark for another three hours."
@@ -677,7 +677,7 @@ label ep2_d18_howard:
     $ via_cg()
     if fatto("ep2_d18_ballo"):
         $ vai("casa", "Home — Thursday night")
-        $ cg("Sara sits alone on the sofa, remembering the dance with Daniel", "images/cg/ep2/d18_divano_ricordo_ballo.png")
+        $ cg("Sara sits alone on the sofa, remembering the dance with Daniel", "images/cg/ep2/d18_divano_ricordo_ballo.webp")
         n "Later, alone on the sofa with the television off, Sara hears the song again. Not in the room. In her shoulders, where his hands were."
         $ via_cg()
     return
