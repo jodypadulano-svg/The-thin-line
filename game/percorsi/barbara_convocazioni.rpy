@@ -12,6 +12,13 @@
 
 default barbara_missioni_completate = []
 default barbara_ultima_convocazione = 0
+default barbara_impegno_turno = None
+default barbara_abiti_ricevuti = []
+default barbara_colore_body_painting = None
+default barbara_confidenza = None
+default barbara_dichiarazione_sincera = None
+default barbara_tiene_rossetto = None
+default barbara_ha_calco = False
 
 init python:
     ## Nei test si cambia la probabilità per avere un esito certo.
@@ -19,8 +26,20 @@ init python:
 
     ## numero: (label, Interest Barbara minimo, Corruption minima, prerequisiti)
     MISSIONI_BARBARA = {
+        1: ("barbara_missione_01", 25, 15, ()),
         2: ("barbara_missione_02", 20, 10, ()),
+        4: ("barbara_missione_04", 35, 25, ()),
+        5: ("barbara_missione_05", 40, 30, ()),
+        6: ("barbara_missione_06", 35, 25, ()),
         8: ("barbara_missione_08", 25, 15, ()),
+        10: ("barbara_missione_10", 35, 25, (4,)),
+        11: ("barbara_missione_11", 50, 40, (5,)),
+        12: ("barbara_missione_12", 35, 25, ()),
+        14: ("barbara_missione_14", 50, 10, ()),
+        16: ("barbara_missione_16", 40, 30, ()),
+        17: ("barbara_missione_17", 30, 20, ()),
+        18: ("barbara_missione_18", 30, 20, ()),
+        19: ("barbara_missione_19", 50, 40, ()),
     }
 
     def barbara_missioni_disponibili():
@@ -35,10 +54,23 @@ init python:
         if missione not in store.barbara_missioni_completate:
             store.barbara_missioni_completate.append(missione)
 
+    def barbara_compito_in_turno():
+        impegno = store.barbara_impegno_turno
+        if impegno is not None and impegno[0] == store.giorno:
+            return impegno[1]
+        return None
+
+    def barbara_cg_turno(descrizione, immagine):
+        """Evita una CG che mostra Sara con l'abito ordinario durante il compito."""
+        if barbara_compito_in_turno() in (17, 19):
+            via_cg()
+        else:
+            cg(descrizione, immagine)
+
     def barbara_sorteggia():
         """Il numero della missione di oggi, oppure None. Una sola estrazione al giorno."""
         lavorativo = (store.giorno - 1) % 7 < 5
-        if not store.sara_stagista or not lavorativo or store.barbara_ultima_convocazione == store.giorno:
+        if store.giorno < 19 or not store.sara_stagista or not lavorativo or store.barbara_ultima_convocazione == store.giorno:
             return None
         store.barbara_ultima_convocazione = store.giorno
         if renpy.random.random() >= BARBARA_CONVOCAZIONI["probabilita"]:
@@ -51,7 +83,21 @@ default _barbara_missione = None
 label barbara_convocazione:
     $ _barbara_missione = barbara_sorteggia()
     if _barbara_missione is not None:
+        if _barbara_missione not in (2, 8):
+            $ suono("telefono_vibra")
+            n "Sara's phone lights up. {i}My office, please.{/i}"
+            call barbara_ingresso
         call expression MISSIONI_BARBARA[_barbara_missione][0]
+    return
+
+
+label barbara_ingresso(ufficio="Barbara's office"):
+    $ via_cg()
+    $ vai("redazione", ufficio)
+    $ musica("barbara")
+    $ cg("Barbara at her desk as Sara salutes in her burgundy intern uniform", "images/cg/barbara/divisa_stagista.webp")
+    s "I've changed and I'm ready. What do you need me to do?"
+    $ via_cg()
     return
 
 
@@ -62,9 +108,8 @@ label barbara_missione_02:
     $ cg("Sara reads Barbara's summons at her newsroom desk", "images/cg/ep2/barbara_m02_00_convocazione.webp")
     n "The message on her screen is four words long. {i}My office, please. Now.{/i}"
     sp "I signed it. When she calls, I go. That's what I signed."
-    $ vai("redazione", "Barbara's office — 12:10 p.m.")
-    $ musica("barbara")
-    $ cg("Barbara in her office armchair, eyes closed, her necklace in her lap; Sara at the door", "images/cg/ep2/barbara_m02_01_poltrona.webp")
+    call barbara_ingresso("Barbara's office — 12:10 p.m.")
+    $ cg("Barbara in her office armchair and Sara in the intern uniform", "images/cg/barbara/m02_poltrona.webp")
     n "Barbara is in the armchair instead of behind the desk. She has taken off her necklace and is holding it in her lap as if it weighed something."
     ba "Close the door. I've been on the telephone to idiots since eight."
     ba "My shoulders, Sara. Ten minutes."
@@ -73,8 +118,8 @@ label barbara_missione_02:
             $ barbara_completa(2)
             $ segna("barbara_missione_02_fatta")
             $ via_cg()
-            $ cg("Sara behind the armchair, her hands on Barbara's shoulders", "images/cg/ep2/barbara_m02_02_massaggio.webp")
-            n "Sara hangs her jacket on the door and goes round the chair. Under the silk Barbara's shoulders are as hard as the desk."
+            $ cg("Sara behind the armchair, her hands on Barbara's shoulders", "images/cg/barbara/m02_massaggio.webp")
+            n "Sara goes round the chair. Barbara's shoulders are as hard as the desk."
             ba "You've got strong hands for a girl who types."
             s "I knead bread. When I'm stuck on a chapter."
             ba "What's the chapter doing?"
@@ -82,7 +127,7 @@ label barbara_missione_02:
             n "Under her thumbs something gives way. Barbara lets out a breath Sara feels all the way up her arms."
             ba "Of course you can. You're only deciding whether to write it down."
             $ via_cg()
-            $ cg("Barbara, without turning, holds Sara's hand on her shoulder", "images/cg/ep2/barbara_m02_03_mano.webp")
+            $ cg("Barbara, without turning, holds Sara's hand on her shoulder", "images/cg/barbara/m02_mano.webp")
             n "When the ten minutes are up, Barbara reaches back without turning and takes Sara's hand where it is. She keeps it there. Five seconds. Ten."
             ba "Good girl. Go and have your lunch."
             sp "She said it like a full stop. Why am I still smiling in the corridor?"
@@ -101,10 +146,8 @@ label barbara_missione_08:
     $ suono("telefono_vibra")
     $ cg("The summons lighting up Sara's phone among the morning proofs", "images/cg/ep2/barbara_m08_00_convocazione.webp")
     n "Barbara's message arrives without a greeting. {i}My office. Before lunch, please.{/i}"
-    $ via_cg()
-    $ vai("redazione", "Barbara's office — Before lunch")
-    $ musica("barbara")
-    $ cg("Barbara in the office armchair with galley proofs in her lap, her shoes set neatly aside; Sara framed from the shoulders up at the door", "images/cg/ep2/barbara_m08_01_bozze.webp")
+    call barbara_ingresso("Barbara's office — Before lunch")
+    $ cg("Barbara in the armchair with galley proofs; Sara in the intern uniform", "images/cg/barbara/m08_bozze.webp")
     ba "I need to get through these before they send a second pile."
     s "Do you want me to read them to you?"
     ba "No. I'd like you to kiss my feet. One at a time. While I read."
@@ -114,7 +157,7 @@ label barbara_missione_08:
             s "All right. You'll have to tell me if they put the wrong headline back in."
             ba "You'll hear me if they do."
             $ via_cg()
-            $ cg("Low close-up of Barbara holding a turned proof halfway over, Sara beside the armchair, her face seen in profile", "images/cg/ep2/barbara_m08_02_pagina.webp")
+            $ cg("Barbara pauses over a proof while Sara kneels beside the armchair", "images/cg/barbara/m08_pagina.webp")
             n "Sara kneels by the armchair and kisses first one foot, then the other. The paper goes very quiet above her."
             s "Was it the headline?"
             ba "No. I think I've read the same line three times."

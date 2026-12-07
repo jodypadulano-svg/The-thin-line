@@ -97,7 +97,8 @@ Pochi e chiari, al massimo tre:
 - [x] Avviso 18+ all'avvio del gioco; tutti i personaggi adulti.
 - [ ] Pagina itch pronta, post di lancio su Patreon, F95 (thread del gioco), Discord, DeviantArt.
 - [ ] Canale per segnalare i bug.
-- [ ] Licenze: 45 file audio da registrare in [licenze-audio.md](licenze-audio.md), 22 effetti ElevenLabs col piano a pagamento da confermare, 2 certificati Mureka (`magnus`, `the_wink`); licenza commerciale dei modelli d'immagine (Mage, FLUX 3 Klein in locale).
+- [ ] Licenze audio: tutto registrato in [licenze-audio.md](licenze-audio.md) (ElevenLabs a pagamento, file senza certificato fatti con Mage); manca solo il certificato Mureka di `magnus`.
+- [x] Licenze immagini: ChatGPT, Mage e FLUX 3 Klein in [licenze-immagini.md](licenze-immagini.md) e i 21 video (Mage).
 
 ## 9. Calendario indicativo
 

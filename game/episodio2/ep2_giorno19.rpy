@@ -12,6 +12,7 @@ label ep2_d19:
     call ep2_d19_jessica
     call ep2_d19_roberta
     call barbara_convocazione
+    call barbara_fine_turno from ep2_d19_dopo_fine_turno_barbara
     $ fascia_corrente = FASCE.index("sera")
     if fatto("ep2_d14_shopping_samantha"):
         call ep2_d19_shopping

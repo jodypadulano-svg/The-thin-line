@@ -4,6 +4,10 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Barbara · CG mancanti della missione 09 «Spogliarello con accompagnamento musicale» (Jody, 07/12/2026)
+
+**Stato: sequenza di CG incompleta, da riprendere.** Le tavole già preparate restano nella [cartella della missione](../riferimenti/scene/barbara-missioni/). Manca la versione definitiva della CG 07, con Sara in piedi in reggiseno e shorts mentre sfila la canotta davanti a Barbara, e restano da completare le illustrazioni del finale. L'[ultima prova FLUX](../riferimenti/scene/barbara-missioni/barbara_m09_07_sara_barbara_flux_v11.png) resta un'anteprima. Per ora si passa alle illustrazioni delle altre missioni.
+
 ### Teaser dell'Episodio 3 alla fine dell'Episodio 2 (Jody, 06/12/2026)
 
 **Stato: applicato in `episodio2/ep2_teaser.rpy`, chiamato in `ep2_flusso` dopo il montaggio del 28; test `ep2_teaser`.** Cambia la decisione del 03/12 (fine senza teaser). Stile dei teaser dell'Episodio 1: schizzi a matita, solo oggetti e luoghi, nessun volto; 8 immagini generate in locale in `images/cg/ep3/teaser_*.webp`. Scena per tutti: gli scatoloni sul pianerottolo (giorno 30). Fino a due anteprime: il percorso più forte fra Jacob, Darius (solo con `ep2_d24_darius_pagine`), Joanie e Simon (incontrato, non chiuso, Interest ≥ 10); l'albergo se l'inchiesta è attiva; il contratto di Barbara se Sara non è stagista. Josh (serata letteraria, giorno 34) per chi non ne ha nessuna. Hugo escluso (percorso segreto). Chiusura: «The line is still there. It's just a little closer now.»
@@ -389,7 +393,7 @@ La probabilità di convocazione resta da fissare: con tutte le missioni accettat
 | 9 | Spogliarello con accompagnamento musicale. | 3 | 30 | 20 | Nessuno |
 | 10 | Calco in gesso del seno di Sara, che rimane a Barbara. | 4 | 35 | 25 | 4 |
 | 11 | Sedersi a cavalcioni su Barbara e dirle che cosa desidera. | 6 | 50 | 40 | 5 |
-| 12 | Scritta «Mine» in rossetto sul fianco, da tenere sotto i vestiti per il resto del turno. | 4 | 35 | 25 | Nessuno |
+| 12 | Scritta «Mine» in rossetto sulla scollatura, da tenere sotto la divisa per il resto del turno. | 4 | 35 | 25 | Nessuno |
 | 13 | Intimità consensuale: Barbara chiede un contatto orale con il seno di Sara per qualche minuto. | 7 | 55 | 45 | 5 |
 | 14 | Confidare a Barbara un segreto che nessun altro conosce; il giocatore sceglie quale. | 5 | 50 | 10 | Nessuno |
 | 15 | Vero appuntamento romantico con Barbara in una serata libera, vissuto seriamente e non come recita. | 7 | 55 | 30 | 5 e tutte le altre 19 missioni (tappa finale) |
@@ -915,6 +919,102 @@ Scelte fatte da Claude per rendere il gioco giocabile, non ancora confermate da 
 - **P5 — Valori scelti applicando il lotto A1-A10**: Confidence iniziale 20; soglia «gesti carini verso Josh» a Interest 30; quattro abiti iniziali sobri; Corruption +1 per guardare Joanie con Simon e +2 per tenere il segreto dell'editore; Confidence +2 scrivere, +3 entrare in palestra da sola; Suspicion +3 per ogni segreto; due frasi 🔒 di prova (Simon 5 con Corruption 15, editore con Confidence 25).
 
 ## Applicate
+
+### Giorno 29 · CG di «Byline» (Jody, 07/12/2026)
+
+Approvate e collegate tutte le 24 [CG del giorno 29](../game/images/cg/ep3/): redazione, pseudonimo, piste Helga e taxi, palestra e romanzo a casa. La firma è sfocata nella CG comune e il nome scelto compare nel dialogo. La [prima CG di Helga](../riferimenti/scene/giorno29/d29_d1_incontro_helga_proposta.png) fissa il suo aspetto. La faccenda di Howard riusa le CG del proprio modulo.
+
+### Barbara · Missioni della stagista con CG pronte (07/12/2026)
+
+In Ren'Py sono estraibili la 01, 04, 05, 06, 10, 11, 12, 14, 16, 17, 18 e 19 oltre alla 02 e alla 08. Tutte usano il ponte della divisa bordeaux e la 02 e la 08 usano anche le CG aggiornate. Le CG con Sara e le colleghe nella 17 e nella 19 si vedono dopo il cambio. La 12, la 17 e la 19 completano a fine turno se Sara mantiene l'impegno. Per la 19 la consegna usa la scena comune in ufficio, in attesa dell'approvazione della CG del regalo. I dialoghi sono bozze, incluse le tre confidenze della 14. La 20 ha due CG da confermare e soglie ancora proposte. La 09 ha CG mancanti e le 03, 07, 13 e 15 aspettano le immagini.
+
+### Barbara · CG della missione 10 «Il calco in gesso» (Jody, 07/12/2026)
+
+Approvate tre CG: [Barbara mostra le bende gessate](../riferimenti/scene/barbara-missioni/barbara_m10_01_proposta.png), [Barbara rifinisce il calco dopo che Sara ha accettato](../riferimenti/scene/barbara-missioni/barbara_m10_02_garza.png) e [Barbara tiene il calco finito e lo mostra a Sara](../riferimenti/scene/barbara-missioni/barbara_m10_03_calco_finito.png). Nell'ultima Sara è di nuovo in divisa ed entrambe sorridono. Il calco rimane a Barbara.
+
+### Barbara · CG della missione 04 «Body painting» (Jody, 07/12/2026)
+
+Approvate quattro CG: [Barbara mostra la tavolozza con rosso, nero e bianco](../riferimenti/scene/barbara-missioni/barbara_m04_01_proposta.png) e il risultato in [rosso](../riferimenti/scene/barbara-missioni/barbara_m04_02_body_painting_rosso.png), [nero](../riferimenti/scene/barbara-missioni/barbara_m04_02_body_painting_nero.png) o [bianco](../riferimenti/scene/barbara-missioni/barbara_m04_02_body_painting_bianco.png). L'immagine in rosso fornita da Jody è la base delle due varianti.
+
+### Barbara · CG della missione 06 «Il guinzaglio» (Jody, 07/12/2026)
+
+Approvate le due CG ImageGen: [Barbara mostra il collare e il guinzaglio](../riferimenti/scene/barbara-missioni/barbara_m06_01_proposta.png) e [Sara a quattro zampe in divisa bordeaux dopo aver accettato](../riferimenti/scene/barbara-missioni/barbara_m06_02_guinzaglio.png). Barbara tiene il guinzaglio senza tenderlo e Sara può interrompere in qualsiasi momento.
+
+### Barbara · CG della missione 01 «Le scarpe di Barbara» (Jody, 07/12/2026)
+
+Prima CG con le proporzioni corrette salvata come [proposta di Barbara](../riferimenti/scene/barbara-missioni/barbara_m01_01_proposta.png). Approvata la [seconda CG, dopo l'accettazione](../riferimenti/scene/barbara-missioni/barbara_m01_02_accetta.png). Sara, in divisa bordeaux, si avvicina alla poltrona di Barbara. Per la [terza CG, in cui Sara svolge il compito](../riferimenti/scene/barbara-missioni/barbara_m01_03_scarpe.png), si usa l'immagine fornita da Jody.
+
+### Barbara · Abito della missione 19 «Il latex» (Jody, 07/12/2026)
+
+Approvata la [CG v2 di Sara in redazione](../riferimenti/scene/barbara-missioni/barbara_m19_02_redazione_v2.png) come riferimento per l'abito: latex nero molto aderente, a collo alto e maniche lunghe. Approvate anche le CG in cui Sara parla [con Jessica alla scrivania](../riferimenti/scene/barbara-missioni/barbara_m19_03_jessica_proposta.png) e [con Roberta alla macchina del caffè](../riferimenti/scene/barbara-missioni/barbara_m19_04_roberta_proposta.png). Sara indossa lo stesso abito per tutto il turno.
+
+### Barbara · CG della missione 17 «Il leopardato» (Jody, 07/12/2026)
+
+Approvate quattro CG: [Barbara regala il vestito a Sara](../riferimenti/scene/barbara-missioni/barbara_m17_01_regalo_v2.png), [Sara e Barbara in redazione con lo stesso vestito](../riferimenti/scene/barbara-missioni/barbara_m17_02_redazione_v2.png), [Sara parla con Jessica alla scrivania](../riferimenti/scene/barbara-missioni/barbara_m17_03_jessica_proposta.png) e [Sara parla con Roberta alla macchina del caffè](../riferimenti/scene/barbara-missioni/barbara_m17_04_roberta_proposta.png). Il vestito è lo stesso nelle tre scene in redazione. Il completamento richiede l'intera giornata con l'abito.
+
+### Barbara · Missione 12 «Mine» sulla scollatura (Jody, 07/12/2026)
+
+Se Sara accetta, Barbara le scrive «Mine» in rossetto sulla parte alta del décolleté, sotto la clavicola. Approvate le due CG: [Barbara mostra il rossetto](../riferimenti/scene/barbara-missioni/barbara_m12_01_rossetto.png) e [Sara con la scritta](../riferimenti/scene/barbara-missioni/barbara_m12_02_mine.png). Resta la consegna di tenere la scritta sotto la divisa per il resto del turno.
+
+### Barbara · CG della missione 11 «Dimmi cosa desideri» (Jody, 07/12/2026)
+
+Approvate le due CG con Sara in divisa bordeaux: [l'invito di Barbara](../riferimenti/scene/barbara-missioni/barbara_m11_01_invito_proposta.png) e [Sara, a cavalcioni su Barbara, dice cosa desidera](../riferimenti/scene/barbara-missioni/barbara_m11_02_desiderio_proposta.png). La seconda compare se Sara accetta. La missione richiede il completamento della 05.
+
+### Barbara · CG della missione 05 «Il bacio» (Jody, 07/12/2026)
+
+Approvate le due CG con Sara in divisa bordeaux: [Barbara aspetta e Sara le tende la mano](../riferimenti/scene/barbara-missioni/barbara_m05_01_attesa_proposta.png) e [Sara si avvicina e il bacio continua](../riferimenti/scene/barbara-missioni/barbara_m05_02_bacio_proposta.png). La seconda compare se Sara sceglie di ricambiare.
+
+### Barbara · CG della missione 16 «I love you» (Jody, 07/12/2026)
+
+Approvate le due CG con Sara in divisa bordeaux: [la richiesta di Barbara](../riferimenti/scene/barbara-missioni/barbara_m16_01_richiesta_proposta.png) e [Sara pronuncia «I love you»](../riferimenti/scene/barbara-missioni/barbara_m16_02_risposta_proposta.png). La seconda è comune a entrambe le risposte; il pensiero di Sara distingue se la frase è sincera o se la dice per assecondare Barbara.
+
+### Barbara · CG della missione 14 «Il segreto» (Jody, 07/12/2026)
+
+Approvate le due CG con Sara in divisa bordeaux: [Barbara chiede un segreto](../riferimenti/scene/barbara-missioni/barbara_m14_01_richiesta_proposta.png) e [Sara si confida](../riferimenti/scene/barbara-missioni/barbara_m14_02_confidenza_proposta.png). La seconda è comune a tutte le confidenze. Le opzioni di dialogo in Ren’Py sono bozze da rivedere.
+
+### Barbara · CG della missione 18 «Il rossetto» (Jody, 07/12/2026)
+
+Approvate le due CG v2: [il bacio](../riferimenti/scene/barbara-missioni/barbara_m18_01_bacio_v2.png) e [Sara con lo specchietto](../riferimenti/scene/barbara-missioni/barbara_m18_02_rossetto_v2.png). Le immagini usano la divisa bordeaux di Sara e il riferimento di Barbara. La seconda precede la scelta se sistemare il rossetto o tenerlo.
+
+### Barbara · Divisa della stagista speciale (Jody, 07/12/2026)
+
+Quando Barbara la convoca, Sara si cambia e si presenta in ufficio con la divisa bordeaux. Prima di ogni missione si usa la [CG comune approvata](../riferimenti/scene/barbara-missioni/barbara_divisa_stagista_saluto_proposta.png): Barbara è seduta dietro la scrivania e Sara le fa un saluto militare. Sara dice «Mi sono cambiata e sono pronta, che devo fare?». Barbara risponde introducendo il compito estratto, poi parte la missione. La divisa della CG comune è il riferimento per le immagini delle missioni, incluse le CG riallineate della 02 e della 08. Gli abiti richiesti esplicitamente da un compito fanno parte di quel compito.
+
+### Giorno 29 · Convocazione di Barbara
+
+Il giorno 29 richiama il sorteggio ordinario della stagista prima di pranzo, sia nel ramo dell'articolo sia nel ramo dell'inchiesta. Si applicano il 20%, il limite di un'estrazione al giorno e la disponibilità delle missioni già scritte.
+
+### Howard · Faccenda 07 e bagno del giorno 18 (Jody, 07/12/2026)
+
+Approvate le due CG v3 della settima faccenda, in divisa classica e sexy. Sara toglie il calcare dal bordo della vasca nello stesso bagno della scena della lampadina del giorno 18. Le due CG entrano nel ciclo ordinario al settimo giro.
+
+### Howard · CG all'uscita dal bagno (Jody, 07/12/2026)
+
+Approvate le due CG v2 con Sara in divisa classica o sexy dopo il cambio. Il modulo le mostra già dalla prima visita in divisa, anche nell'Episodio 2, dopo l'eventuale retroscena della serratura e prima dell'immagine della faccenda.
+
+### Giorno 29 · Faccenda di Howard al rientro (Jody, 07/12/2026)
+
+Al rientro diretto o dopo la palestra, prima del romanzo, Sara può fare visita a Howard secondo le condizioni del modulo delle faccende. Si riusano l'aiuto normale sopra Interest 50 oppure la prossima faccenda della rotazione con la Crocerossina e le relative tenute.
+
+### Giorno 29 · Helga e Hotel Gaston (Jody, 07/12/2026)
+
+Dopo la pista del cliente facoltoso, Dawn mette Sara in contatto con Helga, la donna che conosceva la prima vittima. Helga ricorda che la vittima incontrava il cliente all'Hotel Gaston. Il nome dell'albergo apre la pista della visita nella sessione successiva.
+
+### Giorno 29 · Scelta dello pseudonimo con Magnus (Jody, 07/12/2026)
+
+Durante il contatto con Magnus, il giocatore sceglie lo pseudonimo di Sara fra **Penelope Quill**, **Laura Fatal** e **Scarlett Lace**. Il gioco memorizza la scelta e usa quel nome come firma sulla copertina del libro nel caso in cui Sara diventi una scrittrice.
+
+### Giorno 29 · Caffè con Jessica (Jody, 07/12/2026)
+
+Durante la pausa caffè Jessica confida a Sara che le piace il lavoro in redazione e che vorrebbe seguire un pezzo dall'inizio alla fine, per poterlo sentire suo. La confidenza vale sia se Sara sta lavorando all'articolo sia se sta seguendo l'inchiesta.
+
+### Giorno 29 · Articolo sulle librerie dell'usato (Jody, 07/12/2026)
+
+Se l'inchiesta non è attiva, Barbara affida a Sara un articolo di una pagina sulle librerie dell'usato e sulle tracce lasciate nei libri. Sara sceglie il taglio convenzionale, su come le librerie scelgono i volumi e che cosa cercano i clienti, oppure quello personale, a partire da una dedica che trova un lettore diverso dal destinatario originale. Alla consegna del 31, Barbara commenta il taglio scelto il 29.
+
+### Giorno 29 · Disponibilità della pista del taxi (Jody, 07/12/2026)
+
+La mezza targa di Dawn (`ep2_d22_targa`) rende idonea la pista infruttuosa della compagnia di taxi anche ai livelli precedenti. Dal 29 la pista entra nel menu soltanto quando si libera un posto per una pista infruttuosa. Se Sara segue la pista utile, le due alternative già offerte restano disponibili. Contattare la compagnia di taxi non fa avanzare l'inchiesta.
 
 ### Telefono · Domande a Magnus (06/12/2026)
 

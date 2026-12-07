@@ -28,6 +28,7 @@ label ep2_d25:
     call ep2_d25_daniel
     $ fascia_corrente = FASCE.index("lavoro")
     call ep2_d25_telefonata_hugo
+    call barbara_fine_turno from ep2_d25_dopo_fine_turno_barbara
     call ep2_d25_hugo
 
     $ fascia_corrente = FASCE.index("sera")
@@ -134,7 +135,7 @@ label ep2_d25_telefonata_hugo:
     $ musica("redazione")
     $ ambiente("redazione")
     $ suono("telefono_vibra")
-    $ cg("Sara at her desk with the newsroom phone to her ear, surprised, pencil stopped over the proofs", "images/cg/ep2/d25_d1_telefonata.webp")
+    $ barbara_cg_turno("Sara at her desk with the newsroom phone to her ear, surprised, pencil stopped over the proofs", "images/cg/ep2/d25_d1_telefonata.webp")
     n "The desk phone rings. Nobody rings the desk phone except people who want to complain about the crossword."
     s "Newsroom, Sara Collins."
     hugo "Sara. Hugo."
@@ -292,13 +293,13 @@ label ep2_d25_coppia:
     menu:
         sp "He's never trained next to anyone. Not that I've seen."
         "Train with him.":
-            $ segna("simon_coppia_fatto")
-            $ interest("simon", 2, "Sara trained with Simon as his partner.")
+            $ simon_registra_primo_allenamento()
             s "Fine. But I'm counting out loud."
             si "Everybody does, the first time."
             $ via_cg()
             call ep2_d25_montaggio
         "Another time.":
+            $ simon_rifiuti_coppia += 1
             s "Another time. Tonight I just want to go home in one piece."
             si "Offer stands. I don't make it twice a year."
             $ via_cg()

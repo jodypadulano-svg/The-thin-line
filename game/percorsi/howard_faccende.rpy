@@ -9,7 +9,7 @@ define HOWARD_FACCENDE = (
     ("Scrub the grease off the cupboards.", "Sara reaches above her shoulders and scrubs the sticky tops of the kitchen cupboards."),
     ("Wash the windows, inside and out where you can reach.", "Sara washes the glass and kneels to mop the water from the sill."),
     ("Move those boxes into the pantry.", "Sara carries the full boxes across the kitchen one at a time, holding each against her chest."),
-    ("Get the limescale off the shower.", "Sara bends over the shower tray and works at the white deposits along the glass."),
+    ("Get the limescale off the bath, would you?", "Sara bends over the bath and scrubs the white deposits along the rim."),
     ("Vacuum under the sofa properly.", "Sara gets down close to the floor and pushes the vacuum nozzle all the way under the sofa."),
     ("Wash those towels by hand.", "Sara works the towels through the water and wrings each heavy one out over the basin."),
     ("Strip the bed and make it up fresh.", "Sara lifts the corner of the mattress and works the clean sheet underneath."),
@@ -99,7 +99,13 @@ label howard_faccende_dopo_lavoro(libero, howard_in_casa, altro_incontro_howard,
     else:
         n "Sara goes straight to the bathroom to change. By now she knows where to put her things."
 
-    if _tenuta_howard == "nuda":
+    if _tenuta_howard in ("classica", "sexy"):
+        $ _cg_rientro_howard = "images/cg/ep2/howard_faccenda_rientro_%s.webp" % _tenuta_howard
+        $ via_cg()
+        $ cg("Sara joins Howard in the sitting room after changing into her uniform", _cg_rientro_howard)
+        n "Sara comes back from the bathroom with her apron tied."
+        $ via_cg()
+    elif _tenuta_howard == "nuda":
         n "She leaves her clothes in the bathroom and comes back ready to work."
     $ _cg_faccenda_howard = "images/cg/ep2/howard_faccenda_%02d_%s.webp" % (_faccenda_howard, _tenuta_howard)
     if renpy.loadable(_cg_faccenda_howard):

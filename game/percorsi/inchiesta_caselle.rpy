@@ -1,21 +1,12 @@
 ## Inchiesta · progressione a caselle (Jody, 28/11/2026). Scene riusabili, senza data.
-## Ogni sessione di lavoro offre tre azioni: una risolutiva (avanza di una casella), una parziale,
-## una infruttuosa. Se non avanza, la casella resta. Confidence +1 per qualunque pista seguita.
-## Il 23 resta in ep2_giorno23.rpy con le sue scene; i flag sono gli stessi, quindi i progressi valgono.
-##
-## Caselle: 1 indirizzo del ritrovamento (archivio) → 2 altra vittima (lampione, mendicante ascoltato)
-##          → 3 vecchio caso (archivio, dal 25) → 4 Dawn e il cliente facoltoso (dal 26).
-## Dal 26 (Jody, 02/12): parziale in coda «il fotografo e l'auto» (dopo il vecchio caso), infruttuosa
-## in coda «il caffè di fronte al lampione» (dopo averlo visto). inchiesta_attiva(): esclude chi ha
-## abbandonato dopo la busta del 26.
-## Azioni secondarie fino al 24, in ordine: commissariato (parziale), supermercato (infruttuosa, serve lo
-## scontrino), cronista al telefono (parziale). Si propongono le prime due non ancora fatte.
-## Dal 25 (Jody, 01/12): sempre una parziale e una infruttuosa, da due liste separate.
-##   Parziali: commissariato → cronista → Roberta.
-##   Infruttuose: supermercato (con lo scontrino) → lampione vuoto (dopo il mendicante) → foto d'archivio.
+## Ogni sessione offre la pista della casella corrente e due piste secondarie.
+## Le secondarie già offerte restano fino al consumo; quelle nuove coprono solo i posti liberi.
+## Il 23 conserva le scene originali e condivide i flag di avanzamento e consumo.
 
 define mendicante = Character("Old man", color="#a89f8c")
 define cronista = Character("Reporter", color="#9fb0a8")
+
+default inchiesta_secondarie_offerte = None
 
 init python:
     def inchiesta_risolutiva():
@@ -28,58 +19,65 @@ init python:
             return "inchiesta_vecchio_caso"
         if store.giorno >= 26 and not fatto("inchiesta_dawn_cliente"):
             return "inchiesta_dawn"
+        if store.giorno >= 29 and not fatto("inchiesta_hotel_gaston"):
+            return "inchiesta_helga"
         return None
 
     def inchiesta_attiva():
         """Accettata il 22 e non abbandonata dopo la busta del 26."""
         return bool(fatto("ep2_d22_inchiesta_accettata")) and not fatto("inchiesta_abbandonata")
 
-    def inchiesta_secondarie():
-        """Le prime due azioni secondarie non ancora fatte (supermercato solo con lo scontrino)."""
-        pool = []
+    def inchiesta_secondarie_disponibili():
+        """Piste non consumate, distinte per tipo, con i prerequisiti attuali."""
+        parziali = []
+        infruttuose = []
         if not fatto("ep2_d23_nadia_versione_ufficiale"):
-            pool.append("inchiesta_commissariato")
+            parziali.append("inchiesta_commissariato")
         if not fatto("ep2_d23_nadia_supermercato") and fatto("ep2_d22_targa"):
-            pool.append("inchiesta_supermercato")
+            infruttuose.append("inchiesta_supermercato")
         if not fatto("inchiesta_cronista"):
-            pool.append("inchiesta_cronista")
-        return pool[:2]
-
-    def inchiesta_parziale():
-        """Dal 25: la prima azione parziale non ancora fatta, oppure None."""
-        for azione, flag in (("inchiesta_commissariato", "ep2_d23_nadia_versione_ufficiale"),
-                             ("inchiesta_cronista", "inchiesta_cronista"),
-                             ("inchiesta_roberta", "inchiesta_roberta")):
-            if not fatto(flag):
-                return azione
-        if store.giorno >= 26 and fatto("inchiesta_vecchio_caso") and not fatto("inchiesta_fotografo_auto"):
-            return "inchiesta_fotografo_auto"
-        return None
-
-    def inchiesta_infruttuosa():
-        """Dal 25: la prima azione infruttuosa non ancora fatta e possibile, oppure None."""
-        if not fatto("ep2_d23_nadia_supermercato") and fatto("ep2_d22_targa"):
-            return "inchiesta_supermercato"
-        if not fatto("inchiesta_lampione_vuoto") and fatto("inchiesta_altra_vittima"):
-            return "inchiesta_lampione_vuoto"
-        if not fatto("inchiesta_foto_archivio"):
-            return "inchiesta_foto_archivio"
-        if store.giorno >= 26 and not fatto("inchiesta_bar") and fatto("inchiesta_lampione_visto"):
-            return "inchiesta_bar"
-        return None
-
-    def inchiesta_azioni():
-        """Le azioni del giorno: risolutiva + due secondarie (fino al 24) o + parziale + infruttuosa (dal 25)."""
+            parziali.append("inchiesta_cronista")
         if store.giorno >= 25:
-            azioni = [inchiesta_risolutiva(), inchiesta_parziale(), inchiesta_infruttuosa()]
-        else:
-            azioni = [inchiesta_risolutiva()] + inchiesta_secondarie()
-        return [a for a in azioni if a]
+            if not fatto("inchiesta_roberta"):
+                parziali.append("inchiesta_roberta")
+            if fatto("inchiesta_altra_vittima") and not fatto("inchiesta_lampione_vuoto"):
+                infruttuose.append("inchiesta_lampione_vuoto")
+            if not fatto("inchiesta_foto_archivio"):
+                infruttuose.append("inchiesta_foto_archivio")
+        if store.giorno >= 26 and fatto("inchiesta_vecchio_caso") and not fatto("inchiesta_fotografo_auto"):
+            parziali.append("inchiesta_fotografo_auto")
+        if store.giorno >= 26 and not fatto("inchiesta_bar") and fatto("inchiesta_lampione_visto"):
+            infruttuose.append("inchiesta_bar")
+        if (store.giorno >= 29 and store.inchiesta_secondarie_offerte is not None
+                and fatto("ep2_d22_targa") and not fatto("inchiesta_taxi")):
+            infruttuose.insert(0, "inchiesta_taxi")
+        return parziali, infruttuose
+
+    def inchiesta_secondarie(durante_sessione=False):
+        parziali, infruttuose = inchiesta_secondarie_disponibili()
+        disponibili = parziali + infruttuose
+        # Nei salvataggi precedenti si ricostruiscono le alternative dai flag.
+        offerte = [p for p in store.inchiesta_secondarie_offerte or () if p in disponibili]
+        if len(offerte) < 2 and "inchiesta_taxi" in infruttuose and "inchiesta_taxi" not in offerte:
+            offerte.append("inchiesta_taxi")
+        # Prima di riempire il secondo posto si preferisce l'altro tipo di pista.
+        for gruppo in (parziali, infruttuose):
+            if len(offerte) < 2 and gruppo and not any(p in gruppo for p in offerte):
+                offerte.append(gruppo[0])
+        offerte.extend(p for p in disponibili if p not in offerte)
+        offerte = offerte[:2]
+        if durante_sessione:
+            store.inchiesta_secondarie_offerte = tuple(offerte)
+        return offerte
+
+    def inchiesta_azioni(durante_sessione=False):
+        risolutiva = inchiesta_risolutiva()
+        return ([risolutiva] if risolutiva else []) + inchiesta_secondarie(durante_sessione)
 
 
 ## La sessione di una giornata lavorativa: tre azioni, poi Confidence +1.
 label inchiesta_sessione:
-    $ _inchiesta_azioni = inchiesta_azioni()
+    $ _inchiesta_azioni = inchiesta_azioni(durante_sessione=True)
     if not _inchiesta_azioni:
         return
     menu:
@@ -108,6 +106,10 @@ label inchiesta_sessione:
             call inchiesta_fotografo_auto
         "Try the café across from the lamppost." if "inchiesta_bar" in _inchiesta_azioni:
             call inchiesta_bar
+        "Meet the woman Dawn knows." if "inchiesta_helga" in _inchiesta_azioni:
+            call inchiesta_helga
+        "Call the taxi company." if "inchiesta_taxi" in _inchiesta_azioni:
+            call inchiesta_taxi
     $ confidence(1, "Sara followed a lead on her own.")
     return
 
@@ -160,7 +162,7 @@ label inchiesta_lampione:
 
 label inchiesta_mendicante_ascolta:
     $ via_cg()
-    $ cg("Sara sitting on a low wall beside the old man, scratching the little dog's ears while he talks with big gestures; the lamppost with the flowers behind them", "images/cg/ep2/inchiesta_mendicante_02.webp")
+    $ barbara_cg_turno("Sara sitting on a low wall beside the old man, scratching the little dog's ears while he talks with big gestures; the lamppost with the flowers behind them", "images/cg/ep2/inchiesta_mendicante_02.webp")
     n "His name is Len. The dog is called Duchess, though she's had to be talked into it."
     mendicante "Tea's gone up again. Did you know that? Twenty pence a cup at the station. Daylight robbery."
     n "Sara learns about the station tea, the pigeons that know him by name, a council worker with a squeaky trolley who never says hello. Duchess falls asleep across her shoes."
@@ -182,7 +184,7 @@ label inchiesta_commissariato:
     $ cg("Wide view of the police station waiting room, with Sara standing at the press counter in her closed coat", "images/cg/ep2/d23_b3_commissariato.webp")
     s "I'm checking a short item we ran. Nadia Reyes, twenty-six. What did you release when the case was closed?"
     $ via_cg()
-    $ cg("Close view of Sara asking about Nadia at the press counter, with the clerk's hands and the sheet visible below the glass", "images/cg/ep2/d23_b3b_commissariato_vicino.webp")
+    $ barbara_cg_turno("Close view of Sara asking about Nadia at the press counter, with the clerk's hands and the sheet visible below the glass", "images/cg/ep2/d23_b3b_commissariato_vicino.webp")
     n "The clerk asks for the spelling. Sara gives it twice. Behind the glass, a printer pulls in a sheet of paper and waits."
     $ via_cg()
     $ cg("Reverse angle on the press officer behind the counter, with only Sara's notebook in the foreground", "images/cg/ep2/d23_b6_addetto.webp")
@@ -218,7 +220,7 @@ label inchiesta_cronista:
     $ vai("redazione", "The newsroom — On the phone")
     $ ambiente("redazione")
     $ musica("inchiesta")
-    $ cg("Sara at her newsroom desk with the phone to her ear, the old newspaper brief open in front of her, pencil poised over her notebook", "images/cg/ep2/inchiesta_cronista.webp")
+    $ barbara_cg_turno("Sara at her newsroom desk with the phone to her ear, the old newspaper brief open in front of her, pencil poised over her notebook", "images/cg/ep2/inchiesta_cronista.webp")
     n "The brief has initials at the bottom. It takes three transfers and a woman in accounts to turn them into a phone number."
     cronista "Reyes. Yeah. I remember the four lines. I remember thinking they were the shortest four lines I'd ever been asked to write."
     s "Asked by whom?"
@@ -236,7 +238,7 @@ label inchiesta_cronista:
 label inchiesta_vecchio_caso:
     $ vai("redazione", "The newspaper archive")
     $ musica("inchiesta")
-    $ cg("Sara at the archive table under the desk lamp, a stack of old bound editions open in front of her, running her pencil down the index by street name", "images/cg/ep2/d25_b1_vecchio_caso.webp")
+    $ barbara_cg_turno("Sara at the archive table under the desk lamp, a stack of old bound editions open in front of her, running her pencil down the index by street name", "images/cg/ep2/d25_b1_vecchio_caso.webp")
     $ suono("d23_pagina_bozze")
     n "The index doesn't go by names. It goes by streets. Sara starts from the corner and works backwards, year by year."
     n "Pigeons. A burst water main. A bus shelter, twice."
@@ -246,7 +248,7 @@ label inchiesta_vecchio_caso:
     n "Three weeks later, one line further down another page. No arrests. Nothing after that."
     sp "Same corner. Same kind of life. And then nobody wrote another word."
     $ via_cg()
-    $ cg("Sara sitting back from the archive table, the clipping and her notebook side by side, the lamp light on her face as she thinks", "images/cg/ep2/d25_b3_ipotesi.webp")
+    $ barbara_cg_turno("Sara sitting back from the archive table, the clipping and her notebook side by side, the lamp light on her face as she thinks", "images/cg/ep2/d25_b3_ipotesi.webp")
     sp "Two women, years apart, left in the same place. Somebody who does it more than once?"
     n "She writes the word down, looks at it, and draws a box around it so it can't get any bigger."
     $ segna("inchiesta_vecchio_caso")
@@ -259,7 +261,7 @@ label inchiesta_roberta:
     $ vai("redazione", "The newsroom — Roberta's desk")
     $ ambiente("redazione")
     $ musica("inchiesta")
-    $ cg("Roberta at her desk with a mug, frowning as she tries to remember, Sara perched on the corner of the desk with her notebook", "images/cg/ep2/d25_b4_roberta.webp")
+    $ barbara_cg_turno("Roberta at her desk with a mug, frowning as she tries to remember, Sara perched on the corner of the desk with her notebook", "images/cg/ep2/d25_b4_roberta.webp")
     s "You were here before me. Do you remember anything like the Reyes story? Before?"
     ro "Like it how?"
     s "A woman. Four lines. Nobody following it up."
@@ -291,7 +293,7 @@ label inchiesta_foto_archivio:
     $ vai("redazione", "The newsroom — Photo desk")
     $ ambiente("redazione")
     $ musica("inchiesta")
-    $ cg("A cluttered photo desk with contact sheets and a light box, a weary photographer shaking his head at Sara over a drawer of negatives", "images/cg/ep2/d25_b6_foto.webp")
+    $ barbara_cg_turno("A cluttered photo desk with contact sheets and a light box, a weary photographer shaking his head at Sara over a drawer of negatives", "images/cg/ep2/d25_b6_foto.webp")
     "Photographer" "That corner? Nobody's ever sent me there. Nothing happens on that corner."
     s "Something did."
     "Photographer" "Not anything they paid me to shoot."
@@ -319,7 +321,10 @@ label inchiesta_dawn:
     $ vai("fiume", "The river path — 1:10 p.m.")
     $ cg("The river path at midday, Dawn in her hooded rain jacket at the far end of the third bench, sunglasses on, Sara sitting at the other end with her coat buttoned", "images/cg/ep2/d26_h2_dawn_panchina.webp")
     if fatto("ep2_d22_dawn_fiducia"):
-        dawn "It's Friday. I said Saturday."
+        if giorno == 26:
+            dawn "It's Friday. I said Saturday."
+        else:
+            dawn "I said Saturday."
         s "I know. It couldn't wait."
     else:
         n "Third bench past the boathouse. The man with the bread bag is there again. At twenty past one, so is Dawn."
@@ -340,6 +345,43 @@ label inchiesta_dawn:
     dawn "Nobody knew. That was the point of him."
     sp "A man rich enough to buy a woman off the street. And then she ends up on the same corner as Nadia."
     $ segna("inchiesta_dawn_cliente")
+    $ via_cg()
+    return
+
+
+label inchiesta_helga:
+    $ vai("fiume", "The river path — Helga")
+    $ ambiente(None)
+    $ musica("inchiesta")
+    $ cg("Daylight by the river. Wide shot of Sara in her work clothes and Helga, an older woman in street clothes, sitting on the same bench with space between them", "images/cg/ep3/d29_d1_incontro_helga.webp")
+    n "Dawn puts Sara in touch with Helga. She'd known the woman from the old case well enough to remember what she drank when she could afford it."
+    s "Dawn said she'd stopped taking clients on the street."
+    $ via_cg()
+    $ cg("Close three-quarter view of Helga as she recalls the hotel, with the river out of focus behind her and Sara's shoulder at the edge of frame", "images/cg/ep3/d29_d2_helga_ricorda.webp")
+    "Helga" "For a while, yes. He always wanted to see her at the same hotel. The Gaston."
+    s "The Hotel Gaston?"
+    "Helga" "That's what she told me. I'd walk past it and wonder how much a room cost."
+    s "Did she ever tell you his name?"
+    "Helga" "No. I never saw him either."
+    $ via_cg()
+    $ cg("Detail of Sara's notebook on her knee, her pen just finishing the hotel name, the handwritten line seen at an angle and out of focus", "images/cg/ep3/d29_d3_nome_hotel.webp")
+    n "Sara writes down the name of the hotel. She has somewhere to ask now."
+    $ segna("inchiesta_hotel_gaston")
+    $ via_cg()
+    return
+
+
+label inchiesta_taxi:
+    $ vai("redazione", "The newsroom — At Sara's desk")
+    $ ambiente("redazione")
+    $ musica("inchiesta")
+    $ cg("Daylight in the newsroom. Medium shot of Sara in office clothes at her desk on the phone, the folded supermarket receipt open beside her notebook", "images/cg/ep3/d29_e1_telefonata_taxi.webp")
+    n "Sara reads the half plate to a dispatcher at the local taxi company. She describes the dark car and gives the street."
+    "Dispatcher" "Doesn't ring a bell. Nobody here recognises it."
+    $ via_cg()
+    $ cg("Close-up from above the same desk: Sara folds the receipt again on its old crease as she ends the call", "images/cg/ep3/d29_e2_richiude_scontrino.webp")
+    n "Sara thanks him, puts the phone down and folds the receipt again."
+    $ segna("inchiesta_taxi")
     $ via_cg()
     return
 

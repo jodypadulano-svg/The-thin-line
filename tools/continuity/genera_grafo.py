@@ -8,7 +8,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 LABEL = re.compile(r'^label\s+([\w.]+)(?:\s*\(.*\))?\s*:\s*(?:#.*)?$')
-DAY = re.compile(r'ep[12]_giorno(\d+)\.rpy$')
+DAY = re.compile(r'ep\d+_giorno(\d+)\.rpy$')
 TRANSFER = re.compile(r'^(call|jump)\s+(.+)$')
 EFFECT = re.compile(r'^\$\s*(?:corruption|confidence|suspicion|interest|interesse|segna|setattr|renpy\.jump|renpy\.call)\s*\(|^\$\s*(?:\w*(?:corruption|interest|confidence|suspicion)\w*)\s*[+\-*/]?=')
 CHOICE = re.compile(r'^([\"\'])(?:\\.|(?!\1).)*\1\s*(?:\(.*\)\s*)?(?:if\s+.*?)?\s*:\s*$')

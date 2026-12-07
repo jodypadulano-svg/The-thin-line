@@ -25,6 +25,7 @@ label ep2_d26:
         call redazione_evento_ordinario
         $ via_cg()
     call barbara_convocazione
+    call barbara_fine_turno from ep2_d26_dopo_fine_turno_barbara
 
     $ fascia_corrente = FASCE.index("sera")
     call ep2_d26_rientro

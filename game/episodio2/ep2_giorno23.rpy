@@ -30,6 +30,7 @@ label ep2_d23:
     call ep2_d23_magnus
     $ fascia_corrente = FASCE.index("lavoro")
     call ep2_d23_pomeriggio
+    call barbara_fine_turno from ep2_d23_dopo_fine_turno_barbara
     $ fascia_corrente = FASCE.index("sera")
     call ep2_d23_palestra
     call ep2_d23_rientro
@@ -153,7 +154,7 @@ label ep2_d23_commissariato:
     $ cg("Wide view of the police station waiting room, with Sara standing at the press counter in her closed coat", "images/cg/ep2/d23_b3_commissariato.webp")
     s "I'm checking a short item we ran. Nadia Reyes, twenty-six. What did you release when the case was closed?"
     $ via_cg()
-    $ cg("Close view of Sara asking about Nadia at the press counter, with the clerk's hands and the sheet visible below the glass", "images/cg/ep2/d23_b3b_commissariato_vicino.webp")
+    $ barbara_cg_turno("Close view of Sara asking about Nadia at the press counter, with the clerk's hands and the sheet visible below the glass", "images/cg/ep2/d23_b3b_commissariato_vicino.webp")
     n "The clerk asks for the spelling. Sara gives it twice. Behind the glass, a printer pulls in a sheet of paper and waits."
     $ via_cg()
     $ cg("Reverse angle on the press officer behind the counter, with only Sara's notebook in the foreground", "images/cg/ep2/d23_b6_addetto.webp")

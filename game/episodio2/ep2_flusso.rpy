@@ -33,4 +33,8 @@ label ep2_fine:
     scene bg nero with fade
     n "{size=+20}End of Episode 2{/size}"
     n "Thank you for playing. Keep your save to carry your choices into Episode 3."
-    return
+    menu:
+        "Continue to Episode 3.":
+            jump ep3_inizio
+        "Return to the main menu.":
+            return

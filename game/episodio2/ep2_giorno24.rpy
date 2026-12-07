@@ -36,6 +36,7 @@ label ep2_d24:
         call redazione_evento_ordinario
         $ via_cg()
 
+    call barbara_fine_turno from ep2_d24_dopo_fine_turno_barbara
     $ fascia_corrente = FASCE.index("sera")
     if ep2_d24_appuntamento != "howard":
         call ep2_d24_rientro_lavoro
@@ -79,7 +80,7 @@ label ep2_d24_darius:
     $ vai("strada", "The café opposite the newsroom — Lunch")
     $ ambiente("caffe")
     $ musica("darius_caffe")
-    $ cg("The café opposite the newsroom at lunchtime: Darius alone at a window table, streetwear, a dog-eared paperback open with pencil notes in the margins; Sara at the counter with a sandwich, spotting him", "images/cg/ep2/d24_b1_darius_libro.webp")
+    $ barbara_cg_turno("The café opposite the newsroom at lunchtime: Darius alone at a window table, streetwear, a dog-eared paperback open with pencil notes in the margins; Sara at the counter with a sandwich, spotting him", "images/cg/ep2/d24_b1_darius_libro.webp")
     n "Darius is at the window table with a paperback. He's holding a pencil. He's using it."
     s "Darius. You read."
     dr "Rude. Sit down before you say anything else rude."
@@ -89,7 +90,7 @@ label ep2_d24_darius:
     dr "Your book's about a door. [nome_compagno] never shuts up about the door."
     s "The door's a room. Sort of. She knows what's behind it and pretends she doesn't."
     $ via_cg()
-    $ cg("Darius leaning across the café table, pencil pointing discreetly at a couple at the next table; Sara turning her head to look, trying not to laugh", "images/cg/ep2/d24_b2_gioco.webp")
+    $ barbara_cg_turno("Darius leaning across the café table, pencil pointing discreetly at a couple at the next table; Sara turning her head to look, trying not to laugh", "images/cg/ep2/d24_b2_gioco.webp")
     dr "Do the thing. The couple behind you. Don't turn round."
     s "What thing?"
     dr "What they're not saying. I do it on the bus. It's the only way to survive the number nine."
@@ -135,7 +136,7 @@ label ep2_d24_lavoro_ordinario:
     $ vai("redazione", "The newsroom — Wednesday afternoon")
     $ musica("redazione")
     $ ambiente("redazione")
-    $ cg("Sara at her desk in late afternoon light, ticking off the last item on a list of corrections, coat already on the back of the chair", "images/cg/ep2/d24_c5_lavoro.webp")
+    $ barbara_cg_turno("Sara at her desk in late afternoon light, ticking off the last item on a list of corrections, coat already on the back of the chair", "images/cg/ep2/d24_c5_lavoro.webp")
     n "Eleven corrections, one obituary that spells the same name two ways, and a reader who wants to know why the crossword has changed. By five, Sara has answered all of them, and only the crossword man is still unhappy."
     $ via_cg()
     return

@@ -19,6 +19,7 @@ label ep2_d22:
     if fatto("ep2_d22_inchiesta_accettata"):
         $ fascia_corrente = FASCE.index("pranzo")
         call ep2_d22_dawn
+    call barbara_fine_turno from ep2_d22_dopo_fine_turno_barbara
     $ fascia_corrente = FASCE.index("sera")
     call howard_faccende_dopo_lavoro(True, True, False)
     call ep2_d22_josh
@@ -140,7 +141,7 @@ label ep2_d22_dawn:
         "Ask about Nadia.":
             $ segna("ep2_d22_dawn_fiducia")
             $ via_cg()
-            $ cg("Dawn turned a little towards Sara now, sunglasses pushed up, showing her own pink nails while she talks; Sara listening with her sandwich forgotten in her lap", "images/cg/ep2/d22_b3_nadia.webp")
+            $ barbara_cg_turno("Dawn turned a little towards Sara now, sunglasses pushed up, showing her own pink nails while she talks; Sara listening with her sandwich forgotten in her lap", "images/cg/ep2/d22_b3_nadia.webp")
             s "Tell me about her. Not the night. Her."
             n "Dawn looks at her for the first time. Properly. It lasts long enough that Sara thinks she's got it wrong."
             dawn "She did these. My nails. She did everybody's. She had a little case with forty colours and she'd do them on the stairs, in the car, anywhere."
@@ -154,7 +155,7 @@ label ep2_d22_dawn:
         "Stick to the facts.":
             $ segna("ep2_d22_dawn_fatti")
             $ via_cg()
-            $ cg("Dawn still facing the water, talking low and fast; Sara with a small notebook on her knee, pen still", "images/cg/ep2/d22_b3_fatti.webp")
+            $ barbara_cg_turno("Dawn still facing the water, talking low and fast; Sara with a small notebook on her knee, pen still", "images/cg/ep2/d22_b3_fatti.webp")
             s "What do you know that the police don't?"
             dawn "Nothing. Everything. Depends what they wanted to know."
             dawn "Two weeks before, she came back from a night and she wouldn't talk. Nadia always talked. She said she'd seen something she shouldn't have. Then she laughed and said forget it, it's nothing, I'm being stupid."

@@ -2,7 +2,7 @@
 
 Decisioni: [pianificazione 22–24](../narrative/giorni22-24-pianificazione-2026-11-26.md), «Produzione grafica»: CG almeno fino alla sesta faccenda, in tenuta classica. Codice: `game/percorsi/howard_faccende.rpy` (lista `HOWARD_FACCENDE`). Il gioco cerca `game/images/cg/ep2/howard_faccenda_NN_classica.webp`; se manca, mostra la casa di Howard generica.
 
-**6 CG (01–06): tutte fatte (26/11).** Le varianti con le tenute successive (sexy, seminuda) si fanno solo quando diventano raggiungibili, partendo da queste e cambiando solo l'abito.
+**Faccende 01–07:** disponibili in divisa classica e sexy. Per la 07, il bagno riprende la scena della lampadina del giorno 18. Sara pulisce il bordo della vasca con tenda floreale. Le due varianti approvate il 07/12 usano la stessa inquadratura e la stessa scala del personaggio.
 
 ## Come si lavora
 

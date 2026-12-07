@@ -622,14 +622,16 @@
       ],
       "facts": [
         {
-          "fact": "Dal giorno 25 ogni sessione offre risolutiva + una parziale + una infruttuosa (liste separate)",
-          "condition": "giorno >= 25",
+          "fact": "inchiesta_secondarie_offerte conserva fino a due piste non consumate da una sessione alla successiva; la pista utile segue la casella corrente",
+          "condition": "sessione di lavoro dal 24; un posto si libera al consumo di una pista secondaria; un salvataggio senza storico ricostruisce le alternative dai flag",
           "producer": "inquiry-grid",
           "consumers": [
+            "day-24",
             "day-25",
-            "day-26"
+            "day-26",
+            "day-29"
           ],
-          "source": "docs/decisioni.md (Inchiesta 28/11; Giorno 25 01/12)"
+          "source": "docs/narrative/calendario-giorni22-35-2026-11-25.md (regola delle tre opzioni); docs/decisioni.md (Giorno 29)"
         },
         {
           "fact": "inchiesta_vecchio_caso",
@@ -642,6 +644,134 @@
         }
       ],
       "review": "mapped 01/12/2026"
+    },
+    {
+      "id": "day-29",
+      "files": [
+        "game/episodio3/ep3_giorno29.rpy",
+        "game/images/cg/ep3/d29_a1_barbara_pagina.webp",
+        "game/images/cg/ep3/d29_a2_taglio_pratico.webp",
+        "game/images/cg/ep3/d29_a2_taglio_personale.webp",
+        "game/images/cg/ep3/d29_a3_prime_domande.webp",
+        "game/images/cg/ep3/d29_b1_caffe.webp",
+        "game/images/cg/ep3/d29_b2_confidenza.webp",
+        "game/images/cg/ep3/d29_b3_risposta.webp",
+        "game/images/cg/ep3/d29_c1_email_magnus.webp",
+        "game/images/cg/ep3/d29_c2_prima_della_firma.webp",
+        "game/images/cg/ep3/d29_c3_firma.webp",
+        "game/images/cg/ep3/d29_d1_incontro_helga.webp",
+        "game/images/cg/ep3/d29_d2_helga_ricorda.webp",
+        "game/images/cg/ep3/d29_d3_nome_hotel.webp",
+        "game/images/cg/ep3/d29_e1_telefonata_taxi.webp",
+        "game/images/cg/ep3/d29_e2_richiude_scontrino.webp",
+        "game/images/cg/ep3/d29_g1_palestra.webp",
+        "game/images/cg/ep3/d29_g2_aspetta_tapis.webp",
+        "game/images/cg/ep3/d29_g2_cyclette.webp",
+        "game/images/cg/ep3/d29_g3_sola_tappetini.webp",
+        "game/images/cg/ep3/d29_g3_sola_cavi.webp",
+        "game/images/cg/ep3/d29_g3_lat_regolazione.webp",
+        "game/images/cg/ep3/d29_g4_lat_correzione.webp",
+        "game/images/cg/ep3/d29_h1_romanzo.webp",
+        "game/images/cg/ep3/d29_h2_revisione.webp",
+        "game/episodio2/ep2_flusso.rpy",
+        "game/percorsi/palestra_sessioni.rpy",
+        "game/test/test_giorno29.rpy"
+      ],
+      "depends_on": [
+        "day-22",
+        "day-17",
+        "day-25",
+        "day-26",
+        "day-28",
+        "inquiry-grid",
+        "ep2-teaser",
+        "howard-housework"
+      ],
+      "facts": [
+        {
+          "fact": "sorteggio della convocazione di Barbara al 20%, una volta nel giorno lavorativo e prima di pranzo",
+          "condition": "sara_stagista; una convocazione richiede almeno una missione disponibile e non completata",
+          "producer": "day-29",
+          "consumers": [],
+          "source": "docs/decisioni.md (Giorno 22, convocazioni quotidiane); game/percorsi/barbara_convocazioni.rpy"
+        },
+        {
+          "fact": "ep3_articolo_taglio = convenzionale o personale; articolo di Barbara sulle librerie dell'usato, inizia il 29",
+          "condition": "inchiesta rifiutata o abbandonata",
+          "producer": "day-29",
+          "consumers": ["stesura giorno 30", "consegna e commento giorno 31"],
+          "source": "docs/decisioni.md (articolo, 07/12)"
+        },
+        {
+          "fact": "inchiesta_hotel_gaston: Helga, tramite Dawn, ricorda il nome dell'albergo; inchiesta_taxi: telefonata senza esito",
+          "condition": "inchiesta attiva; Helga dopo inchiesta_dawn_cliente; taxi con ep2_d22_targa quando si libera un posto fra le secondarie",
+          "producer": "inquiry-grid",
+          "consumers": ["visita all'Hotel Gaston dal giorno 30"],
+          "source": "docs/decisioni.md (Helga e taxi, 07/12)"
+        },
+        {
+          "fact": "sara_pseudonimo = Penelope Quill, Laura Fatal o Scarlett Lace, scelto nel colloquio editoriale via email; caffè con Jessica e romanzo serale in entrambi i rami",
+          "condition": "giorno 29; il pensiero sul giornalino richiede ep2_d28_penelope_quill",
+          "producer": "day-29",
+          "consumers": ["copertina del libro se Sara diventa scrittrice"],
+          "source": "docs/decisioni.md (Jessica e pseudonimo, 07/12)"
+        },
+        {
+          "fact": "palestra_sessioni +1 per visita; simon_rifiuti_coppia tiene anche il rifiuto del 25; simon_allenamento_livello = 1 per lat machine",
+          "condition": "palestra facoltativa; invito con almeno 8 sessioni completate e Interest Simon >=25, percorso aperto e senza blocco; lat machine dopo il primo allenamento insieme; altrimenti allenamento generico",
+          "producer": "day-29",
+          "consumers": ["future visite in palestra"],
+          "source": "docs/game-design/palestra-modulo-ricorrente.md"
+        },
+        {
+          "fact": "eventuale visita di aiuto a Howard al rientro, prima della scrittura del romanzo",
+          "condition": "sera del 29, diretto o dopo la palestra; howard_puo_fare_faccenda verifica i requisiti e il limite di una visita al giorno",
+          "producer": "howard-housework",
+          "consumers": ["prossima faccenda nella rotazione di Howard"],
+          "source": "docs/decisioni.md (Faccenda di Howard al rientro, 07/12)"
+        }
+      ],
+      "review": "Tutte le 24 CG previste sono approvate e in gioco, incluse le due varianti dell'articolo, le piste dell'inchiesta, i riscaldamenti e gli allenamenti. La D1 è il riferimento visivo di Helga; la G1 fissa maglia sportiva grigio ardesia e leggings scuri; la H1 fissa la maglia verde salvia da casa. Per il volto di Sara nella C2 e per il maglione color crema in redazione vale la scheda ufficiale. La firma nel quaderno resta sfocata nelle CG e il nome scelto è visibile nel dialogo. Email editoriale senza sessione del telefono di gioco."
+    },
+    {
+      "id": "barbara-intern-missions",
+      "files": [
+        "game/percorsi/barbara_convocazioni.rpy",
+        "game/percorsi/barbara_missioni.rpy",
+        "game/test/test_barbara_convocazioni.rpy"
+      ],
+      "depends_on": ["day-17"],
+      "facts": [
+        {
+          "fact": "sara_stagista abilita un sorteggio al 20% per giorno lavorativo dal 19; CG comune del saluto in divisa bordeaux dopo il messaggio",
+          "condition": "contratto firmato; soglie e prerequisiti del catalogo; missione non completata",
+          "producer": "barbara-intern-missions",
+          "consumers": ["day-19", "day-22", "day-23", "day-24", "day-25", "day-26", "day-29"],
+          "source": "docs/decisioni.md (Convocazioni della stagista speciale; Divisa della stagista speciale)"
+        },
+        {
+          "fact": "barbara_missioni_completate contiene al massimo un completamento per ID; la 04 abilita la 10 e la 05 abilita la 11",
+          "condition": "Sara sceglie di svolgere il compito fino alla fine; un rifiuto o un'interruzione lasciano il compito estraibile",
+          "producer": "barbara-intern-missions",
+          "consumers": ["barbara-intern-missions"],
+          "source": "docs/decisioni.md (catalogo delle convocazioni; CG approvate)"
+        },
+        {
+          "fact": "barbara_colore_body_painting identifica il ramo della CG; barbara_ha_calco dopo la consegna; barbara_confidenza, barbara_dichiarazione_sincera e barbara_tiene_rossetto distinguono le scelte",
+          "condition": "compiti 04, 10, 14, 16 o 18 accettati e scelte corrispondenti",
+          "producer": "barbara-intern-missions",
+          "consumers": ["barbara-intern-missions"],
+          "source": "game/percorsi/barbara_missioni.rpy"
+        },
+        {
+          "fact": "barbara_impegno_turno è limitato al giorno e si chiude con il turno per la scritta Mine e gli abiti; barbara_abiti_ricevuti conserva i regali",
+          "condition": "12, 17 o 19 accettata; completa solo se Sara mantiene l'impegno fino alla fine del turno. Durante 17 e 19 si saltano le inquadrature ordinarie incompatibili",
+          "producer": "barbara-intern-missions",
+          "consumers": ["day-19", "day-22", "day-23", "day-24", "day-25", "day-26", "day-29"],
+          "source": "docs/decisioni.md (Mine; Il leopardato; Il latex); game/percorsi/barbara_missioni.rpy"
+        }
+      ],
+      "review": "01, 02, 04, 05, 06, 08, 10, 11, 12, 14, 16, 17, 18 e 19 nel sorteggio. Per gli abiti e la scritta Mine i nuovi giorni lavorativi richiamano barbara_fine_turno prima della fascia serale."
     },
     {
       "id": "phone-amica",
@@ -961,11 +1091,16 @@
       "id": "howard-housework",
       "files": [
         "game/percorsi/howard_faccende.rpy",
+        "game/images/cg/ep2/howard_faccenda_07_classica.webp",
+        "game/images/cg/ep2/howard_faccenda_07_sexy.webp",
+        "game/images/cg/ep2/howard_faccenda_rientro_classica.webp",
+        "game/images/cg/ep2/howard_faccenda_rientro_sexy.webp",
         "game/test/test_howard_faccende.rpy"
       ],
       "depends_on": [
         "day-9",
         "day-17",
+        "day-18",
         "day-22",
         "day-23",
         "day-24",
@@ -975,7 +1110,7 @@
       "facts": [
         {
           "fact": "faccende di Howard in divisa: rotazione di 20 richieste (howard_prossima_faccenda), tenuta per fasce di Corruption 0-99 classica, 100-199 sexy, 200-300 seminuda, oltre 300 nuda (fasce raddoppiate da Jody il 27/11); nell'Episodio 2 la tenuta resta classica o sexy (Jody 06/12)",
-          "condition": "sera dei giorni 17, 22, 23, 24; Interest Howard > 50 OPPURE complesso_crocerossina con percorso non chiuso (Jody 05/12); howard_puo_fare_faccenda",
+          "condition": "sera dei giorni 17, 22, 23, 24, 29; Interest Howard > 50 OPPURE complesso_crocerossina con percorso non chiuso (Jody 05/12); howard_puo_fare_faccenda",
           "producer": "day-9",
           "consumers": [
             "day-17",
@@ -1000,6 +1135,20 @@
             "day-28"
           ],
           "source": "Jody, 27/11; game/percorsi/howard_faccende.rpy"
+        },
+        {
+          "fact": "CG del rientro di Sara dal bagno, con la divisa classica o sexy effettivamente indossata",
+          "condition": "visita in divisa anche dalla prima nell'Episodio 2; dopo l'eventuale retroscena della serratura e prima della CG della faccenda",
+          "producer": "howard-housework",
+          "consumers": ["day-17", "day-22", "day-23", "day-24", "day-29"],
+          "source": "docs/decisioni.md (CG all'uscita dal bagno, 07/12)"
+        },
+        {
+          "fact": "faccenda 07: Sara toglie il calcare dal bordo della vasca con la tenda floreale già vista nella scena della lampadina",
+          "condition": "howard_prossima_faccenda == 7; due CG per le divise classica e sexy",
+          "producer": "howard-housework",
+          "consumers": [],
+          "source": "docs/decisioni.md (Faccenda 07 e bagno del giorno 18, 07/12); game/episodio2/ep2_giorno18.rpy"
         },
         {
           "fact": "howard_crocerossina_riattivata",
