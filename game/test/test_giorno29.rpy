@@ -147,7 +147,8 @@ testsuite giorno29:
         assert eval not in_retroscena and not sara_cameriera and renpy.showing("cg_corrente")
         assert eval _cg_rientro_howard == "images/cg/ep2/howard_faccenda_rientro_" + tenuta + ".webp"
 
-    testcase cg_settima_faccenda:
+    testcase cg_faccende_settima_ottava:
+        parameter numero = [7, 8]
         parameter tenuta = ["classica", "sexy"]
         $ debug_azzera_stato()
         $ episodio = 3
@@ -155,12 +156,12 @@ testsuite giorno29:
         $ fascia_corrente = FASCE.index("sera")
         $ complesso_crocerossina = True
         $ sara_cameriera = True
-        $ howard_prossima_faccenda = 7
+        $ howard_prossima_faccenda = numero
         $ sara_corruption = 0 if tenuta == "classica" else 100
         $ _cg_faccenda_howard = None
         run Jump("test_giorno29_modulo_howard")
         advance until eval _cg_faccenda_howard and renpy.showing("cg_corrente") timeout 30.0
-        assert eval _cg_faccenda_howard == "images/cg/ep2/howard_faccenda_07_" + tenuta + ".webp"
+        assert eval _cg_faccenda_howard == "images/cg/ep2/howard_faccenda_%02d_%s.webp" % (numero, tenuta)
         assert eval renpy.loadable(_cg_faccenda_howard)
-        advance until eval howard_prossima_faccenda == 8 timeout 30.0
+        advance until eval howard_prossima_faccenda == numero + 1 timeout 30.0
         assert eval howard_ultima_faccenda_giorno == 29
