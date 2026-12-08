@@ -23,10 +23,12 @@ RENPY_SDK = os.environ.get("RENPY_SDK", r"C:\Users\Jody\RenPy\renpy-8.5.3-sdk")
 QUALITA_WEBP = 82
 QUALITA_OGG = "4"
 SALTA = ("saves", "cache", "corrette")
-## Contenuti non ancora rilasciati, tolti solo dalla copia (Jody 08/12/2026: il giorno 29 resta fuori).
+## Contenuti non ancora rilasciati, tolti solo dalla copia (Jody 08/12/2026: i giorni 29 e 30 restano fuori).
 ## Le CG dei teaser dell'Episodio 3 restano: le usa la fine dell'Episodio 2.
 ESCLUDI_CARTELLE = ("game/episodio3",)
-ESCLUDI_PREFISSI = (("game/images/cg/ep3", "d29_"), ("game/test", "test_giorno29"))
+ESCLUDI_PREFISSI = (("game/images/cg/ep3", "d29_"), ("game/images/cg/ep3", "d30_"),
+                    ("game/images/cg/ep3", "howard_album_"),
+                    ("game/test", "test_giorno29"), ("game/test", "test_giorno30"))
 
 
 def versione():
@@ -53,7 +55,7 @@ def copia():
             if f.startswith(prefisso):
                 os.remove(os.path.join(d, f))
                 tolti += 1
-    print("esclusi %d file non rilasciati (giorno 29)" % tolti)
+    print("esclusi %d file non rilasciati (giorni 29 e 30)" % tolti)
 
 
 def comprimi_webp(p):

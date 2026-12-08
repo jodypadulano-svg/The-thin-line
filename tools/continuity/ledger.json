@@ -1266,6 +1266,86 @@
         }
       ],
       "review": "il teaser promette scene: l'Episodio 3 deve mantenerle"
+    },
+    {
+      "id": "day-30",
+      "files": [
+        "game/episodio3/ep3_giorno30.rpy",
+        "game/episodio3/ep3_giorno29.rpy",
+        "game/percorsi/inchiesta_caselle.rpy",
+        "game/episodio2/ep2_giorno26.rpy",
+        "game/core/presentazione.rpy",
+        "game/core/debug.rpy",
+        "game/test/test_giorno30.rpy"
+      ],
+      "depends_on": [
+        "day-29",
+        "day-28",
+        "day-26",
+        "day-17",
+        "day-18",
+        "day-9",
+        "inquiry-grid",
+        "howard-housework",
+        "ep2-teaser"
+      ],
+      "facts": [
+        {
+          "fact": "inchiesta_albergo_dettaglio: all'Hotel Gaston il portiere ricorda la donna salita da un ospite senza registrazione, la stessa annata ordinata per nome e le mance piegate in quattro; inchiesta_altro_quotidiano: solo il comunicato della polizia",
+          "condition": "inchiesta attiva; albergo dopo inchiesta_hotel_gaston dal giorno 30; altro quotidiano dal 30 a qualunque casella, in un posto libero",
+          "producer": "inquiry-grid",
+          "consumers": [
+            "prossima casella dell'inchiesta (da definire)"
+          ],
+          "source": "docs/narrative/giorno30-scheda-2026-12-08.md"
+        },
+        {
+          "fact": "sara_stagista = True con ep3_d30_contratto_firmato (Corruption +10, Barbara +10) oppure ep3_d30_contratto_rifiutato senza effetti",
+          "condition": "solo se Sara non era stagista; fine turno del 30",
+          "producer": "day-30",
+          "consumers": [
+            "convocazioni della stagista dal 31"
+          ],
+          "source": "docs/decisioni.md (Giorno 30, 08/12)"
+        },
+        {
+          "fact": "ep3_d30_esito = josh / neutrale / howard; ep3_d30_entra_howard; ep3_d30_crocerossina_attivata (complesso_crocerossina) dopo tre difese libere",
+          "condition": "col complesso già attivo sono grigie le scelte contro Howard e la neutralità; percorso di Howard chiuso: solo rientro",
+          "producer": "day-30",
+          "consumers": [
+            "cena del 30",
+            "scelte future contro Howard (grigie)"
+          ],
+          "source": "docs/narrative/calendario-giorni22-35-2026-11-25.md; Q&A 08/12"
+        },
+        {
+          "fact": "da Howard: prima faccenda in divisa se il complesso si è appena attivato; altrimenti howard_visite +1 e gradino della scala (5 → album ep3_howard_album, ep3_d30_album_mano)",
+          "condition": "solo ep3_d30_esito == howard",
+          "producer": "day-30",
+          "consumers": [
+            "rotazione delle faccende",
+            "step 7 della scala (da definire)"
+          ],
+          "source": "docs/narrative/howard-scala-visite.md; Q&A 08/12"
+        },
+        {
+          "fact": "ep2_d31_appuntamento fissato col telefono della sera (ep3_d30_invito) solo se vuoto; soglie del 23, Jacob con jacob_incontri == 0, Simon da Interest 16",
+          "condition": "giorno 30, dopo cena; un appuntamento alla volta",
+          "producer": "day-30",
+          "consumers": [
+            "giorno 31"
+          ],
+          "source": "docs/decisioni.md (Giorno 30, 08/12)"
+        },
+        {
+          "fact": "le CG d30_* e howard_album_* sono segnaposti con didascalia finché non vengono generate",
+          "condition": "sempre",
+          "producer": "day-30",
+          "consumers": [],
+          "source": "game/episodio3/ep3_giorno30.rpy"
+        }
+      ],
+      "review": "Codice scritto l'08/12 dalla scheda approvata; dialoghi in bozza da rileggere con Jody. CG ancora da generare. ex_t5 resta disponibile nella sessione telefonica del 30 (scade dopo il 30)."
     }
   ]
 }

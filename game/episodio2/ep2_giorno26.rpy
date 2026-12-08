@@ -217,10 +217,14 @@ label ep2_d26_howard_ragu:
             ho "Of course. Watching is how I learned."
     n "At half past six she's at his door with a jar wrapped in a tea towel."
     ho "For [nome_compagno]. Tell him the neighbour made it."
-    $ nota_sara("howard", "His mother's ragù, on a Friday before Joanie's. A jar for [nome_compagno], wrapped in a tea towel.")
+    if giorno == 26:
+        $ nota_sara("howard", "His mother's ragù, on a Friday before Joanie's. A jar for [nome_compagno], wrapped in a tea towel.")
+    else:
+        $ nota_sara("howard", "His mother's ragù. A jar for [nome_compagno], wrapped in a tea towel.")
     return
 
 ## Step 5 della scala (howard-scala-visite.md): le tende. Massaggio Howard +2, Corr +1 / andare Howard +1.
+## Richiamata anche dal giorno 30 (ep3_d30_da_howard): le righe legate al venerdì dipendono da giorno.
 label ep2_d26_howard_tende:
     $ vai("casa_howard", "Howard's flat — 5:50 p.m.")
     $ ambiente("tv_howard")
@@ -245,7 +249,10 @@ label ep2_d26_howard_tende:
             ho "There. That's what a home is for."
         "Thank him and go.":
             $ interest("howard", 1, "Sara hung his curtains.")
-            s "Thank you, Howard. I really have to get ready."
+            if giorno == 26:
+                s "Thank you, Howard. I really have to get ready."
+            else:
+                s "Thank you, Howard. [nome_compagno]'s waiting for me."
             ho "Of course. Of course. The apron stays here. It's yours."
     return
 

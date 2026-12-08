@@ -4,6 +4,18 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Inchiesta · CG slegate dal giorno (Jody, 08/12/2026)
+
+Le piste dell'inchiesta possono giocarsi in qualsiasi giorno: le loro CG non usano l'abito della giornata. Sara ha al massimo il cappotto marrone.
+
+### Immagini · Niente generazione in locale (Jody, 08/12/2026)
+
+Le CG non si generano con FLUX in locale: Claude scrive il prompt e indica i riferimenti, Jody genera con Mage o Imagen e restituisce l'immagine. Supera «Immagini generate anche in locale» del 06/12.
+
+### Giorno 30 · Scheda approvata (Jody, 08/12/2026)
+
+**Stato: scheda [giorno30-scheda-2026-12-08.md](narrative/giorno30-scheda-2026-12-08.md) chiusa nel Q&A dell'08/12; codice scritto l'08/12 in `ep3_giorno30.rpy` (chiamato da `ep3_inizio` dopo il 29), piste in `inchiesta_caselle.rpy`, step 6 riusabile `ep3_howard_album`, `jump debug_d30`, test `giorno30`, ledger `day-30`; giorno escluso dalla dist. Dialoghi in bozza; 24/24 CG fatte da Jody l'08/12 ([inquadrature](prompt-immagini/inquadrature-giorno-30.md)).** Titolo «Common Ground». Mattina: Hotel Gaston (risolutiva; il cliente faceva salire sempre la stessa annata e lasciava mance piegate in quattro, flag `inchiesta_albergo_dettaglio`) e archivio dell'altro quotidiano (infruttuosa); senza inchiesta, lavoro sulla pagina delle librerie. Fine turno, solo per chi non è stagista: mansioni e contratto di Barbara, firma semplice con gli effetti del 17 (Corruption +10, Barbara +10), rifiuto senza effetti. Niente palestra. Pianerottolo: tre bivi; col complesso già attivo anche la neutralità è grigia; percorso di Howard chiuso, solo rientro. Ingresso da Howard: complesso appena attivato → prima faccenda in divisa; già attivo → prossimo gradino della scala (visite 5 → album, step 6). Effetti: lite Howard +1 / Josh +1 per bivio, Josh −2 se entra; album Howard +1, oppure +2 e Corruption +1 con la mano stretta. Cena in tre versioni; telefono con inviti per il 31 (soglie del 23, più Jacob con `jacob_1` disponibile e Simon con Interest ≥ 16) solo senza appuntamento; ultima sera di `ex_t5`. Le righe del ragù e delle tende legate al venerdì 26 ora dipendono dal giorno, perché il 30 riusa quei gradini.
+
 ### Barbara · CG mancanti della missione 09 «Spogliarello con accompagnamento musicale» (Jody, 07/12/2026)
 
 **Stato: sequenza di CG incompleta, da riprendere.** Le tavole già preparate restano nella [cartella della missione](../riferimenti/scene/barbara-missioni/). Manca la versione definitiva della CG 07, con Sara in piedi in reggiseno e shorts mentre sfila la canotta davanti a Barbara, e restano da completare le illustrazioni del finale. L'[ultima prova FLUX](../riferimenti/scene/barbara-missioni/barbara_m09_07_sara_barbara_flux_v11.png) resta un'anteprima. Per ora si passa alle illustrazioni delle altre missioni.

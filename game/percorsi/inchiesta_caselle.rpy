@@ -21,6 +21,8 @@ init python:
             return "inchiesta_dawn"
         if store.giorno >= 29 and not fatto("inchiesta_hotel_gaston"):
             return "inchiesta_helga"
+        if store.giorno >= 30 and not fatto("inchiesta_albergo_dettaglio"):
+            return "inchiesta_albergo"
         return None
 
     def inchiesta_attiva():
@@ -51,6 +53,9 @@ init python:
         if (store.giorno >= 29 and store.inchiesta_secondarie_offerte is not None
                 and fatto("ep2_d22_targa") and not fatto("inchiesta_taxi")):
             infruttuose.insert(0, "inchiesta_taxi")
+        ## Giorno 30 (Jody, 03/12): infruttuosa a qualunque casella; entra solo in un posto libero.
+        if store.giorno >= 30 and not fatto("inchiesta_altro_quotidiano"):
+            infruttuose.append("inchiesta_altro_quotidiano")
         return parziali, infruttuose
 
     def inchiesta_secondarie(durante_sessione=False):
@@ -110,6 +115,10 @@ label inchiesta_sessione:
             call inchiesta_helga
         "Call the taxi company." if "inchiesta_taxi" in _inchiesta_azioni:
             call inchiesta_taxi
+        "Show the old photo at the Hotel Gaston." if "inchiesta_albergo" in _inchiesta_azioni:
+            call inchiesta_albergo
+        "Check the other paper's archive." if "inchiesta_altro_quotidiano" in _inchiesta_azioni:
+            call inchiesta_altro_quotidiano
     $ confidence(1, "Sara followed a lead on her own.")
     return
 
@@ -382,6 +391,51 @@ label inchiesta_taxi:
     $ cg("Close-up from above the same desk: Sara folds the receipt again on its old crease as she ends the call", "images/cg/ep3/d29_e2_richiude_scontrino.webp")
     n "Sara thanks him, puts the phone down and folds the receipt again."
     $ segna("inchiesta_taxi")
+    $ via_cg()
+    return
+
+
+## --- Hotel Gaston (risolutiva, dal 30, dopo Helga) · scheda del giorno 30 ----------------------
+## La receptionist non la riconosce; un dipendente di lunga data ricorda che la donna saliva da un
+## ospite senza mai essere registrata, e un particolare del cliente (Jody, 08/12): la stessa annata
+## ordinata per nome e le mance in contanti piegate in quattro. Nessun nome, nessun volto.
+label inchiesta_albergo:
+    $ vai("albergo", "The Hotel Gaston — Lobby")
+    $ ambiente(None)
+    $ musica("inchiesta")
+    $ cg("Daylight in a grand old hotel lobby. Medium shot across the marble reception desk: Sara in her work clothes slides an old photograph towards a young receptionist in a dark uniform", "images/cg/ep3/d30_d1_reception.webp")
+    n "The photo comes from the paper's own files: the picture of the woman that never ran beside the old paragraph. Sara puts it on the marble."
+    "Receptionist" "I'm sorry. I've been here two years. I wouldn't know her."
+    n "Behind the desk, an older man in a porter's waistcoat has stopped sorting the post."
+    $ via_cg()
+    $ cg("Close three-quarter view of the grey-haired porter at the end of the reception desk, holding the old photograph near the lamp and remembering", "images/cg/ep3/d30_d2_portiere.webp")
+    "Porter" "I know her. Not her name. She came in by the side door, always the same evenings."
+    "Porter" "She was never on the register. She went up to see somebody who was staying here."
+    s "Do you remember who?"
+    "Porter" "No. Names weren't my job. But I remember the room service."
+    "Porter" "Same bottle every time. He asked for the year by name, as if we might bring the wrong one. And he tipped in cash, folded in four. Never handed it over flat."
+    $ via_cg()
+    $ cg("Detail of Sara's notebook on the reception counter, her pen underlining a short line of handwriting, the old photograph half under the page; the writing out of focus", "images/cg/ep3/d30_d3_appunti.webp")
+    n "Sara writes it all down: the side door, the register, the bottle, the folded notes."
+    sp "A man who orders the year by name and folds his money in four. That's not a face. But it's a habit."
+    $ segna("inchiesta_albergo_dettaglio")
+    $ via_cg()
+    return
+
+
+## --- Archivio di un altro quotidiano (infruttuosa, dal 30, a qualunque casella) -------------------
+label inchiesta_altro_quotidiano:
+    $ vai("redazione", "The other paper's archive")
+    $ ambiente(None)
+    $ musica("inchiesta")
+    $ cg("A cramped newspaper archive in another building. Sara at a reading table with a bound volume open, a bored archivist at the counter behind her", "images/cg/ep3/d30_e1_altro_archivio.webp")
+    n "The other paper had more pages and more reporters. Sara hoped it might also have had more questions about Nadia."
+    n "It ran the police statement word for word, under a smaller headline."
+    $ via_cg()
+    $ cg("Close-up of Sara's finger at the end of a short printed column in an old bound edition, the text out of focus", "images/cg/ep3/d30_e2_comunicato.webp")
+    sp "The same five lines. They didn't even change the full stops."
+    n "She thanks the archivist and goes back out into the light."
+    $ segna("inchiesta_altro_quotidiano")
     $ via_cg()
     return
 

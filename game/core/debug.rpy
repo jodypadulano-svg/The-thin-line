@@ -447,3 +447,37 @@ label debug_d29:
                 segna("ep2_d23_nadia_supermercato")
                 inchiesta_secondarie_offerte = ("inchiesta_commissariato", "inchiesta_supermercato")
     jump ep3_inizio
+
+## Dalla console: jump debug_d30
+## Giorno 30 da solo. Per i rami fuori dal debug basta scegliere sul pianerottolo.
+label debug_d30:
+    $ debug_azzera_stato()
+    python:
+        episodio = 3
+        giorno = 29
+        for _k, _v in (("howard", 20), ("amica", 15), ("daniel", 30), ("ex", 10), ("capa", 8)):
+            percorso(_k).incontrato = True
+            percorso(_k).interest = _v
+            if _k not in rubrica:
+                rubrica.append(_k)
+    menu:
+        "Day 30 — Test starting state"
+        "Article and Barbara's contract":
+            $ ep3_articolo_taglio = "personale"
+        "Hotel Gaston, Savior Complex, album":
+            python:
+                for _f in ("ep2_d22_inchiesta_accettata", "ep2_d22_targa", "ep2_d23_nadia_luogo_ritrovamento",
+                           "inchiesta_altra_vittima", "inchiesta_vecchio_caso", "inchiesta_dawn_cliente",
+                           "inchiesta_hotel_gaston"):
+                    segna(_f)
+                sara_stagista = True
+                complesso_crocerossina = True
+                sara_cameriera = True
+                howard_visite = 5
+        "Appointment already set for the 31st":
+            python:
+                sara_stagista = True
+                ep2_d31_appuntamento = "daniel"
+    call expression "ep3_d30"
+    $ renpy.notify("DEBUG: fine del giorno 30")
+    return

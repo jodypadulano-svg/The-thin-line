@@ -2,7 +2,7 @@
 ## Dist in un solo comando: controlli, dist leggera, verifica dei pacchetti.
 ##   1. tools/prima_del_commit.sh (continuity, lint, test): se fallisce, niente dist
 ##   2. python tools/dist_leggera.py: copia, comprime, costruisce win/linux/mac in dist/<versione>
-##      e controlla che nei pacchetti non ci sia niente di escluso (ESCLUDI_* nello script, oggi il giorno 29)
+##      e controlla che nei pacchetti non ci sia niente di escluso (ESCLUDI_* nello script, oggi i giorni 29 e 30)
 ##
 ## Uso (dalla cartella del gioco):
 ##   tools/prepara_dist.sh                 test delle suite modificate (--modificati)

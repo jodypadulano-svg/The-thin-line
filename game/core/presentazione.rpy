@@ -26,6 +26,7 @@ image bg casa_joanie = Solid("#2b2026")
 image bg strip_club = Solid("#2b1620")
 image bg casa_editrice = Solid("#241f1a")
 image bg casa_genitori = Solid("#2b2624")   ## casa di Sally e Andrew (giorno 28)
+image bg albergo = Solid("#2a2420")         ## Hotel Gaston (inchiesta, dal giorno 30)
 
 
 ## Cartello del luogo (in alto a sinistra) -------------------------------------
