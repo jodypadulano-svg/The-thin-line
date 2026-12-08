@@ -17,6 +17,20 @@ label test_giorno29_modulo_howard:
     jump test_giorno29_fermo
 
 testsuite giorno29:
+    testcase avvio_debug:
+        parameter ramo = ["Article, Simon and Howard", "Helga and Hotel Gaston", "Taxi company"]
+        $ _d29_scelte = [ramo]
+        $ _test_menu_giorno15(_d29_scelte)
+        run Jump("debug_d29")
+        advance until eval episodio == 3 and giorno == 29 timeout 30.0
+        assert eval not _d29_scelte
+        assert eval inchiesta_attiva() == (ramo != "Article, Simon and Howard")
+        assert eval bool(fatto("simon_coppia_fatto")) == (ramo == "Article, Simon and Howard")
+        assert eval complesso_crocerossina == (ramo == "Article, Simon and Howard")
+        assert eval howard_prossima_faccenda == (7 if ramo == "Article, Simon and Howard" else 1)
+        assert eval ("inchiesta_helga" in inchiesta_azioni()) == (ramo == "Helga and Hotel Gaston")
+        assert eval ("inchiesta_taxi" in inchiesta_azioni()) == (ramo == "Taxi company")
+
     testcase piste_conservate:
         $ debug_azzera_stato()
         $ giorno = 29

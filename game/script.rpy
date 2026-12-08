@@ -3,23 +3,76 @@
 ## =============================================================================
 
 ## Logo «Laura Fatal» a ogni avvio (Jody 06/12), si salta con un clic.
-## Poi l'avviso iniziale, una volta per installazione.
+## Poi l'avviso sui contenuti, fino alla conferma del testo aggiornato.
 label splashscreen:
     if not renpy.is_in_test():
         scene bg nero
         $ filmato("images/video/logo_laura_fatal.webm")
-    if not persistent.avviso_visto and not renpy.is_in_test():
-        scene bg nero
-        $ renpy.pause(0.5, hard=True)
-        n "{b}Content Notice · 18+{/b}\n\n{b}The Thin Line{/b} is a work of fiction intended for adults. All characters are 18 or older. The game contains sexual themes, infidelity, manipulation, and uncomfortable relationship dynamics."
-        menu:
-            "I am 18 or older and want to continue.":
-                $ persistent.avviso_visto = True
-            "Quit.":
-                $ renpy.quit()
+        call avviso_contenuti from avviso_contenuti_dopo_logo
+        if not _return:
+            $ renpy.quit()
     return
 
-default persistent.avviso_visto = False
+default persistent.avviso_contenuti_accettato = False
+
+
+label avviso_contenuti:
+    if persistent.avviso_contenuti_accettato:
+        return True
+
+    scene bg nero
+    call screen schermata_avviso_contenuti
+    if _return:
+        $ persistent.avviso_contenuti_accettato = True
+        $ renpy.save_persistent()
+        return True
+    return False
+
+
+screen schermata_avviso_contenuti():
+    modal True
+    zorder 150
+
+    add Solid("#171016")
+
+    vbox:
+        align (0.5, 0.5)
+        xsize 1180
+        spacing 36
+
+        text _("Content Notice · 18+") style "avviso_contenuti_testo":
+            size 68
+            color "#f3e2e5"
+            bold True
+
+        text _("{b}The Thin Line{/b} is for players aged 18 and over. All characters are adults. The game contains mature content, including NTR (infidelity), BDSM, and psychological manipulation.") style "avviso_contenuti_testo"
+
+        text _("Are you 18 or older, and do you agree to continue?") style "avviso_contenuti_testo":
+            bold True
+
+        hbox:
+            xalign 0.5
+            spacing 36
+
+            for etichetta, accetta in ((_("Yes"), True), (_("No"), False)):
+                textbutton etichetta:
+                    xminimum 250
+                    yminimum 84
+                    padding (28, 12)
+                    background Solid("#673249")
+                    hover_background Solid("#87455f")
+                    text_font gui.interface_text_font
+                    text_size 40
+                    text_color "#fff1f4"
+                    text_xalign 0.5
+                    text_yalign 0.5
+                    action Return(accetta)
+
+
+style avviso_contenuti_testo is nota_autrice_testo:
+    size 40
+    xalign 0.5
+    text_align 0.5
 
 
 label start:

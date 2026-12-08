@@ -96,7 +96,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. I riferimenti sono in `C:\Users\J
 | ✅ | `jacob1_06_risata.webp` | **Rivalutato.** Sara ride sullo sgabello con la testa all'indietro, Jacob sorride oltre il bancone; l'unico bicchiere quasi vuoto | 02, Jacob, Sara |
 | ✅ | `jacob1_07_silenzio.webp` | Primo piano: Sara con una mano a mezz'aria verso la bocca, le guance che arrossiscono, la parola ancora nell'aria | 06, Sara |
 | ✅ | `jacob1_09_punto.webp` | Controcampo su Jacob: un sorriso lento e soddisfatto, un dito alzato come a segnare un punto | 06, Jacob |
-| ✅ | `jacob1_08_uscita.webp` | Jacob tiene aperta la porta del locale chiuso per Sara, fuori il lampione, dietro di lui le luci del bancone che si spengono | 02, Jacob, Sara |
+| ✅ | `jacob1_08_uscita.webp` | Jacob tiene aperta la porta del locale chiuso per Sara, fuori il lampione, dietro di lui le luci del bancone che si spengono. Sara porta ancora l’abito verde scuro a portafoglio, sotto il cappotto ruggine | 01 (cappotto e abito), 05 (abito), Jacob, Sara |
 
 ### Simon
 

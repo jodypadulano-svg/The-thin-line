@@ -509,6 +509,8 @@ Mercoledì 17 arriva il pacco se Joanie ha ordinato il maglione al giorno 14. Gi
 ### Avvio: avviso 18+ e nota dell'autrice (22/11/2026)
 **Stato: applicato nel codice, testo in bozza.** L'avviso iniziale elenca i temi per adulti. A ogni nuova partita, prima di chiedere il nome di Josh, una nota firmata da Laura Fatal presenta il ritmo slow burn, il telefono come modo di far progredire i percorsi dall'Episodio 2 e il ruolo che i riscontri della community potranno avere nella storia e nelle future interazioni.
 
+**Aggiornamento dell’08/12/2026:** l’avviso 18+ cita espressamente NTR (infedeltà), BDSM e manipolazione mentale. Compare a tutto schermo con testo e pulsanti centrati, dopo il logo e prima del menu principale, anche per chi aveva accettato il testo precedente. «Yes» conferma l’età e il consenso a proseguire e memorizza la risposta. «No» chiude il gioco.
+
 ### Giorno 13: Sara risponde a Joanie prima del messaggio di Daniel (22/11/2026)
 **Stato: applicato nel codice, battute in bozza.** All'1:12 Sara legge «REPORT. NOW.» nella chat e racconta la terrazza. I messaggi di Sara e Joanie seguono le scelte già fatte sulla cerniera e sul pranzo, con quattro combinazioni. Se Daniel le ha chiuso la cerniera e baciato l'orecchio, Joanie le chiede cosa ha provato e Sara le risponde prima di raccontare del pranzo. La chat di trama lascia invariate le statistiche. Dopo la replica di Joanie arriva il messaggio di Daniel.
 
@@ -920,6 +922,10 @@ Scelte fatte da Claude per rendere il gioco giocabile, non ancora confermate da 
 
 ## Applicate
 
+### Giorno 24 · Vestito di Sara all’uscita dal locale di Jacob (Jody, 08/12/2026)
+
+In entrambi i congedi, Sara indossa lo stesso abito verde scuro a portafoglio che porta all’arrivo e al bancone. Corretta la [CG condivisa dell’uscita](../game/images/cg/ep2/jacob1_08_uscita.webp).
+
 ### Giorno 29 · CG di «Byline» (Jody, 07/12/2026)
 
 Approvate e collegate tutte le 24 [CG del giorno 29](../game/images/cg/ep3/): redazione, pseudonimo, piste Helga e taxi, palestra e romanzo a casa. La firma è sfocata nella CG comune e il nome scelto compare nel dialogo. La [prima CG di Helga](../riferimenti/scene/giorno29/d29_d1_incontro_helga_proposta.png) fissa il suo aspetto. La faccenda di Howard riusa le CG del proprio modulo.
@@ -1007,6 +1013,8 @@ Durante il contatto con Magnus, il giocatore sceglie lo pseudonimo di Sara fra *
 ### Giorno 29 · Caffè con Jessica (Jody, 07/12/2026)
 
 Durante la pausa caffè Jessica confida a Sara che le piace il lavoro in redazione e che vorrebbe seguire un pezzo dall'inizio alla fine, per poterlo sentire suo. La confidenza vale sia se Sara sta lavorando all'articolo sia se sta seguendo l'inchiesta.
+
+**Correzione dell’08/12/2026:** nelle tre CG della pausa caffè Jessica indossa la catenina sottile con il piccolo ciondolo a cuore dorato del giorno 4.
 
 ### Giorno 29 · Articolo sulle librerie dell'usato (Jody, 07/12/2026)
 

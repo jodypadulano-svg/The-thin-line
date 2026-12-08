@@ -417,3 +417,33 @@ label debug_d28:
     call ep2_d28_montaggio
     $ renpy.notify("DEBUG: fine del giorno 28")
     return
+
+## Dalla console: jump debug_d29
+label debug_d29:
+    $ debug_azzera_stato()
+    menu:
+        "Day 29 — Test starting state"
+        "Article, Simon and Howard":
+            python:
+                sara_stagista = True
+                segna("simon_coppia_fatto")
+                palestra_sessioni = PALESTRA_SOGLIA_COPPIA
+                palestra_ultimo_giorno = 25
+                percorso("simon").incontrato = True
+                percorso("simon").interest = SIMON_SOGLIA_COPPIA
+                percorso("howard").incontrato = True
+                complesso_crocerossina = True
+                sara_cameriera = True
+                howard_prossima_faccenda = 7
+        "Helga and Hotel Gaston":
+            python:
+                for _f in ("ep2_d22_inchiesta_accettata", "ep2_d22_targa", "ep2_d23_nadia_luogo_ritrovamento",
+                           "inchiesta_altra_vittima", "inchiesta_vecchio_caso", "inchiesta_dawn_cliente"):
+                    segna(_f)
+        "Taxi company":
+            python:
+                segna("ep2_d22_inchiesta_accettata")
+                segna("ep2_d22_targa")
+                segna("ep2_d23_nadia_supermercato")
+                inchiesta_secondarie_offerte = ("inchiesta_commissariato", "inchiesta_supermercato")
+    jump ep3_inizio

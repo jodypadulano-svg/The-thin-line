@@ -254,7 +254,9 @@
       "id": "day-24",
       "files": [
         "game/episodio2/ep2_giorno24.rpy",
-        "game/test/test_giorno24.rpy"
+        "game/test/test_giorno24.rpy",
+        "game/percorsi/jacob_incontri.rpy",
+        "game/images/cg/ep2/jacob1_08_uscita.webp"
       ],
       "depends_on": [
         "day-22"
@@ -269,6 +271,13 @@
             "primo appuntamento Daniel modulare (da implementare)"
           ],
           "source": "docs/decisioni.md (revisione 03/12/2026)"
+        },
+        {
+          "fact": "Sara tiene l’abito verde scuro a portafoglio dall’arrivo al congedo con Jacob",
+          "condition": "ep2_d24_appuntamento == jacob; la stessa CG chiude sia il ramo breve sia quello in cui Sara rivaluta Jacob",
+          "producer": "day-24",
+          "consumers": ["day-24 (jacob_incontro_1 e jacob_incontro_1_saluto)"],
+          "source": "docs/decisioni.md (vestito all’uscita dal locale di Jacob, 08/12/2026)"
         },
         {
           "fact": "simon_palestra_frequente",
@@ -678,6 +687,7 @@
         "game/test/test_giorno29.rpy"
       ],
       "depends_on": [
+        "day-4",
         "day-22",
         "day-17",
         "day-25",
@@ -715,6 +725,13 @@
           "producer": "day-29",
           "consumers": ["copertina del libro se Sara diventa scrittrice"],
           "source": "docs/decisioni.md (Jessica e pseudonimo, 07/12)"
+        },
+        {
+          "fact": "Jessica indossa la catenina sottile con il ciondolo a cuore dorato del giorno 4",
+          "condition": "Nelle tre CG della pausa caffè; il gioco le omette durante le missioni 17 e 19 di Barbara, in cui Sara indossa la divisa",
+          "producer": "day-4",
+          "consumers": ["day-29"],
+          "source": "docs/decisioni.md (Caffè con Jessica, correzione dell’08/12)"
         },
         {
           "fact": "palestra_sessioni +1 per visita; simon_rifiuti_coppia tiene anche il rifiuto del 25; simon_allenamento_livello = 1 per lat machine",
@@ -1199,6 +1216,13 @@
         "day-1"
       ],
       "facts": [
+        {
+          "fact": "Avviso 18+ su NTR, BDSM e manipolazione mentale prima del menu principale",
+          "condition": "Dopo il logo, finché persistent.avviso_contenuti_accettato è falso; la conferma del testo precedente non vale per il nuovo avviso",
+          "producer": "prologue",
+          "consumers": ["splashscreen"],
+          "source": "docs/decisioni.md (Avvio: avviso 18+ e nota dell'autrice, aggiornamento 08/12/2026)"
+        },
         {
           "fact": "flash-forward senza data e senza l'altra persona: Sara non ha mai tradito, ha sempre giudicato chi lo fa, con il compagno non va tutto come voleva; nessun flag",
           "condition": "sempre, prima del giorno 1",
