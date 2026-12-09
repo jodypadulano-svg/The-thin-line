@@ -4,6 +4,10 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorni 32 e 35 · Magnus, ricevimento e primo incontro con Richard Greene (Jody, 09/12/2026)
+
+**Stato: pianificazione approvata, da applicare.** Giovedì 32, mentre Sara è al lavoro, Magnus la chiama sul cellulare e la invita a un evento mondano domenica 35. Sara risponde, accetta e vi partecipa insieme a Josh. Collegare narrativamente l'occasione allo speciale su Richard Greene annunciato in redazione il 32. Il ricevimento del 35 costituisce la prima apparizione fisica di Greene e occasione per conoscerlo; non anticipare la sua identità criminale. La fascia va coordinata con il pranzo familiare. Natura precisa dell'evento, dinamica della presentazione, eventuali indizi visivi e condizioni di accesso ancora da definire; non introdurre soglie o bivi non approvati. Nessun codice o asset modificato, nessun test.
+
 ### Weekend 34–35 · Joanie (Jody, 09/12/2026)
 
 **Stato: pianificazione approvata, da applicare.** Nessun nuovo incontro fra Sara e Joanie nel weekend 34–35. Sono sufficienti le occasioni previste per giovedì 32 (conversazione sui problemi di intimità con Josh, da collocare definitivamente) e venerdì 33 (conversazione nel tardo pomeriggio e possibile incontro di Joanie con Josh in serata). Conservare la natura condizionale degli eventi già concordati; non aggiungere una scena fra amiche sabato o domenica. Nessuna modifica al codice o test.
