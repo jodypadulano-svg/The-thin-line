@@ -4,6 +4,11 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Inchiesta · The Circle, Q&A 1–59 (Jody, 09/12/2026)
+
+**Stato: canone narrativo e game design approvati, da applicare in un lotto successivo.** Fascicolo completo: [The Circle — verità del caso e progettazione investigativa](narrative/inchiesta-big-picture-2026-12-09.md). Prevale sulle ipotesi incompatibili del fascicolo originario. Registrati Richard Greene, Frank O'Connor, Adrian Whittaker, Rachel Morgan e Nadia Reyes; cronologia delle tre morti, agenda nella valigetta di Dawn, denuncia scomparsa e ricevuta, falsa pista Magnus, simbolo e posizioni dei tatuaggi, confronto con Greene e possibili esiti, nuovo percorso, bacheca, archivio degli eventi e deduzioni. Giorno 32: introduzione della bacheca se inchiesta attiva e annuncio dello speciale Greene per tutti. **Riprendere dalla domanda 60, ancora senza risposta**: nuova pista utile del giorno 32; falsa pista da definire. Nessun codice o asset modificato, nessun test eseguito.
+
+
 ### Giorno 31 · Inchiesta e palestra (Jody, 09/12/2026)
 
 **Stato: quattro proposte approvate dall'autore, da applicare nel prossimo lotto.** Integrare il calendario e le regole del modulo palestra senza modificare Ren'Py in questa annotazione.
