@@ -280,3 +280,13 @@ Tre CG (divano col foglio; Sara con la matita; Josh in piedi che legge). Niente 
 3. **Telefono** dopo il romanzo, sessione a minuti 22:00-23:00.
 
 Tre CG nuove: la cena, il nome scritto sul tovagliolo, Sara col telefono.
+
+## Giorno 29 · Battute al lavoro, senza CG nuove (proposta 09/12/2026, **approvata da Jody il 09/12** e scritta)
+
+Per passare da 60 ad almeno 120 battute (stime):
+1. Pagina delle librerie, Barbara dà spazio, scadenza del 31 e un consiglio; Sara scrive le domande (CG a1-a3, circa 12; solo senza inchiesta).
+2. Caffè: prima della confidenza, le due domeniche: il pranzo dai genitori di Sara e quella di Jessica, a casa da sola con il libro ritrovato (CG b1-b3, circa 22; per tutti).
+3. Magnus: un pensiero diverso su ciascuno dei tre pseudonimi (CG c1-c3, circa 12; per tutti).
+4. Fine turno: Barbara si ferma alla scrivania e vede il quaderno; Sara lo copre o glielo lascia leggere, solo flag (riusa a1, circa 18; per tutti).
+
+Nessun punteggio nuovo.

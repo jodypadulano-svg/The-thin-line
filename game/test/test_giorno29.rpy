@@ -85,11 +85,11 @@ testsuite giorno29:
         parameter ramo = ["articolo", "abbandono", "helga", "taxi", "simon"]
         $ debug_azzera_stato()
         $ _d29_scelte = {
-            "articolo": ["Pitch a practical piece.", "«Then let's find them together.»", "Penelope Quill", "Go home.", "Write the name on a napkin for him."],
-            "abbandono": ["Start with a dedication.", "«Find them on your own. So it's yours.»", "Laura Fatal", "Go to the gym.", "Start on the bike.", "«Just work.»"],
-            "helga": ["Meet the woman Dawn knows.", "«Then let's find them together.»", "Scarlett Lace", "Go home.", "«Just work.»"],
-            "taxi": ["Call the taxi company.", "«Find them on your own. So it's yours.»", "Penelope Quill", "Go home.", "Write the name on a napkin for him."],
-            "simon": ["Pitch a practical piece.", "«Then let's find them together.»", "Scarlett Lace", "Go to the gym.", "Wait for a treadmill.", "«Just work.»"],
+            "articolo": ["Pitch a practical piece.", "«Then let's find them together.»", "Penelope Quill", "Cover the notebook.", "Go home.", "Write the name on a napkin for him."],
+            "abbandono": ["Start with a dedication.", "«Find them on your own. So it's yours.»", "Laura Fatal", "Let her read it.", "Go to the gym.", "Start on the bike.", "«Just work.»"],
+            "helga": ["Meet the woman Dawn knows.", "«Then let's find them together.»", "Scarlett Lace", "Cover the notebook.", "Go home.", "«Just work.»"],
+            "taxi": ["Call the taxi company.", "«Find them on your own. So it's yours.»", "Penelope Quill", "Let her read it.", "Go home.", "Write the name on a napkin for him."],
+            "simon": ["Pitch a practical piece.", "«Then let's find them together.»", "Scarlett Lace", "Cover the notebook.", "Go to the gym.", "Wait for a treadmill.", "«Just work.»"],
             }[ramo]
         $ _test_menu_giorno15(_d29_scelte)
         $ sara_stagista = ramo in ("articolo", "helga")
@@ -114,6 +114,8 @@ testsuite giorno29:
         assert eval bool(fatto("ep3_d29_jessica_insieme")) == (ramo in ("articolo", "helga", "simon"))
         assert eval bool(fatto("ep3_d29_jessica_sola")) == (ramo in ("abbandono", "taxi"))
         assert eval bool(fatto("ep3_d29_nome_detto")) == (ramo in ("articolo", "taxi"))
+        assert eval bool(fatto("ep3_d29_quaderno_coperto")) == (ramo in ("articolo", "helga", "simon"))
+        assert eval bool(fatto("ep3_d29_quaderno_letto")) == (ramo in ("abbandono", "taxi"))
         assert eval barbara_ultima_convocazione == (29 if sara_stagista else 0)
         assert eval sara_pseudonimo == {"articolo": "Penelope Quill", "abbandono": "Laura Fatal", "helga": "Scarlett Lace", "taxi": "Penelope Quill", "simon": "Scarlett Lace"}[ramo]
         assert eval ep3_articolo_taglio == {"articolo": "convenzionale", "abbandono": "personale", "helga": "", "taxi": "", "simon": "convenzionale"}[ramo]
@@ -128,7 +130,7 @@ testsuite giorno29:
         $ percorso("howard").interest = 8 if crocerossina else 51
         $ complesso_crocerossina = crocerossina
         $ howard_prossima_faccenda = 3
-        $ _d29_scelte = ["Pitch a practical piece.", "«Then let's find them together.»", "Laura Fatal"] + (["Go to the gym.", "Start on the bike."] if crocerossina else ["Go home."]) + ["«Just work.»"]
+        $ _d29_scelte = ["Pitch a practical piece.", "«Then let's find them together.»", "Laura Fatal", "Cover the notebook."] + (["Go to the gym.", "Start on the bike."] if crocerossina else ["Go home."]) + ["«Just work.»"]
         $ _test_menu_giorno15(_d29_scelte)
         $ telefono_pilota = _test_telefono_chiudi
         run Jump("test_giorno29")

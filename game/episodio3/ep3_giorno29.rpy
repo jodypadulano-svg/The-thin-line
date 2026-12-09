@@ -30,6 +30,7 @@ label ep3_d29:
         call barbara_convocazione from ep3_d29_dopo_convocazione
     call ep3_d29_jessica
     call ep3_d29_magnus
+    call ep3_d29_quaderno
     call barbara_fine_turno from ep3_d29_dopo_fine_turno_barbara
     $ fascia_corrente = FASCE.index("sera")
     menu:
@@ -70,6 +71,17 @@ label ep3_d29_articolo:
             $ cg("Reverse angle from Barbara's shoulder: Sara looks up from the empty page as the idea of a dedication takes shape, one hand resting flat on the paper", "images/cg/ep3/d29_a2_taglio_personale.webp")
             s "I'd start with a dedication in a book somebody bought second-hand. A sentence written for one person, and now the only person reading it is a stranger."
             ba "Find me a real one. I want to know what it says."
+    s "How long have I got?"
+    ba "Wednesday. Midday would be kind. Five o'clock is what you'll do."
+    s "And how many words?"
+    ba "As many as it can stand. When it starts repeating itself, you've passed it."
+    s "Is there anything you don't want?"
+    ba "The smell of old books. If I read «the smell of old books», I'll give the page to the horoscopes."
+    s "I wasn't going to."
+    ba "You were. Everybody does. It's the first thing they reach for."
+    n "Barbara taps the empty page twice with her nail, as if to wake it up."
+    ba "It's got your name on it. Your actual name, at the top. Think about whether you like it there."
+    n "Then she's gone, calling to somebody about a photograph before she's reached the next desk."
     $ via_cg()
     $ cg("Over Sara's shoulder after Barbara leaves: the open flatplan beside her keyboard and the opening lines of a new document, screen text out of focus", "images/cg/ep3/d29_a3_prime_domande.webp")
     n "Sara opens a new document and starts writing the questions she'll need answered before she can finish the page."
@@ -84,6 +96,36 @@ label ep3_d29_jessica:
     $ barbara_cg_turno("Afternoon in the newsroom. Wide two-shot of Jessica and Sara in office clothes by the window, coffee cups in hand, desks behind them", "images/cg/ep3/d29_b1_caffe.webp")
     je "Coffee? I'll get it if you come with me."
     n "They drink it by the window. Jessica has brought a teaspoon for a cup she hasn't put sugar in."
+    je "How was your Sunday? You've got a Sunday face."
+    s "What's a Sunday face?"
+    je "Like somebody's fed you."
+    s "Lunch at my parents'. My dad told [nome_compagno] about the newspaper I made when I was eight."
+    je "You had a newspaper?"
+    s "One copy. Under their bedroom door. All the news was about the neighbours' spaniel."
+    je "Did you sign it?"
+    s "Miss Penelope Quill."
+    je "Oh, that's a very good name. She sounds like she checked her facts."
+    s "She made every one of them up."
+    n "Jessica laughs into her cup and has to wipe the window with her sleeve."
+    s "What about yours?"
+    je "My Sunday?"
+    n "She thinks about it for longer than a Sunday should need."
+    je "I was at home. Barbara didn't ring. I put my phone on the table where I could see it."
+    je "About four o'clock I stopped looking at it. I don't know why four."
+    s "What did you do then?"
+    if fatto("ep2_d19_libro_restituito"):
+        je "I read nine pages of {i}Middlemarch{/i}. Then I went back and read them again, because I'd been arguing with the first lot."
+        s "Who won?"
+        je "I don't know yet. I wrote something in the margin."
+    elif fatto("ep2_d19_appunto_jessica"):
+        je "I looked for {i}Middlemarch{/i}. All over the flat. Then I remembered I'd given it to you."
+        s "I've still got it. Do you want it back?"
+        je "Not yet. Keep arguing with me first. I want to see who wins."
+    else:
+        je "I looked at the shelf. There's a clean stripe in the dust where the books were."
+        s "Did you dust it?"
+        je "No. I left it."
+    je "Anyway. Work."
     je "You know when a piece comes back from layout and you can see exactly what you fixed?"
     s "Usually I can see what I missed."
     $ via_cg()
@@ -134,9 +176,70 @@ label ep3_d29_magnus:
             $ sara_pseudonimo = "Laura Fatal"
         "Scarlett Lace":
             $ sara_pseudonimo = "Scarlett Lace"
+    if sara_pseudonimo == "Penelope Quill":
+        sp "The girl with the stapler. She never once asked anybody if she was allowed."
+        sp "She'd be unbearable about this. She'd want it in capitals."
+        n "Sara writes the two words in her old round handwriting without meaning to."
+    elif sara_pseudonimo == "Laura Fatal":
+        sp "Laura Fatal doesn't apologise for taking up a whole page."
+        sp "It's a bit much. She'd say that was the point."
+        n "Sara presses so hard on the F that it comes through to the sheet underneath."
+    else:
+        sp "Scarlett Lace. I couldn't read that out to my mother."
+        sp "That might be what it's for."
+        n "Sara looks over her shoulder before she writes it, as though the letters could be heard."
+    n "Magnus asked which part of the book she'd write differently. She turns back a few pages of the notebook to look."
+    sp "The kiss. I made her stop before it. Nobody called [sara_pseudonimo] would have stopped to explain herself."
+    sp "And the husband. I keep giving him an excuse. Would she?"
     $ via_cg()
     $ cg("Overhead detail of Sara's hand lifting the pen from the line she just wrote; the signature at the top edge is softly out of focus", "images/cg/ep3/d29_c3_firma.webp")
     n "She writes [sara_pseudonimo] at the top of the page and looks at it for a while."
+    $ via_cg()
+    return
+
+
+## --- Fine turno · Barbara e il quaderno (approvata da Jody il 09/12) ------------------------------
+## Nessun punteggio, solo il flag della scelta.
+
+label ep3_d29_quaderno:
+    $ vai("redazione", "The newsroom — Just before five")
+    $ ambiente("redazione")
+    $ musica("barbara")
+    $ barbara_cg_turno("Side close-up at the same desk: Sara with the pen above the open notebook as someone stops beside her", "images/cg/ep3/d29_c2_prima_della_firma.webp")
+    n "Half the desks are empty when a shadow stops across the notebook."
+    ba "You've been very quiet down here. I don't trust it."
+    s "I was thinking."
+    ba "In ink. That's serious."
+    n "Barbara doesn't look at the page. She looks at Sara not covering it yet."
+    ba "Whose is that, at the top?"
+    s "Nobody's. Not yet."
+    menu:
+        sp "Her hand's already on the back of my chair."
+        "Cover the notebook.":
+            n "Sara closes the notebook and leaves her palm on the cover."
+            s "It isn't ready to be anybody's."
+            ba "Good. Most people show me things much too early."
+            n "She sounds pleased and a little put out, in about equal parts."
+            ba "When it is ready, I'd like to be asked. Not told. Asked."
+            $ segna("ep3_d29_quaderno_coperto")
+        "Let her read it.":
+            n "Sara turns the notebook round on the desk. Barbara bends, and reads one line without touching the paper."
+            ba "[sara_pseudonimo]."
+            n "She tries it once more, quietly, to hear where it falls."
+            ba "She sounds like a woman who smokes."
+            s "Is that good?"
+            ba "From me? Very."
+            ba "I won't ask what she writes. I'll wait until you can't help telling me."
+            $ segna("ep3_d29_quaderno_letto")
+    if ep3_articolo_taglio:
+        ba "And, Sara. Whoever she is, my page is still due on your desk before hers."
+        s "You'll get both."
+        ba "I'm sure I will."
+    else:
+        ba "And, Sara. Whoever she is, I want you in by nine looking as if you've slept."
+        s "I'll try."
+        ba "Try prettily."
+    n "Barbara straightens, and the smell of her perfume stays by the keyboard a good minute after she's gone."
     $ via_cg()
     return
 

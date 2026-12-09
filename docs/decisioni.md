@@ -4,6 +4,10 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 29 · Battute al lavoro (Jody, 09/12/2026)
+
+**Stato: applicato in `ep3_giorno29.rpy`; dialoghi in bozza; nessuna CG nuova.** Più dialogo sulla pagina delle librerie e al caffè (le due domeniche, con *Middlemarch* secondo la scelta del 19), un pensiero per ogni pseudonimo, e `ep3_d29_quaderno`: Barbara vede il quaderno, Sara lo copre o glielo lascia leggere (solo flag, nessun punteggio). Motivo: la soglia delle 120 battute.
+
 ### Giorno 29 · Allungamento (Jody, 09/12/2026)
 
 **Stato: applicato in `ep3_giorno29.rpy`; dialoghi in bozza; CG `d29_i1`–`i3` fatte il 09/12.** Jessica risponde (vorrebbe sapere chi ha i libri dello scatolone): aiutarla o dirle di farlo da sola, solo flag. Cena con Josh prima del romanzo: dirgli lo pseudonimo Josh +1, tenerlo per sé nessun effetto. Telefono 22:00–23:00 dopo il romanzo. Supera la «sera libera da nuovi eventi fissi» del calendario. Motivo: il 29 era cortissimo e Josh non compariva.
