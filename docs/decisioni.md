@@ -4,6 +4,10 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Weekend 34–35 · Joanie (Jody, 09/12/2026)
+
+**Stato: pianificazione approvata, da applicare.** Nessun nuovo incontro fra Sara e Joanie nel weekend 34–35. Sono sufficienti le occasioni previste per giovedì 32 (conversazione sui problemi di intimità con Josh, da collocare definitivamente) e venerdì 33 (conversazione nel tardo pomeriggio e possibile incontro di Joanie con Josh in serata). Conservare la natura condizionale degli eventi già concordati; non aggiungere una scena fra amiche sabato o domenica. Nessuna modifica al codice o test.
+
 ### Weekend 34–35 · Simon (Jody, 09/12/2026)
 
 **Stato: pianificazione approvata, da applicare.** Nessun nuovo evento di Simon né ulteriore visita in palestra da aggiungere nel weekend 34–35. Le occasioni già previste fino a giovedì 32 sono sufficienti per questa settimana. Conservare gli eventi e i requisiti già concordati; nessuna modifica al codice o test.
