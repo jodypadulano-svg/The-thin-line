@@ -15,6 +15,11 @@ Regole fissate da Jody il 16 novembre 2026. Valgono sopra le abitudini di Claude
 - Concordare con Jody quali verifiche automatiche eseguire e quando, anche se si tratta solo del lint o di una singola suite.
 - Quando Jody chiude una giornata e la sua versione finale non è stata verificata con i test, avvisarlo esplicitamente nel riepilogo di chiusura.
 
+### Soglia minima di battute per giornata (Jody, 09/12/2026)
+- Prima di dichiarare conclusa una giornata di gioco, qualsiasi AI (Claude e GPT) deve contare le battute effettivamente scritte nel relativo file giornaliero Ren'Py, sommando dialoghi, narrazione e pensieri, inclusi tutti i rami alternativi. Escludere codice, commenti, opzioni dei menu, segnaposto e battute contenute nei moduli esterni richiamati.
+- Se il totale è inferiore a **120 battute**, l'AI deve avvisare esplicitamente Jody nel riepilogo, indicando giorno, totale rilevato e quante battute mancano alla soglia. Riportare il conteggio anche quando la soglia è raggiunta.
+- La soglia è un obbligo di segnalazione, non un divieto di chiudere la giornata: non aggiungere riempitivi o modificare la trama senza approvazione di Jody. La decisione se integrare o accettare una giornata più breve spetta a lui.
+
 ## 2. Grafo del gioco sempre aggiornato
 - Il grafo è in [grafo.md](grafo.md), come diagramma Mermaid (GitHub lo disegna da solo). Contiene: giornate, scene, bivi, condizioni, retroscena, segreti, e i collegamenti tra percorsi.
 - Va aggiornato ogni volta che si applica un lotto di decisioni, e mostrato a Jody quando lo chiede.
