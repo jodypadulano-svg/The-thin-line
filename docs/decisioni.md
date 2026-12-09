@@ -4,6 +4,10 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Weekend 34–35 · Simon (Jody, 09/12/2026)
+
+**Stato: pianificazione approvata, da applicare.** Nessun nuovo evento di Simon né ulteriore visita in palestra da aggiungere nel weekend 34–35. Le occasioni già previste fino a giovedì 32 sono sufficienti per questa settimana. Conservare gli eventi e i requisiti già concordati; nessuna modifica al codice o test.
+
 ### Weekend 34–35 · Jacob e Darius (Jody, 09/12/2026)
 
 **Stato: pianificazione approvata, da applicare.** Jacob non ha nuovi eventi narrativi nel weekend 34–35; resta da sviluppare il terzo appuntamento modulare per la finestra del 33. Darius: sabato 34 pomeriggio passa a trovare Sara e Josh; prevedere un'occasione naturale in cui rimanga temporaneamente solo con Sara, senza presumere precedenti appuntamenti o interesse romantico. Il percorso resta opt-in, con requisiti e scelta intenzionale del giocatore per qualsiasi svolta seduttiva. Motivo dell'assenza temporanea di Josh, contenuti della scena, soglie ed effetti ancora da definire. Non sovrapporre alla serata letteraria con Josh. Nessuna modifica al codice o test.
