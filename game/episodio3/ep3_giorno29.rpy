@@ -1,4 +1,4 @@
-## Lunedì 29: redazione, Jessica, Magnus, eventuale palestra e Howard, romanzo a casa.
+## Lunedì 29: redazione, Jessica, Magnus, eventuale palestra e Howard, cena con Josh, romanzo, telefono.
 ## Le CG nuove usano i segnaposto della regia. I giorni 30 e 31 consumano il taglio
 ## dell'articolo; la futura copertina usa sara_pseudonimo.
 
@@ -40,8 +40,11 @@ label ep3_d29:
             pass
 
     call howard_faccende_dopo_lavoro(True, True, False) from ep3_d29_dopo_faccenda
+    call ep3_d29_cena
     call ep3_d29_romanzo
+    call ep3_d29_telefono
     $ ambiente(None)
+    $ musica(None)
     $ luogo_corrente = ""
     return
 
@@ -91,6 +94,23 @@ label ep3_d29_jessica:
     $ via_cg()
     $ barbara_cg_turno("Reverse two-shot by the same window: Sara is listening, cup lowered; Jessica turns to her, suddenly ready to answer", "images/cg/ep3/d29_b3_risposta.webp")
     n "Jessica turns towards her. She already has an answer."
+    je "The box."
+    s "What box?"
+    je "The one I took to the charity shop. All my books."
+    n "She says it carefully, one word at a time, as if somebody might correct her."
+    je "I'd like to know who's got them now. Who's reading my {i}Anna Karenina{/i}. Whether they mind the coffee rings."
+    menu:
+        sp "That's the first thing I've heard her want that nobody gave her."
+        "«Then let's find them together.»":
+            s "Then let's find them. Together."
+            je "Together. Yes. You can do the asking, and I'll... no. I'll do the asking. You stand next to me."
+            s "Deal."
+            $ segna("ep3_d29_jessica_insieme")
+        "«Find them on your own. So it's yours.»":
+            s "Do it. And do it on your own, so that it's yours."
+            je "Mine."
+            n "Her lips make the word once more, without any sound. Then she puts the teaspoon in her pocket instead of back in the drawer."
+            $ segna("ep3_d29_jessica_sola")
     $ via_cg()
     return
 
@@ -158,6 +178,58 @@ label palestra_tapis_occupati:
             $ cg("Low three-quarter shot of Sara in the same training clothes, lowering the saddle of the stationary bike with the row of treadmills behind her", "images/cg/ep3/d29_g2_cyclette.webp")
             n "Sara lowers the saddle a notch and starts pedalling. By the time a treadmill comes free, she's settled into a rhythm."
     $ via_cg()
+    return
+
+
+## --- Sera · cena con Josh (approvata da Jody il 09/12) -------------------------------------------
+## Prima del romanzo. Dirgli lo pseudonimo Josh +1; tenerlo per sé nessun effetto.
+
+label ep3_d29_cena:
+    $ vai("casa", "Home — Monday evening")
+    $ ambiente(None)
+    $ musica("casa")
+    $ cg("Monday dinner in the kitchen: Josh in a grey T-shirt serving from the pan, Sara in her sage green top sitting at the table with her chin on her hand", "images/cg/ep3/d29_i1_cena.webp")
+    n "[nome_compagno] has made the one thing with chickpeas that he's sure of. He serves it straight from the pan."
+    c "So? Good Monday?"
+    s "Long. Mostly good."
+    n "She hasn't stopped thinking about the line at the top of the page."
+    menu:
+        sp "I wrote a name down today. He doesn't know there is one."
+        "Write the name on a napkin for him.":
+            s "Promise you'll be normal about it."
+            c "I'm famously normal."
+            $ via_cg()
+            $ cg("Close view across the kitchen table: Sara's hand sliding a paper napkin with a name written on it towards Josh, his fingers reaching for it, the writing out of focus", "images/cg/ep3/d29_i2_tovagliolo.webp")
+            n "She writes [sara_pseudonimo] on a paper napkin and slides it past the salt."
+            if sara_pseudonimo == "Penelope Quill":
+                c "Penelope. The spaniel one? You're bringing her back?"
+                s "She's had a long rest."
+                c "She was fearless. I've only heard the stories, but she was fearless."
+            else:
+                c "[sara_pseudonimo]."
+                n "He says it again, slower, like somebody announcing a prize."
+                c "She sounds like she doesn't do the washing up."
+                s "She definitely doesn't."
+            n "He doesn't leave the napkin on the table. He folds it into his pocket."
+            $ interest("josh", 1, "Sara told him her pen name.")
+            $ segna("ep3_d29_nome_detto")
+        "«Just work.»":
+            s "Just work. Pages and coffee."
+            c "The classics."
+            n "He tells her about a man on the bus who was eating soup out of a mug. The name stays where it is, in her bag, on the first line of a notebook."
+    $ via_cg()
+    return
+
+
+## --- Notte · telefono -----------------------------------------------------------------------------
+
+label ep3_d29_telefono:
+    $ vai("camera", "Home — Monday night")
+    $ musica("notte")
+    $ cg("Sara in bed in her sage green top, propped on the pillow under the bedside lamp, reading her phone", "images/cg/ep3/d29_i3_telefono.webp")
+    n "She closes the laptop and takes the phone to bed."
+    $ via_cg()
+    call telefono_minuti_sessione(22 * 60, 23 * 60, "Go to sleep")
     return
 
 

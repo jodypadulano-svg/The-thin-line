@@ -4,6 +4,10 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 29 · Allungamento (Jody, 09/12/2026)
+
+**Stato: applicato in `ep3_giorno29.rpy`; dialoghi in bozza; CG `d29_i1`–`i3` fatte il 09/12.** Jessica risponde (vorrebbe sapere chi ha i libri dello scatolone): aiutarla o dirle di farlo da sola, solo flag. Cena con Josh prima del romanzo: dirgli lo pseudonimo Josh +1, tenerlo per sé nessun effetto. Telefono 22:00–23:00 dopo il romanzo. Supera la «sera libera da nuovi eventi fissi» del calendario. Motivo: il 29 era cortissimo e Josh non compariva.
+
 ### Giorno 30 · «The vow», serata con Josh (Jody, 09/12/2026)
 
 **Stato: applicato in `ep3_giorno30.rpy` (`ep3_d30_voto`); dialoghi in bozza; CG `d30_v1`–`v3` fatte il 09/12.** Per chi non entra da Howard, dopo la cena: il voto della forgia del nano, quello che Daniel ha letto il 22. Riscriverlo insieme Josh +1; farglielo leggere Josh +2; rimandare nessun effetto. Motivo: il 30 era povero fuori dal ramo di Howard.

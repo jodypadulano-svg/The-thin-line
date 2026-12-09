@@ -272,3 +272,11 @@ Per chi non entra da Howard, dopo la cena e prima del telefono. Domani c'è la s
 - Rimandare, è tardi: nessun effetto.
 
 Tre CG (divano col foglio; Sara con la matita; Josh in piedi che legge). Niente intimità, nessuna biografia nuova di Josh.
+
+## Giorno 29 · Allungamento (proposta 09/12/2026, **approvata da Jody il 09/12** e scritta)
+
+1. **Jessica risponde:** partirebbe dallo scatolone di libri dato al negozio solidale, per scoprire chi li ha comprati. Sara: aiutarla (flag `ep3_d29_jessica_insieme`) o dirle di farlo da sola, perché sia suo (`ep3_d29_jessica_sola`). Nessun punteggio.
+2. **Cena con [nome_compagno]** prima del romanzo (cambia la «sera libera da nuovi eventi fissi»): chiede com'è andata; Sara può dirgli lo pseudonimo (Josh +1, `ep3_d29_nome_detto`) o tenerlo per sé (nessun effetto). Con Penelope Quill, già nominata il 28, lui la riconosce.
+3. **Telefono** dopo il romanzo, sessione a minuti 22:00-23:00.
+
+Tre CG nuove: la cena, il nome scritto sul tovagliolo, Sara col telefono.

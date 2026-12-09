@@ -746,9 +746,23 @@
           "producer": "howard-housework",
           "consumers": ["prossima faccenda nella rotazione di Howard"],
           "source": "docs/decisioni.md (Faccenda di Howard al rientro, 07/12)"
+        },
+        {
+          "fact": "ep3_d29_jessica_insieme / ep3_d29_jessica_sola: Jessica vuole sapere chi ha i libri dati al negozio solidale (giorno 10)",
+          "condition": "sempre, una delle due",
+          "producer": "day-29",
+          "consumers": [],
+          "source": "docs/decisioni.md (Giorno 29, Allungamento, 09/12)"
+        },
+        {
+          "fact": "ep3_d29_nome_detto: Josh conosce lo pseudonimo (Josh +1)",
+          "condition": "solo se Sara lo scrive sul tovagliolo a cena",
+          "producer": "day-29",
+          "consumers": [],
+          "source": "docs/decisioni.md (Giorno 29, Allungamento, 09/12)"
         }
       ],
-      "review": "Tutte le 24 CG previste sono approvate e in gioco, incluse le due varianti dell'articolo, le piste dell'inchiesta, i riscaldamenti e gli allenamenti. La D1 è il riferimento visivo di Helga; la G1 fissa maglia sportiva grigio ardesia e leggings scuri; la H1 fissa la maglia verde salvia da casa. Per il volto di Sara nella C2 e per il maglione color crema in redazione vale la scheda ufficiale. La firma nel quaderno resta sfocata nelle CG e il nome scelto è visibile nel dialogo. Email editoriale senza sessione del telefono di gioco."
+      "review": "Tutte le 24 CG previste sono approvate e in gioco, incluse le due varianti dell'articolo, le piste dell'inchiesta, i riscaldamenti e gli allenamenti. La D1 è il riferimento visivo di Helga; la G1 fissa maglia sportiva grigio ardesia e leggings scuri; la H1 fissa la maglia verde salvia da casa. Per il volto di Sara nella C2 e per il maglione color crema in redazione vale la scheda ufficiale. La firma nel quaderno resta sfocata nelle CG e il nome scelto è visibile nel dialogo. Email editoriale senza sessione del telefono di gioco. Dal 09/12: telefono 22:00-23:00 dopo il romanzo; cena con Josh prima."
     },
     {
       "id": "barbara-intern-missions",
