@@ -4,6 +4,10 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 32 · Obiettivo di produzione delle missioni di Barbara (Jody, 09/12/2026)
+
+**Stato: compito da fare.** Entro la lavorazione del giorno 32 arrivare ad almeno 11 missioni di Barbara finite, così da avere un bacino di contenuti sufficiente per la progressione delle stagiste e per l'introduzione dell'opzione Gattina dal giorno 33. Verificare quante missioni sono effettivamente complete (codice, dialoghi e asset necessari) e completare quelle mancanti fino alla soglia. Il numero 11 è interpretato come obiettivo di produzione, non come numero di missioni obbligatoriamente completate da Sara: fino al 32 ci sono al massimo 10 convocazioni ordinarie, al 20% ciascuna, prima di Gattina. Non cambiare probabilità, requisiti o progressione del giocatore per raggiungere l'obiettivo. Nessuna implementazione o test in questa annotazione.
+
 ### Giorno 33 · Prima disponibilità dell'opzione Gattina di Barbara (Jody, 09/12/2026)
 
 **Stato: approvato, da applicare.** Il giorno 33 è la prima giornata in cui può diventare disponibile l'opzione Gattina: Sara deve essere stagista e avere Interest Barbara strettamente superiore a 50. Da quel giorno applicare la meccanica già approvata (visita spontanea facoltativa, al massimo una volta al giorno, nel rispetto delle missioni disponibili e delle condizioni vigenti); non anticiparla nelle giornate precedenti. Barbara è sistemata per la settimana fino al 35, senza nuovi eventi dedicati nel weekend. Coordinare l'implementazione con le convocazioni ordinarie e la nuova occasione di ingresso da stagista del 33. Nessuna modifica al codice o test.
