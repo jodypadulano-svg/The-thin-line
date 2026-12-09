@@ -4,6 +4,14 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 33 · Finestra esclusiva per Jacob (Jody, 09/12/2026)
+
+**Stato: approvato, da applicare in un lotto successivo.** Venerdì 33 Sara resta a casa a scrivere il romanzo, salvo che Joanie esca effettivamente con Josh per parlargli e fargli la ramanzina. Solo in quel caso, e rispettando i requisiti del percorso, Sara può scegliere di uscire di nascosto con Jacob anziché scrivere. Questa finestra è esclusiva di Jacob, non degli altri contatti. Richiamare il prossimo appuntamento modulare non ancora vissuto: primo (ricordi), secondo (biliardo), terzo da sviluppare. Conservare la modularità e non presumere che gli appuntamenti del 24 e del 31 siano avvenuti. L'idea delle scuse resta da sviluppare per il terzo appuntamento; non è un evento obbligatorio del 33. Nessuna nuova soglia approvata.
+
+### Romanzo · Progressione per sessioni effettive (Jody, 09/12/2026)
+
+**Stato: compito da fare, nessuna implementazione.** Rivedere retroattivamente tutte le giornate già scritte e individuare ogni occasione in cui Sara resta effettivamente a casa a lavorare al suo romanzo. Introdurre un contatore di progressione con +1 per ogni singola sessione realmente svolta; non attribuire il punto nei rami in cui Sara esce o rinuncia a scrivere. Le cinquanta pagine già stabilite sono il riferimento narrativo attuale, non un avanzamento identico per tutti i percorsi: ogni nuova sessione comporta la stesura di qualche altra pagina. Il +1 misura una sessione, non necessariamente una pagina. Da definire dopo il censimento: corrispondenza tra sessioni e pagine, eventuali soglie narrative, compatibilità con i salvataggi e coerenza dei riferimenti al manoscritto. Nessun conteggio effettivo, codice o test in questa annotazione.
+
 ### Inchiesta · The Circle, Q&A 1–59 (Jody, 09/12/2026)
 
 **Stato: canone narrativo e game design approvati, da applicare in un lotto successivo.** Fascicolo completo: [The Circle — verità del caso e progettazione investigativa](narrative/inchiesta-big-picture-2026-12-09.md). Prevale sulle ipotesi incompatibili del fascicolo originario. Registrati Richard Greene, Frank O'Connor, Adrian Whittaker, Rachel Morgan e Nadia Reyes; cronologia delle tre morti, agenda nella valigetta di Dawn, denuncia scomparsa e ricevuta, falsa pista Magnus, simbolo e posizioni dei tatuaggi, confronto con Greene e possibili esiti, nuovo percorso, bacheca, archivio degli eventi e deduzioni. Giorno 32: introduzione della bacheca se inchiesta attiva e annuncio dello speciale Greene per tutti. **Riprendere dalla domanda 60, ancora senza risposta**: nuova pista utile del giorno 32; falsa pista da definire. Nessun codice o asset modificato, nessun test eseguito.
