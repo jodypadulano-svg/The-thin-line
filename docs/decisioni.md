@@ -4,6 +4,10 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Weekend 34–35 · Jacob e Darius (Jody, 09/12/2026)
+
+**Stato: pianificazione approvata, da applicare.** Jacob non ha nuovi eventi narrativi nel weekend 34–35; resta da sviluppare il terzo appuntamento modulare per la finestra del 33. Darius: sabato 34 pomeriggio passa a trovare Sara e Josh; prevedere un'occasione naturale in cui rimanga temporaneamente solo con Sara, senza presumere precedenti appuntamenti o interesse romantico. Il percorso resta opt-in, con requisiti e scelta intenzionale del giocatore per qualsiasi svolta seduttiva. Motivo dell'assenza temporanea di Josh, contenuti della scena, soglie ed effetti ancora da definire. Non sovrapporre alla serata letteraria con Josh. Nessuna modifica al codice o test.
+
 ### Giorno 33 · Finestra esclusiva per Jacob (Jody, 09/12/2026)
 
 **Stato: approvato, da applicare in un lotto successivo.** Venerdì 33 Sara resta a casa a scrivere il romanzo, salvo che Joanie esca effettivamente con Josh per parlargli e fargli la ramanzina. Solo in quel caso, e rispettando i requisiti del percorso, Sara può scegliere di uscire di nascosto con Jacob anziché scrivere. Questa finestra è esclusiva di Jacob, non degli altri contatti. Richiamare il prossimo appuntamento modulare non ancora vissuto: primo (ricordi), secondo (biliardo), terzo da sviluppare. Conservare la modularità e non presumere che gli appuntamenti del 24 e del 31 siano avvenuti. L'idea delle scuse resta da sviluppare per il terzo appuntamento; non è un evento obbligatorio del 33. Nessuna nuova soglia approvata.
