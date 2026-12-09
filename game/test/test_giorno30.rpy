@@ -66,6 +66,7 @@ testsuite giorno30:
         $ giorno = 29
         $ telefono_pilota = _test_telefono_chiudi
         $ percorso("howard").incontrato = True
+        $ segna("ep2_d22_josh_dnd")
         $ ep3_articolo_taglio = "personale" if ramo == "contratto" else "convenzionale"
         $ sara_stagista = ramo not in ("contratto", "rifiuto")
         ## Niente sorteggio della stagista: le missioni hanno una suite propria.
@@ -83,11 +84,11 @@ testsuite giorno30:
         $ percorso("amica").interest = 15
         $ rubrica.append("amica")
         $ _d30_scelte = {
-            "contratto": ["Sign it.", "«[nome_compagno]'s right, Howard.»", "Put the phone down."],
-            "rifiuto": ["«Not this time.»", "Stay out of it.", "Text Joanie."],
+            "contratto": ["Sign it.", "«[nome_compagno]'s right, Howard.»", "«Give me a pencil.»", "Put the phone down."],
+            "rifiuto": ["«Not this time.»", "Stay out of it.", "«Read it to me first. In your voice.»", "Text Joanie."],
             "albergo_album": ["Show the old photo at the Hotel Gaston.", "«They're only boxes.»", "«He lives on his own. We can be patient.»", "«[nome_compagno], go on. I'll catch you up.»", "Squeeze his hand.", "Put the phone down."],
             "nuova_crocerossina": ["«They're only boxes.»", "«He lives on his own. We can be patient.»", "«[nome_compagno], go on. I'll catch you up.»", "Put the phone down."],
-            "invito": ["«[nome_compagno]'s right, Howard.»", "Text Joanie."],
+            "invito": ["«[nome_compagno]'s right, Howard.»", "«Tomorrow. I'm falling asleep.»", "Text Joanie."],
             }[ramo]
         $ _test_menu_giorno15(_d30_scelte)
         $ _d30_corr = sara_corruption
@@ -102,6 +103,8 @@ testsuite giorno30:
         assert eval bool(fatto("inchiesta_albergo_dettaglio")) == _albergo
         assert eval howard_visite == (6 if _albergo else 3)
         assert eval bool(fatto("ep3_d30_album_mano")) == _albergo
+        assert eval bool(fatto("ep3_d30_voto_insieme")) == (ramo == "contratto")
+        assert eval bool(fatto("ep3_d30_voto_letto")) == (ramo == "rifiuto")
         assert eval complesso_crocerossina == (ramo in ("albergo_album", "nuova_crocerossina"))
         assert eval howard_ultima_faccenda_giorno == (30 if ramo == "nuova_crocerossina" else 0)
         assert eval sara_cameriera == (ramo == "nuova_crocerossina")

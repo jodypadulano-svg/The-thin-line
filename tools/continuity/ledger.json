@@ -1343,6 +1343,13 @@
           "producer": "day-30",
           "consumers": [],
           "source": "game/episodio3/ep3_giorno30.rpy"
+        },
+        {
+          "fact": "ep3_d30_voto_insieme (Josh +1) / ep3_d30_voto_letto (Josh +2): il voto della forgia di Brother Hollin Ashbeard",
+          "condition": "ep3_d30_esito diverso da howard e ep2_d22_josh_dnd; rimandare non lascia flag",
+          "producer": "day-30",
+          "consumers": [],
+          "source": "docs/decisioni.md (Giorno 30, The vow, 09/12)"
         }
       ],
       "review": "Codice scritto l'08/12 dalla scheda approvata; dialoghi in bozza da rileggere con Jody. CG ancora da generare. ex_t5 resta disponibile nella sessione telefonica del 30 (scade dopo il 30)."

@@ -1,9 +1,9 @@
 # Inquadrature del giorno 30 — «Common Ground»
 
 Decisioni: [registro](../decisioni.md), «Giorno 30» (08/12); [scheda](../narrative/giorno30-scheda-2026-12-08.md). Codice: `game/episodio3/ep3_giorno30.rpy`, `game/percorsi/inchiesta_caselle.rpy`.
-**24 CG. Fatte: 24/24.** **Le genera Jody con Mage o Imagen (08/12), non in locale:** Claude passa prompt e riferimenti, una CG alla volta; le approvate vanno in `game/images/cg/ep3/`.
+**27 CG. Fatte: 27/27.** **Le genera Jody con Mage o Imagen (08/12), non in locale:** Claude passa prompt e riferimenti, una CG alla volta; le approvate vanno in `game/images/cg/ep3/`.
 
-Ordine di lavoro: C1–C6 (pianerottolo, con l'obbligatoria C6), H1–H2 (album), B1–B5, A1–A2, D1–D3, E1–E2, F1a–F1c, G1.
+Ordine di lavoro: C1–C6 (pianerottolo, con l'obbligatoria C6), H1–H2 (album), B1–B5, A1–A2, D1–D3, E1–E2, F1a–F1c, G1, V1–V3 («The vow», 09/12).
 
 ## Frase da mettere prima di ogni prompt
 
@@ -57,6 +57,9 @@ Ordine di lavoro: C1–C6 (pianerottolo, con l'obbligatoria C6), H1–H2 (album)
 | ✅ | `d30_f1_cena_normale.webp` | Cena: Josh parla con le mani, la scheda del personaggio piegata accanto al piatto | F1a, Josh, Sara |
 | ✅ | `d30_f1_cena_tesa.webp` | Un piatto a metà e uno coperto; Josh di spalle al lavello, Sara entra | F1a, Josh, Sara |
 | ✅ | `d30_g1_telefono.webp` | Sara sul bordo del letto, telefono in mano, il lato di Josh vuoto | `casa_camera_mattina.webp`, Sara |
+| ✅ | `d30_v1_foglio.webp` | Sul divano: Josh con la scheda spiegazzata fra le mani, Sara accanto coi piedi raccolti | `ep2/d22_c1_josh_divano.webp`, Josh, Sara |
+| ✅ | `d30_v2_matita.webp` | Le due teste sul foglio, Sara scrive con una matita corta, Josh indica una riga | V1, Josh, Sara |
+| ✅ | `d30_v3_legge.webp` | Josh in piedi in salotto legge con la mano sul petto, Sara lo guarda dal divano | V1, Josh, Sara |
 
 ## Prompt
 
@@ -131,3 +134,12 @@ Ordine di lavoro: C1–C6 (pianerottolo, con l'obbligatoria C6), H1–H2 (album)
 
 ### G1 · `d30_g1_telefono.webp`
 > The couple's bedroom from the first image, same bed, wardrobe, mirror, window and bedside tables, now at night in warm lamplight: light, airy watercolor, NOT a dark digital painting. Sara in a loose pale oversized T-shirt, bare legs, sits on the edge of the bed holding her phone in both hands, the screen glow soft on her face (screen not visible), thoughtful, a little undecided. The other side of the bed is empty, its pillow smooth and untouched. Only one person.
+
+### V1 · `d30_v1_foglio.webp`
+> Use the first image only for the room: the same living room with its teal sofa, bookshelves with small string lights, floor lamp and window; ignore the people and clothes in it. Warm evening, medium shot closer on the sofa. Josh in a plain grey T-shirt, black glasses on, sits holding one creased sheet of paper carefully by its corners, looking sideways at the young woman, shy and hopeful. Sara in her soft cream jumper with a round neckline and blue jeans sits beside him with her feet tucked under her, turned towards him, curious, a small kind smile. The writing on the sheet is blurred and unreadable. Exactly two people.
+
+### V2 · `d30_v2_matita.webp`
+> Same sofa, lamp, clothes and evening as the first image, closer shot. The young man is slim and slight as in his character sheet, thin arms, no visible muscles, narrow shoulders. The two of them lean their heads together over the creased sheet, laid on a hardback book on the young woman's knees. Sara is writing on it with a short pencil, several lines already crossed out, concentrated and amused, lips about to smile. Josh points at one line with his index finger, mid-objection, eyebrows raised, black glasses slipping a little. Writing blurred and unreadable. Exactly two people.
+
+### V3 · `d30_v3_legge.webp`
+> Same living room, sofa, lamp, clothes and evening as the first image, wider shot. The young man is slim and slight as in his character sheet, thin arms, no visible muscles, narrow shoulders. Josh stands in the middle of the room in his grey T-shirt and socks, reading solemnly from the creased sheet held in one hand, the other hand flat on his chest, chin raised, completely serious. Sara sits on the sofa with her feet tucked under her, looking up at him, a soft attentive smile, not laughing. Writing blurred and unreadable. Exactly two people.

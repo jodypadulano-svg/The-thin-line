@@ -3,7 +3,8 @@
 ## Fine turno: contratto di Barbara per chi non è stagista. Niente palestra.
 ## Pianerottolo: la lite sugli scatoloni, tre bivi; tre difese libere attivano la Crocerossina.
 ## Da Howard: prima faccenda in divisa se il complesso si è appena attivato, altrimenti il prossimo
-## gradino della scala (5 visite → album, step 6). Cena in tre versioni, poi telefono e inviti per il 31.
+## gradino della scala (5 visite → album, step 6). Cena in tre versioni; chi non è entrata da Howard
+## ha poi «The vow» con Josh. Infine telefono e inviti per il 31.
 ## Le CG nuove sono segnaposti con la didascalia finché non arrivano le immagini.
 
 default ep3_d30_esito = ""            ## "josh", "neutrale" o "howard"
@@ -46,6 +47,9 @@ label ep3_d30:
     if ep3_d30_esito == "howard":
         call ep3_d30_da_howard
     call ep3_d30_cena
+    ## «The vow»: dopo la cena, per chi non è entrata da Howard (Jody, 09/12).
+    if ep3_d30_esito != "howard" and fatto("ep2_d22_josh_dnd"):
+        call ep3_d30_voto
 
     $ fascia_corrente = FASCE.index("notte")
     call ep3_d30_telefono
@@ -335,6 +339,65 @@ label ep3_d30_cena:
         s "Is there ever a dragon?"
         c "Once. It was a lizard with ambitions."
         n "They talk about the game until the plates are empty. The landing doesn't come up again."
+    $ via_cg()
+    return
+
+
+## --- Sera · «The vow» (approvata da Jody il 09/12) --------------------------------------------------
+## Solo se Sara non è entrata da Howard, dopo la cena. Il voto della forgia è quello della scheda che
+## Daniel ha letto in riunione il 22. Insieme Josh +1, letto da lui Josh +2, rimandato nessun effetto.
+
+label ep3_d30_voto:
+    $ vai("casa", "Home — Tuesday, later")
+    $ musica("casa")
+    $ cg("Evening on the sofa at home: Josh in his grey T-shirt holding a creased character sheet in both hands, Sara beside him with her feet tucked under her", "images/cg/ep3/d30_v1_foglio.webp")
+    if ep3_d30_esito == "josh":
+        n "After the plates, [nome_compagno] drops onto the sofa next to her and fishes a sheet of paper out of his back pocket. The creases from Monday last week are still in it."
+        c "Since you're on my side tonight. Can you look at something? Don't laugh."
+    else:
+        n "After the plates, [nome_compagno] sits at the other end of the sofa for a while before he takes a sheet of paper out of his back pocket. The creases from Monday last week are still in it."
+        c "Can you look at something? You don't have to. Just don't laugh."
+    s "Is it the dwarf?"
+    c "It's the vow. I can't read it any more without hearing Daniel do it."
+    s "And tomorrow you have to say it out loud."
+    c "At the table. In front of Mark and the others. You're the one who's good with words."
+    menu:
+        sp "He's holding it by the corners, as if it might go off."
+        "«Give me a pencil.»":
+            s "Give me a pencil."
+            $ via_cg()
+            $ cg("Close view on the sofa: the two heads bent over the creased sheet, Sara writing on it with a short pencil, Josh pointing at a line", "images/cg/ep3/d30_v2_matita.webp")
+            n "She reads it through once, then starts crossing things out. He watches every line go."
+            s "«By the forge that made me, I shall perhaps endeavour...»"
+            c "A dwarf would never say perhaps."
+            s "You wrote perhaps."
+            c "I was tired. Take it out."
+            n "It takes most of an hour. At the end there are three lines left, and half the words are his and half are hers."
+            n "«By the forge that made me: I keep the fire. Whoever comes in cold will find it lit.»"
+            c "That's him. That's better than him."
+            $ interest("josh", 1, "Sara rewrote the vow with him.")
+            $ segna("ep3_d30_voto_insieme")
+        "«Read it to me first. In your voice.»":
+            s "Read it to me first. In your voice."
+            c "My voice is for quarterly reports. It's not a dwarf voice."
+            s "Then read it in that one."
+            $ via_cg()
+            $ cg("Josh standing in the middle of the living room reading from the creased sheet with one hand on his chest, Sara on the sofa looking up at him with a soft smile", "images/cg/ep3/d30_v3_legge.webp")
+            n "He stands up, because apparently it's that kind of vow. The first line comes out in a mumble."
+            c "«I am Hollin Ashbeard. I was never the strongest at the forge. I swept it.»"
+            n "Somewhere after that he stops looking at her to see if she's laughing."
+            c "«And I swear, by the fire I did not make, that whoever comes in cold will find it lit.»"
+            n "He stays like that for a second, hand on his chest, in his socks."
+            s "Don't change a word."
+            c "He read exactly that."
+            s "He read it. He didn't say it."
+            n "[nome_compagno] looks at the sheet for a long time. Then he folds it carefully along the old creases and puts it back in his pocket."
+            $ interest("josh", 2, "Sara let him say the vow in his own voice.")
+            $ segna("ep3_d30_voto_letto")
+        "«Tomorrow. I'm falling asleep.»":
+            s "Tomorrow? I'm falling asleep."
+            c "Yeah. No, it's fine. It's probably fine as it is."
+            n "He folds the sheet back up and puts an arm along the cushions so she can lean on him. They watch something neither of them chose."
     $ via_cg()
     return
 

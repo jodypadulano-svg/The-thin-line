@@ -262,3 +262,13 @@ Magnus e Daniel sono gli unici finali in cui Josh resta in casa con Sara; un fin
 - Separare l'eventuale stato nascosto di Josh, il suo accordo con Paul, la conoscenza di Sara e le decisioni effettive del giocatore. Nessun valore, flag nuovo, soglia, data, modifica a Suspicion o condizione di finale è fissato qui.
 - Conservare il diritto del giocatore di non approfondire la conoscenza e di rifiutare o interrompere gli incontri. Il consenso alla dinamica fra Josh e Paul non equivale a consenso di Sara all'accordo segreto.
 - Da definire: se il ramo nascerà davvero; ruolo definitivo di Paul, compatibilità con gli otto percorsi e con il ramo trasversale Josh complice, agganci e condizioni Ambra, calendario, scene e punto di vista, conseguenze e finali. Nessuna implementazione autorizzata.
+
+## Giorno 30 · «The vow», serata con Josh (proposta 09/12/2026, **approvata da Jody il 09/12** e scritta)
+
+Per chi non entra da Howard, dopo la cena e prima del telefono. Domani c'è la seconda sessione: [nome_compagno] vuole riscrivere il voto della forgia di Brother Hollin Ashbeard, quello che Daniel ha letto in riunione il 22, e chiede aiuto a Sara.
+
+- Riscriverlo insieme: Josh +1, flag `ep3_d30_voto_insieme`.
+- Farglielo leggere com'è, con la sua voce: Josh +2, flag `ep3_d30_voto_letto`.
+- Rimandare, è tardi: nessun effetto.
+
+Tre CG (divano col foglio; Sara con la matita; Josh in piedi che legge). Niente intimità, nessuna biografia nuova di Josh.

@@ -455,6 +455,7 @@ label debug_d30:
     python:
         episodio = 3
         giorno = 29
+        segna("ep2_d22_josh_dnd")
         for _k, _v in (("howard", 20), ("amica", 15), ("daniel", 30), ("ex", 10), ("capa", 8)):
             percorso(_k).incontrato = True
             percorso(_k).interest = _v

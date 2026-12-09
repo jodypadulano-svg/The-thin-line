@@ -1,6 +1,6 @@
 # Giorno 30 · martedì · scheda (bozza 08/12/2026)
 
-**Stato: Q&A completato con Jody l'08/12 (risposte in fondo); tutte le righe sono approvate. Codice scritto l'08/12 in `game/episodio3/ep3_giorno30.rpy` (dialoghi in bozza da rileggere); 24/24 CG fatte l'08/12.** Le righe **[APPROVATO]** vengono dal [calendario 22–35](calendario-giorni22-35-2026-11-25.md) (sezioni del 03/12), dalla [scala di Howard](howard-scala-visite.md) e dal [registro](../decisioni.md). Le righe **[APPROVATO 08/12]** sono mie e aspettano il Q&A. Dove una riga e il registro differiscono, vale il registro.
+**Stato: Q&A completato con Jody l'08/12 (risposte in fondo); tutte le righe sono approvate. Codice scritto l'08/12 in `game/episodio3/ep3_giorno30.rpy` (dialoghi in bozza da rileggere); 24/24 CG fatte l'08/12, più le 3 di «The vow» il 09/12 (27/27).** Le righe **[APPROVATO]** vengono dal [calendario 22–35](calendario-giorni22-35-2026-11-25.md) (sezioni del 03/12), dalla [scala di Howard](howard-scala-visite.md) e dal [registro](../decisioni.md). Le righe **[APPROVATO 08/12]** sono mie e aspettano il Q&A. Dove una riga e il registro differiscono, vale il registro.
 
 **Regola 0:** nessuna riga di questa scheda deroga al vademecum. Punti da tenere d'occhio: **F2** (Josh davanti a Howard può protestare: F2 riguarda solo Daniel), **B2** (se Sara fuma, Barbara lo nota; nessuna nuova scena), **A2** (la compassione di Sara è la leva di Howard, coerente con l'empatia canonica), regole di lavoro §7 (nessuna parte intima in questa giornata). Nessun ordine perentorio di Hugo (A6 non si applica: Hugo non compare).
 
@@ -54,6 +54,9 @@ Titolo **[APPROVATO 08/12]**: **«Common Ground»** (gli spazi comuni del pianer
 - **[APPROVATO 08/12] Le tre versioni:** difeso → Josh ride della lampada nello scatolone e ringrazia, Josh +1. Neutrale/ridimensionato → conversazione normale sulla serata D&D di domani. Entrata da Howard → Josh ha già mangiato metà della cena; una sola frase («Was it nice in there?»), Sara risponde con una scusa. Con la Crocerossina, il pensiero del «sogno strano».
 - **[APPROVATO] Telefono dopo cena:** sessione a minuti. Se `ep2_d31_appuntamento` è vuoto, Sara può fissarne uno per mercoledì 31; altrimenti il telefono resta ordinario e non si propongono altri appuntamenti. `ex_t5` disponibile per l'ultima sera.
 - **[APPROVATO 08/12] Inviti per il 31:** si riusano finestra e soglie del 23 (Joanie 12, Darius 12, Daniel 24, Howard 14) più Jacob e Simon con le condizioni del 26 (uscita del 24 andata bene) o, se non sono uscite il 24, Jacob con `jacob_1` disponibile e Simon con Interest ≥ 16. Un sì fissa `ep2_d31_appuntamento`.
+
+### 6. «The vow» (solo se Sara non entra da Howard)
+- **[APPROVATO 09/12]** Dopo la cena e prima del telefono: [nome_compagno] vuole riscrivere il voto della forgia di Brother Hollin Ashbeard, letto da Daniel in riunione il 22, e chiede aiuto a Sara. Riscriverlo insieme: Josh +1, `ep3_d30_voto_insieme`. Farglielo leggere con la sua voce: Josh +2, `ep3_d30_voto_letto`. Rimandare: nessun effetto. Tre CG `d30_v1`–`v3`. Niente intimità, nessuna biografia nuova di Josh.
 
 ## Q&A di Jody (08/12/2026)
 

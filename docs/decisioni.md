@@ -4,6 +4,12 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 30 · «The vow», serata con Josh (Jody, 09/12/2026)
+
+**Stato: applicato in `ep3_giorno30.rpy` (`ep3_d30_voto`); dialoghi in bozza; CG `d30_v1`–`v3` fatte il 09/12.** Per chi non entra da Howard, dopo la cena: il voto della forgia del nano, quello che Daniel ha letto il 22. Riscriverlo insieme Josh +1; farglielo leggere Josh +2; rimandare nessun effetto. Motivo: il 30 era povero fuori dal ramo di Howard.
+
+**Eccezione F3 (Jody 09/12, Regola 0):** `d30_v1_foglio` tenuta con Josh più robusto del canone (braccia e spalle marcate) e con il seno di Sara più grande del solito; vale solo per questa immagine, la regola F3 resta (V2 e V3 con Josh esile).
+
 ### Inchiesta · CG slegate dal giorno (Jody, 08/12/2026)
 
 Le piste dell'inchiesta possono giocarsi in qualsiasi giorno: le loro CG non usano l'abito della giornata. Sara ha al massimo il cappotto marrone.
