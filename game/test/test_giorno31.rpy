@@ -1,0 +1,118 @@
+## Giorno 31 · «Called Shot». Scheda: docs/narrative/giorno31-scheda-2026-12-09.md.
+
+label test_giorno31:
+    call ep3_d31
+    $ segna("test_giorno31_finito")
+    jump test_giorno31_fermo
+
+label test_giorno31_fermo:
+    pause
+    jump test_giorno31_fermo
+
+testsuite giorno31:
+    testcase primo_o_secondo:
+        $ debug_azzera_stato()
+        assert eval ep3_d31_primo_appuntamento("ex")
+        $ jacob_incontri = 1
+        assert eval not ep3_d31_primo_appuntamento("ex")
+        assert eval ep3_d31_primo_appuntamento("amico")
+        $ ep2_d24_appuntamento = "amico"
+        assert eval not ep3_d31_primo_appuntamento("amico")
+        assert eval ep3_d31_primo_appuntamento("daniel")
+
+    testcase piste_enoteca:
+        $ debug_azzera_stato()
+        $ giorno = 31
+        $ inchiesta_secondarie_offerte = ()
+        python:
+            for _f in ("ep2_d23_nadia_luogo_ritrovamento", "inchiesta_altra_vittima", "inchiesta_vecchio_caso",
+                       "inchiesta_dawn_cliente", "inchiesta_hotel_gaston", "inchiesta_albergo_dettaglio",
+                       "ep2_d23_nadia_versione_ufficiale", "inchiesta_cronista", "inchiesta_roberta",
+                       "inchiesta_lampione_vuoto", "inchiesta_foto_archivio", "inchiesta_fotografo_auto",
+                       "inchiesta_altro_quotidiano"):
+                segna(_f)
+        assert eval inchiesta_azioni() == ["inchiesta_enoteca", "inchiesta_biglietto_anonimo"]
+        $ segna("inchiesta_enoteca_fermata")
+        assert eval inchiesta_azioni() == ["inchiesta_biglietto_anonimo"]
+        $ giorno = 30
+        assert eval inchiesta_azioni() == []
+
+    testcase giorno_intero:
+        parameter ramo = ["romanzo", "daniel", "jacob", "darius_primo", "joanie"]
+        $ debug_azzera_stato()
+        $ episodio = 3
+        $ giorno = 30
+        $ telefono_pilota = _test_telefono_chiudi
+        $ ep2_d24_tiri_forzati = {"howard": False, "mark": False}
+        $ segna("ep2_d22_josh_dnd")
+        $ sara_stagista = False
+        $ sara_corruption = 50
+        $ ep3_articolo_taglio = "convenzionale" if ramo == "darius_primo" else "personale"
+        $ segna("ep2_d24_darius_pagine", ramo != "darius_primo")
+        python:
+            for _k, _v in (("amico", 20), ("daniel", 49), ("ex", 20), ("simon", 26), ("amica", 20)):
+                percorso(_k).incontrato = True
+                percorso(_k).interest = _v
+                rubrica.append(_k)
+        ## Il primo allenamento in coppia è già fatto, la lat machine anche: il 31 tocca al goblet squat.
+        $ segna("simon_coppia_fatto")
+        $ simon_allenamento_livello = 1
+        $ palestra_sessioni = 9
+        $ palestra_ultimo_giorno = 29
+        python:
+            if ramo == "daniel":
+                ep2_d24_appuntamento = "daniel"
+                ep2_d31_appuntamento = "daniel"
+            elif ramo == "jacob":
+                jacob_incontri = 1
+                ep2_d31_appuntamento = "ex"
+            elif ramo == "darius_primo":
+                ep2_d31_appuntamento = "amico"
+            elif ramo == "joanie":
+                ep2_d24_appuntamento = "amica"
+                ep2_d31_appuntamento = "amica"
+        $ _d31_scelte = {
+            "romanzo": ["Defend it.", "«You're right. That's exactly it.»", "Go to the gym.", "«Count them for me. Out loud.»"],
+            "daniel": ["Accept the cut.", "«You're wrong. She loves him.»", "Go home.", "Leave Joanie out of it.",
+                       "Laugh and tell him about the shelves.", "«One more…»", "Think of the shower tap.", "«Turn it up.»",
+                       "Call him back and kiss him.", "«I was at Joanie's.»"],
+            "jacob": ["Defend it.", "«You're right. That's exactly it.»", "Go home.", "Leave Joanie out of it.",
+                      "«Deal.»", "Miss it. Badly.", "«I should get back.»"],
+            "darius_primo": ["«Give me an hour. I'll redo the opening.»", "Go home.", "Leave Joanie out of it.",
+                             "Ask him about himself.", "«I should get back.»", "Wave and go."],
+            "joanie": ["Defend it.", "«You're right. That's exactly it.»", "Go home.", "Let her stay there."],
+            }[ramo]
+        $ _test_menu_giorno15(_d31_scelte)
+        $ _d31_corr = sara_corruption
+        $ _d31_conf = sara_confidence
+        $ _d31_daniel = valore_interest("daniel")
+        $ _d31_ex = valore_interest("ex")
+        $ _d31_amico = valore_interest("amico")
+        $ _d31_amica = valore_interest("amica")
+        $ _d31_simon = valore_interest("simon")
+        $ _d31_susp = josh_suspicion
+        run Jump("test_giorno31")
+        advance until eval fatto("test_giorno31_finito") timeout 90.0
+        $ telefono_pilota = None
+        assert eval not _d31_scelte
+        assert eval episodio == 3 and giorno == 31
+        assert eval fascia_corrente == FASCE.index("notte")
+        assert eval bool(fatto("ep3_d31_dedica_difesa")) == (ramo in ("romanzo", "jacob", "joanie"))
+        assert eval bool(fatto("ep3_d31_dedica_tagliata")) == (ramo == "daniel")
+        assert eval bool(fatto("ep3_d31_attacco_riscritto")) == (ramo == "darius_primo")
+        assert eval bool(fatto("ep3_d31_darius_ha_ragione")) == (ramo in ("romanzo", "jacob", "joanie"))
+        assert eval bool(fatto("ep3_d31_romanzo")) == (ramo == "romanzo")
+        assert eval simon_allenamento_livello == (2 if ramo == "romanzo" else 1)
+        assert eval valore_interest("simon") - _d31_simon == (2 if ramo == "romanzo" else 0)
+        assert eval sara_confidence - _d31_conf == (1 if ramo == "romanzo" else 0)
+        assert eval sara_corruption - _d31_corr == {"romanzo": 0, "daniel": 2, "jacob": 2}.get(ramo, 1)
+        assert eval valore_interest("daniel") - _d31_daniel == (9 if ramo == "daniel" else 0)
+        assert eval ep3_d31_daniel_punti == (8 if ramo == "daniel" else 0)
+        assert eval bool(fatto("bacio_daniel")) == (ramo == "daniel")
+        assert eval jacob_incontri == (2 if ramo == "jacob" else 0)
+        assert eval valore_interest("ex") - _d31_ex == (3 if ramo == "jacob" else 0)
+        assert eval valore_interest("amico") - _d31_amico == {"romanzo": 1, "jacob": 1, "joanie": 1, "darius_primo": 1}.get(ramo, 0)
+        assert eval valore_interest("amica") - _d31_amica == (2 if ramo == "joanie" else 0)
+        assert eval fatto("ep3_d31_primo") == ("amico" if ramo == "darius_primo" else False)
+        assert eval fatto("ep3_d31_secondo") == {"daniel": "daniel", "jacob": "ex", "joanie": "amica"}.get(ramo, False)
+        assert eval josh_suspicion - _d31_susp == (2 if ramo == "daniel" else 0)

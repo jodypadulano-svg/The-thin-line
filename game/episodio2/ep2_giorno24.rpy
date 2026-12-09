@@ -290,7 +290,11 @@ label ep2_d24_tardi(contatto):
     menu:
         sp "It's nearly eleven. If I go now I'm home before him."
         "«One more…»":
-            $ segna("ep2_d24_tardi")
+            ## Il 31 riusa le uscite del 24 (Jody, 09/12): il flag del rientro tardivo è del giorno.
+            if giorno == 24:
+                $ segna("ep2_d24_tardi")
+            else:
+                $ segna("ep3_d31_tardi")
             $ interest(contatto, 1, "Sara stayed a little longer.")
             if contatto == "ex":
                 jacob "That's two. I'll count."
@@ -534,7 +538,10 @@ label ep2_d24_joanie_menu:
             $ ep2_d24_raccontati.append("daniel")
             call ep2_d24_confida("Sara told Joanie about the dance with Daniel.")
             ## N-101 (sostituisce N-053): domenica Sara ha raccontato il pranzo e ha taciuto il ballo.
-            s "There's a bit I left out on Sunday. Thursday, after lunch... Daniel and I danced. There was music."
+            if giorno == 24:
+                s "There's a bit I left out on Sunday. Thursday, after lunch... Daniel and I danced. There was music."
+            else:
+                s "There's a bit I left out. That lunch with Daniel... afterwards, we danced. There was music."
             ch "You left out a DANCE? Sara Collins. Hands where?"
             s "Waist. Mostly."
             ch "Mostly. I'm going to need a diagram."
@@ -543,7 +550,10 @@ label ep2_d24_joanie_menu:
             $ ep2_d24_raccontati.append("jacob")
             call ep2_d24_confida("Sara talked to Joanie about Jacob writing to her.")
             ## N-102: Joanie sa già che Jacob è tornato; la novità è il messaggio di domenica.
-            if fatto("ep2_d21_risposto_jacob"):
+            if giorno != 24:
+                s "Jacob's back. He writes. He wants a drink. Like friends."
+                ch "Friends. Jacob. In the same sentence. I love that for you."
+            elif fatto("ep2_d21_risposto_jacob"):
                 s "He wrote on Sunday night. He wants a drink. Like friends."
                 ch "Like friends. Jacob doesn't know what that word means. That's what's fun about him."
             else:
@@ -600,7 +610,7 @@ label ep2_d24_uscita_amico:
     s "What people?"
     dr "Him. The barista. He's already talking. Look at his face."
     n "They choose biscuits like it's a matter of state. Darius wants the ones with jam. Sara wants the ones that don't fall apart. They get both."
-    if fatto("ep2_d24_darius_pagine"):
+    if fatto("ep2_d24_darius_pagine") and giorno == 24:
         dr "I've started. Don't ask. Next Wednesday."
         s "I wasn't going to ask."
         dr "You were going to ask with your eyebrows."
@@ -617,7 +627,7 @@ label ep2_d24_uscita_amico:
         "Ask him about himself.":
             $ interest("amico", 1, "Sara asked Darius about himself.")
             ## N-104: i fratelli li ha nominati a pranzo solo se Sara ha tenuto le pagine.
-            if fatto("ep2_d24_darius_pagine"):
+            if fatto("ep2_d24_darius_pagine") or giorno != 24:
                 s "Tell me about you. Your family. I don't even know if you've got brothers."
                 dr "Two. Older. One's a lawyer, one's in prison. Mum says it's a balanced portfolio."
             else:
@@ -631,6 +641,9 @@ label ep2_d24_uscita_amico:
             if fatto("ep2_d24_darius_pagine"):
                 s "Can I tell you where it goes after page fifty?"
                 dr "Spoilers. ...Go on, then. One."
+            elif giorno != 24:
+                s "Can I tell you the rest? You've only ever had the door."
+                dr "Please. I want to know if it's as good as [nome_compagno] says."
             else:
                 s "Can I tell you the rest? You only got the door at lunch."
                 dr "Please. I want to know if it's as good as [nome_compagno] says."

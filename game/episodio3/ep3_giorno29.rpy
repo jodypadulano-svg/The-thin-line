@@ -8,9 +8,10 @@ default sara_pseudonimo = ""
 label ep3_inizio:
     call ep3_d29 from ep3_dopo_giorno29
     call ep3_d30 from ep3_dopo_giorno30
+    call ep3_d31 from ep3_dopo_giorno31
     $ musica(None, dissolvenza=0)
     scene bg nero with fade
-    n "End of Day 30."
+    n "End of Day 31."
     return
 
 

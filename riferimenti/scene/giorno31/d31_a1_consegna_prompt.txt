@@ -1,0 +1,8 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+The office from the first image, bright morning light, medium shot: the same burgundy velvet armchair, dark wooden desk, roses, framed photographs and glass wall onto the newsroom. Barbara, 63, exactly as in the reference: voluminous red hair, red lipstick, curvy, tall, leopard-print jacket, sits at her desk with a burgundy silk scarf at her neck, reading a printed full-page layout held in one hand, a red pen in the other, eyebrows slightly raised. Standing in front of the desk, hands folded and waiting, Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, in a crisp white blouse buttoned to the collar under a buttoned oat-coloured cardigan, dark jeans, brown ankle boots, wavy but not curly hair. Exactly two people.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\riferimenti\luoghi\ufficio_barbara.webp
+2. C:\Users\Jody\the-thin-line\riferimenti\attori\barbara_acquerello_candidato.webp
+3. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+4. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

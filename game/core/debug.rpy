@@ -482,3 +482,50 @@ label debug_d30:
     call expression "ep3_d30"
     $ renpy.notify("DEBUG: fine del giorno 30")
     return
+
+
+## Dalla console: jump debug_d31
+## Giorno 31 da solo: un appuntamento a scelta, primo o secondo.
+label debug_d31:
+    $ debug_azzera_stato()
+    python:
+        episodio = 3
+        giorno = 30
+        segna("ep2_d22_josh_dnd")
+        for _k, _v in (("amica", 20), ("amico", 20), ("daniel", 49), ("ex", 20), ("simon", 26), ("howard", 20)):
+            percorso(_k).incontrato = True
+            percorso(_k).interest = _v
+            if _k not in rubrica:
+                rubrica.append(_k)
+        sara_corruption = 52
+        palestra_sessioni = 9
+        palestra_ultimo_giorno = 29
+        segna("ep2_d24_darius_pagine")
+        ep3_articolo_taglio = "personale"
+    menu:
+        "Day 31 — Who is the date with?"
+        "Nobody (novel)":
+            pass
+        "Daniel, second date (kiss possible)":
+            $ ep2_d24_appuntamento = "daniel"
+            $ ep2_d31_appuntamento = "daniel"
+        "Jacob, second date (pool)":
+            $ jacob_incontri = 1
+            $ ep2_d31_appuntamento = "ex"
+        "Simon, second date (market)":
+            $ ep2_d24_appuntamento = "simon"
+            $ ep2_d31_appuntamento = "simon"
+        "Darius, second date (gallery)":
+            $ ep2_d24_appuntamento = "amico"
+            $ ep2_d31_appuntamento = "amico"
+        "Joanie, second date (concert)":
+            $ ep2_d24_appuntamento = "amica"
+            $ ep2_d31_appuntamento = "amica"
+        "Howard, second date (dinner)":
+            $ ep2_d24_appuntamento = "howard"
+            $ ep2_d31_appuntamento = "howard"
+        "Darius, first date (replay of the 24th)":
+            $ ep2_d31_appuntamento = "amico"
+    call expression "ep3_d31"
+    $ renpy.notify("DEBUG: fine del giorno 31")
+    return

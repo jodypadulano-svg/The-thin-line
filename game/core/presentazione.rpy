@@ -27,6 +27,8 @@ image bg strip_club = Solid("#2b1620")
 image bg casa_editrice = Solid("#241f1a")
 image bg casa_genitori = Solid("#2b2624")   ## casa di Sally e Andrew (giorno 28)
 image bg albergo = Solid("#2a2420")         ## Hotel Gaston (inchiesta, dal giorno 30)
+image bg galleria = Solid("#28262b")        ## mostra di manifesti (Darius, giorno 31)
+image bg mercatino = Solid("#2a2419")       ## mercatino serale sul fiume (Simon, giorno 31)
 
 
 ## Cartello del luogo (in alto a sinistra) -------------------------------------

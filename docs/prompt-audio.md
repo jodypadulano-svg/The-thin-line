@@ -43,6 +43,7 @@ Bozza di lavoro | 17 novembre 2026 · Musica generata con **Mureka** (piano con 
 | `jacob_ricordi` | Jacob, incontro #1: il suo locale vuoto e i ricordi in seppia | ✅ |
 | `film_howard` | Giorno 24, il vecchio melodramma in TV da Howard | ✅ |
 | `muretto` | Giorno 24, Simon e gli hamburger sul muretto del fiume | ✅ |
+| `disturbing_perfection` | Giorno 31, secondo appuntamento con Daniel: «Disturbing Perfection» di **Patty Ivory**, traccia 9 dell'album *Life in Watercolor* (cantante e brano inventati), nell'auto di Daniel; accompagna il video `d31_daniel_sguardi`. **Canzone con voce**, una volta sola (`loop=False`). File atteso: `game/audio/musica/disturbing_perfection.*` | ⬜ |
 
 **tema_principale**
 ```
@@ -271,7 +272,72 @@ Of the girl I'm training for
 Of the girl I'm training for
 ```
 
+**disturbing_perfection** — **canzone con voce** (Jody, 09/12): «Disturbing Perfection», Patty Ivory, dall'album *Life in Watercolor*. È la **traccia 9, quella che nessuno raggiunge** perché l'album sembra già perfetto alla traccia otto; per Sara è la preferita. **Piano e voce femminile bassa e vicina**, come se la cantante sedesse sul sedile dietro. Su Mureka modalità **Song**, testo qui sotto. Durata 2:30-3:00 (copre il tragitto e i semafori rossi del video), finisce piano. Voce un po' indietro nel mix: sotto ci sono i dialoghi. Nel gioco suona una volta sola e prosegue durante il video; **«Turn it up»** alza il volume, quindi niente picchi bruschi.
+
+Stile:
+```
+Intimate, sparse piano ballad sung by a young woman with a low, warm, close-miked, slightly husky voice, almost spoken in the verses, as if she were sitting in the back seat of a car at night. Mostly solo felt-hammer piano, a single soft sustained string note entering in the second chorus, a very faint brushed shaker at the bridge, nothing else. Wistful, private, slightly uneasy beneath the calm: a beautiful thing that is too perfect to trust. Slow tempo, around 62 BPM. A cult album track, not a radio single. Ends softly on the piano with a long decay.
+```
+
+Testo **(PROPOSTA di Claude, da approvare o riscrivere: non è definitivo)**:
+```
+[Verse 1]
+Everything fits, everything's kind
+The door shuts softly the way that I like
+Not one thing out of place tonight
+And I keep listening for the crack in the light
+
+[Pre-Chorus]
+Who sews a seam this clean
+Who paints a sky this still
+
+[Chorus]
+Disturbing perfection, stay a little longer
+Disturbing perfection, don't let me look too near
+You're the quiet in the middle of the storm I never asked for
+And I'm afraid of how much I like it here
+
+[Verse 2]
+I know the words before you say them
+I know the road before it bends
+Somebody drew me a map of my own heart
+And left the pencil lines to show the ends
+
+[Chorus]
+Disturbing perfection, stay a little longer
+Disturbing perfection, don't let me look too near
+You're the colour that runs down the page when it rains
+And I'm learning to love it, smudge and all, right here
+
+[Bridge]
+(Track nine, track nine)
+Nobody gets this far
+Everyone leaves at the last good song
+And I'm the only one left in the car
+
+[Final Chorus, softly]
+Disturbing perfection, stay a little longer
+I won't ask you how you knew
+Disturbing perfection, I'm not looking any nearer
+I'll just let the song decide for two
+```
+
 ---
+
+## Video (`game/images/video/ep3/`)
+
+| File | Dove | Stato |
+|---|---|---|
+| `d31_daniel_sguardi.webm` | Giorno 31, secondo appuntamento con Daniel, dopo la scelta «Turn it up» / «Listen in silence»: nell'auto, ai semafori rossi, con la canzone `disturbing_perfection`. Lo chiama `filmato(..., stop_music=False)`: la musica **non** si ferma. **Senza dialoghi.** | ⬜ |
+
+**d31_daniel_sguardi** — gioco di sguardi fra Sara e Daniel (idea di Jody, 09/12; durata e riprese sono una proposta di Claude), 1280×720 o 1344×768 come i video del 24, circa 15-20 secondi, **senza parlato**. Parte da `d31_n5_canzone.webp` (se Jody lo preferisce, l'immagine fissa è il primo fotogramma). Il video sostituisce soltanto lo scorrere della scena; l'audio è quello della canzone, che nel gioco continua da sola.
+
+Prompt (per Mage, con riferimenti: Sara, Daniel, `auto_notte.webp`, `d31_n5_canzone.webp`):
+```
+Soft watercolor and visible graphite pencil animation, an intimate night drive inside Daniel's dark car. Medium two-shot from the back seat, warm dashboard glow, city lights sliding past the windows as soft golden streaks. Sara in the passenger seat, in a midnight-blue dress and a short black coat, her head resting lightly against the window. Daniel at the wheel in a dark suit without a tie, one hand on the wheel, calm and assured. The car slows and stops at a red light: the street light turns the car interior red. Slowly, Sara turns her head and looks at him; he turns and holds her gaze; neither looks away; a faint smile starts on her mouth, he answers with a barely visible lift of his eyebrow. The light turns green, the car moves, the lights streak again; at the next red light she looks at him first, he looks back a second longer, then he looks at the road and she looks down, smiling. No dialogue, no speech, no lip movement, no text, no logo. Slow, tender, charged with unspoken attraction. Painterly watercolor look throughout, 16:9.
+```
+
+Note (proposta): i due si guardano **solo** (nessun contatto fisico, nessun bacio: il bacio è più tardi, sotto casa, D7); Daniel guida sempre, non toglie mai le mani dal volante; il tempo del video deve lasciar finire la frase del narratore («At the red lights she looks at him…»).
 
 ## Ambienti in loop (`game/audio/ambienti/`)
 

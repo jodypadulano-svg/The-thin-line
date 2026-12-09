@@ -23,6 +23,8 @@ init python:
             return "inchiesta_helga"
         if store.giorno >= 30 and not fatto("inchiesta_albergo_dettaglio"):
             return "inchiesta_albergo"
+        if store.giorno >= 31 and not fatto("inchiesta_enoteca_fermata"):
+            return "inchiesta_enoteca"
         return None
 
     def inchiesta_attiva():
@@ -56,6 +58,9 @@ init python:
         ## Giorno 30 (Jody, 03/12): infruttuosa a qualunque casella; entra solo in un posto libero.
         if store.giorno >= 30 and not fatto("inchiesta_altro_quotidiano"):
             infruttuose.append("inchiesta_altro_quotidiano")
+        ## Giorno 31 (Jody, 04/12 e 09/12): la segnalazione anonima sul litigio di Nadia.
+        if store.giorno >= 31 and not fatto("inchiesta_biglietto_anonimo"):
+            infruttuose.append("inchiesta_biglietto_anonimo")
         return parziali, infruttuose
 
     def inchiesta_secondarie(durante_sessione=False):
@@ -119,6 +124,10 @@ label inchiesta_sessione:
             call inchiesta_albergo
         "Check the other paper's archive." if "inchiesta_altro_quotidiano" in _inchiesta_azioni:
             call inchiesta_altro_quotidiano
+        "Call the wine merchant about the bottle." if "inchiesta_enoteca" in _inchiesta_azioni:
+            call inchiesta_enoteca
+        "Follow up the anonymous note." if "inchiesta_biglietto_anonimo" in _inchiesta_azioni:
+            call inchiesta_biglietto_anonimo
     $ confidence(1, "Sara followed a lead on her own.")
     return
 
@@ -470,4 +479,55 @@ label inchiesta_bar:
     $ segna("inchiesta_bar")
     $ via_cg()
     $ ambiente(None)
+    return
+
+
+## --- L'enoteca (risolutiva, dal 31, dopo l'albergo) · scheda del giorno 31 ------------------------
+## Ponte dalla bottiglia (Jody, 09/12; sostituisce l'autista del 04/12): l'annata non era nella carta
+## dell'albergo, la portava sempre la stessa enoteca. Una consegna mensile al circolo di canottaggio
+## sul fiume, lo stesso del 22. Nessun nome, nessun volto, nessun poliziotto.
+label inchiesta_enoteca:
+    $ vai("redazione", "The newsroom — Wednesday morning")
+    $ ambiente("redazione")
+    $ musica("inchiesta")
+    $ cg("The newsroom in the morning: Sara at her desk with the phone to her ear and the notebook open at the hotel notes, a wine list printed from the internet beside it", "images/cg/ep3/d31_d1_telefonata.webp")
+    n "The Hotel Gaston's wine list is on its website. Sara reads it twice. The year the porter remembered isn't on it."
+    sp "So the hotel didn't have it. Somebody brought it in."
+    n "There are only two merchants in town old enough to stock that year. The first has never heard of it. The second goes quiet in a way that sounds like yes."
+    s "It's for a present. Someone told me the Gaston used to get it from you."
+    "Wine merchant" "Used to, for a gentleman staying there. We don't do the hotel any more."
+    "Wine merchant" "We still deliver it, mind. Once a month. Same year, same case."
+    $ via_cg()
+    $ cg("Close detail of Sara's pen writing a short address line in her notebook under the hotel notes, the phone cord across the page; the writing out of focus", "images/cg/ep3/d31_d2_indirizzo.webp")
+    s "Could I send mine to the same place? Then I'd be sure it gets there right."
+    "Wine merchant" "Oh, it'd get there. It goes to the rowing club. The boathouse on the river, the first of the month."
+    n "Sara thanks him and asks about wrapping paper, because that's what someone buying a present would do."
+    n "Then she puts the phone down and looks at what she's written."
+    if fatto("ep2_d22_inchiesta_accettata"):
+        sp "The boathouse. The third bench is right past it. I sat there waiting for a stranger."
+    sp "A rowing club. Nothing to do with a hotel. Nothing to do with that corner. That's exactly why it matters."
+    $ segna("inchiesta_enoteca_fermata")
+    $ via_cg()
+    return
+
+
+## --- Il biglietto anonimo (infruttuosa, dal 31) ----------------------------------------------------
+## Un uomo avrebbe litigato con Nadia prima della morte; la fioraia conferma, ma era un debito con un
+## ex cliente. Nessun avanzamento.
+label inchiesta_biglietto_anonimo:
+    $ vai("strada", "The flower stall opposite the station")
+    $ ambiente(None)
+    $ musica("inchiesta")
+    $ cg("A small folded note in Sara's pigeonhole at the newsroom, typed, three short lines out of focus; Sara's hand taking it out", "images/cg/ep3/d31_e1_biglietto.webp")
+    n "Three typed lines in her pigeonhole. No name. A man shouted at Nadia by the flower stall opposite the station, a Tuesday, a week before."
+    $ via_cg()
+    $ cg("A flower stall opposite a railway station in daylight: an older florist in an apron wrapping tulips, Sara in front of the buckets with her notebook", "images/cg/ep3/d31_e2_fioraia.webp")
+    "Florist" "Nadia? Yes. I remember. He was shouting about money."
+    "Florist" "She owed him, he said. From before. When she used to see him."
+    s "Did you know him?"
+    "Florist" "He buys carnations for his mother. Every Sunday. He cried when I told him what happened to her."
+    n "Sara finds him easily: a man with a carpet shop and a mother in a care home. He was in another city the week Nadia died. He has the hotel bill."
+    sp "An argument about money. A sad man with a receipt. Nothing."
+    $ segna("inchiesta_biglietto_anonimo")
+    $ via_cg()
     return

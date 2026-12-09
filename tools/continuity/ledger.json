@@ -1374,6 +1374,113 @@
         }
       ],
       "review": "Codice scritto l'08/12 dalla scheda approvata; dialoghi in bozza da rileggere con Jody. CG ancora da generare. ex_t5 resta disponibile nella sessione telefonica del 30 (scade dopo il 30)."
+    },
+    {
+      "id": "day-31",
+      "files": [
+        "game/episodio3/ep3_giorno31.rpy",
+        "game/episodio3/ep3_giorno29.rpy",
+        "game/percorsi/secondi_appuntamenti.rpy",
+        "game/percorsi/jacob_incontri.rpy",
+        "game/percorsi/inchiesta_caselle.rpy",
+        "game/percorsi/palestra_sessioni.rpy",
+        "game/episodio2/ep2_giorno24.rpy",
+        "game/core/presentazione.rpy",
+        "game/core/debug.rpy",
+        "game/test/test_giorno31.rpy"
+      ],
+      "depends_on": [
+        "day-30",
+        "day-29",
+        "day-26",
+        "day-24",
+        "day-22",
+        "inquiry-grid",
+        "phone-engine"
+      ],
+      "facts": [
+        {
+          "fact": "inchiesta_enoteca_fermata: l'annata dell'albergo la portava un'enoteca, che la consegna ogni mese al circolo di canottaggio (il boathouse sul fiume del 22); inchiesta_biglietto_anonimo: il litigio di Nadia era un debito con un ex cliente, nessun avanzamento",
+          "condition": "inchiesta attiva; enoteca dal 31 dopo inchiesta_albergo_dettaglio; biglietto dal 31 a qualunque casella, in un posto libero",
+          "producer": "inquiry-grid",
+          "consumers": [
+            "prossima casella dell'inchiesta (da definire)"
+          ],
+          "source": "docs/narrative/giorno31-scheda-2026-12-09.md"
+        },
+        {
+          "fact": "ep3_d31_dedica_difesa / ep3_d31_dedica_tagliata (taglio personale); ep3_d31_attacco_riscritto / ep3_d31_attacco_lasciato (taglio convenzionale)",
+          "condition": "solo senza inchiesta; nessun punteggio",
+          "producer": "day-31",
+          "consumers": [
+            "uscita dell'articolo (giorni 32-35, da decidere)"
+          ],
+          "source": "docs/narrative/giorno31-scheda-2026-12-09.md"
+        },
+        {
+          "fact": "ep3_d31_darius_ha_ragione (Darius +1) / ep3_d31_darius_sbaglia",
+          "condition": "solo con ep2_d24_darius_pagine",
+          "producer": "day-31",
+          "consumers": [
+            "day-31 (romanzo)"
+          ],
+          "source": "docs/narrative/giorno31-scheda-2026-12-09.md"
+        },
+        {
+          "fact": "simon_allenamento_livello = 2 (goblet squat, Simon +1/+2); terza variante generica (gambe) nella rotazione palestra_generici_svolti % 3",
+          "condition": "palestra facoltativa; livello 2 solo dopo la lat machine con il percorso in coppia attivo",
+          "producer": "day-31",
+          "consumers": [
+            "livello 3 (da progettare)"
+          ],
+          "source": "docs/narrative/giorno31-scheda-2026-12-09.md"
+        },
+        {
+          "fact": "ep3_d31_primo / ep3_d31_secondo = chiave del contatto; il primo rigioca le uscite del 24 (flag ep2_d24_* delle scene), il secondo appuntamento2_<k> o jacob_incontro_2 (jacob_incontri = 2)",
+          "condition": "ep2_d31_appuntamento fissato il 26 o il 30; primo se ep2_d24_appuntamento != k (Jacob: jacob_incontri == 0)",
+          "producer": "day-31",
+          "consumers": [
+            "terzi appuntamenti (Simon: cena a casa sua; Daniel: bacio sotto casa se non avvenuto)"
+          ],
+          "source": "docs/narrative/giorno31-scheda-2026-12-09.md"
+        },
+        {
+          "fact": "rischi del 31: ep3_d31_joanie_copre, ep3_d31_howard_tace / ep3_d31_howard_dice (Susp +3), ep3_d31_mark_parla (Susp +2), ep3_d31_tardi (Susp +2, scritto da ep2_d24_tardi col giorno), ep3_d31_scusa_joanie / ep3_d31_scusa_passeggiata; segreto ep3_d31_uscita",
+          "condition": "solo con appuntamento; Howard non se esce con lui; Mark solo senza copertura",
+          "producer": "day-31",
+          "consumers": [
+            "day-42 (confronto)"
+          ],
+          "source": "docs/narrative/giorno31-scheda-2026-12-09.md"
+        },
+        {
+          "fact": "Daniel: ep3_d31_daniel_punti (max 8), ep3_d31_abito_blu, ep3_d31_bacio_daniel + bacio_daniel (apre il Sexting di Daniel al telefono); Daniel ha saputo di «Disturbing Perfection» da Josh il 22 (retroscena, non rivelato a Sara)",
+          "condition": "secondo appuntamento con Daniel; bacio solo con Interest Daniel > 50 e Corruption > 50, iniziativa di Sara",
+          "producer": "day-31",
+          "consumers": [
+            "telefono (Sexting Daniel)",
+            "terzo appuntamento di Daniel"
+          ],
+          "source": "docs/narrative/giorno31-scheda-2026-12-09.md"
+        },
+        {
+          "fact": "Jacob: jacob_2_scommessa, jacob_2_imbucata / jacob_2_sbagliata (il lento); Simon: simon_2_spezie_scelte (cena del terzo); Darius: darius_2_gioca; Joanie: joanie_2_spalla; Howard: howard_2_brindisi_compagnia / howard_2_brindisi_vicini (fuori dalla scala, howard_visite invariato)",
+          "condition": "secondo appuntamento con quella persona",
+          "producer": "day-31",
+          "consumers": [
+            "terzi appuntamenti (da progettare)"
+          ],
+          "source": "docs/narrative/giorno31-scheda-2026-12-09.md"
+        },
+        {
+          "fact": "ep3_d31_romanzo (Confidence +1, come il 24)",
+          "condition": "senza appuntamento",
+          "producer": "day-31",
+          "consumers": [],
+          "source": "docs/narrative/giorno31-scheda-2026-12-09.md"
+        }
+      ],
+      "review": "mapped 09/12/2026"
     }
   ]
 }

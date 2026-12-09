@@ -83,13 +83,46 @@ label palestra_lat_machine:
     return
 
 
+## Rotazione dei generici: tappetini, cavi, gambe (terza variante, Jody 09/12). Due ancora da progettare.
 label palestra_allenamento_generico:
-    if palestra_generici_svolti % 2 == 0:
+    if palestra_generici_svolti % 3 == 2:
+        $ cg("Evening at the gym. Medium shot of Sara in training clothes at the leg press, pushing the platform away with both feet, the stationary bikes and a leg curl machine behind her", "images/cg/ep3/d31_g3_sola_gambe.webp")
+        n "Legs today. Ten minutes on the bike to warm up, then the leg press, then the leg curl, where she counts every repetition out loud under her breath."
+        n "She finishes stretching on the mats with her forehead nearly on her knees. Tomorrow the stairs at home are going to have opinions."
+    elif palestra_generici_svolti % 3 == 0:
         $ cg("Wide view of the mats at the gym in the evening, Sara in training clothes taking a free spot at the end of the row after her warm-up", "images/cg/ep3/d29_g3_sola_tappetini.webp")
         n "Sara finishes warming up, then takes a free spot by the mats. By the time she's done, there's barely anyone left in that corner of the gym."
     else:
         $ cg("Medium profile of Sara in training clothes working through a set at the cable machine on her own, evening gym floor behind her", "images/cg/ep3/d29_g3_sola_cavi.webp")
         n "Sara works through her sets on the cable machine. On the way out she stops by the mats to stretch."
     $ palestra_generici_svolti += 1
+    $ via_cg()
+    return
+
+
+## Livello 2 con Simon · goblet squat (Jody, 09/12/2026). Dopo la lat machine, alla prima visita utile.
+## Simon +1; +2 se Sara gli chiede di contare le ripetizioni ad alta voce.
+label palestra_goblet_squat:
+    $ cg("Evening at the gym. Medium two-shot in training clothes: Simon holding a dumbbell upright against his chest to demonstrate, Sara facing him with her feet apart, copying his stance", "images/cg/ep3/d31_g4_goblet_mostra.webp")
+    si "New one. Goblet squat. You hold it like a cup, against your chest. Elbows down."
+    si "Then you sit back between your knees. Not over them. Between them."
+    n "He shows her once, slowly. It looks easy. It is not easy."
+    s "Between them. Right."
+    $ via_cg()
+    $ cg("Side angle: Sara low in a goblet squat with the dumbbell held against her chest, back straight; Simon crouched a step away, watching her knees", "images/cg/ep3/d31_g5_goblet_giu.webp")
+    n "On the first one her heels lift. On the second they stay down, and she feels it everywhere at once."
+    si "That's it. Chest up. You've got it."
+    menu:
+        sp "Twelve of these. I'm going to lose count by six."
+        "«Count them for me. Out loud.»":
+            s "Count them for me. Out loud. Otherwise I'll cheat."
+            si "One. ...Two. Don't smile, you'll lose your back. Three."
+            n "She smiles anyway. He counts all twelve, a little slower at the end, as if he were giving her extra time."
+            $ interest("simon", 2, "Sara asked Simon to count her squats out loud.")
+        "Count them herself.":
+            n "She counts under her breath. Simon watches her knees and says nothing until the last one."
+            si "Twelve. Clean. I'm writing that down."
+            $ interest("simon", 1, "Sara trained with Simon on the goblet squat.")
+    $ simon_allenamento_livello = 2
     $ via_cg()
     return

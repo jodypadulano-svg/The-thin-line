@@ -148,3 +148,112 @@ label jacob_incontro_1_saluto:
     s "Count to one first."
     $ via_cg()
     return
+
+
+## --- Incontro #2 · «Called Shot» (Jody, 03/12 e 09/12/2026) ------------------------------------
+## Biliardo nel retro del suo locale chiuso. Jacob propone sempre una scommessa: accettarla Jacob +1.
+## Primo colpo fisso: la palla si ferma sul bordo della buca. Secondo colpo facilissimo, uguale per
+## tutti: imbucare Jacob +1 (con la scommessa beve l'analcolico con l'ombrellino rosa); sbagliare
+## apposta con la scommessa Jacob +2 e Corruption +1 (il lento: lui se ne accorge e non lo dice).
+## Senza scommessa nessuna penitenza. Nessun bacio. Restituisce True: la serata è piena.
+
+label jacob_incontro_2:
+    $ jacob_incontri = max(jacob_incontri, 2)
+    $ segna("jacob_incontro_2")
+    $ vai("strip_club", "Jacob's place — 8:20 p.m.")
+    $ ambiente("locale_chiuso")
+    $ musica("jacob_ricordi")
+    $ cg("The back room of Jacob's closed club: a pool table under a single low lamp, a dust sheet folded on a chair; Jacob chalking a cue, Sara in the doorway with her coat over her arm", "images/cg/ep3/d31_j1_biliardo.webp")
+    n "The jukebox is still in its corner. This time he walks her past it, through a door behind the bar."
+    n "A pool table under one lamp. Somebody has taken the dust sheet off it very recently."
+    jacob "You used to be terrible at this."
+    s "I used to let you win."
+    jacob "Nobody lets anybody win at pool. That's what pool is for."
+    $ via_cg()
+    $ cg("Jacob leaning on his cue across the table with a slow grin, holding up a small cocktail umbrella between two fingers; Sara laughing with her hands on her hips", "images/cg/ep3/d31_j2_scommessa.webp")
+    jacob "Bet."
+    s "Of course."
+    jacob "You win, I drink whatever you order me. In front of you. With this in it."
+    n "He holds up a paper umbrella. Pink."
+    jacob "I win, you dance with me. One song. It's the only one the jukebox knows anyway."
+    $ _jacob_scommessa = False
+    menu:
+        sp "One dance. One pink umbrella. He always made everything sound smaller than it was."
+        "«Deal.»":
+            $ _jacob_scommessa = True
+            $ segna("jacob_2_scommessa")
+            $ interest("ex", 1, "Sara took Jacob's bet at pool.")
+            s "Deal. I hope you like grenadine."
+            jacob "I'll learn."
+        "«No bets. Just play.»":
+            s "No bets. We just play."
+            jacob "Just play. You've changed."
+            s "I've grown up. It's different."
+    $ via_cg()
+    $ cg("Low angle along the green cloth: a ball stopping right on the lip of a corner pocket, Sara behind it still bent over her cue, Jacob in the background with his hands over his face", "images/cg/ep3/d31_j3_bordo.webp")
+    n "He breaks. He's still good. By the end there's only the black and one of hers left, and it's her turn."
+    n "She lines it up the way he taught her, years ago, on a table with a cigarette burn in the cloth. She hits it far too hard."
+    n "The ball runs the length of the table, kisses the cushion, and stops on the lip of the corner pocket. It doesn't fall."
+    jacob "No. No, that's not fair. Breathe on it."
+    s "I'm not breathing on it."
+    n "He takes his shot at the black, showing off, and it rattles in the jaws and comes back out. He looks at the ceiling."
+    $ via_cg()
+    $ cg("Sara bent over the pool table for an easy shot, her ball a hand's width from the pocket, her eyes lifting to Jacob across the table; Jacob very still, watching her", "images/cg/ep3/d31_j4_colpo.webp")
+    n "Her ball is still on the lip. A child could pot it. A child with their eyes shut."
+    jacob "Go on, then."
+    pause 1.0
+    menu:
+        sp "I can't miss this. Unless I want to."
+        "Pot it.":
+            $ segna("jacob_2_imbucata")
+            $ interest("ex", 1, "Sara beat Jacob at pool.")
+            n "She barely touches it. It drops."
+            if _jacob_scommessa:
+                $ via_cg()
+                $ cg("Jacob at the bar solemnly drinking a bright pink alcohol-free cocktail with a pink paper umbrella in it, little finger raised; Sara on a stool laughing into her hand", "images/cg/ep3/d31_j5_ombrellino.webp")
+                n "He goes behind the bar and makes it himself: grenadine, lemonade, a cherry, the umbrella. He drinks it standing up, little finger raised, without blinking."
+                jacob "It's very good. Don't tell anyone it's very good."
+                s "I'm telling everyone."
+            else:
+                jacob "Fine. Fine. You've grown up. It's horrible."
+        "Miss it. Badly.":
+            $ segna("jacob_2_sbagliata")
+            n "She hits it with the edge of the cue. The white goes off somewhere on its own. Her ball doesn't even move."
+            if _jacob_scommessa:
+                $ interest("ex", 2, "Sara missed on purpose and chose the dance.")
+                $ corruption(1, "Sara lost to Jacob on purpose to dance with him.")
+                n "Jacob looks at the ball on the lip. Then at her. He doesn't say anything. He just pots the black, very gently."
+                $ via_cg()
+                $ cg("Jacob and Sara slow dancing in the empty club beside the glowing jukebox, chairs upside down on the tables around them, her hand on his shoulder, a careful distance between them", "images/cg/ep3/d31_j6_lento.webp")
+                $ suono("jukebox")
+                n "The jukebox plays the only song it knows. He holds her the way you'd hold something you'd already dropped once."
+                n "She doesn't stand on his shoes. She doesn't need to any more."
+                jacob "You missed that on purpose."
+                n "He doesn't say it. She can see him not saying it, all the way through the song."
+            else:
+                jacob "That was the worst shot I've ever seen. In my life. In anyone's life."
+                s "I was aiming for the lamp."
+                n "He pots the black and doesn't gloat, which is new."
+    $ via_cg()
+    $ cg("Sara and Jacob sitting side by side on the edge of the pool table with their cues across their knees, talking quietly under the low lamp", "images/cg/ep3/d31_j7_bordo_tavolo.webp")
+    jacob "I'm not trying to get back the girl with the holdall, you know."
+    s "Good. She's not coming back."
+    jacob "I know. I've met the new one. I like her better at pool."
+    sp "He cheated on me. I know that. I also know he's making me laugh."
+    n "Both things sit in the room with them, and neither of them gets up to leave."
+    $ via_cg()
+    return True
+
+label jacob_incontro_2_saluto:
+    $ cg("Jacob holding the door of his closed club open for Sara, the street light outside, the bar lights going off behind him", "images/cg/ep2/jacob1_08_uscita.webp")
+    $ suono("serranda")
+    jacob "Same time next week? I'll practise."
+    s "Practise losing."
+    $ via_cg()
+    $ vai("strada", "On the way home — 11 p.m.")
+    $ cg("Sara walking home alone under the street lamps with her hands in her coat pockets, a small private smile", "images/cg/ep3/d31_j8_ritorno.webp")
+    n "She walks home the long way, past shop windows with nothing in them."
+    sp "I'm not the girl with the holdall. Nobody's asking me to go back to anything."
+    sp "It was just a good evening. In this life. The one I've got now."
+    $ via_cg()
+    return
