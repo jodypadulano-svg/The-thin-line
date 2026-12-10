@@ -226,6 +226,8 @@ label telefono_minuti_sessione(inizio, fine, uscita="Put the phone down"):
     $ telefono_minuti_fine = giorno * 1440 + fine
     $ telefono_minuti_uscita = uscita
     $ telefono_minuti_chiudi = False
+    $ casa_scritti = []
+    $ aggiorna_josh(giorno)
     $ _telefono_importa_coda()
     $ chiudi_scadute()
     $ _telefono_silenzi()
@@ -238,6 +240,8 @@ label telefono_minuti_sessione(inizio, fine, uscita="Put the phone down"):
         if _azione_minuti[0] == "aspetta":
             $ telefono_minuti_ora = _telefono_prossimo_minuto()
             $ _telefono_notifica_minuti()
+        elif _azione_minuti[0] == "casa":
+            call telefono_casa(_azione_minuti[1])
         else:
             call telefono_minuti_conversazione(_azione_minuti[1])
     label .fine:

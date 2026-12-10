@@ -95,6 +95,7 @@ label ep2_d18_annulla_pranzo:
 label ep2_d18_avvisa_josh:
     $ segna("ep2_d18_josh_avvisato")
     $ cg("Sara rereads Josh's reply beside the bus window", "images/cg/ep2/d18_autobus_avvisa_josh.webp")
+    $ aggiorna_josh(17)
     $ chat_aperta = "josh"
     show screen telefono_chat("josh")
     n "On the bus, she opens [nome_compagno]'s chat."
@@ -639,6 +640,7 @@ label ep2_d18_howard:
     if fatto("ep2_d18_josh_avvisato"):
         n "[nome_compagno] said nine. The flat will be dark for another three hours."
     else:
+        $ aggiorna_josh(17)
         $ chat_aperta = "josh"
         show screen telefono_chat("josh")
         $ msg("josh", "Daniel's got me redoing Harrow. Back around nine. Sorry. Eat without me")

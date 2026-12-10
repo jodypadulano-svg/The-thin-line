@@ -66,12 +66,14 @@ label ep1_d9_lavoro:
         sp "How do I answer?"
         "Something sweet.":
             $ interest("josh", 1, "A sweet message in the middle of a long day.")
+            $ segna("ep1_d9_risposta_josh", "dolce")
             n "{i}Poor love. I'll keep the bed warm. Eat something that isn't from a machine.{/i}"
             $ suono("notifica")
             n "The answer is a single heart and a photo of a sad vending-machine sandwich."
             sp "Idiot. My idiot."
         "Let him know she's annoyed.":
             $ interest("josh", -1, "Sara let her irritation show.")
+            $ segna("ep1_d9_risposta_josh", "irritata")
             n "{i}Again? It's the second time this month. Does Daniel know you have a life?{/i}"
             $ suono("notifica")
             n "The answer takes twenty minutes to arrive: {i}I know. I'm sorry. It's not up to me.{/i}"

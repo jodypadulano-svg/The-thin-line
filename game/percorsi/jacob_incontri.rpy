@@ -245,7 +245,7 @@ label jacob_incontro_2:
     return True
 
 label jacob_incontro_2_saluto:
-    $ cg("Jacob holding the door of his closed club open for Sara, the street light outside, the bar lights going off behind him", "images/cg/ep2/jacob1_08_uscita.webp")
+    $ cg("Jacob alone in the doorway of his closed club, holding the door open and smiling", "images/cg/ep3/d31_jacob_porta.webp")
     $ suono("serranda")
     jacob "Same time next week? I'll practise."
     s "Practise losing."

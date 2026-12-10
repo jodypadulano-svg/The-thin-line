@@ -42,13 +42,15 @@ init python:
         ## Joanie: due confidenze, poi «That's everything.» (niente «One more…»).
         "amica": [_D24_TIENI, "Jacob wrote.", "Lunch with Darius.", "«That's everything.»"],
         ## Darius: pagine, gli chiede di lui, torna in tempo (prima del congedo), abbraccio.
-        "amico": [_D24_DAI, "Ask him about himself.", _D24_TORNA, "Hug him goodbye."],
+        "amico": [_D24_DAI, "Ask him about himself.", _D24_TORNA, "Hug him goodbye.", "«I was out with Darius.»"],
+        ## Come sopra, ma a Josh dice di essere stata da Joanie.
+        "amico_bugia": [_D24_DAI, "Ask him about himself.", _D24_TORNA, "Hug him goodbye.", _D24_SCUSA_J],
         ## Howard: coperta, braccio, finto sonno; resta di più.
         "howard": [_D24_TIENI, "Share the blanket.", "Let it be.", "Let him sleep.", _D24_RESTA, _D24_SCUSA_J],
     }
     D24_APPUNTAMENTO = {"romanzo": None, "jacob_pieno": "ex", "jacob_breve": "ex", "jacob_fastidio": "ex",
                         "simon": "simon", "simon_rifiuta": "simon", "daniel_pieno": "daniel", "daniel_difende": "daniel",
-                        "amica": "amica", "amico": "amico", "howard": "howard"}
+                        "amica": "amica", "amico": "amico", "amico_bugia": "amico", "howard": "howard"}
     D24_TIRI = {"jacob_pieno": {"howard": True, "mark": True}, "jacob_breve": {"howard": True, "mark": True}}
     D24_CORRUPTION = {"daniel_pieno": 49, "daniel_difende": 39}
     D24_DANIEL = {"daniel_pieno": 30, "daniel_difende": 24}
@@ -64,7 +66,8 @@ init python:
         "daniel_pieno":   (0, 1, 0, 0, 17, 0, 0, 2, 0, 2),
         "daniel_difende": (0, 1, 0, 0, 2, 0, 1, 1, 0, 0),
         "amica":          (0, 1, 0, 0, 0, 2, 0, 1, 0, 0),
-        "amico":          (0, 5, 0, 0, 0, 0, 0, 1, 0, 0),
+        "amico":          (0, 5, 0, 0, 0, 0, 0, 0, 0, 0),
+        "amico_bugia":    (0, 5, 0, 0, 0, 0, 0, 1, 0, 0),
         "howard":         (0, 1, 5, 0, 0, 0, 0, 1, 0, 2),
     }
 
@@ -76,7 +79,7 @@ init python:
 testsuite giorno24:
     testcase bivi:
         parameter ramo = ["romanzo", "jacob_pieno", "jacob_breve", "jacob_fastidio", "simon", "simon_rifiuta",
-                          "daniel_pieno", "daniel_difende", "amica", "amico", "howard"]
+                          "daniel_pieno", "daniel_difende", "amica", "amico", "amico_bugia", "howard"]
         $ debug_azzera_stato()
         $ _d24_scelte = list(D24_SCELTE[ramo])
         $ _test_menu_giorno15(_d24_scelte)
@@ -115,8 +118,10 @@ testsuite giorno24:
         assert eval tuple(b - a for a, b in zip(_d24_prima, _d24_stato())) == D24_ATTESI[ramo]
         assert eval giorno == 24 and not in_retroscena
         assert eval bool(fatto("ep2_d24_romanzo")) == (ramo == "romanzo")
-        assert eval ("ep2_d24_uscita" in segreti) == (ramo != "romanzo")
-        assert eval bool(fatto("ep2_d24_darius_pagine")) == (ramo in ("jacob_pieno", "amico"))
+        assert eval ("ep2_d24_uscita" in segreti) == (ramo not in ("romanzo", "amico"))
+        assert eval bool(fatto("ep2_d24_darius_uscita")) == ramo.startswith("amico")
+        assert eval bool(fatto("ep2_d24_darius_bugia")) == (ramo == "amico_bugia")
+        assert eval bool(fatto("ep2_d24_darius_pagine")) == (ramo in ("jacob_pieno", "amico", "amico_bugia"))
         assert eval bool(fatto("jacob_incontro_1")) == ramo.startswith("jacob")
         assert eval bool(fatto("jacob_1_rivalutato")) == (ramo in ("jacob_pieno", "jacob_fastidio"))
         assert eval bool(fatto("ep2_d24_joanie_copre")) == (ramo == "jacob_pieno")

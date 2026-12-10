@@ -244,8 +244,12 @@ label ep2_d24_uscita:
                 pass
     $ via_cg()
 
-    $ corruption(1, "Sara went out on Wednesday and kept it to herself.")
-    $ segreto("ep2_d24_uscita", "Wednesday the 24th: out with {} while {} played D&D.".format(nome_percorso(percorso(_contatto)), nome_compagno), sospetto=0)
+    ## Darius (Jody, 09/12): l'uscita in sé non è un segreto, lo decide Sara al rientro.
+    if _contatto == "amico":
+        $ segna("ep2_d24_darius_uscita")
+    else:
+        $ corruption(1, "Sara went out on Wednesday and kept it to herself.")
+        $ segreto("ep2_d24_uscita", "Wednesday the 24th: out with {} while {} played D&D.".format(nome_percorso(percorso(_contatto)), nome_compagno), sospetto=0)
 
     ## N-056: con Daniel Sara ha già indossato l'abito verde prima che Howard possa vederla.
     if _contatto != "howard":
@@ -765,7 +769,9 @@ label ep2_d24_notte:
         $ suspicion(3, "Howard mentioned that Sara went out.")
         c "And Howard was on the landing. Said you went out. All dressed up, he said."
 
-    if fatto("ep2_d24_tardi") or fatto("ep2_d24_mark_parla") or fatto("ep2_d24_howard_dice"):
+    if ep2_d24_appuntamento == "amico":
+        call ep2_d24_darius_alibi
+    elif fatto("ep2_d24_tardi") or fatto("ep2_d24_mark_parla") or fatto("ep2_d24_howard_dice"):
         menu:
             sp "Say something. Something boring."
             "«I was at Joanie's.»":
@@ -781,4 +787,31 @@ label ep2_d24_notte:
                 s "That's why I didn't."
         n "He nods, and yawns, and starts telling her about the dwarf. She laughs in the right places. Some of them she means."
     $ via_cg()
+    return
+
+
+## --- Notte · dopo Darius: la verità o l'alibi di Joanie (Jody, 09/12) -----------------------
+## Verità: nessun effetto. Bugia: Corruption +1 e il segreto; Josh lo scopre il 32.
+
+label ep2_d24_darius_alibi:
+    if not (fatto("ep2_d24_tardi") or fatto("ep2_d24_mark_parla") or fatto("ep2_d24_howard_dice")):
+        c "How about you? What did you get up to?"
+    menu:
+        sp "It was only Darius. So why am I choosing my words?"
+        "«I was out with Darius.»":
+            $ segna("ep2_d24_darius_verita")
+            s "I was out with Darius. Biscuits, and then the long way home."
+            c "Did he talk to strangers?"
+            s "Only the barista."
+            n "[nome_compagno] laughs, and goes straight back to the dwarf. It took four seconds. Nothing happened."
+        "«I was at Joanie's.»":
+            $ segna("ep2_d24_darius_bugia")
+            $ segna("ep2_d24_scusa_joanie")
+            $ corruption(1, "Sara lied about her evening with Darius.")
+            $ segreto("ep2_d24_uscita", "Wednesday the 24th: out with Darius while {} played D&D.".format(nome_compagno), sospetto=0)
+            s "I was at Joanie's. She's having a crisis about a bathroom tile."
+            if ep2_d24_coperta:
+                n "Somewhere across town, Joanie's phone is ready to confirm it. With exclamation marks."
+            c "A tile crisis. Right."
+            n "He nods, and yawns, and starts telling her about the dwarf. She laughs in the right places. Some of them she means."
     return

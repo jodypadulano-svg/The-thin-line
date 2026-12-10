@@ -293,7 +293,7 @@ label ep3_d31_uscita:
             call ep3_d31_daniel_abito
     $ vai("camera", "Home — 7:30 p.m.")
     $ musica("notte")
-    $ cg("Sara in front of the bedroom mirror putting in an earring, dressed to go out, phone on the dresser", "images/cg/ep2/d24_g1_specchio.webp")
+    $ cg("Close-up of Sara in the bedroom mirror fastening a small gold earring, her eyes lowered, a private smile", "images/cg/ep3/d31_orecchino.webp")
     if _primo:
         n "Earrings. Not the good ones. Then the good ones."
     else:
@@ -318,8 +318,12 @@ label ep3_d31_uscita:
                 pass
     $ via_cg()
 
-    $ corruption(1, "Sara went out on Wednesday and kept it to herself.")
-    $ segreto("ep3_d31_uscita", "Wednesday the 31st: out with {} while {} played D&D.".format(nome_percorso(percorso(_contatto)), nome_compagno), sospetto=0)
+    ## Darius (Jody, 09/12): l'uscita in sé non è un segreto, lo decide Sara al rientro.
+    if _contatto == "amico":
+        $ segna("ep3_d31_darius_uscita")
+    else:
+        $ corruption(1, "Sara went out on Wednesday and kept it to herself.")
+        $ segreto("ep3_d31_uscita", "Wednesday the 31st: out with {} while {} played D&D.".format(nome_percorso(percorso(_contatto)), nome_compagno), sospetto=0)
 
     if _contatto != "howard":
         if ep2_d24_tiro("howard", 0.5):
@@ -357,7 +361,7 @@ label ep3_d31_daniel_abito:
 
 label ep3_d31_howard_vede:
     $ vai("pianerottolo", "The landing — 7:40 p.m.")
-    $ cg("Howard in his doorway in his cardigan, watching Sara come out dressed for the evening, his eyes going from her shoes to her face", "images/cg/ep2/d24_g2_howard_vede.webp")
+    $ cg("Howard alone at his half-open green door in his cardigan, peering down with a polite little smile", "images/cg/ep3/d31_howard_spia.webp")
     n "Howard's door is open a hand's width. Then two."
     if valore_interest("howard") >= 5:
         $ segna("ep3_d31_howard_tace")
@@ -390,7 +394,7 @@ label ep3_d31_notte:
         return
 
     if fatto("ep3_d31_tardi"):
-        $ cg("Josh on the sofa in the dark with only the TV light, turning as Sara comes in late with her coat still on", "images/cg/ep2/d24_h2_tardi.webp")
+        $ cg("Josh alone on the sofa in the dark, turning towards the front door", "images/cg/ep3/d31_tardi_josh.webp")
         n "The light's on. [nome_compagno] is on the sofa with the television muted, and he turns before she's closed the door."
         c "Hey. Again I got back and you weren't here."
         $ suspicion(2, "Sara came home after him.")
@@ -409,7 +413,9 @@ label ep3_d31_notte:
         $ suspicion(3, "Howard mentioned that Sara went out.")
         c "And Howard was on the landing. Said you went out on Wednesday again. All dressed up."
 
-    if fatto("ep3_d31_tardi") or fatto("ep3_d31_mark_parla") or fatto("ep3_d31_howard_dice"):
+    if ep2_d31_appuntamento == "amico":
+        call ep3_d31_darius_alibi
+    elif fatto("ep3_d31_tardi") or fatto("ep3_d31_mark_parla") or fatto("ep3_d31_howard_dice"):
         menu:
             sp "Say something. Something boring."
             "«I was at Joanie's.»":
@@ -425,6 +431,36 @@ label ep3_d31_notte:
                 s "Maybe it's Wednesdays."
         n "He nods. He takes a little longer to start talking about the game than last week."
     $ via_cg()
+    return
+
+## Dopo Darius: la verità (nessun effetto) o l'alibi di Joanie (Corruption +1 e segreto), come il 24.
+label ep3_d31_darius_alibi:
+    if not (fatto("ep3_d31_tardi") or fatto("ep3_d31_mark_parla") or fatto("ep3_d31_howard_dice")):
+        c "How about you? Good night?"
+    menu:
+        sp "It was only Darius. I could just say so."
+        "«I was out with Darius.»":
+            $ segna("ep3_d31_darius_verita")
+            if fatto("ep3_d31_secondo") == "amico":
+                s "I was out with Darius. Old posters in a gallery, and free wine in plastic cups."
+            else:
+                s "I was out with Darius. Biscuits, and then the long way home."
+            c "Did he behave?"
+            s "He never behaves."
+            n "[nome_compagno] grins, and yawns. That's all. That's the whole conversation."
+        "«I was at Joanie's.»":
+            $ segna("ep3_d31_darius_bugia")
+            $ segna("ep3_d31_scusa_joanie")
+            $ corruption(1, "Sara lied about her evening with Darius.")
+            $ segreto("ep3_d31_uscita", "Wednesday the 31st: out with Darius while {} played D&D.".format(nome_compagno), sospetto=0)
+            if fatto("ep2_d24_scusa_joanie"):
+                s "I was at Joanie's. The tile crisis has spread to the kitchen."
+            else:
+                s "I was at Joanie's. She's having a crisis about a bathroom tile."
+            if ep3_d31_coperta:
+                n "Somewhere across town, Joanie's phone is ready to confirm it. With exclamation marks."
+            c "The tiles. Right."
+            n "He nods. It takes him a second longer than it should."
     return
 
 label ep3_d31_racconto_josh:

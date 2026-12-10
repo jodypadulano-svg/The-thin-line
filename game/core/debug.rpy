@@ -484,6 +484,36 @@ label debug_d30:
     return
 
 
+## Dalla console: jump debug_d32
+## Giorno 32, in lavorazione: le due scene della checklist.
+label debug_d32:
+    $ debug_azzera_stato()
+    python:
+        episodio = 3
+        giorno = 32
+        for _k, _v in (("amica", 20), ("amico", 20), ("daniel", 55)):
+            percorso(_k).incontrato = True
+            percorso(_k).interest = _v
+    menu:
+        "Day 32 — What happened on the Wednesdays?"
+        "Darius: lied on the 24th":
+            $ ep2_d24_appuntamento = "amico"
+            $ segna("ep2_d24_darius_bugia")
+        "Darius: lied both times":
+            $ ep2_d24_appuntamento = "amico"
+            $ ep2_d31_appuntamento = "amico"
+            $ segna("ep2_d24_darius_bugia")
+            $ segna("ep3_d31_darius_bugia")
+        "Daniel: kiss on the 31st":
+            $ ep2_d24_appuntamento = "daniel"
+            $ ep2_d31_appuntamento = "daniel"
+            $ segna("ep3_d31_bacio_daniel")
+    call ep3_d32_darius_confronto
+    call ep3_d32_joanie_bacio
+    $ renpy.notify("DEBUG: fine del giorno 32")
+    return
+
+
 ## Dalla console: jump debug_d31
 ## Giorno 31 da solo: un appuntamento a scelta, primo o secondo.
 label debug_d31:

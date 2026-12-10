@@ -408,6 +408,8 @@ init -5 python:
             return "Sara"
         if chi == "josh":
             return store.nome_compagno
+        if chi in NOMI_CASA:
+            return NOMI_CASA[chi]
         return nome_percorso(percorso(chi))
 
 
@@ -806,6 +808,9 @@ screen telefono():
                     draggable True
                     vbox:
                         xfill True
+                        ## Le chat di casa solo nelle sessioni a minuti (Jody, 10/12): vedi telefono_casa.rpy.
+                        if telefono_minuti_attivo() and "josh" in contatti_casa():
+                            use tel_riga_casa("josh")
                         for k in contatti():
                             $ stato = telefono_minuti_stato(k) if telefono_minuti_attivo() else stato_contatto(k)
                             $ attesa = coda_chat.get(k)
@@ -854,6 +859,9 @@ screen telefono():
                                     elif stato in ("nuovo", "aperto"):
                                         text "›" style "tel_testo" size 30 color "#a08a93" yalign 0.5
                             add Solid("#e2cfc8") xysize (410, 1) xpos 110
+                        if telefono_minuti_attivo():
+                            for k in contatti_casa()[1:]:
+                                use tel_riga_casa(k)
             fixed:
                 xysize (530, 88)
                 add (TEL + "piede_rubrica.png")
@@ -894,7 +902,8 @@ init python:
 screen telefono_chat(k):
     zorder 40
     $ log = chat_log.get(k, [])
-    $ inizio = max(0, len(log) - 30)
+    ## Il journal di Josh si legge tutto, fino al giorno 1.
+    $ inizio = 0 if k == "josh" else max(0, len(log) - 30)
     $ scelte_h = tel_altezza_scelte()
     frame:
         xpos 1330 yalign 0.5
@@ -902,7 +911,7 @@ screen telefono_chat(k):
         padding (15, 20)
         background (TEL + "cornice.png")
         vbox:
-            use tel_testata(nome_mittente(k), "typing…" if tel_scrive == k else ("online" if telefono_minuti_attivo() and _telefono_orario_adatto(k, telefono_minuti_ora) else None), k)
+            use tel_testata(nome_mittente(k), "typing…" if tel_scrive == k else ("online" if telefono_minuti_attivo() and k != "josh" and _telefono_orario_adatto(k, telefono_minuti_ora) else None), k)
             frame:
                 xysize (530, 786)
                 padding (14, 10, 14, 6)
@@ -939,7 +948,8 @@ screen telefono_chat(k):
                                         text nome_mittente(chi) style "tel_piccolo" color "#3f6fa8"
                                     if immagine and renpy.loadable(immagine):
                                         add Transform(immagine, xysize=(364, 208), fit="contain")
-                                    text testo style "tel_testo"
+                                    if testo:
+                                        text testo style "tel_testo"
                                     if minuto is not None or chi == "sara":
                                         hbox:
                                             xalign 1.0

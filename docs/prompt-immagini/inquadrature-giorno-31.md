@@ -1,7 +1,7 @@
 # Inquadrature del giorno 31 — «Called Shot»
 
 Decisioni: [registro](../decisioni.md), «Giorno 31 · Scheda approvata» (09/12); [scheda](../narrative/giorno31-scheda-2026-12-09.md). Codice: `game/episodio3/ep3_giorno31.rpy`, `game/percorsi/secondi_appuntamenti.rpy`, `game/percorsi/jacob_incontri.rpy` (`jacob_incontro_2`), `game/percorsi/inchiesta_caselle.rpy` (enoteca, biglietto), `game/percorsi/palestra_sessioni.rpy` (gambe, goblet squat).
-**52 CG. Fatte: 52/52.** **Le genera Jody con Mage o Imagen (08/12), non in locale:** Claude passa prompt e riferimenti, una CG alla volta; le approvate vanno in `game/images/cg/ep3/`. Ogni giocata ne vede solo una parte (rami alternativi: A2 dedica/attacco, P1–P2 con pagine / P3–P4 senza, un solo secondo appuntamento, G3 o G4–G5).
+**54 CG. Fatte: 54/54** (le 2 nuove sono per la continuità degli abiti, AB1–AB2). **Le genera Jody con Mage o Imagen (08/12), non in locale:** Claude passa prompt e riferimenti, una CG alla volta; le approvate vanno in `game/images/cg/ep3/`. Ogni giocata ne vede solo una parte (rami alternativi: A2 dedica/attacco, P1–P2 con pagine / P3–P4 senza, un solo secondo appuntamento, G3 o G4–G5).
 **Non da rifare:** le CG riusate dal giorno 24 (`images/cg/ep2/d24_*`, `jacob1_08_uscita`) per il primo appuntamento, la routine di rientro e Josh che esce. In più i **video** `images/video/ep3/d31_lento_jacob.webm` (il lento con Jacob, 15 s, 480p: sostituisce la CG J6, Jody 10/12), `images/video/ep3/d31_bacio_daniel.webm` (il bacio a Daniel, 40 s, 480p: sostituisce le CG D7 e D8, Jody 09/12) e `images/video/ep3/d31_daniel_sguardi.webm` (descritto in [prompt-audio.md](../prompt-audio.md)).
 
 Ordine di lavoro: M1–M3, Q1–Q4, P1–P4, G1–G5, F1, H1, D0–D6 (Daniel; D5 è il momento-chiave, il bacio è un video), J1–J8, S1–S4, R1–R3, C1–C4, O1–O5.
@@ -107,6 +107,8 @@ Tutti gli altri (Barbara, Darius, Daniel, Howard, Jacob, Joanie, Simon, Josh) ha
 | ✅ | `d31_o4c_camera.webp` | **Solo con Interest Howard > 50, Corruption > 50 e Complesso già attivo:** nella camera di Howard, luce di lampada, i due siedono fianco a fianco sul bordo del letto e parlano piano, Sara rilassata e sorridente | O1, Howard, Sara |
 | ✅ | `d31_o4e_tardi.webp` | **Solo nel ramo della camera:** Sara, seduta sul bordo del letto, vede l'orologio sul comodino e capisce che è tardissimo, una mano sulla bocca, occhi spalancati; Howard accanto, dolcemente sorpreso | O4c, Howard, Sara |
 | ✅ | `d31_o5_porta.webp` | Howard accompagna Sara sul pianerottolo dalla porta, la luce delle candele alle spalle, la cravatta allentata | `pianerottolo.webp`, O1, Howard, Sara |
+| ✅ | `d31_orecchino.webp` | Primo piano di Sara che si mette un orecchino, nessun vestito visibile: vale per ogni appuntamento | `ep2/d24_g1_specchio.webp`, Sara |
+| ✅ | `d31_howard_spia.webp` | Howard, da solo, sbircia dalla porta verde socchiusa (Sara fuori campo): vale per ogni appuntamento | `ep2/d24_g2_howard_vede.webp`, Howard |
 
 ## Prompt
 
@@ -265,3 +267,13 @@ Tutti gli altri (Barbara, Darius, Daniel, Howard, Jacob, Joanie, Simon, Josh) ha
 
 ### O5 · `d31_o5_porta.webp`
 > The landing from the first image, night, warm ceiling lamp. The door of Howard's flat stands open with a candle-lit warm glow behind it. Howard, in his cardigan with the tie now loosened, stands at his door seeing Sara out, a soft sad-happy smile. Sara in her plum knit dress, her coat over one arm and the brown shoulder bag, turns on the landing to say goodnight, kind and a little tired. The old man and the young woman are exactly the same height. Exactly two people.
+
+## Abiti coerenti (checklist del giorno 32, 10/12/2026)
+
+La sera del 31 riusa CG del 24 con l'abito verde. Invece di una variante per abito (sarebbero 20), immagini in cui il vestito non si vede (idea di Jody, 10/12). Due CG nuove (AB1, AB2) e due ritagli di CG esistenti: `ep3/d31_tardi_josh.webp` (da `ep2/d24_h2_tardi`, solo Josh) e `ep3/d31_jacob_porta.webp` (da `ep2/jacob1_08_uscita`, solo Jacob).
+
+### AB1 · `d31_orecchino.webp`
+> Use the first image only for the bedroom, the warm evening lamplight and the watercolor style. Tight close-up of the young woman's face in three-quarter profile, seen in the bedroom mirror: the freckled woman with wavy chestnut-brown hair from the character sheet. Her head is tilted, her hair tucked back behind one ear, and the slender fingers of both hands are fastening a small gold earring. Her eyes are lowered, with a small, private, excited smile. The frame cuts at the base of her neck: no shoulders, no neckline, no clothing visible. The bedroom lamp glows softly out of focus behind her. Only one person.
+
+### AB2 · `d31_howard_spia.webp`
+> The landing from the first image, same green door, warm ceiling light, evening. Medium close shot of the half-open green door: Howard stands just inside it, one hand on the edge of the door, peering out. His eyes look down towards someone's shoes just outside the frame, with a polite little smile that lasts a bit too long. Nobody else is visible: the person he is watching is out of frame. Exactly one person.

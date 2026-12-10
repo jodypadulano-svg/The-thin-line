@@ -1,0 +1,37 @@
+# Chat di Josh — giorni 1–31
+
+**Approvata da Jody il 10/12/2026**, da applicare nel codice. Non interattiva, uguale per tutti, visibile dal giorno 14. S = Sara, J = Josh (`[nome_compagno]`). «Già nel gioco» = messaggio esistente, da mostrare qui com'è.
+
+| Giorno | Chat |
+|---|---|
+| 1 lun | S: I'm so sorry. I was clearing space and I deleted our whole chat. All of it. · J: Even the goat? · S: Especially the goat. |
+| 2 mar | S: Joanie's dragging me to the gym tonight. If I don't come back, she gets my plants. · J: We don't have plants. · S: Then she gets nothing. |
+| 3 mer | S: What do I wear to meet your boss? · J: Anything. You'd look good in a curtain. · S: We've got blinds. |
+| 4 gio | Già nel gioco (`chat_josh_d4`, con le risposte del giocatore) |
+| 5 ven | S: [foto della patente] · J: NO. · J: You are an angel. A saint. Lunch? My office is ten minutes from yours. I'll buy you the bad coffee from the machine. (già nel gioco, come narrazione) |
+| 6 sab | S: Gone shopping. You were diagonal. I didn't want to disturb the geometry. · J: I'm awake. Is there bread? · S: There will be. |
+| 7 dom | — |
+| 8 lun | J: Daniel smiled at me in the lift. Should I be worried? · S: Check your pockets. |
+| 9 mar | J: Bad news. Daniel's put me on until nine… (già nel gioco, con la risposta del giocatore) |
+| 10 mer | S: Any news of my keys? · J: Your doorman is investigating. |
+| 11 gio | J: Daniel strikes again. An hour late, maybe more… (già nel gioco) |
+| 12 ven | J: Daniel wants the big contract signed before his party tomorrow… (già nel gioco) |
+| 13 sab | S: Joanie's put me in six dresses. · J: Did you get one? · S: I got one. You'll see. |
+| 14 dom | — |
+| 15 lun | S: Barbara's spread my article across the whole meeting table. I'm being very normal about it. · J: Are you? · S: No. |
+| 16 mar | S: If Joanie gets there before me tonight, hide the good wine. · J: Already hidden. She knows where. |
+| 17 mer | S: They took my photo for the website. I didn't smile. · J: Did they get your good side? · S: Which one's my good side? · J: Yes. |
+| 18 gio | J: …Back around nine… (già nel gioco, due versioni) |
+| 19 ven | S: I've read Magnus's email four times. It still says ten o'clock. · J: Try a fifth. It might say eleven. |
+| 20 sab | S: He didn't say yes. · J: Did he say no? · S: He let me have the chair by the window. · J: I'll paint a chair on the shield. |
+| 21 dom | J: There's a gryphon. I need you to know there's a gryphon. · S: Don't let it out. |
+| 22 lun | S: How's your Monday? · J: I'll tell you tonight. |
+| 23 mar | J: Mark wants to know my dwarf's shoe size. I think he's taking this seriously. · S: What did you say? · J: Wide. |
+| 24 mer | J: Eight hours to the dwarf. · S: Biscuits? · J: Two packets. |
+| 25 gio | S: Proof day. If I stop answering, I'm under the commas. · J: I'll send Howard with a shovel. |
+| 26 ven | S: Any word from your dad? · J: No. That's how I know he's nervous. How's your day? · S: Quiet. |
+| 27 sab | S: Two bottles of wine, same price. Help. · J: The one with the animal on it. · S: They've both got an animal on it. |
+| 28 dom | — |
+| 29 lun | S: Jessica says I've got a Sunday face. · J: What's a Sunday face? · S: Like somebody's fed me. |
+| 30 mar | J: Outside. Double-parked. Come down before I'm a parking ticket. · S: Two minutes. |
+| 31 mer | J: Do clerics wear hats? · S: You're asking the wrong girl. · J: I'm asking the only girl. |
