@@ -228,7 +228,7 @@ label ep2_d26_howard_ragu:
 label ep2_d26_howard_tende:
     $ vai("casa_howard", "Howard's flat — 5:50 p.m.")
     $ ambiente("tv_howard")
-    $ cg("Sara on a chair in Howard's living room hanging new pale curtains at the window, a potted plant on the sill, Howard below holding the fabric up to her", "images/cg/ep2/d26_c2_tende.webp")
+    $ cg("Sara on a chair in Howard's living room hanging new pale curtains at the window, a potted plant on the sill, Howard below holding the fabric up to her", "images/cg/ep3/d32_howard_tende.webp" if giorno >= 32 else "images/cg/ep2/d26_c2_tende.webp")
     n "The curtains are new and still creased from the packet. There's a plant on the sill that wasn't there last time, and a shelf leaning against the wall, waiting for someone to decide where it goes."
     ho "You choose. I'd only get it wrong. I've been getting it wrong for thirty years."
     n "So she chooses. The curtains go up. The plant moves twice. The shelf goes over the armchair, where the afternoon light will be."

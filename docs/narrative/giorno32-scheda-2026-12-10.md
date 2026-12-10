@@ -153,7 +153,7 @@ Al caffè di fronte alla redazione. `ep3_d32_daniel_brindisi`, nessun punteggio.
 **Con Jacob in rubrica e percorso aperto:**
 - n "Sara's phone buzzes against her plate. Jacob."
 - *(foto: una striscia di fototessere, quattro scatti, loro due più giovani schiacciati nella cabina)*
-- Jacob: "Found this in an old jacket. Third one down, you're telling me I blinked."
+- Jacob: "Found this in an old jacket. Third one along, you're telling me I blinked."
 - n "She was wearing his hat. She'd forgotten he ever owned a hat."
 - menu, sp "I look so pleased with myself."
   - **«You blinked in all four.»** Jacob +1
@@ -365,7 +365,7 @@ Totale: **20 nuove**. Riusate: `d25_a1_colazione` (senza bugie), `d9_04_howard_p
 
 ## Adattamenti nel codice (da confermare da Jody)
 
-- **Tazze di Howard:** senza la torta del 26 la riga diventa «Nobody's had coffee out of them yet.»
-- **Uscita con Joanie il 31, se era la prima:** «something real» lo dice solo al secondo appuntamento; qui Sara dice «You said more next week. I didn't need the week.»
-- **Telefonata a Joanie:** la didascalia di scena è diventata n «Sara sits on the bed with the door closed. In the kitchen [nome_compagno] is washing up with the radio on.»
-- **Jacob:** dopo l'uscita del 31, se Daniel non chiama e Sara pranza con Jessica, il messaggio non arriva.
+- **Tazze di Howard:** senza la torta del 26 la riga diventa «Nobody's had coffee out of them yet.» **[CONFERMATO da Jody 11/12]**
+- **Uscita con Joanie il 31, se era la prima:** «something real» lo dice solo al secondo appuntamento; qui Sara dice «You said more next week. I didn't need the week.» **[CONFERMATO da Jody 11/12]**
+- **Telefonata a Joanie:** la didascalia di scena è diventata n «Sara sits on the bed with the door closed. In the kitchen [nome_compagno] is washing up with the radio on.» **[CONFERMATO da Jody 11/12]**
+- **Jacob:** dopo l'uscita del 31, se Daniel non chiama e Sara pranza con Jessica, il messaggio non arriva. **[CONFERMATO da Jody 11/12]**

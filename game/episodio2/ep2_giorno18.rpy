@@ -687,7 +687,7 @@ label ep2_d18_howard:
 label ep2_d18_howard_tazze:
     $ vai("casa_howard", "Howard's flat — 6:30 p.m.")
     $ ambiente("tv_howard")
-    $ cg("Howard pours coffee into two new white cups; Sara on his sofa with her notebook", "images/cg/ep1/d11_08_tazze_nuove.webp")
+    $ cg("Howard pours coffee into two new white cups; Sara on his sofa with her notebook", "images/cg/ep3/d32_howard_tazze.webp" if giorno >= 32 else "images/cg/ep1/d11_08_tazze_nuove.webp")
     n "The flat is a little tidier than she remembers. By accident, he says. The newspapers have found a corner. The two white cups are on the table, side by side."
     ho "Tell me about your book. I've never known anyone who writes a book."
     n "So she does. Not the terrace. The other parts. When he asks to hear a bit, she reads him a paragraph about the heroine's mother, from her phone."

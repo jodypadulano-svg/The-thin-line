@@ -82,7 +82,7 @@ label ep3_d32_joanie_bacio:
     $ vai("strada", "The café opposite the newsroom — Thursday, lunch")
     $ ambiente("caffe")
     $ musica("casa")
-    $ cg("The café opposite the newsroom at lunchtime: Joanie leaning far across the small window table towards Sara, eyes shining, her sandwich forgotten; Sara looking down at her cup with a smile she's trying to hide")
+    $ cg("The café opposite the newsroom at lunchtime: Joanie leaning far across the small window table towards Sara, eyes shining, her sandwich forgotten; Sara looking down at her cup with a smile she's trying to hide", "images/cg/ep3/d32_e1_joanie_caffe.webp")
     ch "I got you the cheese one. Why have you got a face on?"
     s "I haven't got a face on."
     ch "You've got Daniel's face on. How was it?"
@@ -358,7 +358,7 @@ label ep3_d32_jacob_messaggio:
     n "Sara's phone buzzes against her plate. Jacob."
     $ chat_aperta = "ex"
     show screen telefono_chat("ex")
-    $ msg("ex", "Found this in an old jacket. Third one down, you're telling me I blinked.", immagine="images/cg/ep3/d32_g2_fototessere.webp", premia_avvio=False)
+    $ msg("ex", "Found this in an old jacket. Third one along, you're telling me I blinked.", immagine="images/cg/ep3/d32_g2_fototessere.webp", premia_avvio=False)
     hide screen telefono_chat
     $ chat_aperta = None
     $ cg("A worn strip of four photo-booth pictures: Sara and Jacob in their twenties squashed into the booth, pulling faces, Sara wearing his hat", "images/cg/ep3/d32_g2_fototessere.webp")
@@ -394,7 +394,7 @@ label ep3_d32_howard:
     $ vai("pianerottolo", "The landing — Thursday, 5:45 p.m.")
     $ ambiente(None)
     $ musica("howard")
-    $ cg("Howard at his half-open door on the landing, looking out hopefully in his cardigan", "images/cg/ep1/d9_04_howard_porta.webp")
+    $ cg("Howard at his half-open door on the landing, looking out hopefully in his cardigan", "images/cg/ep3/d32_howard_porta.webp")
     n "Howard's door is open before she reaches the top step."
     if fatto("howard_2_piu_spesso"):
         ho "You did say you'd come by more often. I've been trying not to count the days. It's one."

@@ -1647,6 +1647,17 @@
           "source": "docs/narrative/giorno32-scheda-2026-12-10.md"
         },
         {
+          "fact": "CG del giorno 32 completate (24/24). Dal 32 le scene di Howard con Sara usano le versioni con camicetta crema e jeans (d32_howard_porta, d32_howard_tazze, d32_howard_tende, d32_howard_album); i giorni 9-30 restano con gli originali",
+          "condition": "giorno >= 32 (tazze nel ep2_giorno18, tende nel ep2_giorno26, album nel ep3_giorno30); la porta è nel solo ep3_giorno32",
+          "producer": "day-32",
+          "consumers": [
+            "day-18",
+            "day-26",
+            "day-30"
+          ],
+          "source": "docs/prompt-immagini/inquadrature-giorno-32.md"
+        },
+        {
           "fact": "howard_pigiama = sara / howard (Corruption +1) / rifiutato; sara_pigiama vera nelle prime due; il giocatore sa che l'ha comprato Howard, Sara no",
           "condition": "step 7 della scala: howard_visite >= 6; proposta A solo con Interest Howard e Corruption > 50",
           "producer": "day-32",

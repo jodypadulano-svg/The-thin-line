@@ -4,6 +4,10 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 32 · Immagini completate e adattamenti di testo (Jody, 11/12/2026)
+
+Le 24 CG del 32 sono tutte in `game/images/cg/ep3/` (scheda: [inquadrature-giorno-32](prompt-immagini/inquadrature-giorno-32.md)). **Abiti:** le quattro CG di Howard (porta, tazze, tende, album) sono state rifatte con camicetta crema e jeans; dal giorno 32 il gioco usa le nuove, i giorni precedenti restano con gli originali. **Fototessere di Jacob (G2):** striscia orizzontale, Jacob giovane con i capelli corti (come nei ricordi del 24), non rasato; la chat dice «Third one along». **Adattamenti di testo confermati da Jody:** tazze di Howard senza torta («Nobody's had coffee out of them yet.»); «something real» solo al secondo appuntamento con Joanie; didascalia della telefonata a Joanie; messaggio di Jacob solo se Daniel non chiama e Sara pranza con Jessica. La prima H2 con Sara che indossa il pigiama è tenuta in riserva in `riferimenti/scene/giorno32/`.
+
 ### Giorno 32 · Q&A sulla scaletta (Jody, 10/12/2026)
 
 **Stato: risposte approvate, codice scritto il 10/12 (`ep3_d32`; test `giorno32` passato). Immagini mancanti: segnaposti. Dove contraddicono voci precedenti, valgono queste.** **Scheda con le battute approvata il 10/12:** [giorno32-scheda-2026-12-10.md](narrative/giorno32-scheda-2026-12-10.md).

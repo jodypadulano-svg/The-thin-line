@@ -278,7 +278,7 @@ label ep3_howard_album:
     $ vai("casa_howard", "Howard's flat — Evening")
     $ ambiente("tv_howard")
     $ musica("howard")
-    $ cg("Howard's living room in lamplight: Howard and Sara side by side on his sofa, a heavy old photo album open across both their laps, the new curtains behind them", "images/cg/ep3/howard_album_01_divano.webp")
+    $ cg("Howard's living room in lamplight: Howard and Sara side by side on his sofa, a heavy old photo album open across both their laps, the new curtains behind them", "images/cg/ep3/d32_howard_album.webp" if giorno >= 32 else "images/cg/ep3/howard_album_01_divano.webp")
     if giorno == 30:
         n "He doesn't bring the boxes in. He takes an album out of the top one and sits down on the sofa, patting the cushion next to him."
     else:
