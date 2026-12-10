@@ -116,3 +116,50 @@ testsuite giorno31:
         assert eval fatto("ep3_d31_primo") == ("amico" if ramo == "darius_primo" else False)
         assert eval fatto("ep3_d31_secondo") == {"daniel": "daniel", "jacob": "ex", "joanie": "amica"}.get(ramo, False)
         assert eval josh_suspicion - _d31_susp == (2 if ramo == "daniel" else 0)
+
+label test_cena_howard:
+    call appuntamento2_howard
+    $ segna("test_cena_howard_finita")
+    jump test_cena_howard_fermo
+
+label test_cena_howard_fermo:
+    pause
+    jump test_cena_howard_fermo
+
+## La cena di Howard (Jody, 10/12): i piatti per tutti; «Is there anything else I can do for you?»
+## solo con Interest Howard > 50 e Corruption > 50.
+testsuite cena_howard:
+    testcase piatti_e_scelta:
+        parameter caso = ["sotto_soglia", "corruption_bassa", "senza_complesso", "con_complesso", "rifiuta"]
+        $ debug_azzera_stato()
+        $ episodio = 3
+        $ giorno = 31
+        $ telefono_pilota = _test_telefono_chiudi
+        $ ep3_articolo_taglio = "personale"
+        python:
+            percorso("howard").incontrato = True
+            percorso("howard").interest = 40 if caso == "sotto_soglia" else 60
+            rubrica.append("howard")
+            sara_corruption = 40 if caso == "corruption_bassa" else 60
+            complesso_crocerossina = (caso == "con_complesso")
+        $ _ch_scelte = {
+            "sotto_soglia": ["«To company.»", "«I should get back.»"],
+            "corruption_bassa": ["«To company.»", "«I should get back.»"],
+            "senza_complesso": ["«To company.»", "«Is there anything else I can do for you?»", "«I should get back.»"],
+            "con_complesso": ["«To company.»", "«Is there anything else I can do for you?»", "«I should get back.»"],
+            "rifiuta": ["«To company.»", "«That's the lot. Goodnight, Howard.»", "«I should get back.»"],
+            }[caso]
+        $ _test_menu_giorno15(_ch_scelte)
+        $ _ch_corr = sara_corruption
+        $ _ch_howard = valore_interest("howard")
+        run Jump("test_cena_howard")
+        advance until eval fatto("test_cena_howard_finita") timeout 90.0
+        $ telefono_pilota = None
+        assert eval not _ch_scelte
+        assert eval bool(fatto("howard_2_altro")) == (caso in ("senza_complesso", "con_complesso"))
+        assert eval bool(fatto("howard_2_piu_spesso")) == (caso == "senza_complesso")
+        assert eval bool(fatto("howard_crocerossina_cena")) == (caso == "senza_complesso")
+        assert eval bool(fatto("howard_2_camera")) == (caso == "con_complesso")
+        assert eval complesso_crocerossina == (caso in ("senza_complesso", "con_complesso"))
+        assert eval sara_corruption - _ch_corr == {"senza_complesso": 1, "con_complesso": 2}.get(caso, 0)
+        assert eval valore_interest("howard") - _ch_howard >= {"senza_complesso": 2, "con_complesso": 2}.get(caso, 0)
