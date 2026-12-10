@@ -1576,12 +1576,22 @@
       "id": "day-32",
       "files": [
         "game/episodio3/ep3_giorno32.rpy",
+        "game/episodio3/ep3_giorno29.rpy",
+        "game/percorsi/howard_pigiama.rpy",
+        "game/percorsi/inchiesta_caselle.rpy",
+        "game/core/telefono_casa.rpy",
         "game/test/test_giorno32.rpy",
         "game/core/debug.rpy"
       ],
       "depends_on": [
         "day-24",
-        "day-31"
+        "day-26",
+        "day-28",
+        "day-29",
+        "day-30",
+        "day-31",
+        "inquiry-grid",
+        "phone-engine"
       ],
       "facts": [
         {
@@ -1601,9 +1611,71 @@
             "percorsi di Joanie e Daniel (da sviluppare)"
           ],
           "source": "docs/decisioni.md (Darius, 09/12/2026; checklist del 32, 10/12/2026)"
+        },
+        {
+          "fact": "ep3_d32_ricevimento: Magnus invita Sara e il compagno al ricevimento per Greene di domenica 35 (dalle cinque); Sara accetta sempre e la sera lo dice a Josh",
+          "condition": "sempre",
+          "producer": "day-32",
+          "consumers": [
+            "giorni 34 e 35 (da scrivere)"
+          ],
+          "source": "docs/narrative/giorno32-scheda-2026-12-10.md"
+        },
+        {
+          "fact": "ep3_d32_daniel_brindisi: Sara dà a Daniel il parere sul brindisi del 35 (i camerieri, i nomi); Josh non lo sa, nessun punteggio",
+          "condition": "bacio a Daniel il 31 (metà pomeriggio) oppure uscita con Jacob il 31 (pranzo); Daniel in rubrica e percorso aperto",
+          "producer": "day-32",
+          "consumers": [
+            "giorno 35 (brindisi)"
+          ],
+          "source": "docs/narrative/giorno32-scheda-2026-12-10.md"
+        },
+        {
+          "fact": "ep3_d32_joanie_parla: Sara lascia che Joanie parli con Josh della mancata intimità del 28; nessun punteggio",
+          "condition": "scelta della sera; ep3_d32_joanie_di_persona se di persona",
+          "producer": "day-32",
+          "consumers": [
+            "giorno 33 (Joanie e Josh, Paul, finestra di Jacob)"
+          ],
+          "source": "docs/narrative/giorno32-scheda-2026-12-10.md"
+        },
+        {
+          "fact": "ep3_d32_jacob_risposta (Jacob +1): risponde alla foto delle fototessere",
+          "condition": "pranzo con Jessica, Jacob in rubrica con percorso aperto, niente uscita con lui il 31",
+          "producer": "day-32",
+          "consumers": [],
+          "source": "docs/narrative/giorno32-scheda-2026-12-10.md"
+        },
+        {
+          "fact": "howard_pigiama = sara / howard (Corruption +1) / rifiutato; sara_pigiama vera nelle prime due; il giocatore sa che l'ha comprato Howard, Sara no",
+          "condition": "step 7 della scala: howard_visite >= 6; proposta A solo con Interest Howard e Corruption > 50",
+          "producer": "day-32",
+          "consumers": [
+            "prime notti da Howard (dal 38)",
+            "recupero e scenata (da scrivere)"
+          ],
+          "source": "docs/narrative/giorno32-scheda-2026-12-10.md"
+        },
+        {
+          "fact": "inchiesta_ricevimento_foto: la prima vittima compare in una foto della cena del circolo all'Hotel Gaston; quarantuno nomi, uomo non identificato. inchiesta_appartamento: Nadia traslocava perché il proprietario vendeva, nessun avanzamento",
+          "condition": "inchiesta attiva; foto dal 32 dopo inchiesta_enoteca_fermata; appartamento dal 32 in un posto libero",
+          "producer": "day-32",
+          "consumers": [
+            "prossima casella dell'inchiesta (da definire)"
+          ],
+          "source": "docs/narrative/giorno32-scheda-2026-12-10.md"
+        },
+        {
+          "fact": "inchiesta_bacheca: Sara inizia la bacheca dietro la porta dello studio, Josh non lo sa",
+          "condition": "inchiesta attiva, la notte",
+          "producer": "day-32",
+          "consumers": [
+            "interfaccia della bacheca (da progettare)"
+          ],
+          "source": "docs/narrative/giorno32-scheda-2026-12-10.md"
         }
       ],
-      "review": "in lavorazione 10/12/2026: solo due scene, non ancora chiamate da ep3_inizio"
+      "review": "mapped 10/12/2026"
     }
   ]
 }

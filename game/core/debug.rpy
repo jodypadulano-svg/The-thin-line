@@ -485,17 +485,26 @@ label debug_d30:
 
 
 ## Dalla console: jump debug_d32
-## Giorno 32, in lavorazione: le due scene della checklist.
+## Giorno 32 da solo: che cosa è successo mercoledì, l'inchiesta e il gradino di Howard.
 label debug_d32:
     $ debug_azzera_stato()
     python:
         episodio = 3
-        giorno = 32
-        for _k, _v in (("amica", 20), ("amico", 20), ("daniel", 55)):
+        giorno = 31
+        sara_pseudonimo = "Penelope Quill"
+        segna("ep2_d28_intimita", "rassicura")
+        for _k, _v in (("amica", 20), ("amico", 20), ("daniel", 55), ("ex", 20), ("howard", 55)):
             percorso(_k).incontrato = True
             percorso(_k).interest = _v
+            if _k not in rubrica:
+                rubrica.append(_k)
     menu:
         "Day 32 — What happened on the Wednesdays?"
+        "Nothing (novel on the 31st)":
+            $ segna("ep3_d31_romanzo")
+        "Jacob on the 31st":
+            $ jacob_incontri = 1
+            $ ep2_d31_appuntamento = "ex"
         "Darius: lied on the 24th":
             $ ep2_d24_appuntamento = "amico"
             $ segna("ep2_d24_darius_bugia")
@@ -508,8 +517,26 @@ label debug_d32:
             $ ep2_d24_appuntamento = "daniel"
             $ ep2_d31_appuntamento = "daniel"
             $ segna("ep3_d31_bacio_daniel")
-    call ep3_d32_darius_confronto
-    call ep3_d32_joanie_bacio
+    menu:
+        "Day 32 — The investigation?"
+        "Active, ready for the photographs":
+            python:
+                for _f in ("ep2_d22_inchiesta_accettata", "ep2_d22_targa", "ep2_d23_nadia_luogo_ritrovamento",
+                           "inchiesta_altra_vittima", "inchiesta_vecchio_caso", "inchiesta_dawn_cliente",
+                           "inchiesta_hotel_gaston", "inchiesta_albergo_dettaglio", "inchiesta_enoteca_fermata"):
+                    segna(_f)
+        "Not active":
+            pass
+    menu:
+        "Day 32 — Howard's next step?"
+        "The album":
+            $ howard_visite = 5
+        "The pyjamas (scene A: Corruption 55)":
+            $ howard_visite = 6
+            $ sara_corruption = 55
+        "The pyjamas (scene B)":
+            $ howard_visite = 6
+    call expression "ep3_d32"
     $ renpy.notify("DEBUG: fine del giorno 32")
     return
 

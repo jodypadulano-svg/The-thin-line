@@ -25,6 +25,8 @@ init python:
             return "inchiesta_albergo"
         if store.giorno >= 31 and not fatto("inchiesta_enoteca_fermata"):
             return "inchiesta_enoteca"
+        if store.giorno >= 32 and not fatto("inchiesta_ricevimento_foto"):
+            return "inchiesta_ricevimento_foto"
         return None
 
     def inchiesta_attiva():
@@ -61,6 +63,9 @@ init python:
         ## Giorno 31 (Jody, 04/12 e 09/12): la segnalazione anonima sul litigio di Nadia.
         if store.giorno >= 31 and not fatto("inchiesta_biglietto_anonimo"):
             infruttuose.append("inchiesta_biglietto_anonimo")
+        ## Giorno 32 (Jody, 10/12): il cambio di appartamento di Nadia.
+        if store.giorno >= 32 and not fatto("inchiesta_appartamento"):
+            infruttuose.append("inchiesta_appartamento")
         return parziali, infruttuose
 
     def inchiesta_secondarie(durante_sessione=False):
@@ -128,6 +133,10 @@ label inchiesta_sessione:
             call inchiesta_enoteca
         "Follow up the anonymous note." if "inchiesta_biglietto_anonimo" in _inchiesta_azioni:
             call inchiesta_biglietto_anonimo
+        "Look for the rowing club in the photo archive." if "inchiesta_ricevimento_foto" in _inchiesta_azioni:
+            call inchiesta_ricevimento_foto
+        "Ask the classifieds desk about Nadia." if "inchiesta_appartamento" in _inchiesta_azioni:
+            call inchiesta_appartamento
     $ confidence(1, "Sara followed a lead on her own.")
     return
 
@@ -529,5 +538,47 @@ label inchiesta_biglietto_anonimo:
     n "Sara finds him easily: a man with a carpet shop and a mother in a care home. He was in another city the week Nadia died. He has the hotel bill."
     sp "An argument about money. A sad man with a receipt. Nothing."
     $ segna("inchiesta_biglietto_anonimo")
+    $ via_cg()
+    return
+
+
+## --- La cena del circolo all'Hotel Gaston (risolutiva, dal 32, dopo l'enoteca) · scheda del giorno 32 -------
+## Sara riconosce la prima vittima sullo sfondo e ricava una lista di invitati; l'uomo non si identifica,
+## nessun nome e nessuna accusa.
+label inchiesta_ricevimento_foto:
+    $ vai("redazione", "The newspaper's photo archive")
+    $ ambiente(None)
+    $ musica("inchiesta")
+    $ barbara_cg_turno("Sara in a cream blouse and jeans at the archive table under a desk lamp, a dozen glossy prints of a formal dinner spread out in front of her, an older portrait of a young woman beside them", "images/cg/ep3/d32_c1_archivio_foto.webp")
+    n "The rowing club has a page about its own history. Regattas, cups, a flood. And every spring, for years, a members' dinner."
+    n "The dinner was never at the boathouse. It was at the Hotel Gaston."
+    sp "There you are. The river and the hotel. Somebody belonged to both."
+    n "The paper covered it once. One photograph printed, eleven left in the folder. Sara spreads them out under the lamp and puts the picture she showed the porter next to them."
+    $ via_cg()
+    $ cg("The ninth photograph: a candlelit dinner in a hotel ballroom, men in dinner jackets, one standing with a glass, his face turned away; at the edge by the service door a young woman in a dress that looks borrowed", "images/cg/ep3/d32_c2_nona_foto.webp")
+    n "The ninth one. Dinner jackets, candles, a man making a toast. And at the edge, by the service door, a young woman in a borrowed-looking dress."
+    sp "It's her."
+    n "The caption has forty-one names in it. Hers isn't one of them."
+    n "Sara copies out all forty-one. Some of them have streets."
+    sp "One of these men knew who she was. And nobody told the photographer."
+    $ segna("inchiesta_ricevimento_foto")
+    $ via_cg()
+    return
+
+
+## --- L'appartamento di Nadia (infruttuosa, dal 32, a qualunque casella) ---------------------------------------
+label inchiesta_appartamento:
+    $ vai("redazione", "The newspaper — Classifieds desk")
+    $ ambiente("redazione")
+    $ musica("inchiesta")
+    $ barbara_cg_turno("The classifieds counter on the ground floor of the newspaper: a clerk turning a ledger of old ads towards Sara, who is in a cream blouse and jeans with her notebook open", "images/cg/ep3/d32_c3_annunci.webp")
+    "Classifieds clerk" "Your Nadia? She had an ad with us. Two weeks running. «Room wanted, good light.»"
+    sp "She was leaving. Who was she running from? Or who was paying?"
+    n "The letting agent remembers her. He remembers all six of them."
+    "Letting agent" "The landlord sold up. The whole building had to be out by the end of the month. I felt bad about it. I sent flowers."
+    s "So she wasn't running from anybody."
+    "Letting agent" "Only the plumbing."
+    n "Sara thanks him. She draws a line through it, and then, because it was hers, she leaves the words {i}good light{/i} where they are."
+    $ segna("inchiesta_appartamento")
     $ via_cg()
     return

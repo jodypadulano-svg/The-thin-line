@@ -58,6 +58,8 @@ init -4 python:
         30: (1060, [("josh", "Outside. Double-parked. Come down before I'm a parking ticket."), ("sara", "Two minutes.")]),
         31: (785, [("josh", "Do clerics wear hats?"), ("sara", "You're asking the wrong girl."),
                    ("josh", "I'm asking the only girl.")]),
+        32: (785, [("sara", "Eight pages on Richard Greene. Barbara's walking about like it's her wedding."),
+                   ("josh", "Is there cake?"), ("sara", "There's a flatplan.")]),
     }
 
     ## Giorno 9: la risposta data dal giocatore (assente nei salvataggi precedenti al 10/12).
