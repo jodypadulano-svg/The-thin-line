@@ -1478,6 +1478,13 @@
           "producer": "day-31",
           "consumers": [],
           "source": "docs/narrative/giorno31-scheda-2026-12-09.md"
+        },
+        {
+          "fact": "howard_2_piu_spesso (Howard +2, Corruption +1) e attivazione automatica di complesso_crocerossina (flag howard_crocerossina_cena); oppure howard_2_camera (Howard +2, Corruption +2): con il Complesso già attivo Howard la invita in camera a parlare seduti sul letto, Sara lo trova normale",
+          "condition": "cena di Howard, appuntamento2_howard, dopo i piatti; solo con Interest Howard > 50 e Corruption > 50 e scelta «Is there anything else I can do for you?»",
+          "producer": "day-31",
+          "consumers": ["howard_faccende (giorni 32-35)", "occasione con Howard del 32 (da decidere)"],
+          "source": "docs/decisioni.md (Giorno 31 · La cena di Howard: i piatti, 10/12)"
         }
       ],
       "review": "mapped 09/12/2026"

@@ -204,7 +204,63 @@ label appuntamento2_howard:
     call inizio_retroscena
     rs "Howard has already decided which day of next week to invite her again. He's written it on the calendar in the kitchen, in pencil, so it can be rubbed out if it has to be."
     call fine_retroscena
+    n "When the pudding is gone he starts to stack the plates, slowly, the way he does everything. Sara puts her hand flat on the pile."
+    s "No. Sit. I'll wash up."
+    ho "You're a guest."
+    s "I'm a guest who's been fed. That's a different job."
+    $ via_cg()
+    $ cg("Sara at Howard's kitchen sink in her plum dress with her sleeves pushed up, washing the good plates, Howard beside her drying them with a tea towel", "images/cg/ep3/d31_o4b_piatti.webp")
+    n "He dries. She washes. The gold-rimmed plates come out of the water one by one, and he holds each of them up to the light before he puts it away."
+    n "They hardly talk. It's the kind of quiet that doesn't need filling."
+    ## Proposta di Sara (Jody, 10/12): solo con Interest Howard > 50 e Corruption > 50. Senza il Complesso,
+    ## Howard le chiede di venire più spesso e il Complesso si attiva da solo; con il Complesso già attivo
+    ## le chiede di seguirlo in camera e parlare seduti sul letto (nessuna scena esplicita).
+    if valore_interest("howard") > 50 and sara_corruption > 50:
+        $ via_cg()
+        $ cg("Close view of Sara at Howard's kitchen sink, tea towel in her hands, her head tilted a little, a very sweet, shy, docile smile, looking up at Howard with soft eyes", "images/cg/ep3/d31_o4d_dolce.webp")
+        menu:
+            sp "The last plate. The tea towel. There's nothing left to wash, and he hasn't moved."
+            "«Is there anything else I can do for you?»":
+                $ segna("howard_2_altro")
+                s "Is there anything else I can do for you?"
+                n "He looks at the plate in his hands as if it were the one asking."
+                if not complesso_crocerossina:
+                    $ segna("howard_2_piu_spesso")
+                    ho "...There is, actually. If it isn't too much."
+                    ho "The flat. I can't keep up with it any more, Sara. The oven, the windows, everything up high. Would you come by more often? Just to help. I'd feel I had earned the company."
+                    s "Of course I can."
+                    n "She says it before she has thought about it. It sounds like the most natural thing in the world."
+                    $ interest("howard", 2, "Sara offered to come by more often to help Howard.")
+                    $ corruption(1, "Sara offered Howard more help than he had dared to ask for.")
+                    $ complesso_crocerossina = True
+                    $ segna("howard_crocerossina_cena")
+                    n "{b}Trait activated: Savior Complex — Howard.{/b}"
+                    n "{b}From now on, choices that go against Howard are disabled: they will stay visible, in grey, for the rest of the playthrough.{/b}"
+                    sp "Poor Howard. No one should have to ask."
+                else:
+                    $ segna("howard_2_camera")
+                    ho "Yes. Well. Only if you'd like to."
+                    ho "Come and sit with me in the bedroom for a while. The lamp is better in there, and the chairs here are no good for talking. We'd sit on the bed. Just to talk."
+                    n "Sara looks at him and smiles. It's a perfectly ordinary request. Of course it is."
+                    s "Lead the way."
+                    $ via_cg()
+                    $ cg("Howard's bedroom by lamplight: Howard and Sara sitting side by side on the edge of the bed in their dinner clothes, talking quietly, Sara relaxed and smiling", "images/cg/ep3/d31_o4c_camera.webp")
+                    n "The bedspread is crocheted and the lamp is better. They sit side by side on the edge of the bed with their shoes still on, and he talks, and she listens, and then she talks."
+                    sp "It doesn't feel strange at all. That's the strange part."
+                    $ via_cg()
+                    $ cg("Howard's bedroom: Sara on the edge of the bed suddenly looking at the little bedside clock, one hand over her mouth, eyes wide, realising how late it is; Howard beside her, gently surprised", "images/cg/ep3/d31_o4e_tardi.webp")
+                    n "She loses track of the time. When she looks at the little clock on the bedside table, it's long past midnight."
+                    s "Oh no. Howard, look at the time. I'm so sorry. I'm so, so sorry, I didn't mean to keep you up like this."
+                    ho "Nothing to be sorry for. Nothing at all."
+                    s "No, really. I'm so sorry. I'll go. I'm going. Thank you, thank you for tonight."
+                    n "She says sorry twice more on the way down the hall, and once at the door of the bedroom, and puts her shoes back on standing up, hopping."
+                    $ interest("howard", 2, "Sara followed Howard into his bedroom to talk on the bed.")
+                    $ corruption(2, "Sara found it perfectly normal to sit on Howard's bed.")
+            "«That's the lot. Goodnight, Howard.»":
+                s "That's the lot. Goodnight, Howard."
+                n "He folds the tea towel in four, and puts it on the rail, and doesn't say what he was about to."
     call ep2_d24_tardi("howard")
+    $ via_cg()
     $ cg("Howard at his door seeing Sara out onto the landing after dinner, the candlelight behind him, his tie loosened", "images/cg/ep3/d31_o5_porta.webp")
     ho "Thank you for coming, Sara. I mean that. Properly."
     sp "Twenty steps to my own door. He watches me take every one."
@@ -349,15 +405,9 @@ label appuntamento2_daniel:
 label appuntamento2_daniel_bacio:
     $ segna("ep3_d31_bacio_daniel")
     $ segna("bacio_daniel")
-    s "Daniel."
-    n "He lowers the window. Only that. He doesn't get out."
+    ## Primo bacio di Sara verso qualcuno: filmato di 40 s (09/12), sostituisce le CG D7 e D8.
     $ via_cg()
-    $ cg("Night, outside Sara's building: Sara bending down to the open car window and kissing Daniel, her hand on the door frame, the broken shoe dangling from her other hand; he stays seated, letting her", "images/cg/ep3/d31_n7_bacio.webp")
-    n "She walks back to the car with one bare foot on the cold step, bends to the open window, and kisses him."
-    n "He lets her. He doesn't reach for her, doesn't pull her in. He just lets her decide how long it lasts."
-    n "It lasts longer than she meant."
-    $ via_cg()
-    $ cg("Close-up of Sara straightening up from the car window with her fingertips on her lips, smiling in disbelief, the street lamp behind her", "images/cg/ep3/d31_n8_dopo.webp")
+    $ filmato("images/video/ep3/d31_bacio_daniel.webm")
     sp "I did that. Not him. Me."
     n "She's smiling. She can't stop. She goes in without looking back, because if she looks back she'll do it again."
     return

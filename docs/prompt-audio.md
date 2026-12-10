@@ -43,7 +43,7 @@ Bozza di lavoro | 17 novembre 2026 · Musica generata con **Mureka** (piano con 
 | `jacob_ricordi` | Jacob, incontro #1: il suo locale vuoto e i ricordi in seppia | ✅ |
 | `film_howard` | Giorno 24, il vecchio melodramma in TV da Howard | ✅ |
 | `muretto` | Giorno 24, Simon e gli hamburger sul muretto del fiume | ✅ |
-| `disturbing_perfection` | Giorno 31, secondo appuntamento con Daniel: «Disturbing Perfection» di **Patty Ivory**, traccia 9 dell'album *Life in Watercolor* (cantante e brano inventati), nell'auto di Daniel; accompagna il video `d31_daniel_sguardi`. **Canzone con voce**, una volta sola (`loop=False`). File atteso: `game/audio/musica/disturbing_perfection.*` | ⬜ |
+| `disturbing_perfection` | Giorno 31, secondo appuntamento con Daniel: «Disturbing Perfection» di **Patty Ivory**, traccia 9 dell'album *Life in Watercolor* (cantante e brano inventati), nell'auto di Daniel; accompagna il video `d31_daniel_sguardi`. **Canzone con voce**, una volta sola (`loop=False`). File: `game/audio/musica/disturbing_perfection.ogg` (da Mureka, 4:08, OGG q4; generata il 10/12/2026 da Jody con Mureka, certificato di proprietà n. 176559296086017, PDF in Download di Jody e non nel repo perché contiene l'email personale; testo e stile in `riferimenti/scene/giorno31/d31_disturbing_perfection_mureka.txt`) | ✅ |
 
 **tema_principale**
 ```
@@ -328,7 +328,9 @@ I'll just let the song decide for two
 
 | File | Dove | Stato |
 |---|---|---|
-| `d31_daniel_sguardi.webm` | Giorno 31, secondo appuntamento con Daniel, dopo la scelta «Turn it up» / «Listen in silence»: nell'auto, ai semafori rossi, con la canzone `disturbing_perfection`. Lo chiama `filmato(..., stop_music=False)`: la musica **non** si ferma. **Senza dialoghi.** | ⬜ |
+| `d31_daniel_sguardi.webm` | Giorno 31, secondo appuntamento con Daniel, dopo la scelta «Turn it up» / «Listen in silence»: nell'auto, ai semafori rossi, con la canzone `disturbing_perfection`. Lo chiama `filmato(..., stop_music=False)`: la musica **non** si ferma. **Senza dialoghi.** | ✅ |
+| `d31_bacio_daniel.webm` | Giorno 31, ramo del bacio a Daniel sotto casa: filmato di 40 s a 480p (Jody, 09/12), con audio proprio (ambiente e due battute), niente musica. Prompt in `riferimenti/scene/giorno31/d31_n7_bacio_video_prompt.txt`. Sostituisce le CG D7 e D8. | ✅ |
+| `d31_lento_jacob.webm` | Giorno 31, incontro #2 con Jacob, ramo «Miss it. Badly.» con la scommessa: il lento nel locale vuoto, 15 s a 480p (Jody, 10/12), con audio proprio (lento strumentale dal jukebox), senza dialoghi. Prompt in `riferimenti/scene/giorno31/d31_j6_lento_video_prompt.txt`. Sostituisce la CG J6 e il suono `jukebox` in quel punto. | ✅ |
 
 **d31_daniel_sguardi** — gioco di sguardi fra Sara e Daniel (idea di Jody, 09/12; durata e riprese sono una proposta di Claude), 1280×720 o 1344×768 come i video del 24, circa 15-20 secondi, **senza parlato**. Parte da `d31_n5_canzone.webp` (se Jody lo preferisce, l'immagine fissa è il primo fotogramma). Il video sostituisce soltanto lo scorrere della scena; l'audio è quello della canzone, che nel gioco continua da sola.
 

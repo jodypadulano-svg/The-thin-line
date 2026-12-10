@@ -1,0 +1,9 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+The gym from the first image in the evening, same equipment and light. Medium two-shot. Simon, 30, exactly as in the reference, athletic, very tall, in a fitted grey T-shirt and shorts, holds a single dumbbell upright against his chest with both hands to demonstrate, feet planted a little wider than his hips, calm and encouraging. Facing him, Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, in the same fitted dark charcoal-grey long-sleeved training top and dark leggings as in the second image, stands with feet apart, copying his stance with an unsure little frown, hands clutching an imaginary weight. Exactly two people. Full-bleed painting to all four edges, no paper border, no vignette.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\riferimenti\luoghi\palestra_sala.webp
+2. C:\Users\Jody\the-thin-line\game\images\cg\ep3\d29_g3_lat_regolazione.webp
+3. C:\Users\Jody\the-thin-line\riferimenti\attori\simon_acquerello_candidato.webp
+4. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+5. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

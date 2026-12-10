@@ -1,0 +1,8 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+Same flat, table, candles and clothes as the first image, medium shot across the table. Howard, 64, exactly as in the second image: short, heavy, round face, thinning grey hair, round wire glasses, beige cardigan over a checked shirt with a tie, brown trousers, raises a glass of red wine across the candles towards Sara, his whole face hopeful, a little moist-eyed. Sara, 27, opposite him, softly wavy shoulder-length chestnut-brown hair with only subtle warm copper highlights, not red, exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same bust size as in the reference images, large but natural and in proportion with her slim frame, in her fitted plum knit dress with a closed round neckline, lifts her own glass with a gentle smile. The flames blur softly between them. Exactly two people. Full-bleed painting to all four edges, no paper border, no vignette, no deckled edge.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\game\images\cg\ep3\d31_o1_tavola.webp
+2. C:\Users\Jody\the-thin-line\riferimenti\attori\howard_acquerello_candidato.webp
+3. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+4. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

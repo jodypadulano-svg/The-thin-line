@@ -1,0 +1,9 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+Use the first image only for the river and the atmosphere: an open-air evening market along the riverbank, strings of warm light bulbs over wooden stalls, steam from a burger van, a crowd of people, dusk sky. Wide shot. In the middle-ground Simon, 30, exactly as in the reference, athletic, very tall, in the ironed blue shirt with rolled sleeves and jeans as in the second image, stands by the burger van holding two paper bags, a nervous hopeful smile. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, arrives through the crowd towards him, wearing a denim jacket, white T-shirt, a long mustard skirt and ankle boots, waving with one hand. A crowd of soft unnamed extras around them. Full-bleed painting to all four edges, no paper border, no vignette.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\riferimenti\luoghi\fiume.webp
+2. C:\Users\Jody\the-thin-line\game\images\cg\ep2\d24_s2_muretto.webp
+3. C:\Users\Jody\the-thin-line\riferimenti\attori\simon_acquerello_candidato.webp
+4. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+5. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

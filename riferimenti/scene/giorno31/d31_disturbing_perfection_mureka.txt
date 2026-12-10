@@ -1,0 +1,78 @@
+=== MUREKA: STYLE / DESCRIPTION ===
+Intimate late-night piano ballad, female solo vocal, low, warm, close and breathy, almost whispered in the verses and opening up slightly in the chorus. Starts with a lone soft piano (slow, about 68 BPM, 4/4), minor-leaning, with a dry felt-piano sound and the pedal audible; very sparse. Brushed drums and a warm upright bass enter only in the second verse; a faint string pad and a distant electric guitar swell in the last chorus. Dim, cinematic, melancholic and tender, like an unspoken attraction at night in a moving car. Vocals up front and dry, small room reverb, no choir, no autotune, no rap, no electronic beats. Length about 3:00. Fade out at the end. Language: English.
+
+=== LYRICS (original, written for the game; song title: Disturbing Perfection) ===
+[Intro - solo piano, 8 bars]
+
+[Verse 1]
+You left the porch light burning
+In a house I never found
+There's a number in my pocket
+That I'm too afraid to sound
+Every road goes past your window
+Every window's got a view
+Of the way you didn't tell me
+What I already knew
+
+[Pre-Chorus]
+And I keep it small, I keep it quiet
+Like a secret in a coat
+But my heart is not that careful
+It keeps writing you a note
+
+[Chorus]
+It's a disturbing perfection
+How you fit inside the dark
+Like a watercolor running
+Past the edges of its mark
+I could look away, I could look away
+But I don't
+It's a disturbing perfection
+And I'd stay
+
+[Verse 2]
+You say the night is just a color
+That we paint ourselves into
+Red light, green light, red light, stopping
+Every time I look at you
+There's a song I'd never play for anyone
+But you
+And it ends the way it starts
+With nothing left to prove
+
+[Pre-Chorus]
+So I keep it small, I keep it quiet
+Like a name behind my teeth
+But the dark has got no secrets
+That the streetlights can't release
+
+[Chorus]
+It's a disturbing perfection
+How you fit inside the dark
+Like a watercolor running
+Past the edges of its mark
+I could look away, I could look away
+But I don't
+It's a disturbing perfection
+And I'd stay
+
+[Bridge - piano alone, then a soft hum]
+Ooh... if it's wrong then let it be wrong
+Ooh... if it's late then let it be late
+
+[Final Chorus - fuller, strings in, voice a little more open]
+It's a disturbing perfection
+Not a thing I meant to find
+Like a watercolor running
+Through the lines I drew in time
+I could look away, I could look away
+But I won't
+It's a disturbing perfection
+And I'd stay
+
+[Outro - solo piano, slow fade, last note let ring]
+
+=== NOTES FOR THE GAME ===
+- Plays once (loop=False) from the start of the car scene; the piano intro and the first verse sit under Sara and Daniel's dialogue, so keep the intro and the first verse quiet.
+- The story says "a woman's voice, low and close" and "she sings the second verse under her breath": the second verse must be singable and memorable.
+- File name to save: game/audio/musica/disturbing_perfection.mp3 (or .ogg). If it comes out longer than about 3:15, trim and fade out.

@@ -1,0 +1,8 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+Same market, string lights, clothes and dusk as the first image, medium shot at a spice stall: open sacks and little jars of red, yellow and brown spices on a wooden table, hand-lettered signs unreadable. Simon, 30, exactly as in the reference, athletic, very tall, in the ironed blue shirt with rolled sleeves and jeans, bends over the table and holds a small paper cone of red spice under Sara's nose, eager and proud, as if he's showing her something precious. Sara, 27, in her denim jacket and white T-shirt, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, leans in to smell it, eyes closing, delighted. Behind the table an elderly stallholder with a moustache and wool cap watches them with folded arms and a half-smile. Exactly three people in focus. Full-bleed painting to all four edges, no paper border, no vignette.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\game\images\cg\ep3\d31_s1_mercatino.webp
+2. C:\Users\Jody\the-thin-line\riferimenti\attori\simon_acquerello_candidato.webp
+3. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+4. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

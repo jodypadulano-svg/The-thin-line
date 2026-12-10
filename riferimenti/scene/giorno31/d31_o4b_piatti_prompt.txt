@@ -1,0 +1,9 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+Howard's small flat from the first image, warm lamplight, the little old-fashioned kitchen at the end of the evening, medium shot. Take the clothes of both from the second image. Sara, 27, softly wavy shoulder-length chestnut-brown hair with only subtle warm copper highlights, not red, exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same bust size as in the reference images, large but natural and in proportion with her slim frame, in her fitted plum knit dress with a closed round neckline and her sleeves pushed up to the elbows, washes the good gold-rimmed plates at the sink. Beside her Howard, 64, exactly as in the third image: short, heavy, round face, thinning grey hair, round wire glasses, in his beige cardigan over a checked shirt with the tie loosened, dries each plate with a tea towel and holds it up to the light before putting it away. A calm, companionable silence; both with a small soft smile. Exactly two people. Full-bleed painting to all four edges, no paper border, no vignette, no deckled edge.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\riferimenti\luoghi\casa_howard.webp
+2. C:\Users\Jody\the-thin-line\game\images\cg\ep3\d31_o4_candele.webp
+3. C:\Users\Jody\the-thin-line\riferimenti\attori\howard_acquerello_candidato.webp
+4. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+5. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

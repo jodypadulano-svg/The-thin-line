@@ -1,10 +1,10 @@
 # Inquadrature del giorno 31 — «Called Shot»
 
 Decisioni: [registro](../decisioni.md), «Giorno 31 · Scheda approvata» (09/12); [scheda](../narrative/giorno31-scheda-2026-12-09.md). Codice: `game/episodio3/ep3_giorno31.rpy`, `game/percorsi/secondi_appuntamenti.rpy`, `game/percorsi/jacob_incontri.rpy` (`jacob_incontro_2`), `game/percorsi/inchiesta_caselle.rpy` (enoteca, biglietto), `game/percorsi/palestra_sessioni.rpy` (gambe, goblet squat).
-**51 CG. Fatte: 2/51.** **Le genera Jody con Mage o Imagen (08/12), non in locale:** Claude passa prompt e riferimenti, una CG alla volta; le approvate vanno in `game/images/cg/ep3/`. Ogni giocata ne vede solo una parte (rami alternativi: A2 dedica/attacco, P1–P2 con pagine / P3–P4 senza, un solo secondo appuntamento, G3 o G4–G5).
-**Non da rifare:** le CG riusate dal giorno 24 (`images/cg/ep2/d24_*`, `jacob1_08_uscita`) per il primo appuntamento, la routine di rientro e Josh che esce. In più il **video** `images/video/ep3/d31_daniel_sguardi.webm` (descritto in [prompt-audio.md](../prompt-audio.md)).
+**52 CG. Fatte: 52/52.** **Le genera Jody con Mage o Imagen (08/12), non in locale:** Claude passa prompt e riferimenti, una CG alla volta; le approvate vanno in `game/images/cg/ep3/`. Ogni giocata ne vede solo una parte (rami alternativi: A2 dedica/attacco, P1–P2 con pagine / P3–P4 senza, un solo secondo appuntamento, G3 o G4–G5).
+**Non da rifare:** le CG riusate dal giorno 24 (`images/cg/ep2/d24_*`, `jacob1_08_uscita`) per il primo appuntamento, la routine di rientro e Josh che esce. In più i **video** `images/video/ep3/d31_lento_jacob.webm` (il lento con Jacob, 15 s, 480p: sostituisce la CG J6, Jody 10/12), `images/video/ep3/d31_bacio_daniel.webm` (il bacio a Daniel, 40 s, 480p: sostituisce le CG D7 e D8, Jody 09/12) e `images/video/ep3/d31_daniel_sguardi.webm` (descritto in [prompt-audio.md](../prompt-audio.md)).
 
-Ordine di lavoro: M1–M3, Q1–Q4, P1–P4, G1–G5, F1, H1, D0–D8 (Daniel, il più lungo e con i due momenti-chiave D5 e D7), J1–J8, S1–S4, R1–R3, C1–C4, O1–O5.
+Ordine di lavoro: M1–M3, Q1–Q4, P1–P4, G1–G5, F1, H1, D0–D6 (Daniel; D5 è il momento-chiave, il bacio è un video), J1–J8, S1–S4, R1–R3, C1–C4, O1–O5.
 
 ## Frase da mettere prima di ogni prompt
 
@@ -32,7 +32,7 @@ Ordine di lavoro: M1–M3, Q1–Q4, P1–P4, G1–G5, F1, H1, D0–D8 (Daniel, i
 
 - **Sara al lavoro, mattina e pranzo (M, Q1–Q3, P):** come il 22 e il 24: camicetta bianca abbottonata fino in cima, cardigan color avena abbottonato, jeans scuri, stivaletti marroni. **Inchiesta fuori redazione (Q4):** il **cappotto marrone** con cintura (Jody 08/12), come in `ep3/d29_d1_incontro_helga.webp`.
 - **Palestra (G):** gli abiti da allenamento di `ep3/d29_g1_palestra.webp`. **Cucina, romanzo (F1) e notte (H1):** maglione crema e jeans (F1); maglietta larga chiara (H1), come il 30.
-- **Daniel (D0–D8), fisso:** il **vestito nuovo blu notte** (decisione 09/12), non il verde del jazz club: aderente, scollo tondo profondo ma sobrio, maniche a tre quarti, al ginocchio; scarpe nere con tacco alto, nuove; cappotto corto nero per la strada; orecchini buoni. Dal tacco rotto (D3 in poi): la scarpa sinistra col tacco spezzato in mano. **Daniel:** abito scuro senza cravatta, come il 24.
+- **Daniel (D0–D6), fisso:** il **vestito nuovo blu notte** (decisione 09/12), non il verde del jazz club: aderente, scollo tondo profondo ma sobrio, maniche a tre quarti, al ginocchio; scarpe nere con tacco alto, nuove; cappotto corto nero per la strada; orecchini buoni. Dal tacco rotto (D3 in poi): la scarpa sinistra col tacco spezzato in mano. **Daniel:** abito scuro senza cravatta, come il 24.
 - **Jacob (J):** cappotto ruggine del 24 sopra un maglione bordeaux e jeans neri. **Jacob:** camicia scura con le maniche arrotolate, l'anello (come il 24).
 - **Simon (S):** Sara: giacca di jeans, maglietta bianca, gonna lunga color senape, stivaletti. **Simon:** la camicia blu stirata, maniche arrotolate, jeans.
 - **Darius (R):** Sara: maglia a righe blu e bianche morbida, jeans a vita alta, sneaker bianche. **Darius:** streetwear come nel riferimento.
@@ -57,55 +57,56 @@ Tutti gli altri (Barbara, Darius, Daniel, Howard, Jacob, Joanie, Simon, Josh) ha
 |---|---|---|---|
 | ✅ | `d31_a1_consegna.webp` | Mattina: Barbara alla scrivania legge un impaginato stampato con la penna rossa in mano, Sara in piedi davanti ad aspettare | `ufficio_barbara.webp`, Barbara, Sara |
 | ✅ | `d31_a2_dedica.webp` | Dettaglio: la penna rossa di Barbara cancella un breve paragrafo in corsivo in fondo alla pagina; la mano piatta di Sara sulla scrivania | M1, Barbara |
-| ⬜ | `d31_a2_attacco.webp` | Barbara si appoggia allo schienale e tiene la pagina a distanza di braccio; Sara in piedi col taccuino stretto al petto | M1, Barbara, Sara |
-| ⬜ | `d31_d1_telefonata.webp` | Redazione: Sara al telefono con gli appunti dell'albergo aperti, accanto una lista di vini stampata | `ep3/d30_a1_telefonate.webp`, Sara |
-| ⬜ | `d31_d2_indirizzo.webp` | Dettaglio: la penna di Sara scrive una breve riga d'indirizzo sotto gli appunti, il filo del telefono attraversa la pagina | Q1 |
-| ⬜ | `d31_e1_biglietto.webp` | Un biglietto piegato e battuto a macchina nella casella di Sara, tre righe sfocate; la mano di Sara lo estrae | `redazione.webp`, Sara |
-| ⬜ | `d31_e2_fioraia.webp` | Chiosco dei fiori di fronte a una stazione: la fioraia incarta tulipani, Sara davanti ai secchi con il taccuino | `ep3/d29_d1_incontro_helga.webp`, Sara |
-| ⬜ | `d31_b1_pagine.webp` | Pranzo: Darius al tavolo alla finestra del caffè fa scivolare verso Sara una pila di pagine piene di matita; Sara si siede con un panino | `caffe_di_fronte.webp`, `ep2/d24_b1_darius_libro.webp`, Darius, Sara |
-| ⬜ | `d31_b2_lettura.webp` | Darius, serio, coi gomiti sulle pagine, batte un paragrafo con la matita; Sara ascolta, il panino dimenticato | P1, Darius |
-| ⬜ | `d31_b1_gioco.webp` | Senza pagine: Darius e Sara fingono di leggere il menù e intanto osservano una coppia anziana al tavolo accanto | `caffe_di_fronte.webp`, Darius, Sara |
-| ⬜ | `d31_b2_libro.webp` | Darius si appoggia indietro con le mani dietro la testa e chiede qualcosa; Sara sorride al panino | P3, Darius |
-| ⬜ | `d31_g1_borraccia.webp` | Palestra, sera: una borraccia abbandonata a terra accanto a un vogatore, Sara in tenuta da allenamento si china a raccoglierla | `palestra_sala.webp`, `ep3/d29_g1_palestra.webp`, Sara |
-| ⬜ | `d31_g2_reception.webp` | Reception: Sara porge la borraccia ammaccata e piena di adesivi alla giovane receptionist, che la mette in una cassetta degli oggetti smarriti stracolma | G1, Sara |
-| ⬜ | `d31_g3_sola_gambe.webp` | Sara alla leg press spinge la pedana con entrambi i piedi; cyclette e leg curl dietro | G1, Sara |
-| ⬜ | `d31_g4_goblet_mostra.webp` | Simon tiene un manubrio dritto contro il petto per dimostrare, Sara di fronte a piedi larghi che copia la posizione | `palestra_sala.webp`, `ep3/d29_g3_lat_regolazione.webp`, Simon, Sara |
-| ⬜ | `d31_g5_goblet_giu.webp` | Di profilo: Sara scende nel goblet squat col manubrio al petto, schiena dritta; Simon accovacciato a un passo, guarda le sue ginocchia | G4, Simon, Sara |
-| ⬜ | `d31_f1_romanzo.webp` | Sara al tavolo di cucina nella luce della lampada, portatile aperto, matita dietro l'orecchio, una pagina stampata piena di cancellature accanto | `ep3/d29_h1_romanzo.webp`, Sara |
-| ⬜ | `d31_n0_abito.webp` | Sara davanti allo specchio in camera col vestito blu notte, tiene per i cinturini un paio di scarpe nuove col tacco alto | `casa_camera_mattina.webp`, `ep2/d24_n0_armadio.webp`, Sara |
-| ⬜ | `d31_n1_salottino.webp` | Salottino privato di un ristorante elegante: legno scuro, un tavolo rotondo per due, una sola lampada; un cameriere chiude la porta dietro Daniel e Sara | `ristorante.webp`, Daniel, Sara |
-| ⬜ | `d31_n2_aneddoto.webp` | Sara racconta con entrambe le mani, imita il getto di un rubinetto; Daniel appoggiato allo schienale col bicchiere, divertito | D1, Daniel, Sara |
-| ⬜ | `d31_n3_tacco.webp` | Strada notturna acciottolata: Sara ferma con un tacco spezzato in mano, ride incredula; Daniel si volta verso di lei | `ep2/d24_n9_uscita.webp`, Daniel, Sara |
-| ⬜ | `d31_n4_auto.webp` | Sara seduta su un muretto basso con una scarpa tolta; l'auto scura di Daniel si ferma davanti a lei, lui scende ad aprire la portiera | D3, `auto_notte.webp`, Daniel, Sara |
-| ⬜ | `d31_n5_canzone.webp` | Nell'auto di notte: Sara si volta sorpresa verso il cruscotto mentre parte una canzone; Daniel guida con una mano, le luci della città scorrono | D4, `auto_notte.webp`, Daniel, Sara |
-| ⬜ | `d31_n6_sotto_casa.webp` | L'auto ferma davanti al portone di Sara; lei è mezza fuori dalla portiera con la scarpa rotta in mano, Daniel al volante la guarda | D5, Daniel, Sara |
-| ⬜ | `d31_n7_bacio.webp` | Sara si china al finestrino aperto e bacia Daniel, la mano sullo stipite, la scarpa rotta penzola dall'altra; lui resta seduto e la lascia fare | D6, Daniel, Sara |
-| ⬜ | `d31_n8_dopo.webp` | Primo piano: Sara si raddrizza dal finestrino con le dita sulle labbra, sorride incredula, il lampione dietro di lei | D7, Sara |
-| ⬜ | `d31_h1_telefono.webp` | Notte: Sara a letto al buio col telefono acceso fra le mani, Josh addormentato di schiena | `casa_camera_mattina.webp`, `ep3/d30_g1_telefono.webp`, Josh, Sara |
-| ⬜ | `d31_j1_biliardo.webp` | Retro del locale chiuso di Jacob: tavolo da biliardo sotto una lampada bassa, un telo piegato su una sedia; Jacob impomata la stecca, Sara sulla porta col cappotto sul braccio | `ep2/jacob1_02_bancone.webp`, Jacob, Sara |
-| ⬜ | `d31_j2_scommessa.webp` | Jacob appoggiato alla stecca dall'altra parte del tavolo, sorriso lento, tiene fra due dita un ombrellino da cocktail; Sara ride con le mani sui fianchi | J1, Jacob, Sara |
-| ⬜ | `d31_j3_bordo.webp` | Angolo basso lungo il panno verde: una palla si ferma sull'orlo di una buca d'angolo, Sara dietro ancora china sulla stecca, Jacob sullo sfondo con le mani sul viso | J1, Jacob, Sara |
-| ⬜ | `d31_j4_colpo.webp` | Sara china sul tavolo per un colpo facile, la palla a un palmo dalla buca, lo sguardo alzato su Jacob; lui immobile, la osserva | J1, Jacob, Sara |
-| ⬜ | `d31_j5_ombrellino.webp` | Jacob al bancone beve serio un cocktail analcolico rosa acceso con l'ombrellino, mignolo alzato; Sara su uno sgabello ride nella mano | `ep2/jacob1_02_bancone.webp`, Jacob, Sara |
-| ⬜ | `d31_j6_lento.webp` | Jacob e Sara ballano un lento nel locale vuoto accanto al jukebox acceso, sedie sui tavoli; la mano di lei sulla sua spalla, una distanza prudente | `ep2/jacob1_04_jukebox.webp`, Jacob, Sara |
-| ⬜ | `d31_j7_bordo_tavolo.webp` | Sara e Jacob seduti fianco a fianco sul bordo del tavolo da biliardo, le stecche attraverso le ginocchia, parlano piano sotto la lampada | J1, Jacob, Sara |
-| ⬜ | `d31_j8_ritorno.webp` | Sara torna a casa da sola sotto i lampioni, mani nelle tasche del cappotto, un piccolo sorriso privato | `ep2/jacob1_08_uscita.webp`, Sara |
-| ⬜ | `d31_s1_mercatino.webp` | Mercatino serale sul fiume: file di lampadine sulle bancarelle, Simon in camicia blu aspetta davanti a un furgone di hamburger con due sacchetti, Sara arriva tra la folla | `fiume.webp`, `ep2/d24_s2_muretto.webp`, Simon, Sara |
-| ⬜ | `d31_s2_spezie.webp` | Simon chino su una bancarella di spezie sotto le luci tiene un cono di carta di spezia rossa sotto il naso di Sara; il vecchio venditore guarda a braccia conserte | S1, Simon, Sara |
-| ⬜ | `d31_s3_bustina.webp` | Dettaglio: le mani di Simon piegano una bustina di carta con la spezia e la mettono nel palmo di Sara, lampadine sfocate dietro | S2, Simon |
-| ⬜ | `d31_s4_passeggiata.webp` | Simon e Sara camminano piano in fondo al mercato, lungo il fiume, le bancarelle che chiudono dietro di loro; ridono entrambi | S1, Simon, Sara |
-| ⬜ | `d31_r1_mostra.webp` | Galleria luminosa piena di manifesti pubblicitari anni Sessanta a colori piatti: Darius davanti a quello di una casalinga sorridente col tostapane, Sara accanto con un bicchiere di vino di carta | `ep2/d24_b1_darius_libro.webp`, Darius, Sara |
-| ⬜ | `d31_r2_storie.webp` | Darius indica con il bicchiere di plastica un manifesto (uomo col cappello che accende la sigaretta a una donna) e si china a sussurrare a Sara, che trattiene una risata | R1, Darius, Sara |
-| ⬜ | `d31_r3_panchina.webp` | Darius e Sara seduti su una panchina in mezzo alla galleria, i bicchieri a terra tra i piedi; lui racconta con tutte e due le mani | R1, Darius, Sara |
-| ⬜ | `d31_a1_concerto.webp` | Piccolo locale a lume di candela da trenta sedie: una cantante con la chitarra acustica su uno sgabello sul palco basso; Joanie e Sara strette su un divanetto vicino al palco con due bicchieri di vino | `locale_divanetto.webp`, Joanie, Sara |
-| ⬜ | `d31_a2_sussurri.webp` | Joanie si china vicino a Sara sul divanetto, le sussurra all'orecchio e ride; la cantante sfocata dietro di loro | C1, Joanie, Sara |
-| ⬜ | `d31_a3_spalla.webp` | Primo piano: la testa di Joanie sulla spalla di Sara mentre la cantante suona un pezzo lento, luce di candela sui visi, Sara la guarda dall'alto | C1, Joanie, Sara |
-| ⬜ | `d31_a4_saluto.webp` | Fuori dal locale di notte: Joanie abbraccia Sara sul marciapiede per salutarla, la finestra illuminata dalle candele dietro di loro | C1, Joanie, Sara |
-| ⬜ | `d31_o1_tavola.webp` | Il tavolino di Howard apparecchiato con tovaglia bianca di pizzo, due candele alte e i piatti buoni; Howard con la cravatta sotto il cardigan scosta una sedia per Sara | `casa_howard.webp`, Howard, Sara |
-| ⬜ | `d31_o2_arrosto.webp` | Howard affetta l'arrosto con grande concentrazione, un'estremità bruciata; Sara tende il piatto e sorride con gentilezza | O1, Howard, Sara |
-| ⬜ | `d31_o3_brindisi.webp` | Howard alza un calice di vino rosso oltre le candele verso Sara, il viso pieno di speranza; Sara alza il suo | O1, Howard, Sara |
-| ⬜ | `d31_o4_candele.webp` | A fine serata: le candele consumate a metà, Howard racconta con le mani mentre Sara ride col mento sul palmo | O1, Howard, Sara |
-| ⬜ | `d31_o5_porta.webp` | Howard accompagna Sara sul pianerottolo dalla porta, la luce delle candele alle spalle, la cravatta allentata | `pianerottolo.webp`, O1, Howard, Sara |
+| ✅ | `d31_a2_attacco.webp` | Barbara si appoggia allo schienale e tiene la pagina a distanza di braccio; Sara in piedi col taccuino stretto al petto | M1, Barbara, Sara |
+| ✅ | `d31_d1_telefonata.webp` | Redazione: Sara al telefono con gli appunti dell'albergo aperti, accanto una lista di vini stampata | `ep3/d30_a1_telefonate.webp`, Sara |
+| ✅ | `d31_d2_indirizzo.webp` | Dettaglio: la penna di Sara scrive una breve riga d'indirizzo sotto gli appunti, il filo del telefono attraversa la pagina | Q1 |
+| ✅ | `d31_e1_biglietto.webp` | Un biglietto piegato e battuto a macchina nella casella di Sara, tre righe sfocate; la mano di Sara lo estrae | `redazione.webp`, Sara |
+| ✅ | `d31_e2_fioraia.webp` | Chiosco dei fiori di fronte a una stazione: la fioraia incarta tulipani, Sara davanti ai secchi con il taccuino | `ep3/d29_d1_incontro_helga.webp`, Sara |
+| ✅ | `d31_b1_pagine.webp` | Pranzo: Darius al tavolo alla finestra del caffè fa scivolare verso Sara una pila di pagine piene di matita; Sara si siede con un panino | `caffe_di_fronte.webp`, `ep2/d24_b1_darius_libro.webp`, Darius, Sara |
+| ✅ | `d31_b2_lettura.webp` | Darius, serio, coi gomiti sulle pagine, batte un paragrafo con la matita; Sara ascolta, il panino dimenticato | P1, Darius |
+| ✅ | `d31_b1_gioco.webp` | Senza pagine: Darius e Sara fingono di leggere il menù e intanto osservano una coppia anziana al tavolo accanto | `caffe_di_fronte.webp`, Darius, Sara |
+| ✅ | `d31_b2_libro.webp` | Darius si appoggia indietro con le mani dietro la testa e chiede qualcosa; Sara sorride al panino | P3, Darius |
+| ✅ | `d31_g1_borraccia.webp` | Palestra, sera: una borraccia abbandonata a terra accanto a un vogatore, Sara in tenuta da allenamento si china a raccoglierla | `palestra_sala.webp`, `ep3/d29_g1_palestra.webp`, Sara |
+| ✅ | `d31_g2_reception.webp` | Reception: Sara porge la borraccia ammaccata e piena di adesivi alla giovane receptionist, che la mette in una cassetta degli oggetti smarriti stracolma | G1, Sara |
+| ✅ | `d31_g3_sola_gambe.webp` | Sara alla leg press spinge la pedana con entrambi i piedi; cyclette e leg curl dietro | G1, Sara |
+| ✅ | `d31_g4_goblet_mostra.webp` | Simon tiene un manubrio dritto contro il petto per dimostrare, Sara di fronte a piedi larghi che copia la posizione | `palestra_sala.webp`, `ep3/d29_g3_lat_regolazione.webp`, Simon, Sara |
+| ✅ | `d31_g5_goblet_giu.webp` | Di profilo: Sara scende nel goblet squat col manubrio al petto, schiena dritta; Simon accovacciato a un passo, guarda le sue ginocchia | G4, Simon, Sara |
+| ✅ | `d31_f1_romanzo.webp` | Sara al tavolo di cucina nella luce della lampada, portatile aperto, matita dietro l'orecchio, una pagina stampata piena di cancellature accanto | `ep3/d29_h1_romanzo.webp`, Sara |
+| ✅ | `d31_n0_abito.webp` | Sara davanti allo specchio in camera col vestito blu notte, tiene per i cinturini un paio di scarpe nuove col tacco alto | `casa_camera_mattina.webp`, `ep2/d24_n0_armadio.webp`, Sara |
+| ✅ | `d31_n1_salottino.webp` | Salottino privato di un ristorante elegante: legno scuro, un tavolo rotondo per due, una sola lampada; un cameriere chiude la porta dietro Daniel e Sara | `ristorante.webp`, Daniel, Sara |
+| ✅ | `d31_n2_aneddoto.webp` | Sara racconta con entrambe le mani, imita il getto di un rubinetto; Daniel appoggiato allo schienale col bicchiere, divertito | D1, Daniel, Sara |
+| ✅ | `d31_n3_tacco.webp` | Strada notturna acciottolata: Sara ferma con un tacco spezzato in mano, ride incredula; Daniel si volta verso di lei | `ep2/d24_n9_uscita.webp`, Daniel, Sara |
+| ✅ | `d31_n4_auto.webp` | Sara seduta su un muretto basso con una scarpa tolta; l'auto scura di Daniel si ferma davanti a lei, lui scende ad aprire la portiera | D3, `auto_notte.webp`, Daniel, Sara |
+| ✅ | `d31_n5_canzone.webp` | Nell'auto di notte: Sara si volta sorpresa verso il cruscotto mentre parte una canzone; Daniel guida con una mano, le luci della città scorrono | D4, `auto_notte.webp`, Daniel, Sara |
+| ✅ | `d31_n6_sotto_casa.webp` | L'auto ferma davanti al portone di Sara; lei è mezza fuori dalla portiera con la scarpa rotta in mano, Daniel al volante la guarda | D5, Daniel, Sara |
+| ✅ | `d31_h1_telefono.webp` | Notte: Sara a letto al buio col telefono acceso fra le mani, Josh addormentato di schiena | `casa_camera_mattina.webp`, `ep3/d30_g1_telefono.webp`, Josh, Sara |
+| ✅ | `d31_j1_biliardo.webp` | Retro del locale chiuso di Jacob: tavolo da biliardo sotto una lampada bassa, un telo piegato su una sedia; Jacob impomata la stecca, Sara sulla porta col cappotto sul braccio | `ep2/jacob1_02_bancone.webp`, Jacob, Sara |
+| ✅ | `d31_j2_scommessa.webp` | Jacob appoggiato alla stecca dall'altra parte del tavolo, sorriso lento, tiene fra due dita un ombrellino da cocktail; Sara ride con le mani sui fianchi | J1, Jacob, Sara |
+| ✅ | `d31_j3_bordo.webp` | Angolo basso lungo il panno verde: una palla si ferma sull'orlo di una buca d'angolo, Sara dietro ancora china sulla stecca, Jacob sullo sfondo con le mani sul viso | J1, Jacob, Sara |
+| ✅ | `d31_j4_colpo.webp` | Sara china sul tavolo per un colpo facile, la palla a un palmo dalla buca, lo sguardo alzato su Jacob; lui immobile, la osserva | J1, Jacob, Sara |
+| ✅ | `d31_j5_ombrellino.webp` | Jacob al bancone beve serio un cocktail analcolico rosa acceso con l'ombrellino, mignolo alzato; Sara su uno sgabello ride nella mano | `ep2/jacob1_02_bancone.webp`, Jacob, Sara |
+| ✅ | `d31_j7_bordo_tavolo.webp` | Sara e Jacob seduti fianco a fianco sul bordo del tavolo da biliardo, le stecche attraverso le ginocchia, parlano piano sotto la lampada | J1, Jacob, Sara |
+| ✅ | `d31_j8_ritorno.webp` | Sara torna a casa da sola sotto i lampioni, mani nelle tasche del cappotto, un piccolo sorriso privato | `ep2/jacob1_08_uscita.webp`, Sara |
+| ✅ | `d31_s1_mercatino.webp` | Mercatino serale sul fiume: file di lampadine sulle bancarelle, Simon in camicia blu aspetta davanti a un furgone di hamburger con due sacchetti, Sara arriva tra la folla | `fiume.webp`, `ep2/d24_s2_muretto.webp`, Simon, Sara |
+| ✅ | `d31_s2_spezie.webp` | Simon chino su una bancarella di spezie sotto le luci tiene un cono di carta di spezia rossa sotto il naso di Sara; il vecchio venditore guarda a braccia conserte | S1, Simon, Sara |
+| ✅ | `d31_s3_bustina.webp` | Dettaglio: le mani di Simon piegano una bustina di carta con la spezia e la mettono nel palmo di Sara, lampadine sfocate dietro | S2, Simon |
+| ✅ | `d31_s4_passeggiata.webp` | Simon e Sara camminano piano in fondo al mercato, lungo il fiume, le bancarelle che chiudono dietro di loro; ridono entrambi | S1, Simon, Sara |
+| ✅ | `d31_r1_mostra.webp` | Galleria luminosa piena di manifesti pubblicitari anni Sessanta a colori piatti: Darius davanti a quello di una casalinga sorridente col tostapane, Sara accanto con un bicchiere di vino di carta | `ep2/d24_b1_darius_libro.webp`, Darius, Sara |
+| ✅ | `d31_r2_storie.webp` | Darius indica con il bicchiere di plastica un manifesto (uomo col cappello che accende la sigaretta a una donna) e si china a sussurrare a Sara, che trattiene una risata | R1, Darius, Sara |
+| ✅ | `d31_r3_panchina.webp` | Darius e Sara seduti su una panchina in mezzo alla galleria, i bicchieri a terra tra i piedi; lui racconta con tutte e due le mani | R1, Darius, Sara |
+| ✅ | `d31_a1_concerto.webp` | Piccolo locale a lume di candela da trenta sedie: una cantante con la chitarra acustica su uno sgabello sul palco basso; Joanie e Sara strette su un divanetto vicino al palco con due bicchieri di vino | `locale_divanetto.webp`, Joanie, Sara |
+| ✅ | `d31_a2_sussurri.webp` | Joanie si china vicino a Sara sul divanetto, le sussurra all'orecchio e ride; la cantante sfocata dietro di loro | C1, Joanie, Sara |
+| ✅ | `d31_a3_spalla.webp` | Primo piano: la testa di Joanie sulla spalla di Sara mentre la cantante suona un pezzo lento, luce di candela sui visi, Sara la guarda dall'alto | C1, Joanie, Sara |
+| ✅ | `d31_a4_saluto.webp` | Fuori dal locale di notte: Joanie abbraccia Sara sul marciapiede per salutarla, la finestra illuminata dalle candele dietro di loro | C1, Joanie, Sara |
+| ✅ | `d31_o1_tavola.webp` | Il tavolino di Howard apparecchiato con tovaglia bianca di pizzo, due candele alte e i piatti buoni; Howard con la cravatta sotto il cardigan scosta una sedia per Sara | `casa_howard.webp`, Howard, Sara |
+| ✅ | `d31_o2_arrosto.webp` | Howard affetta l'arrosto con grande concentrazione, un'estremità bruciata; Sara tende il piatto e sorride con gentilezza | O1, Howard, Sara |
+| ✅ | `d31_o3_brindisi.webp` | Howard alza un calice di vino rosso oltre le candele verso Sara, il viso pieno di speranza; Sara alza il suo | O1, Howard, Sara |
+| ✅ | `d31_o4_candele.webp` | A fine serata: le candele consumate a metà, Howard racconta con le mani mentre Sara ride col mento sul palmo | O1, Howard, Sara |
+| ✅ | `d31_o4d_dolce.webp` | **Sfondo della scelta «Is there anything else I can do for you?» (solo con Interest Howard > 50 e Corruption > 50):** primo piano di Sara dolce, carina e docile al lavello, lo strofinaccio fra le mani, la testa un po' inclinata, sguardo morbido verso Howard | O4b, Howard, Sara |
+| ✅ | `d31_o4b_piatti.webp` | Sara in abito prugna con le maniche tirate su lava i piatti buoni nel lavello di Howard, lui accanto li asciuga con lo strofinaccio | O1, Howard, Sara |
+| ✅ | `d31_o4c_camera.webp` | **Solo con Interest Howard > 50, Corruption > 50 e Complesso già attivo:** nella camera di Howard, luce di lampada, i due siedono fianco a fianco sul bordo del letto e parlano piano, Sara rilassata e sorridente | O1, Howard, Sara |
+| ✅ | `d31_o4e_tardi.webp` | **Solo nel ramo della camera:** Sara, seduta sul bordo del letto, vede l'orologio sul comodino e capisce che è tardissimo, una mano sulla bocca, occhi spalancati; Howard accanto, dolcemente sorpreso | O4c, Howard, Sara |
+| ✅ | `d31_o5_porta.webp` | Howard accompagna Sara sul pianerottolo dalla porta, la luce delle candele alle spalle, la cravatta allentata | `pianerottolo.webp`, O1, Howard, Sara |
 
 ## Prompt
 
@@ -181,12 +182,6 @@ Tutti gli altri (Barbara, Darius, Daniel, Howard, Jacob, Joanie, Simon, Josh) ha
 ### D6 · `d31_n6_sotto_casa.webp`
 > Same car, night and clothes as the first image, now stopped on a quiet residential street right outside the front door of an ordinary apartment building, a warm street lamp and the lit hallway behind the glass door. The passenger door is open and Sara is half out of the car, one foot on the pavement, the broken high-heeled shoe in her hand, looking back over her shoulder at the driver with a soft, hesitant smile. Daniel, still at the wheel in his dark suit, looks at her calmly, one hand on the steering wheel. Exactly two people.
 
-### D7 · `d31_n7_bacio.webp`
-> Same car, street, lamp and clothes as the first image. The driver's window is open. Sara, bending down to it from the pavement, one hand on the door frame, the broken high-heeled shoe still dangling from her other hand, kisses Daniel; he stays seated at the wheel in his dark suit, one hand on the steering wheel, letting her, eyes half closed. A chaste, tender, single kiss, no tongues, nothing more. Seen from the side, warm lamp light on their faces. Exactly two people.
-
-### D8 · `d31_n8_dopo.webp`
-> Close-up of the same street lamp and night as the first image. Sara straightens up from the car window, fingertips resting on her lips, her eyes wide, a smile of disbelief spreading; wavy hair tousled by the night air, the midnight-blue dress and short black coat just visible at the edges of the frame. The street lamp glows warm behind her head. Only one person; the car is out of frame.
-
 ### H1 · `d31_h1_telefono.webp`
 > The couple's bedroom from the first image at night, same bed, wardrobe and bedside tables: light, airy watercolor in a faint warm glow, NOT a dark digital painting. Sara in a loose pale oversized T-shirt lies in bed on her side with the phone in both hands, the screen glow soft on her face (screen not visible), a small private smile. Next to her Josh, a slight sleeping figure with tousled hair, lies asleep with his back to her under the covers. Exactly two people.
 
@@ -204,9 +199,6 @@ Tutti gli altri (Barbara, Darius, Daniel, Howard, Jacob, Joanie, Simon, Josh) ha
 
 ### J5 · `d31_j5_ombrellino.webp`
 > The bar from the first image, now with only a couple of lamps lit. Jacob, in his dark shirt with rolled sleeves, sits at the bar and solemnly drinks a bright pink alcohol-free cocktail with a pink paper umbrella in it, little finger raised, utterly serious. Beside him on a stool, Sara in her burgundy sweater laughs into her hand, shoulders shaking. Exactly two people.
-
-### J6 · `d31_j6_lento.webp`
-> The empty club from the first image, the jukebox glowing warm, chairs upside down on the tables. Jacob and Sara slow-dance in the middle of the floor, his huge hand resting lightly at her back, her hand on his shoulder, a careful respectful distance between them, her head turned a little to one side, eyes lowered and a gentle smile; Jacob, much taller, looks down at her with a quiet serious expression. Sara wears the burgundy sweater and black jeans, no coat. Exactly two people.
 
 ### J7 · `d31_j7_bordo_tavolo.webp`
 > Same back room, low lamp and clothes as the first image, medium shot. Sara and Jacob sit side by side on the edge of the pool table, their cues laid across their knees, a comfortable half-metre between them, talking quietly, faces turned to each other in the lamplight; Jacob's expression is open and a little rueful, Sara's is thoughtful and kind. Exactly two people.
@@ -258,6 +250,18 @@ Tutti gli altri (Barbara, Darius, Daniel, Howard, Jacob, Joanie, Simon, Josh) ha
 
 ### O4 · `d31_o4_candele.webp`
 > Same flat, table and clothes as the first image, later that night: the candles burnt down halfway, empty plates pushed aside, wine glasses nearly empty. Howard tells a story with expansive hands, cheeks a little flushed, eyes lively. Sara laughs warmly with her chin resting on her palm, relaxed, listening to him. Exactly two people.
+
+### O4d · `d31_o4d_dolce.webp`
+> Same kitchen, plum dress and warm lamplight as the first image, an intimate close view from Howard's point of view. Sara stands at the sink with a tea towel held in both hands in front of her, her head tilted a little to one side, her sleeves pushed up, looking up with soft, big, shy brown eyes and a very sweet, gentle, docile smile, cheeks faintly flushed, a loose wavy lock of hair on her cheek. She is endearing, tender and eager to please. Only Sara in frame (Howard is only implied by the point of view). Only one person.
+
+### O4b · `d31_o4b_piatti.webp`
+> Same flat, clothes and warm lamplight as the first image, the small kitchen at the end of the evening, medium shot. Sara, in her plum dress with the sleeves pushed up to the elbows, washes the good gold-rimmed plates at the sink; beside her Howard, in his cardigan with the tie loosened, dries each plate with a tea towel and holds it up to the light before putting it away. A calm, companionable silence; both with a small soft smile. Exactly two people.
+
+### O4c · `d31_o4c_camera.webp`
+> Howard's bedroom by lamplight, modest and tidy: a crocheted bedspread, a bedside lamp, a wardrobe, a framed photo. Howard, in his cardigan and loosened tie, and Sara, in her plum dress, sit side by side on the edge of the bed with their shoes still on, a respectful space between them, talking quietly, faces turned to each other; Howard looks moved and a little shy, Sara relaxed, warm and smiling, as if it were the most ordinary thing in the world. Nothing intimate: only closeness and talk. Exactly two people.
+
+### O4e · `d31_o4e_tardi.webp`
+> Same bedroom, bedspread, lamp and clothes as the first image, medium close shot. Sara, sitting on the edge of the bed, has just noticed the small old bedside clock: one hand rises to cover her mouth, her eyes wide with sudden alarm and embarrassment, a guilty laugh trembling in her face, her other hand holding the edge of the bedspread. Beside her Howard, in his cardigan with the loosened tie, looks at her with gentle, surprised warmth, one hand lifted a little as if to reassure her. The clock face is turned so that the time cannot be read. Exactly two people.
 
 ### O5 · `d31_o5_porta.webp`
 > The landing from the first image, night, warm ceiling lamp. The door of Howard's flat stands open with a candle-lit warm glow behind it. Howard, in his cardigan with the tie now loosened, stands at his door seeing Sara out, a soft sad-happy smile. Sara in her plum knit dress, her coat over one arm and the brown shoulder bag, turns on the landing to say goodnight, kind and a little tired. The old man and the young woman are exactly the same height. Exactly two people.

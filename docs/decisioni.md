@@ -1215,3 +1215,21 @@ Il Giorno 24 leggerà `ep2_d24_appuntamento` (una chiave dei contatti o `None`).
 Audio facoltativo da produrre: `audio/suoni/d23_pagina_bozze`, breve fruscio di un foglio girato e di una matita appoggiata. La musica riprende i temi esistenti di redazione, inchiesta, Magnus, palestra e casa. Le descrizioni nello script indicano le CG da illustrare.
 
 Promemoria per ogni nuova giornata: prevedere un nuovo evento di redazione, un compito di Barbara da quando Sara è stagista e verificare la disponibilità delle faccende di Howard e degli altri eventi ricorrenti.
+
+## Giorno 31 · Il bacio a Daniel in filmato (Jody, 09/12/2026)
+
+Il primo bacio di Sara verso qualcuno (ramo «Call him back and kiss him.», sotto casa) è un **filmato di 40 s**, `game/images/video/ep3/d31_bacio_daniel.webm`, a **480p** (Jody: «tienilo 480p»). Sostituisce le CG D7 (`d31_n7_bacio`) e D8 (`d31_n8_dopo`). Regola generale: i momenti importanti si fanno con filmati cinematografici di questo tipo, non con CG fisse. Prompt in `riferimenti/scene/giorno31/d31_n7_bacio_video_prompt.txt`.
+
+
+## Giorno 31 · Il lento con Jacob in filmato (Jody, 10/12/2026)
+
+Il lento con Jacob (ramo «Miss it. Badly.» con la scommessa) è un **filmato di 15 s**, `game/images/video/ep3/d31_lento_jacob.webm`, a 480p. Sostituisce la CG J6 (`d31_j6_lento`, mai generata). Nel video Jacob indossa una giacca di pelle scura sopra una maglietta nera e il lento è più stretto del «careful distance» della scheda: accettato così.
+
+## Giorno 31 · La cena di Howard: i piatti e «Is there anything else I can do for you?» (Jody, 10/12/2026)
+
+**Modifica al registro del 09/12** («Howard: nessuna scelta grigia, non c'è una richiesta»), chiesta da Jody perché la cena era troppo povera per un secondo appuntamento. Dopo il dolce Sara si propone di lavare i piatti (per tutti; CG `d31_o4b_piatti`). **Solo con Interest Howard > 50 e Corruption > 50** compare la scelta «Is there anything else I can do for you?» (altrimenti «That's the lot. Goodnight, Howard.»):
+- **senza Complesso della crocerossina:** Howard le chiede di venire più spesso a pulire e aiutarlo; Sara accetta e il Complesso si attiva da solo, senza scelta del giocatore. Howard +2, Corruption +1, flag `howard_2_piu_spesso` e `howard_crocerossina_cena`;
+- **con il Complesso già attivo:** Howard le chiede di seguirlo in camera e parlare seduti sul letto; Sara sorride e lo trova normalissimo (CG `d31_o4c_camera`, niente di esplicito). Howard +2, Corruption +2, flag `howard_2_camera`.
+Valori Interest/Corruption proposti da Claude (non indicati da Jody): da confermare. La cena resta fuori dalla scala delle visite.
+
+Aggiunte di Jody (10/12): (1) la frase «Is there anything else I can do for you?» ha come sfondo una CG di Sara molto dolce, carina e docile (`d31_o4d_dolce`, mostrata prima della scelta); (2) nel ramo della camera, dopo un po' Sara vede che è tardissimo, si scusa moltissimo con Howard e se ne va (poi `ep2_d24_tardi` e la porta, O5).

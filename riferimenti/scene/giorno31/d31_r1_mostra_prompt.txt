@@ -1,0 +1,8 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+A small bright gallery full of framed 1960s advertising posters in bold flat colours; none readable, no logos or text. Wide shot. In front of a poster of a smiling housewife holding a toaster, Darius, 25, exactly as in the reference: Black, medium-length frizzy hair, streetwear, in his faded denim jacket over a dark green hoodie with a silver chain as in the first image, stands with his hands in his pockets, a playful grin. Beside him Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, in a soft blue-and-white striped crew-neck top, high-waisted jeans and white sneakers, holds a paper cup of wine, looking up at the poster with an amused smile. Exactly two people in focus, a few soft visitors in the background. Full-bleed painting to all four edges, no paper border, no vignette.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\game\images\cg\ep2\d24_b1_darius_libro.webp
+2. C:\Users\Jody\the-thin-line\riferimenti\attori\darius_acquerello_candidato.webp
+3. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+4. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

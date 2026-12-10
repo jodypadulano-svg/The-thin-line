@@ -1,0 +1,50 @@
+TITLE: d31_daniel_sguardi (the looks at the red lights, inside Daniel's car) — 20 seconds, 16:9, 1344x768 or 1280x720, 24 fps.
+
+REFERENCES (attach in this order):
+1. game/images/cg/ep3/d31_n5_canzone.webp  -> the exact shot to start from: Daniel's car interior, Sara in the passenger seat, dress, coat, broken shoe in her lap, Daniel at the wheel
+2. riferimenti/luoghi/auto_notte.webp  -> the interior and light of the car at night
+3. riferimenti/attori/daniel_acquerello_candidato.webp  -> Daniel's face
+4. riferimenti/attori/Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg  -> Sara's face, freckles, figure
+5. riferimenti/attori/sara_acquerello_riferimento_v2_capelli_mossi.webp  -> Sara's softly wavy hair
+(If the tool accepts a first frame, use d31_n5_canzone.webp as the first frame.)
+
+STYLE
+Soft watercolor animation with visible graphite pencil linework on textured paper, hand-painted look in every frame: wet-on-wet washes bleeding gently at the edges, warm dashboard amber against deep indigo night, city lights as soft golden and red watercolor streaks, fine paper grain, slight boiling of the pencil lines like hand-drawn animation. Cinematic, slow, intimate, charged with unspoken attraction. Shallow depth of field. 16:9, full-bleed to all four edges, no border, no vignette, no letterbox, no deckled edge. Never photorealistic, never 3D, never glossy digital. No text, no subtitles, no logos, no UI.
+
+CHARACTERS (exactly two people)
+SARA, 27: softly wavy shoulder-length chestnut-brown hair with warm copper highlights (not curly, not red), freckles, brown eyes, slim, large breasts, large but natural and in proportion with her slim frame. Deep navy midnight-blue dress with a modest round neckline at the collarbone, three-quarter sleeves, short black coat. One foot bare, the broken black high-heeled sandal resting in her lap. Her head resting lightly against the window at the start.
+DANIEL, 43, exactly as in the reference: assured, elegant, grey-streaked dark hair, short beard, dark three-piece suit without a tie, silver watch. He drives, calm and unhurried, both hands on the wheel or one on the wheel and one on the gear. His hands never leave the wheel area; he never touches her.
+
+CAMERA AND SPACE
+Medium two-shot from the back seat, slightly between the two front seats, the faces in profile and three-quarter view. A very slow push-in during the whole clip. Rain-free night city outside, blurred.
+
+AUDIO (generate with the video, 48 kHz, stereo)
+Music: NONE. The song «Disturbing Perfection» is played by the game over this video and must not be doubled. Do not generate any music or singing.
+Sounds only: the low warm hum of the engine, tyres on dry asphalt, the soft tick of the indicator, the faint hiss of the air vents, the creak of leather when she shifts, the far-off city. When the car stops at a red light the engine drops to a quiet idle and the sounds get closer; when it moves they swell again. Everything very soft and low, so that the song above it stays clear.
+Dialogue: NONE. Nobody speaks, no lip movement, no whispering.
+
+TIMELINE (20 seconds)
+
+0:00-0:04 — THE CAR MOVES
+Start exactly from the first image. The car glides through the night, city lights sliding past the windows as soft golden streaks across both faces. Sara, her head against the window, her bare foot tucked beneath her, the broken sandal in her lap, listening, lips softly parted in quiet wonder. Daniel, eyes on the road, a small private smile.
+
+0:04-0:09 — FIRST RED LIGHT
+The car slows and stops at a red light. The red glow floods the interior, turning skin and fabric into deep red and amber watercolor washes. Slowly Sara turns her head and looks at him. Daniel feels it, turns and holds her gaze. Neither looks away. A faint smile starts on her mouth; he answers with a barely visible lift of one eyebrow. A long, charged stillness; the idle engine; a leaf of light crossing his eyes.
+
+0:09-0:12 — GREEN
+The light turns green and washes the car in cool gold; he looks back at the road, she keeps looking a moment longer, then lets her head fall back against the window, her smile unguarded.
+
+0:12-0:18 — SECOND RED LIGHT
+The car stops again at the next red light, the interior red again. This time Sara looks at him first, openly, with a soft, bold, amused curiosity. Daniel looks back a second longer than before, his gaze steady and unhurried; the whole film breathes between their eyes. Sara, held by that gaze, slowly bites her lower lip, just the edge of her teeth on the lip, a small, shy, charged gesture, her eyes still on him, then releases it with a faint smile. Then he looks away at the road, calm; she looks down, smiling, and her fingers touch the broken sandal in her lap.
+
+0:18-0:20 — GREEN AND FADE
+The light turns green; the car moves on; the street lights stream again. The image softens into a pure watercolor wash, amber into indigo, and fades to black. The engine and ambience fade last.
+
+CONTINUITY AND RESTRICTIONS
+- Exactly two people. No other figures, no other cars close enough to identify.
+- Same clothes, same car, same interior throughout. Sara's dress never shows cleavage.
+- No physical contact. No kiss. They only look at each other. Sara's lip bite is gentle and natural, not exaggerated.
+- Daniel always keeps his eyes on the road when the car is moving; he looks at her only when it is stopped.
+- No dialogue, no lip-syncing, no music, no singing, no text.
+- Natural anatomy and hands: five fingers each, no extra limbs, no warped faces, faces consistent with the references.
+- Smooth, slow camera; no jump cuts, no shaking, no fast zooms.

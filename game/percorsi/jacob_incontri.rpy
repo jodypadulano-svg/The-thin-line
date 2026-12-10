@@ -224,8 +224,8 @@ label jacob_incontro_2:
                 $ corruption(1, "Sara lost to Jacob on purpose to dance with him.")
                 n "Jacob looks at the ball on the lip. Then at her. He doesn't say anything. He just pots the black, very gently."
                 $ via_cg()
-                $ cg("Jacob and Sara slow dancing in the empty club beside the glowing jukebox, chairs upside down on the tables around them, her hand on his shoulder, a careful distance between them", "images/cg/ep3/d31_j6_lento.webp")
-                $ suono("jukebox")
+                ## Il lento con Jacob è un filmato di 15 s (Jody, 10/12), sostituisce la CG J6; l'audio è del video.
+                $ filmato("images/video/ep3/d31_lento_jacob.webm")
                 n "The jukebox plays the only song it knows. He holds her the way you'd hold something you'd already dropped once."
                 n "She doesn't stand on his shoes. She doesn't need to any more."
                 jacob "You missed that on purpose."

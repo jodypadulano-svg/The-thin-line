@@ -1,0 +1,62 @@
+TITLE: d31_bacio_daniel (the kiss under Sara's building) — 45 seconds, 16:9, 1344x768 or 1280x720, 24 fps.
+
+REFERENCES (attach in this order):
+1. game/images/cg/ep3/d31_n6_sotto_casa.webp  -> car, street, lamp, lit doorway, Sara's dress and coat, mood
+2. riferimenti/attori/daniel_acquerello_candidato.webp  -> Daniel's face, grey-streaked dark hair, short beard
+3. riferimenti/attori/Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg  -> Sara's face, freckles, hair, figure
+4. riferimenti/attori/sara_acquerello_riferimento_v2_capelli_mossi.webp  -> Sara's softly wavy hair
+5. game/images/cg/ep3/d31_n4_auto.webp  -> Daniel's car (dark, sleek) from outside
+
+STYLE
+Soft watercolor animation with visible graphite pencil linework on textured paper, hand-painted look in every frame: wet-on-wet washes that bleed gently at the edges, warm amber lamp light against deep indigo night, tiny paper grain, slight boiling of the pencil lines like hand-drawn animation. Cinematic, slow, intimate. Shallow depth of field: the background dissolves into soft watercolor blooms. 16:9, full-bleed to all four edges, no border, no vignette, no letterbox. Never photorealistic, never 3D, never glossy digital. No text, no subtitles, no logos, no watermarks, no UI.
+
+CHARACTERS (exactly two people in the whole film)
+SARA, 27: softly wavy shoulder-length chestnut-brown hair with warm copper highlights (not curly, not red), freckles, brown eyes, slim, large breasts, same large bust size as in the reference images. She wears the deep navy midnight-blue dress with the modest round neckline at the collarbone, three-quarter sleeves, knee length, and the short black coat. One foot bare on the cold step; the broken black high-heeled sandal hangs from her hand. Her outfit never changes and never gets more revealing.
+DANIEL, 43, exactly as in the reference: assured, elegant, grey-streaked dark hair, short beard, dark three-piece suit without a tie, silver watch on his left wrist. He stays seated at the wheel for the entire film. He never gets out, never reaches for her, never pulls her in. He lets her decide.
+
+LOCATION AND LIGHT
+A quiet residential street at night, around 11 p.m. A single warm street lamp throws an amber pool on the wet cobbles; behind the glass door of an ordinary apartment building a lit hallway glows gold. Daniel's dark car is parked at the kerb, engine idling, headlights off. Parked cars fade into watercolor blur down the street. A few last autumn leaves drift through the lamp light. Cold blue shadows, warm amber on skin.
+
+AUDIO (generate with the video, 48 kHz, stereo)
+Music: NONE. The song has just ended; the scene lives in silence. Only a barely audible low warm room-tone, like a held breath, that swells very slowly during the kiss and fades to silence at the end.
+Ambience throughout: far-off city hum, a distant dog, a single car passing two streets away, the soft tick of the cooling engine, a light night breeze in the leaves.
+Foley: bare foot on cold stone, the sandal's thin heel clicking once against the pavement, the whisper of the coat's fabric, the electric hum of the car window sliding down, the soft creak of the leather seat, a small wet sound of lips parting at the end of the kiss, breath. Keep the kiss sounds soft and tasteful, nothing wet or exaggerated.
+Dialogue (only these lines, quiet, close-mic intimate, in English):
+ - SARA, low, almost to herself, at 0:03: "Daniel."
+ - DANIEL, at 0:42, a murmur, barely a breath: "Goodnight, Sara."
+Nothing else is spoken. No other voices.
+
+TIMELINE (45 seconds, one continuous slow take edited as a soft sequence; a very slow push-in throughout)
+
+0:00-0:06 — THE STEP
+Wide, low angle across the wet cobbles. Sara stands on the step in front of the lit door, her back half turned to the camera, the broken sandal hanging from her fingers. Her bare foot curls on the cold stone. The car idles at the kerb behind her, Daniel a dark profile at the wheel, warm dashboard glow on his face. Her shoulders rise and fall once. At 0:03 she turns her head toward the car and says, softly, "Daniel." A leaf crosses the lamp light between them.
+
+0:06-0:12 — THE WINDOW
+Medium close-up from inside the car, over Daniel's shoulder, his hand resting on the wheel in the foreground, the silver watch catching a gleam. He looks at her without moving his head. Then, unhurried, his fingers touch a button and the driver's window slides down with a soft electric hum; the cold night air moves a lock of his hair. Only that. He doesn't get out. His eyes say: your move.
+
+0:12-0:20 — THE WALK BACK
+Tracking shot beside Sara, side-on, waist-up then full figure, handheld softness. She walks back to the car, one foot bare on the cold stone, one hand holding the coat closed at her throat, the sandal swinging from the other. A tiny, nervous smile she tries to hide, then stops hiding. Her wavy hair moves in the breeze. The lamp light slides across her face as she passes beneath it. Her heartbeat is almost audible in the silence between footsteps. She stops at the open window.
+
+0:20-0:27 — THE CHOICE IN HER EYES
+Tight two-shot through the open window, profile to profile, a hand's width of cold air between them. Her hand finds the door frame. Her eyes drop to his mouth and rise to his eyes. His gaze stays steady and calm, a faint, private, patient half-smile; he does not lean in. The shallow focus slides from her eyes to his and back. A single beat of absolute stillness, the lamp flaring in both pupils.
+
+0:27-0:36 — THE KISS
+Slow side-view close-up. Sara bends down to the window and kisses him. One single kiss, chaste and tender, mouths closed, no tongue, nothing more. Her hand grips the door frame; the broken sandal dangles from her other hand against the car door. His eyes half close; his hands stay on the wheel and one hand rests on his knee, he does not touch her. He simply lets it last: it lasts longer than she meant. The camera drifts in a little, the lamp light blooms into a warm watercolor halo behind their heads, and the pencil lines soften into wet color at the edges of the frame. Warm room-tone swells.
+
+0:36-0:41 — THE BREATH AFTER
+Sara draws back a few centimeters, eyes still closed, then opens them, wide and bright with disbelief. A small breath of laughter, lips parted, her fingertips rising to touch her lips. Daniel's eyes open slowly, a quiet, satisfied, unhurried smile; he lowers his gaze a moment, then raises it back to hers.
+
+0:41-0:45 — THE DOORWAY
+Daniel, at 0:42, murmurs: "Goodnight, Sara." Sara straightens, steps back, and, smiling and unable to stop, goes toward the lit door without looking back (because if she looks back she'll do it again). Final wide shot from the pavement behind the car: the amber lamp, the open window, Daniel's silhouette, Sara a small warm figure reaching the glowing doorway. The glass door closes softly behind her. The image dissolves into pure watercolor wash, amber into indigo, and fades to black. The ambience fades last.
+
+CONTINUITY AND RESTRICTIONS
+- Exactly two people. No pedestrians, no extra figures.
+- Same clothes, car, street, lamp in every shot. Sara's dress never shows cleavage; neckline modest at the collarbone.
+- The kiss is single, short in screen time, closed-mouthed and tender. No hands on bodies, no embrace, no escalation.
+- Daniel's hands never leave the wheel/knee; he stays inside the car.
+- Natural anatomy and hands: five fingers each, no extra limbs, no warped faces, faces consistent with references in every shot.
+- Smooth, slow camera, no jump cuts except soft watercolor dissolves between beats, no shaking, no fast zooms.
+- No text, no subtitles, no logos, no UI.
+
+PRODUCTION NOTE (not part of the prompt)
+If the model's maximum clip length is below 45 s, generate in three chained clips using each clip's last frame as the next one's first frame: A = 0:00-0:15 (step + window + start of walk), B = 0:15-0:30 (walk, choice in her eyes, start of kiss), C = 0:30-0:45 (kiss, breath after, doorway). Re-attach the same 5 references to every clip and repeat the style + characters + restrictions blocks.

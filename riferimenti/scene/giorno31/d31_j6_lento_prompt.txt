@@ -1,0 +1,8 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+The empty club from the first image, the jukebox glowing warm, chairs upside down on the tables. Jacob, 31, exactly as in the reference: very tall and broad, shaved head, goatee without a moustache, heavy ring on his hand, in his dark shirt with rolled sleeves, and Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, slow-dance in the middle of the floor, his huge hand resting lightly at her back, her hand on his shoulder, a careful respectful distance between them, her head turned a little to one side, eyes lowered and a gentle smile; Jacob, much taller, looks down at her with a quiet serious expression. Sara wears the burgundy sweater and black jeans, no coat. Exactly two people. Full-bleed painting to all four edges, no paper border, no vignette.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\game\images\cg\ep2\jacob1_04_jukebox.webp
+2. C:\Users\Jody\the-thin-line\riferimenti\attori\jacob_acquerello_riferimento.webp
+3. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+4. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

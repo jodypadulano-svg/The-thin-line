@@ -1,0 +1,8 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+The café from the first image, lunchtime, the same table by the window. Darius, 25, exactly as in the reference: Black, medium-length frizzy hair, streetwear, in a faded denim jacket over a dark green hoodie with a thin silver chain, and Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, in a white blouse under a buttoned oat-coloured cardigan, sit opposite each other, both holding menus up in front of their faces and peeking over the top at an older couple at the next table, who are talking and do not notice them; the two of them have conspiratorial little smiles. A sandwich plate in front of Sara. Window light. Exactly four people: the two young ones in the foreground, the older couple soft behind. Full-bleed painting to all four edges, no paper border, no vignette.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\riferimenti\luoghi\caffe_di_fronte.webp
+2. C:\Users\Jody\the-thin-line\riferimenti\attori\darius_acquerello_candidato.webp
+3. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+4. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

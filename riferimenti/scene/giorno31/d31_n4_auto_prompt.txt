@@ -1,0 +1,9 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+Same cobbled night street, lamps and clothes as the first image (Sara in the deep navy midnight-blue dress with the modest round neckline, Daniel in the dark suit), wide shot. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, sits on a low stone wall outside a closed bookshop, the left shoe off and lying beside her with its heel broken, her bare foot tucked up, the short black coat round her shoulders. Right in front of her, Daniel's dark sleek car has just pulled up at the kerb with its headlights glowing on the cobbles, and Daniel, 43, exactly as in the reference, assured, elegant, is getting out to open the passenger door, calm and unhurried. Use the second image only for the look of the car. Exactly two people. Full-bleed painting to all four edges, no paper border, no vignette.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\game\images\cg\ep3\d31_n3_tacco.webp
+2. C:\Users\Jody\the-thin-line\riferimenti\luoghi\auto_notte.webp
+3. C:\Users\Jody\the-thin-line\riferimenti\attori\daniel_acquerello_candidato.webp
+4. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+5. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp
