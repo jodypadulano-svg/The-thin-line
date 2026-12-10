@@ -225,7 +225,11 @@ label ep2_d24_uscita:
         call ep2_d24_daniel_abito
     $ vai("camera", "Home — 7:30 p.m.")
     $ musica("notte")
-    $ cg("Sara in front of the bedroom mirror putting in an earring, dressed to go out, phone on the dresser", "images/cg/ep2/d24_g1_specchio.webp")
+    ## Con Simon Sara ha maglia crema e gonna, non l'abito verde: immagini senza il vestito (Jody, 10/12).
+    if ep2_d24_appuntamento == "simon":
+        $ cg("Close-up of Sara in the bedroom mirror fastening a small gold earring, her eyes lowered, a private smile", "images/cg/ep3/d31_orecchino.webp")
+    else:
+        $ cg("Sara in front of the bedroom mirror putting in an earring, dressed to go out, phone on the dresser", "images/cg/ep2/d24_g1_specchio.webp")
     n "Earrings. Not the good ones. Then the good ones."
     if _contatto not in ("amica", "howard") and "amica" in contatti() and valore_interest("amica") >= 12:
         menu:
@@ -275,7 +279,10 @@ label ep2_d24_uscita:
 
 label ep2_d24_howard_vede:
     $ vai("pianerottolo", "The landing — 7:40 p.m.")
-    $ cg("Howard in his doorway in his cardigan, watching Sara come out dressed for the evening, his eyes going from her shoes to her face", "images/cg/ep2/d24_g2_howard_vede.webp")
+    if ep2_d24_appuntamento == "simon":
+        $ cg("Howard alone at his half-open green door in his cardigan, peering down with a polite little smile", "images/cg/ep3/d31_howard_spia.webp")
+    else:
+        $ cg("Howard in his doorway in his cardigan, watching Sara come out dressed for the evening, his eyes going from her shoes to her face", "images/cg/ep2/d24_g2_howard_vede.webp")
     n "Howard's door is open a hand's width. Then two."
     if valore_interest("howard") >= 5:
         $ segna("ep2_d24_howard_tace")
@@ -750,7 +757,10 @@ label ep2_d24_notte:
         return
 
     if fatto("ep2_d24_tardi"):
-        $ cg("Josh on the sofa in the dark with only the TV light, turning as Sara comes in late with her coat still on", "images/cg/ep2/d24_h2_tardi.webp")
+        if ep2_d24_appuntamento == "simon":
+            $ cg("Josh alone on the sofa in the dark, turning towards the front door", "images/cg/ep3/d31_tardi_josh.webp")
+        else:
+            $ cg("Josh on the sofa in the dark with only the TV light, turning as Sara comes in late with her coat still on", "images/cg/ep2/d24_h2_tardi.webp")
         n "The light's on. [nome_compagno] is on the sofa with the television muted, and he turns before she's closed the door."
         c "Hey. I got back and you weren't here."
         $ suspicion(2, "Sara came home after him.")

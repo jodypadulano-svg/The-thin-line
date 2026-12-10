@@ -31,7 +31,7 @@ Ordine di lavoro: M1–M3, Q1–Q4, P1–P4, G1–G5, F1, H1, D0–D6 (Daniel; D
 ## Abiti (PROPOSTA di Claude: da confermare con Jody prima della prima CG)
 
 - **Sara al lavoro, mattina e pranzo (M, Q1–Q3, P):** come il 22 e il 24: camicetta bianca abbottonata fino in cima, cardigan color avena abbottonato, jeans scuri, stivaletti marroni. **Inchiesta fuori redazione (Q4):** il **cappotto marrone** con cintura (Jody 08/12), come in `ep3/d29_d1_incontro_helga.webp`.
-- **Palestra (G):** gli abiti da allenamento di `ep3/d29_g1_palestra.webp`. **Cucina, romanzo (F1) e notte (H1):** maglione crema e jeans (F1); maglietta larga chiara (H1), come il 30.
+- **Palestra (G):** gli abiti da allenamento di `ep3/d29_g1_palestra.webp`. **Cucina, romanzo (F1) e notte (H1):** cardigan beige aperto sulla camicetta crema e jeans scuri (F1, rifatta il 10/12); maglietta larga chiara (H1), come il 30.
 - **Daniel (D0–D6), fisso:** il **vestito nuovo blu notte** (decisione 09/12), non il verde del jazz club: aderente, scollo tondo profondo ma sobrio, maniche a tre quarti, al ginocchio; scarpe nere con tacco alto, nuove; cappotto corto nero per la strada; orecchini buoni. Dal tacco rotto (D3 in poi): la scarpa sinistra col tacco spezzato in mano. **Daniel:** abito scuro senza cravatta, come il 24.
 - **Jacob (J):** cappotto ruggine del 24 sopra un maglione bordeaux e jeans neri. **Jacob:** camicia scura con le maniche arrotolate, l'anello (come il 24).
 - **Simon (S):** Sara: giacca di jeans, maglietta bianca, gonna lunga color senape, stivaletti. **Simon:** la camicia blu stirata, maniche arrotolate, jeans.
@@ -161,7 +161,7 @@ Tutti gli altri (Barbara, Darius, Daniel, Howard, Jacob, Joanie, Simon, Josh) ha
 > Same gym, clothes and light as the first image, side angle. Sara is low in a goblet squat, a dumbbell held against her chest, her back straight and her knees tracking outward, face concentrated and a little amused at herself. Simon crouches a step away, watching her knees, one hand lightly raised as if ready to correct, smiling. Exactly two people.
 
 ### F1 · `d31_f1_romanzo.webp`
-> The couple's kitchen from the first image in warm lamplight, evening, medium shot. Sara, in a soft cream jumper with a round neckline, sits alone at the wooden table with the laptop open in front of her and a pencil tucked behind her ear, one hand lifting a printed page covered in her own crossings-out as she reads it with a concentrated half-smile. A mug and a few more pages beside the laptop. Only one person.
+> The couple's kitchen from the first image in warm lamplight, evening, medium shot. Sara, in an open chunky oat-beige cardigan over a cream button-up blouse and dark jeans, sits alone at the wooden table with the laptop open in front of her and a pencil tucked behind her ear, one hand lifting a printed page covered in her own crossings-out as she reads it with a concentrated half-smile. A mug and a few more pages beside the laptop. Only one person.
 
 ### D0 · `d31_n0_abito.webp`
 > The couple's bedroom from the first image in the evening, warm lamplight: light, airy watercolor, NOT a dark digital painting. Sara stands in front of the wardrobe mirror in a fitted midnight-blue dress with a deep but modest round neckline, three-quarter sleeves, knee length, good small earrings; she holds a pair of new black high-heeled shoes by their straps in one hand, examining them with a half-doubtful, half-delighted look. Her reflection is visible in the mirror. Only one person.
