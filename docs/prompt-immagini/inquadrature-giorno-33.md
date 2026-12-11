@@ -3,6 +3,8 @@
 Scheda: [giorno33-scheda-2026-12-11.md](../narrative/giorno33-scheda-2026-12-11.md), sezione «Immagini». Codice: `game/episodio3/ep3_giorno33.rpy`, `game/percorsi/inchiesta_caselle.rpy` (`inchiesta_registro`), `game/percorsi/palestra_sessioni.rpy` (`palestra_nuova_iscritta`, `palestra_panca`), `game/percorsi/barbara_convocazioni.rpy` (`barbara_gattina_te`), `game/percorsi/jacob_incontri.rpy` (`jacob_incontro_3`).
 **13 CG nuove, più il primo fotogramma V1 e il video del fumo.** Le genera Jody con Mage o Imagen, una alla volta; le approvate vanno in `game/images/cg/ep3/`, il video in `game/images/video/ep3/`.
 
+**Aggiunte l'11/12 (Jody: «non elemosiniamo»): 5 CG per i tratti di testo senza immagine**, codici N1–N5. Il codice le chiama già con `cg()`: finché non sono generate si vede la didascalia segnaposto. Ordine: N1, N2, N3, N4, N5.
+
 **Il giorno 33 non si chiude senza il video V1** (Jody, 11/12). Ordine di lavoro: V1 e il video; poi quelle che vedono tutti (C1, D1); poi i rami: F1, E1, B1, A1, D2, D3, J1–J3, J4, B2.
 
 **Riusate così come sono:** `ep1/d2_19`, `ep1/d2_22`, `ep1/d2_23`, `ep1/d2_24`, `ep2/d19_04` (terrazzino), `ep3/d31_f1_romanzo`, `ep3/d29_i3_telefono`.
@@ -51,6 +53,11 @@ Scheda: [giorno33-scheda-2026-12-11.md](../narrative/giorno33-scheda-2026-12-11.
 | ✅ | `d33_j3_muretto.webp` | I due seduti sul muretto di fronte, guardano la finestra accesa | `d33_j1_portone.webp`, Jacob, Sara |
 | ✅ | `d33_j4_chiuso.webp` | Fuori dal locale di Jacob: un cliente perplesso davanti al cartello, Jacob tiene socchiusa la porta per Sara | `ep2/jacob1_08_uscita.webp`, Jacob, Sara |
 | ✅ | `d33_b2_te.webp` | Ufficio di Barbara: la camicetta sullo schienale, due tazze e i biscotti; Sara di spalle, Barbara col giornale | `ufficio_barbara.webp`, Barbara, Sara |
+| ✅ | `d33_n1_colazione.webp` | Colazione: Josh al tavolo con la fetta di pane tostato a metà, mastica preoccupato; Sara in vestaglia lo guarda con affetto | `ep3/d32_a1_colazione_seria.webp`, `casa_cucina.webp`, Josh, Sara |
+| ✅ | `d33_n2_greene_telefono.webp` | Redazione: Sara col telefono all'orecchio e la penna ferma sul blocco, ascolta con una piccola ruga e si accorge di qualcosa | `ep3/d32_d1_sara_telefono.webp`, Sara |
+| ✅ | `d33_n3_joanie_howard.webp` | Tavolino all'aperto: Joanie col mento sulla mano la scruta, limonata dimenticata; Sara guarda la strada con un'aria colpevole e pensierosa | `ep3/d33_c1_limonate.webp`, Joanie, Sara |
+| ✅ | `d33_n4_porta_chiusa.webp` | Ingresso: Sara sola con la schiena contro la porta appena chiusa, guarda il soggiorno silenzioso con le lampade accese | `casa_soggiorno_sera.webp`, Sara |
+| ✅ | `d33_n5_josh_canta.webp` | Camera di notte: Josh in canottiera appende la camicia azzurra canticchiando; Sara a letto col libro sul petto alza un sopracciglio | `casa_camera_mattina.webp`, `ep3/d33_f1_messaggio.webp`, Josh, Sara |
 
 ## Prompt
 
@@ -95,6 +102,21 @@ Scheda: [giorno33-scheda-2026-12-11.md](../narrative/giorno33-scheda-2026-12-11.
 
 ### B2 · `d33_b2_te.webp`
 > The office from the first image, calm daylight, the blinds down. In the foreground, sharp, the back of a chair with a white blouse neatly folded over it. Beyond the chair back Sara is seen from behind, only her hair and bare shoulders visible above it, reaching for a biscuit. Across the desk, with two teacups and a plate of biscuits, Barbara, fully dressed, turns a newspaper page towards her, absorbed in the headline. Domestic, quietly absurd, nothing explicit. Exactly two people.
+
+### N1 · `d33_n1_colazione.webp`
+> The kitchen of the first image, morning, medium shot across the table. Josh, in his grey sweatshirt, sits with a half-eaten slice of toast, chewing and looking worried, a faint crease between his eyebrows. Sara, in her beige dressing gown over lilac striped pyjamas, holds a mug in both hands and watches him with a fond smile. Soft morning light. Exactly two people.
+
+### N2 · `d33_n2_greene_telefono.webp`
+> The newsroom desk, framing and morning light of the first image, medium shot. Sara, in a pale blouse, holds the beige desk phone against her ear; the pen in her other hand is held still above an empty notebook. She is listening with a small frown, as if she has just noticed something the voice did not say. The rows of desks soft behind her. Only one person in the foreground.
+
+### N3 · `d33_n3_joanie_howard.webp`
+> The pavement café table of the first image in warm late-afternoon light, close shot. Joanie rests her chin on her hand, leaning in and studying Sara with narrowed curious eyes, her lemonade forgotten. Sara, in a pale blouse and grey trousers, looks away towards the street with a small guilty, wondering look, one hand on the strap of her gym bag. Exactly two people.
+
+### N4 · `d33_n4_porta_chiusa.webp`
+> The hall just inside the front door of the flat, in the evening lamplight of the first image. Sara stands alone with her back against the closed wooden door and her arms loosely folded, in a pale blouse and grey trousers, looking into the quiet living room where two lamps are lit and two mugs wait on the table. Still, a little forlorn, a hint of a smile. Exactly one person.
+
+### N5 · `d33_n5_josh_canta.webp`
+> The bedroom late at night under the bedside lamp, from the first image. Josh, in a plain white undershirt, hangs a light blue ironed shirt on the wardrobe door, humming, relaxed and a little pleased with himself. Sara sits up in bed in her sage green top, an open book on her chest, watching him with one eyebrow raised. Warm lamplight, quiet. Exactly two people.
 
 ## Video V1 · `images/video/ep3/d33_fumo_roberta.webm`
 

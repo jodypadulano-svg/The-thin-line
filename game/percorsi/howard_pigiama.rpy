@@ -28,6 +28,7 @@ label howard_pigiama_regalo:
     rs "The receipt is in the kitchen drawer, folded very small. There were never any pillowcases. And he hadn't needed to guess the size."
     $ via_cg()
     call fine_retroscena
+    $ cg("Howard's front room in lamplight: Howard holding the ivory silk pyjamas folded over both arms like something precious, eyes on his slippers, hopeful and a little ashamed; Sara in a cream blouse and jeans a step back by the table, arms loosely crossed, hesitating", "images/cg/ep3/howard_pigiama_04_offerta.webp")
 
     $ _pigiama_da_a = False
     if valore_interest("howard") > 50 and sara_corruption > 50:
@@ -51,6 +52,7 @@ label howard_pigiama_regalo:
             $ sara_pigiama = True
             n "She carries them across the landing in their tissue and puts them at the bottom of a drawer, under the jumpers."
             sp "A mix-up with a delivery. That's all it is. I don't know why I put jumpers on top."
+            $ via_cg()
             return
         "«I can't accept them, Howard.»":
             if _pigiama_da_a:
@@ -71,6 +73,7 @@ label howard_pigiama_da_howard:
     ho "There. Now there's something of yours here."
     if complesso_crocerossina:
         sp "Something of mine. It's only pyjamas. It's sweet, really."
+    $ via_cg()
     return
 
 label howard_pigiama_rifiutato:
@@ -78,4 +81,5 @@ label howard_pigiama_rifiutato:
     $ sara_pigiama = False
     n "He folds them back into the tissue along the same creases, and closes the lid of the box."
     ho "They're not going anywhere. Neither am I."
+    $ via_cg()
     return

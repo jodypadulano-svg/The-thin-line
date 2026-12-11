@@ -292,8 +292,10 @@ init -5 python:
     def caldo():
         """Premia la reazione e conserva il bonus di chiusura del discorso."""
         k = store.chat_aperta
+        ## Solo la prima reazione calda di ogni discorso dà Interest (Jody, 11/12/2026).
+        if not store.discorso_aperto[k]["caldo"]:
+            interest(k, 1, "The conversation made an impression on Sara.")
         store.discorso_aperto[k]["caldo"] = True
-        interest(k, 1, "The conversation made an impression on Sara.")
 
     def frena():
         """Sara smorza: il discorso finisce senza Interest e per un po' niente flirt."""
@@ -319,11 +321,6 @@ init -5 python:
         """Quando arriva la risposta: deciso subito e salvato (niente ricarica e riprova)."""
         minimo, massimo, _, _ = RITARDI[chiave]
         ritardo = renpy.random.randint(minimo, massimo)
-        g = gradino(chiave)
-        if g >= INTIMI:
-            ritardo = 0
-        elif g >= COMPLICI:
-            ritardo = max(0, ritardo - 1)
         arrivo = adesso() + max(ritardo, minimo_ritardo)
         while not _fascia_ok(chiave, arrivo):
             arrivo += 1
@@ -581,12 +578,13 @@ label telefono_fine_discorso(k):
         $ freno[k] = giorno + GIORNI_FRENO
     else:
         python:
-            _delta = 2 if _a["caldo"] else 1
+            _delta = 0  # nessun premio alla chiusura (Jody, 11/12/2026); resta quello dell'introduzione
             ## La chat introduttiva (l'unica da estranei) rompe il ghiaccio:
             ## dopo, Sara e l'altro sono almeno conoscenti (decisione 18/11/2026).
             if _d.gradino == ESTRANEI and not _d.argomento:
                 _delta = max(_delta, SOGLIE_RAPPORTO[k][0] - percorso(k).interest)
-            interest(k, _delta)
+            if _delta:
+                interest(k, _delta)
     ## Il telefono di Sara è privato (25/11/2026): niente chat da cancellare o lasciare.
     return
 

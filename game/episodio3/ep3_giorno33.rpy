@@ -52,6 +52,7 @@ label ep3_d33:
 label ep3_d33_colazione:
     $ vai("casa", "Home — Friday, 7:45 a.m.")
     $ musica("casa")
+    $ cg("Breakfast in the kitchen: Josh in his grey sweatshirt at the table with a half-eaten slice of toast, chewing and looking worried; Sara in her dressing gown with a mug in both hands, watching him with a fond smile", "images/cg/ep3/d33_n1_colazione.webp")
     if fatto("ep3_d32_joanie_parla"):
         c "Joanie's asked me for a drink tonight. Just me."
         s "That's nice."
@@ -62,6 +63,7 @@ label ep3_d33_colazione:
         c "Tonight I'm doing the thing with the chickpeas."
         s "The good thing, or the thing from October?"
         c "The good thing. I've found out what went wrong in October. It was me."
+    $ via_cg()
     return
 
 
@@ -72,12 +74,14 @@ label ep3_d33_speciale:
     $ vai("redazione", "The newsroom — Friday, 9 a.m.")
     $ ambiente("redazione")
     $ musica("redazione")
+    $ cg("Sara at her newsroom desk in a pale blouse, the beige desk phone against her ear and a pen held still above an empty notebook, listening with a small frown as if she has just noticed something", "images/cg/ep3/d33_n2_greene_telefono.webp")
     n "Sara still hasn't typed {i}a modest neighbourhood{/i}. She rings Richard Greene's office instead."
     s "I only need the name of the street. Where he grew up."
     "Assistant" "What a thoughtful question. May I ask who else has asked it?"
     s "I don't think anybody has."
     "Assistant" "No. Mr Greene would much rather you wrote about what he's put up than about what's been pulled down."
     n "He has a lovely voice. He thanks her twice. It's only when she's put the phone down that she notices he never said no."
+    $ via_cg()
     return
 
 
@@ -240,6 +244,8 @@ label ep3_d33_joanie:
                 ch "I didn't say anything. You went straight to his defence. I only said cardigan."
             else:
                 s "He's lonely. Mostly he's lonely. Sometimes I think he's listening for my feet."
+            $ via_cg()
+            $ cg("The café table in late afternoon light: Joanie with her chin on her hand, leaning in and studying Sara with her lemonade forgotten; Sara in a pale blouse looking away at the street with a small guilty, wondering look", "images/cg/ep3/d33_n3_joanie_howard.webp")
             n "Joanie's chin has come down onto her hand. Her lemonade isn't getting any of her attention."
             ch "And when he looks at you. Do you mind?"
             s "Jo. He's sixty-four."
@@ -308,7 +314,9 @@ label ep3_d33_josh_esce:
     c "Do I look like somebody who's about to be told something?"
     s "You look lovely. Go on."
     $ via_cg()
+    $ cg("The hall just inside the closed front door: Sara alone with her back against the door and her arms loosely folded, in a pale blouse and grey trousers, looking into the quiet lamplit living room with two mugs on the table", "images/cg/ep3/d33_n4_porta_chiusa.webp")
     n "The door closes. It isn't Wednesday. The flat doesn't know what to do with itself."
+    $ via_cg()
     $ segna("ep3_d33_joanie_josh")
     if "ex" in contatti() and jacob_incontri < 3:
         $ suono("telefono_vibra")
@@ -392,6 +400,7 @@ label ep3_d33_notte:
             s "Sort of."
         elif fatto("ep3_d33_uscita_jacob"):
             n "She's in her pyjamas with a book open on her chest when the key turns. She's on page one. It's the third time this month she's been on page one."
+        $ cg("The bedroom late at night under the bedside lamp: Josh in a plain white undershirt hanging the light blue ironed shirt on the wardrobe door, humming; Sara sitting on the bed in her sage green top with an open book on her chest, one eyebrow raised", "images/cg/ep3/d33_n5_josh_canta.webp")
         s "How was it?"
         c "Good. Yeah. It was good, actually."
         n "She waits for the rest. He hangs his shirt up, which he never does, and he's humming."

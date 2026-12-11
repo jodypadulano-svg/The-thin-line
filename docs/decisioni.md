@@ -1392,3 +1392,11 @@ Il lento con Jacob (ramo «Miss it. Badly.» con la scommessa) è un **filmato d
 Valori Interest/Corruption proposti da Claude (non indicati da Jody): da confermare. La cena resta fuori dalla scala delle visite.
 
 Aggiunte di Jody (10/12): (1) la frase «Is there anything else I can do for you?» ha come sfondo una CG di Sara molto dolce, carina e docile (`d31_o4d_dolce`, mostrata prima della scelta); (2) nel ramo della camera, dopo un po' Sara vede che è tardissimo, si scusa moltissimo con Howard e se ne va (poi `ep2_d24_tardi` e la porta, O5).
+
+32 · Telefono: risposte più lente e nessuno sconto per i gradini alti (Jody, 11/12/2026)
+
+Per frenare la crescita delle chat, Jody chiede di **dilatare i tempi di risposta** e di **eliminare gli sconti** legati al rapporto. Nel sistema a minuti (`TELEFONO_ATTESE`): Howard 5–30, Joanie 8–40, Darius 10–60, Simon e Jacob 15–90, Daniel 30–900 (con il 45% di probabilità al massimo 60), Magnus e Barbara invariati. Tolti anche gli sconti da «complici» e «intimi», sia nel sistema a minuti sia nelle fasce (`_calcola_arrivo`). I valori numerici li ha scelti Claude: da confermare. Premi per discorso, `PAUSA` e limite di una chat «di tipo» al giorno per contatto restano invariati.
+
+Aggiunta del 11/12/2026: ancora troppo, Jody sceglie di ridurre il **premio per discorso**. Il +1 d'avvio resta; **solo la prima risposta calda** di ogni discorso dà +1 (`caldo()`); la chiusura dà **+1 fisso** (prima +1, o +2 con una risposta calda). Un discorso vale al massimo **+3** invece di +5/+6. Restano invariati: l'effetto delle scelte esplicite (Corruption, Confidence), la regola dell'introduzione e il freno.
+
+Seconda aggiunta del 11/12/2026: Jody toglie anche il **+1 alla chiusura** del discorso, «per vedere che succede». Ora un discorso vale al massimo **+2** (avvio e prima risposta calda). Resta il salto a «conoscenti» della chat introduttiva. Da rivalutare dopo la prova: se le chat risultano troppo avare, si può ripristinare il +1 di chiusura.

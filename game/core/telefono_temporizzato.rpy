@@ -13,8 +13,8 @@ init -4 python:
 
     ## Minimo e massimo di attesa alla prima fascia utile, in minuti.
     TELEFONO_ATTESE = {
-        "amica": (1, 4), "howard": (0, 0), "simon": (3, 20),
-        "amico": (1, 8), "ex": (3, 25), "daniel": (5, 900),
+        "amica": (8, 40), "howard": (5, 30), "simon": (15, 90),
+        "amico": (10, 60), "ex": (15, 90), "daniel": (30, 900),
         "editore": (1440, 2880), "capa": (720, 1440),
     }
 
@@ -41,13 +41,9 @@ init -4 python:
     def _telefono_arrivo_minuti(k):
         minimo, massimo = TELEFONO_ATTESE[k]
         if k == "daniel" and renpy.random.random() < 0.45:
-            massimo = 25
+            massimo = 60
+        ## Nessuno sconto per i gradini alti (Jody, 11/12): l'attesa è la stessa a ogni rapporto.
         attesa = renpy.random.randint(minimo, massimo)
-        livello = gradino(k)
-        if k != "howard" and livello >= INTIMI:
-            attesa = min(attesa, 3)
-        elif livello >= COMPLICI:
-            attesa //= 2
         arrivo = store.telefono_minuti_ora + attesa
         while not _telefono_orario_adatto(k, arrivo):
             arrivo += 1

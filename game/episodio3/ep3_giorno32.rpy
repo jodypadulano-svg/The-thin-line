@@ -66,6 +66,8 @@ label ep3_d32_darius_confronto:
             s "Do I have to sign out now, every time I leave the flat?"
             c "No. I never asked you to."
             n "He hadn't. That's what makes it a stupid thing to have said."
+    $ via_cg()
+    $ cg("Breakfast in the kitchen: Josh in his grey sweatshirt bending from behind to kiss the top of Sara's head, quick and tender, already half turned towards the door; Sara in her dressing gown staring ahead at the untouched mug, lips pressed", "images/cg/ep3/d32_n3_bacio_testa.webp")
     n "He lets go of the mug. He kisses the top of her head on his way to the door, because he always does. It's a little quicker than usual."
     $ via_cg()
     return
@@ -99,6 +101,8 @@ label ep3_d32_joanie_bacio:
     ch "No, slower. Who was standing where? What did he do with his hands? Did he shut his eyes? Did you?"
     s "Joanie."
     ch "I'm serious. Don't leave anything out."
+    $ via_cg()
+    $ cg("Close shot across the café table: Sara with both hands round her cup, telling it quietly with a smile she can't hide, Joanie so far across the table that her sleeve rests in the pickle dish, flushed to the neck, eyes shining", "images/cg/ep3/d32_n2_racconto_bacio.webp")
     n "So Sara tells her. All of it, quietly, with her hands round the cup. It takes longer to tell than it took to do."
     s "I keep waiting to feel terrible. And I don't. I'm not ashamed of it."
     s "It's how much I liked it. That's what frightens me."
@@ -230,12 +234,14 @@ label ep3_d32_annuncio:
 
 label ep3_d32_fascicolo:
     $ vai("redazione", "The newsroom — Thursday morning")
+    $ cg("Sara at her newsroom desk in a cream blouse and dark jeans, a clippings file as thick as a loaf open in front of her, eleven printed profiles fanned across the desk, a pen against her lip and a small puzzled frown", "images/cg/ep3/d32_n1_fascicolo.webp")
     n "Sara gets the beginning: one column, the early years. The clippings file is as thick as a loaf."
     n "She reads eleven profiles. They all start with the same boy on the same staircase, sharing one good pair of shoes with the boy next door."
     sp "Eleven journalists. Not one of them says which staircase."
     s "Roberta? Where was it, the building?"
     ro "No idea. Gone before my time. Put «a modest neighbourhood». Everybody does."
     n "Sara types {i}a modest neighbourhood{/i}, looks at it, and takes it out again."
+    $ via_cg()
     return
 
 
@@ -450,6 +456,7 @@ label ep3_d32_joanie_sera:
         $ segna("ep3_d32_joanie_di_persona")
         $ vai("casa", "Home — Thursday, 7:30 p.m.")
         $ musica("casa")
+        $ cg("The living room in the evening lamplight: Sara at the front door in her dark brown belted coat with her bag on her shoulder, looking back with a small apologetic smile; Josh in the kitchen doorway with a tea towel over his shoulder and a wooden spoon in his hand", "images/cg/ep3/d32_n4_porta_joanie.webp")
         s "I'm going to Joanie's for an hour."
         if fatto("ep3_d32_darius_confronto"):
             c "Actually Joanie's?"
@@ -458,6 +465,7 @@ label ep3_d32_joanie_sera:
             c "No. I don't want to be somebody who rings."
         else:
             c "Tell her Mark's still talking about the bowling. He's had it checked by an accountant."
+        $ via_cg()
         $ vai("casa_joanie", "Joanie's flat — 8 p.m.")
         $ cg("Joanie's flat in the evening: Joanie and Sara on the sofa facing each other, Joanie in odd socks leaning in, all attention, Sara in a cream blouse and jeans with her hands round a glass", "images/cg/ep3/d32_i1_joanie_divano.webp")
         n "Joanie opens the door in odd socks, with a slice of toast in her mouth."
@@ -520,9 +528,12 @@ label ep3_d32_joanie_sera:
     $ via_cg()
     if _di_persona:
         $ vai("strada", "On the way home — 9 p.m.")
+        $ cg("A quiet street at nine in the evening, wet pavement under the lamps: Sara walking home with her hands in the pockets of her dark brown belted coat, shoulders loosened, a faint smile, glancing back once as if she had left something behind", "images/cg/ep3/d32_n5_ritorno.webp")
         n "She walks home with her hands in her pockets. She feels lighter, and slightly as if she'd left something behind on Joanie's sofa."
     else:
+        $ cg("Sara sitting on the edge of the bed in her cream blouse and jeans, phone face down on the covers, both hands smoothing her cheeks and mouth into a neutral face with her eyes closed, a line of kitchen light under the door", "images/cg/ep3/d32_n6_faccia.webp")
         n "She hangs up. In the kitchen the radio goes off, and she puts her face straight before he comes in."
+    $ via_cg()
     return
 
 

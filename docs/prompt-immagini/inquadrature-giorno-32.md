@@ -2,6 +2,8 @@
 
 Scheda: [giorno32-scheda-2026-12-10.md](../narrative/giorno32-scheda-2026-12-10.md), sezione «Immagini». Codice: `game/episodio3/ep3_giorno32.rpy`, `game/percorsi/howard_pigiama.rpy`, `game/percorsi/inchiesta_caselle.rpy` (`inchiesta_ricevimento_foto`, `inchiesta_appartamento`).
 **24 CG nuove (20 della scheda + 4 rifacimenti degli abiti di Howard, decisione di Jody 10/12). Fatte: 0/24.** Le genera Jody con Mage o Imagen (08/12), non in locale: Claude passa prompt e riferimenti, una CG alla volta; le approvate vanno in `game/images/cg/ep3/`. Ogni giocata ne vede solo una parte (rami: A1 solo con le bugie su Darius; C1–C3 solo con l'inchiesta; E1 solo dopo il bacio a Daniel; F1–F2 solo con Daniel al telefono; G1 solo il pranzo con Jessica; G2 solo con Jacob; H1–H3 solo allo step 7 di Howard; I1 di persona, I2 al telefono; L1 solo con l'inchiesta).
+
+**Aggiunte l'11/12 (Jody: «non elemosiniamo»): 7 CG per i tratti di testo senza immagine**, codici N1–N6 e H4. Il codice le chiama già con `cg()`: finché non sono generate si vede la didascalia segnaposto. Ordine: N1, N3, N2, N4, N5, N6, H4. Abiti: come il resto del 32 (camicetta crema e jeans scuri; cappotto marrone con cintura la sera; Josh in felpa grigia).
 **Riusate così come sono:** `ep2/d25_a1_colazione.webp` (colazione senza bugie), `ep3/d29_i3_telefono.webp`, `ep2/d18_12_lampadina.webp` e `ep2/d18_13_ragu.webp` (blusa crema giusta, pantaloni marroni invece dei jeans: accettati). **Rifatte con camicetta crema e jeans (10/12), solo per il 32:** porta, tazze, tende, album di Howard (T1–T4 qui sotto); gli originali restano per i giorni in cui sono stati scritti.
 
 Ordine di lavoro (Claude, 10/12): prima le immagini che vedono tutti: **B1, B2, D1, D2, M1**; poi i rami: A1, H1–H3, C1–C3, I1–I2, L1, F1–F2, E1, G1–G2.
@@ -85,6 +87,13 @@ Ordine di lavoro (Claude, 10/12): prima le immagini che vedono tutti: **B1, B2, 
 | ✅ | `d32_howard_tazze.webp` | Come l'originale, Sara in camicetta crema e jeans: Howard versa il caffè in due tazze nuove bianche, Sara sul suo divano | `ep1/d11_08_tazze_nuove.webp`, Howard, Sara |
 | ✅ | `d32_howard_tende.webp` | Come l'originale, Sara in camicetta crema e jeans: Sara in piedi sulla sedia appende le tende nuove, Howard sotto che le regge il tessuto | `ep2/d26_c2_tende.webp`, Howard, Sara |
 | ✅ | `d32_howard_album.webp` | Come l'originale, Sara in camicetta crema e jeans: Howard e Sara sul divano con l'album di foto aperto sulle ginocchia | `ep3/howard_album_01_divano.webp`, Howard, Sara |
+| ✅ | `d32_n1_fascicolo.webp` | Redazione, mattina: Sara alla scrivania col fascicolo dei ritagli spesso come una pagnotta e undici profili sparsi, la penna alle labbra, perplessa | `redazione.webp`, `ep3/d32_d1_sara_telefono.webp`, Sara |
+| ✅ | `d32_n3_bacio_testa.webp` | Colazione, fine del confronto: Josh si china da dietro a baciarle la testa, già mezzo girato verso la porta; Sara in vestaglia fissa la tazza intatta | `ep3/d32_a1_colazione_seria.webp`, Josh, Sara |
+| ✅ | `d32_n2_racconto_bacio.webp` | Caffè di fronte: Sara racconta a mani strette sulla tazza, Joanie sdraiata sul tavolino con la manica nei sottaceti | `caffe_di_fronte.webp`, `ep3/d32_e1_joanie_caffe.webp`, Joanie, Sara |
+| ✅ | `d32_n4_porta_joanie.webp` | Soggiorno, sera: Sara in cappotto alla porta si volta con un sorriso di scuse, Josh sulla soglia della cucina con lo strofinaccio | `casa_soggiorno_sera.webp`, `ep3/d33_j1_portone.webp`, Josh, Sara |
+| ✅ | `d32_n5_ritorno.webp` | Strada alle nove, asfalto bagnato: Sara torna a piedi a mani in tasca, si volta una volta indietro | `ep3/d33_j1_portone.webp`, Sara |
+| ✅ | `d32_n6_faccia.webp` | Camera: Sara seduta sul letto col telefono capovolto si aggiusta la faccia con le mani; la striscia di luce della cucina sotto la porta | `ep3/d32_i2_telefono_letto.webp`, Sara |
+| ✅ | `howard_pigiama_04_offerta.webp` | Casa di Howard: lui col pigiama di seta piegato sulle braccia, Sara a un passo che esita | `casa_howard.webp`, `ep3/howard_pigiama_02_misura.webp`, Howard, Sara |
 
 ## Prompt
 
@@ -147,3 +156,24 @@ Ordine di lavoro (Claude, 10/12): prima le immagini che vedono tutti: **B1, B2, 
 
 ### G2 · `d32_g2_fototessere.webp`
 > A worn photo-booth strip of four pictures lying flat on a dark table, slightly curled at the corners, filling most of the frame and laid out horizontally (the four pictures side by side), with the faces large and simple so that they read at small size. In each picture Sara and a very tall, broad young man, her boyfriend of those years, are squashed together in the narrow booth, pulling faces. Both are drawn four years younger than today: the young man has SHORT DARK CROPPED HAIR (not shaved, not bald), a goatee without a moustache, and a heavy ring on his hand, exactly as the young man in the first image. Sara is wearing his hat, pushed back, her eyes closed in one picture. Warm sepia tones. Centre the strip with generous margins; no text.
+
+### N1 · `d32_n1_fascicolo.webp`
+> The open-plan newsroom from the first image, morning light, medium shot slightly from behind Sara's shoulder at her desk, framing and light of the second image. Sara, in a cream blouse and dark jeans (no cardigan), sits reading a very thick cardboard clippings file the size of a loaf of bread; eleven printed profiles are fanned across the desk, each topped with a tiny identical black-and-white photograph of a boy on a staircase (too small to read). She holds a pen against her lower lip, eyes narrowed, a small puzzled frown. On the screen a blank page with a single cursor. Only one person in the foreground. No readable text.
+
+### N3 · `d32_n3_bacio_testa.webp`
+> The kitchen of the first image, morning, seen from the side and slightly above. Josh, in his grey sweatshirt with a bag strap on one shoulder, bends from behind to kiss the top of Sara's head, quick and tender, his eyes closed, his body already half turned towards the door. Sara, in her beige dressing gown over lilac striped pyjamas, sits at the table staring straight ahead at an untouched mug, still, lips pressed together, not returning the gesture. Quiet and a little sad, no melodrama. Exactly two people.
+
+### N2 · `d32_n2_racconto_bacio.webp`
+> The café opposite the newsroom from the first image, lunchtime, close shot across the small window table. Sara, in a cream blouse and jeans, has both hands round her cup and tells her story quietly with lowered eyes and a smile she cannot hide. Joanie has leaned so far across the table that her sleeve is resting in a small dish of pickles; she is flushed pink right down her neck, her eyes wide and shining, listening openly, the sandwich forgotten. Warm, funny and tender. Exactly two people.
+
+### N4 · `d32_n4_porta_joanie.webp`
+> The living room of the first image in evening lamplight, wide shot towards the front door. Sara, in her dark brown belted long coat over the cream blouse and dark jeans, her bag on her shoulder, stands with one hand on the door handle and looks back with a small apologetic smile. Josh, in his grey sweatshirt, stands in the kitchen doorway with a tea towel over his shoulder and a wooden spoon in one hand, about to say something, a faint rueful smile. Exactly two people.
+
+### N5 · `d32_n5_ritorno.webp`
+> A quiet city street at nine in the evening, wet pavement reflecting the lamps and a few warm windows, seen from slightly behind and to one side. Sara, in the dark brown belted long coat from the second image, walks home with her hands in her pockets, shoulders loosened, head a little lowered, a faint private smile, her bag against her hip; she glances back over her shoulder once, as if she had left something behind. No other people.
+
+### N6 · `d32_n6_faccia.webp`
+> The bedroom of the first image in the evening, close shot. Sara sits on the edge of the bed in her cream blouse and jeans, her phone lying face down on the covers; with both hands she smooths her cheeks and mouth into a neutral expression, eyes closed, as if arranging her face before someone comes in. A thin line of warm kitchen light under the closed door behind her. Exactly one person.
+
+### H4 · `howard_pigiama_04_offerta.webp`
+> Howard's front room from the first image in warm lamplight, medium shot. Howard stands with the ivory silk pyjamas, folded, laid over both arms like something precious, one sleeve neatly folded across; his round wire glasses glint, his eyes are lowered to his slippers, hopeful and a little ashamed. Sara, in a cream blouse and dark jeans, stands a step back beside the table with her arms loosely crossed and her lips pressed, hesitating. The silk is fully folded and opaque. Exactly two people.
