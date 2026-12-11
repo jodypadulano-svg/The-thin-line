@@ -4,6 +4,43 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 35 · Q&A sulla serata (Jody, 12/12/2026)
+
+**Stato: approvato, da applicare; completa i nodi dell'11/12 qui sotto e, dove li contraddice, prevale.** Nessun codice, dialogo definitivo, CG o test.
+
+- **Luogo:** il ricevimento in onore di Greene si tiene nella **villa di Magnus**, che fa da padrone di casa. La parete delle foto (epilogo del 28) è in una stanza chiusa della villa: Sara ci passa davanti senza vederla, nessuna rivelazione.
+- **Abito:** «audace» = variante scollata scelta il 34; l'altra è la sobria. Nello stato A l'abito cambia solo i commenti (Magnus, Daniel, Josh), senza scelte.
+- **Scaletta:** arrivo → presentazione di Greene → gag sulla ragazza di Magnus e flashback → momento riservato con Daniel (B/C) → brindisi e 1° sfottò → Greene al buffet → ballo e 2° sfottò → capannello e 3° sfottò → Magnus prende Sara da parte → taxi e letto.
+- **Lily:** è la giovane donna di Magnus; lui la chiama per nome una volta. Magra, con un seno molto grande, per far intuire i gusti di Magnus. **A4 resta in vigore:** nelle CG e nel testo Sara resta la più notevole (ad esempio, Josh lo pensa). Età adulta non dichiarata; ruolo sempre ambiguo.
+- **Flashback, canone nuovo:** Sara e Josh sono **amici d'infanzia**. **Josh ha 27 anni** (modifica di F1 decisa da Jody; resta nato il 2 febbraio). Dopo la rottura con Jacob, Josh le sta accanto; Sara si accorge di essersi innamorata **una notte di pioggia**: Josh attraversa la città perché lei è triste, solo per guardare un film insieme, senza provarci, e lei si addormenta sulla sua spalla. Poi si torna alla risata del ricevimento. Non inventare dettagli sulle famiglie.
+- **Momento riservato con Daniel (solo B e C):**
+  - **B, abito sobrio:** un po' di tensione romantica, finisce lì; nessuna scelta.
+  - **B, abito audace:** complimento; flirtare → video e bacio, che **vale come primo bacio** (Daniel +3, Corruption +2); non flirtare → tensione come sopra, nessun effetto.
+  - **C, abito audace:** Daniel dice che continua a ripensare a quel bacio e le fa un complimento sul seno; flirtare → bacio più lungo (Daniel +4, Corruption +3); non flirtare → nessun effetto.
+  - **C, abito sobrio:** stessa scelta, bacio meno intenso (Daniel +3, Corruption +2).
+  - Il bacio del 35 **sostituisce** la festa a casa di Daniel come luogo del primo bacio ([nota del 20/11](narrative/daniel-first-kiss-party-2026-11-20.md)), da cui riprende la regia: musica che cresce, luogo esposto, Sara dimentica tutto, Daniel più lucido.
+- **Alleanza contro Josh:** solo se Sara ha flirtato, Daniel le chiede di essere la sua alleata stasera e di sfottere Josh per lui. Accettare o rifiutare, senza punti. Accettando, tre gradini in ordine, ciascuno in un momento diverso, con la possibilità di fermarsi a ogni gradino (fermarsi: nessun effetto): **1°** leggero, dopo il brindisi (Daniel +1, Corruption +1); **2°** medio, attorno al ballo, qualunque cavaliere Sara scelga (+2/+2); **3°** pesante, in un capannello, confronto esplicito fra i due (+3/+3). Josh ride e incassa (F2), **nessuna Suspicion**; al 3° gli si spegne il sorriso, in taxi è silenzioso. Lo sfottò non entra nel brindisi stesso. Battute dei tre gradini da scrivere.
+- **Ballo:** Sara sceglie il cavaliere fra Josh (Josh +2), Daniel (Daniel +2, Corruption +1; tono secondo A/B/C) e Magnus (Magnus +2; Lily guarda).
+- **Pranzo del 36 con Joanie:** lo sbloccano il ballo con Daniel **oppure** il bacio nel momento riservato (flag distinte).
+- **Greene al buffet:** chiama un cameriere per nome (l'aneddoto del brindisi). Pochi scambi affabili sullo speciale, nessun indizio dell'inchiesta.
+- **Magnus da parte:** le mostra la **spilla d'oro col suo sigillo privato** che dà alle «amiche» (Lily ne porta una): «I give one to friends who stay.». Gliela fa solo vedere e la rimette nella custodia. Con l'inchiesta attiva Sara riconosce il sigillo su un segnaposto delle foto del Gaston del 32: l'indizio è vero (Magnus frequentava quelle cene, che è la pista del 36), ma la lettura è sbagliata; Rachel non viene toccata. Scelta: chiedere chi sono quelle donne (Magnus +1, Corruption +1) o cambiare discorso (nessun effetto).
+- **Rientro:** taxi con Josh, felice e un po' brillo, poi a letto i pensieri di Sara, che cambiano secondo i fatti della serata. Nessuna scelta.
+
+**Da verificare in implementazione:** il segnaposto col sigillo nelle CG del Gaston del 32 (se non c'è, va deciso come si aggancia); il primo bacio del 35 deve valere come `ep3_d31_bacio` per chi legge lo stato C e il «primo bacio» nei giorni successivi; possibilità di non ballare; reazioni al ballo per A/B/C e per abito; testo del flashback; elenco CG e video (bacio B, bacio C lungo/breve, flashback). Il pranzo dai genitori di Josh è nella voce qui sotto.
+
+### Giorno 35 · Q&A sul pranzo dai genitori di Josh (Jody, 12/12/2026)
+
+**Stato: approvato, da applicare.** Sostituisce la traccia del calendario 22–35 per il 35 (opinione di Hugo, «nessuna tensione romantica esplicita»): la tensione ora c'è, nei limiti qui sotto. Nessun codice, dialogo definitivo, CG o test.
+
+- **Dove e chi:** pranzo della domenica a casa di Hugo e Samantha, solo loro con Sara e Josh. Sally e Andrew non ci sono: nessun segnale I7.
+- **Greene:** Hugo lo conosce come cliente importante della banca ma non è invitato al ricevimento. Gli brucia, e non lo dice mai.
+- **A tavola:** Hugo sostiene che Greene si è fatto da sé e che chi nasce povero e non sale è perché non ci prova abbastanza. Samantha obietta con calore; Josh la pensa come lei ma tace (I1). Sara sceglie: dare ragione a Hugo (Interest Hugo +2 nascosto) oppure dire la sua (Confidence +1).
+- **Soli:** Josh va a lavare i piatti con Samantha. Hugo dà a Sara tre ordini di fila; a ogni passo il giocatore può smettere (Hugo chiude la conversazione freddo, nessun effetto). Obbedendo, Sara esegue e dice esattamente «Yes, Hugo.» (A6): **1)** avvicinarsi e sedersi accanto a lui (+2 nascosto); **2)** tenere sotto controllo Josh stasera, perché il ricevimento è una grande occasione e non vuole che «quell'impiastro» del figlio rovini qualcosa (+1); **3)** se Daniel le parla, ascoltarlo (+1). Battute dei tre ordini da scrivere.
+- **Carezza:** solo se dopo i tre «Yes, Hugo.» l'Interest Hugo è **≥ 12**. Hugo le carezza una guancia e si complimenta con lei; si sente il battito del cuore di Sara. Tre scelte di fila: restare ferma o scostarsi (scostarsi chiude la scena senza effetti). Ogni volta che resta ferma: **Hugo +2 nascosto e Corruption +1**. Alla terza il pollice di Hugo arriva sul suo labbro.
+- **Chiusura:** rientra Samantha. Non vede nulla, ma Sara ha il cuore in gola.
+
+**Da verificare in implementazione:** abito del pranzo e cambio per il ricevimento; battute; CG (tavola, Sara seduta accanto a Hugo, carezza, pollice sul labbro, rientro di Samantha) ed effetto sonoro del battito.
+
 ### Giorno 35 · Ricevimento di Richard Greene — nodi narrativi approvati (Jody, 11/12/2026)
 
 **Stato: pianificazione narrativa approvata per i nodi qui descritti; dialoghi esemplificativi, non definitivi.** Il ricevimento è obbligatorio per tutti, con Sara e Josh presenti, indipendentemente dall'inchiesta o dalle relazioni. È uno degli eventi di punta dell'Episodio 3: non limitare preventivamente CG, varianti degli abiti effettivamente disponibili o complessità narrativa per risparmiare asset. Struttura a nodi comuni, con reazioni condizionali, non tre ricevimenti separati. Definire in seguito i raccordi e le uscite dai nodi; ballo, momento privato con Daniel e conclusione della serata ancora da sviluppare.

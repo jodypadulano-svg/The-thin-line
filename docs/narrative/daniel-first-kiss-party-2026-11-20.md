@@ -1,5 +1,7 @@
 # Daniel — primo bacio con Sara alla festa
 
+> **Superata il 12/12/2026 (Jody):** il primo bacio in una festa avviene al ricevimento del giorno 35, nella villa di Magnus (stato B con abito audace, se Sara flirta). La regia qui sotto vale per quella scena. La festa a casa di Daniel non è più legata al primo bacio.
+>
 > **Precisazione di Jody (21/11/2026):** non è la festa d'autunno del giorno 13 (Episodio 1). È un'altra festa a casa di Daniel, molto più avanti nel percorso; quando, da decidere.
 
 ## Contesto e preparazione

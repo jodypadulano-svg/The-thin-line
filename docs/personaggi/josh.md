@@ -9,7 +9,7 @@ Compagno di Sara; personaggio centrale già presente nel canone.
 Da definire.
 
 ## Aspetto ed età
-Età: **22-23 anni**, come Sara (deciso il 16/11/2026). **Aspetto (rivisto da Jody il 16/11/2026, stile acquerello):** ragazzo **mingherlino e nerd**, nessun muscolo, **occhiali**, capelli **castani**, **senza barba, liscio**. Sostituisce il Josh «bello» della prima prova fotografica. Il contrasto con Simon, Daniel e Jacob torna netto.
+Età: **27 anni**, come Sara (Jody, 12/12/2026; vedi vademecum F1). Sara e Josh sono **amici d'infanzia** (12/12/2026). **Aspetto (rivisto da Jody il 16/11/2026, stile acquerello):** ragazzo **mingherlino e nerd**, nessun muscolo, **occhiali**, capelli **castani**, **senza barba, liscio**. Sostituisce il Josh «bello» della prima prova fotografica. Il contrasto con Simon, Daniel e Jacob torna netto.
 
 ## Personalità e passato
 **Non elaborare una biografia o una personalità analitica autonoma:** Josh è soprattutto la figura simbolica della normalità, della coppia convenzionale e della vita già prestabilita. Con Sara rappresenta anche pace, tenerezza e abitudine, non una relazione inizialmente infelice. I tratti puntuali già approvati nei dialoghi restano validi.
