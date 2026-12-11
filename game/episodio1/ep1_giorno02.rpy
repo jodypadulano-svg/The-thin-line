@@ -201,7 +201,7 @@ label ep1_d2_segreto_fumo:
     sp "It's just a cigarette. It's just one."
     sp "So why do I feel so... light?"
 
-    $ corruption(100 - sara_corruption, "Sara smokes like them now.")
+    $ corruption(max(0, 100 - sara_corruption), "Sara smokes like them now.")
     $ segreti["fumo"] = "Smokes on the office terrace with Jessica and Roberta."
     $ segreto_trovato("Sara smokes, like Jessica and Roberta.")
     return

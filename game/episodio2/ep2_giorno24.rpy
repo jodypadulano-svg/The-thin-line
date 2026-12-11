@@ -304,6 +304,8 @@ label ep2_d24_tardi(contatto):
             ## Il 31 riusa le uscite del 24 (Jody, 09/12): il flag del rientro tardivo è del giorno.
             if giorno == 24:
                 $ segna("ep2_d24_tardi")
+            elif giorno == 33:
+                $ segna("ep3_d33_tardi")
             else:
                 $ segna("ep3_d31_tardi")
             $ interest(contatto, 1, "Sara stayed a little longer.")

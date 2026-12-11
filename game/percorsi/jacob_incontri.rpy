@@ -28,22 +28,37 @@ init python:
 label jacob_incontro_1:
     $ jacob_incontri = max(jacob_incontri, 1)
     $ segna("jacob_incontro_1")
-    $ vai("strada", "Outside The Lantern — 8:05 p.m.")
-    $ ambiente(None)
-    $ musica("jacob_ricordi")
-    $ cg("The Lantern's shutters down with a small CLOSED WEDNESDAYS card (not readable); Jacob leaning beside the door with his hands in his jacket pockets, Sara arriving under the street light", "images/cg/ep2/jacob1_01_arrivo.webp")
-    n "Same bar, he said. The shutters are down. There's a card in the window, and Jacob is leaning beside it as if he'd put it there himself."
-    s "It's closed."
-    jacob "Wednesdays. I know. Mine isn't."
-    s "Yours is closed too, I'd bet."
-    jacob "For everyone else."
-    n "He walks her two streets towards the station. He keeps half a step behind, the way he used to on crowded pavements. There's nobody on this one."
-    $ via_cg()
+    ## Il mercoledì il Lantern è chiuso e ci si passa davanti; negli altri giorni si comincia nel locale.
+    if (giorno - 1) % 7 == 2:
+        $ vai("strada", "Outside The Lantern — 8:05 p.m.")
+        $ ambiente(None)
+        $ musica("jacob_ricordi")
+        $ cg("The Lantern's shutters down with a small CLOSED WEDNESDAYS card (not readable); Jacob leaning beside the door with his hands in his jacket pockets, Sara arriving under the street light", "images/cg/ep2/jacob1_01_arrivo.webp")
+        n "Same bar, he said. The shutters are down. There's a card in the window, and Jacob is leaning beside it as if he'd put it there himself."
+        s "It's closed."
+        jacob "Wednesdays. I know. Mine isn't."
+        s "Yours is closed too, I'd bet."
+        jacob "For everyone else."
+        n "He walks her two streets towards the station. He keeps half a step behind, the way he used to on crowded pavements. There's nobody on this one."
+        $ via_cg()
 
-    $ vai("strip_club", "Jacob's place — 8:20 p.m.")
+        $ vai("strip_club", "Jacob's place — 8:20 p.m.")
+    else:
+        ## Fuori dal mercoledì Jacob ha chiuso apposta il suo locale: niente Lantern (Jody, 11/12).
+        $ vai("strip_club", "Jacob's place — 8:30 p.m.")
+        $ ambiente(None)
+        $ musica("jacob_ricordi")
+        $ cg("Night outside Jacob's club with its sign switched off: a puzzled customer reading a notice on the door (not readable), Jacob holding the door ajar for Sara to slip past in her coat, chairs upside down on the tables inside", "images/cg/ep3/d33_j4_chiuso.webp")
+        n "The chairs are upside down on the tables, at half past eight, on a Friday. There's a man outside reading the sign for the second time."
+        s "You're losing a fortune."
+        jacob "I'm spending it. It's different."
+        $ via_cg()
     $ ambiente("locale_chiuso")
     $ cg("Jacob's empty club after hours: chairs upside down on the tables, the stage dark, only the bar and an old jukebox lit; Jacob behind the bar setting down two glasses, Sara on a stool", "images/cg/ep2/jacob1_02_bancone.webp")
-    n "The chairs are upside down on the tables. The stage is dark. Only the bar is lit, and a jukebox in the corner that looks older than both of them put together."
+    if (giorno - 1) % 7 == 2:
+        n "The chairs are upside down on the tables. The stage is dark. Only the bar is lit, and a jukebox in the corner that looks older than both of them put together."
+    else:
+        n "The stage is dark. Only the bar is lit, and a jukebox in the corner that looks older than both of them put together."
     ## N-099: è il loro jukebox (chat A4, finale del 19): suona una sola canzone.
     n "Sara knows it before she's halfway across the room. The place with the sticky floor, where he asked her name."
     s "You kept it."
@@ -257,3 +272,56 @@ label jacob_incontro_2_saluto:
     sp "It was just a good evening. In this life. The one I've got now."
     $ via_cg()
     return
+
+
+## --- Incontro #3 · «Eleven Minutes» (Jody, 11/12/2026) ------------------------------------------
+## Le scuse davanti al portone da cui Sara se ne andò: per le bugie, non per aver desiderato altre (A5).
+## Credergli Jacob +2; «That's half of it.» Jacob +1 e Confidence +1. Nessun bacio. Restituisce True.
+
+label jacob_incontro_3:
+    $ jacob_incontri = max(jacob_incontri, 3)
+    $ segna("jacob_incontro_3")
+    $ vai("strada", "Another part of town — 8:30 p.m.")
+    $ ambiente(None)
+    $ musica("jacob_ricordi")
+    n "He drives. He doesn't put any music on. After a while she stops asking where, because she's seen the bakery, and then the church."
+    s "No. Jacob."
+    jacob "You don't have to get out."
+    n "She gets out."
+    $ cg("Night on a quiet residential street: the freshly painted front door of an old apartment building under a street lamp, a stranger's bicycle beside it; Sara in her coat standing in front of it, seen from behind, Jacob by the parked car", "images/cg/ep3/d33_j1_portone.webp")
+    n "It's only a door. They've painted it. There's somebody else's bicycle where hers used to be."
+    s "Eleven minutes. That's how long it took me to pack."
+    jacob "I know. I was sitting on the bath. I listened to every one of them."
+    n "She didn't know that. She'd always thought he was asleep."
+    $ via_cg()
+    $ cg("Close shot by the old front door at night: Jacob, shaved head, hands in his jacket pockets, serious and not smiling; Sara in her coat facing him with her arms folded", "images/cg/ep3/d33_j2_scuse.webp")
+    jacob "I lied to you. I don't mean once. I lied about where I was and who rang, and when you worked it out I told you that you were tired. That's the one I think about. I made you doubt your own head."
+    jacob "I'm sorry for that. I've been meaning to say it at this door for four years."
+    s "And the others? The women?"
+    jacob "I could say I'm sorry I wanted them. You'd like it better. It'd be another lie."
+    n "Upstairs somebody puts a light on in what used to be the kitchen."
+    menu:
+        sp "He's just said the truest thing he's ever said to me. I think."
+        "«I believe you.»":
+            $ segna("jacob_3_creduto")
+            $ interest("ex", 2, "Sara believed Jacob's apology.")
+            s "I believe you."
+            n "He nods, and goes on nodding, and for once he hasn't got anything to put after it."
+            jacob "I'd rather have that than the door."
+        "«That's half of it.»":
+            $ segna("jacob_3_meta")
+            $ interest("ex", 1, "Sara heard Jacob out.")
+            $ confidence(1, "Sara saw through half of Jacob's apology.")
+            s "That's half of it. You're sorry you lied. You're not sorry it worked."
+            n "He opens his mouth. Then he laughs, once, at the pavement."
+            jacob "Four years ago you wouldn't have caught that."
+            s "Four years ago you'd told me I was tired."
+    $ via_cg()
+    $ cg("Sara and Jacob sitting side by side on a low wall across the street from the old building, their shoulders an inch apart, looking up at one lit window", "images/cg/ep3/d33_j3_muretto.webp")
+    jacob "I'd like to be somebody you see. That's all. A friend who's met you."
+    n "They sit on the wall opposite with their shoulders an inch apart until the kitchen light goes out."
+    call inizio_retroscena from jacob_3_retroscena
+    rs "He'd driven past in the afternoon to see whether the door still looked sad enough. It didn't. He'd come anyway, at night."
+    call fine_retroscena from jacob_3_fine_retroscena
+    $ via_cg()
+    return True

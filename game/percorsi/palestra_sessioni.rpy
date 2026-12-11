@@ -126,3 +126,53 @@ label palestra_goblet_squat:
     $ simon_allenamento_livello = 2
     $ via_cg()
     return
+
+
+## Evento quotidiano · la nuova iscritta (Jody, 11/12/2026). Aiutarla Confidence +1.
+label palestra_nuova_iscritta:
+    $ cg("The gym in the evening: Nell, a nervous woman of about forty in a brand-new T-shirt, holding the handle of a cable machine; Sara in training clothes beside her showing the movement, Simon watching from a step away", "images/cg/ep3/d33_d1_nell.webp")
+    si "Sara. Can I borrow you? It's her first time, and I think I'm making it worse."
+    n "The woman beside him is about forty, in a T-shirt that still has the fold lines in it. She's holding the cable machine's handle as if it might be live."
+    menu:
+        sp "He's asking me. As if I were somebody who knows."
+        "Show her.":
+            $ segna("palestra_aiuta_nell")
+            $ confidence(1, "Sara taught somebody at the gym.")
+            s "I'm Sara. I was frightened of this one for a month."
+            "Nell" "Nell. What does it do?"
+            s "Nothing, unless you pull it. Pretend you're opening the curtains, and it's Sunday."
+            n "Nell opens the curtains. The weights come up. She looks round to see who did it."
+            si "Curtains. I've been saying «scapular retraction» for six years."
+        "Leave it to him.":
+            s "You'll be better at it than me."
+            si "I really won't."
+    $ via_cg()
+    return
+
+
+## Livello 3 con Simon · distensioni con manubri su panca piana (Jody, 11/12/2026; anticipato dal 36).
+## Peso prudente Simon +1; serie più impegnativa con la sua assistenza Simon +2.
+label palestra_panca:
+    $ cg("The gym in the evening: Sara in training clothes lying on a flat bench with a light dumbbell in each hand, Simon standing beside the bench, two heavier dumbbells on the floor", "images/cg/ep3/d33_d2_panca.webp")
+    si "On your back. Feet flat. These go up like you're pushing a door that opens into the sky."
+    ## Solo se Sara ha spiegato le tende a Nell.
+    if fatto("palestra_aiuta_nell"):
+        s "You've been listening to me and Nell."
+        si "I'm stealing it."
+    n "He sets two pairs of dumbbells by the bench. One pair's hers. The other pair's an idea."
+    menu:
+        sp "I know which ones I'd have picked a month ago."
+        "The ones you know.":
+            n "Ten clean ones. On the last she isn't even shaking."
+            si "That's yours now. Nobody can take that off you."
+            $ interest("simon", 1, "Sara trained with Simon on the bench.")
+        "The heavy ones. With him there.":
+            $ via_cg()
+            $ cg("Seen from above the flat bench: Sara on her back pushing two heavy dumbbells halfway up, Simon behind her head with his open hands under her wrists, not touching", "images/cg/ep3/d33_d3_assistenza.webp")
+            n "He stands behind her head with his hands open under her wrists, not touching. On the seventh they stop halfway up."
+            si "I'm here. I'm not helping. I'm just here."
+            n "It goes up. Nobody's hands touched anything. She lies there looking at him upside down, and they both start laughing."
+            $ interest("simon", 2, "Sara lifted the heavy ones with Simon there.")
+    $ simon_allenamento_livello = 3
+    $ via_cg()
+    return

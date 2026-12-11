@@ -4,6 +4,19 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 33 · Q&A sulla scaletta (Jody, 11/12/2026)
+
+**Stato: scaletta, regole e battute approvate ([scheda](narrative/giorno33-scheda-2026-12-11.md)); codice scritto, il giorno resta aperto finché mancano il video del fumo e le CG. Dove contraddicono voci precedenti, valgono queste.** Titolo «Blowing Smoke».
+
+- **Inchiesta, ponte fra 32 e 36:** nelle foto del Gaston ci sono 52 persone e 41 nomi; la vedova di un socio spiega che si nominavano solo i soci e che gli ospiti firmavano un registro, tenuto dal segretario del circolo. È il prerequisito della pista del 36. Solo il ponte, nessuna infruttuosa nuova (deroga alla regola delle due piste, solo per il 33).
+- **Terrazzino:** il contatore delle pause parte da 2 (giorni 2 e 19). La sigaretta segreta porta la Corruption almeno a 100, senza abbassarla; il fumo in faccia guarda la Corruption di prima della sigaretta. Chi fuma già riceve comunque il fumo in faccia e `bimbo` +1, con battute sue. **Il 33 non si chiude senza il video del primo fumo.**
+- **Gattina:** solo se quel giorno Barbara non ha già convocato Sara; mai nel giorno della firma.
+- **Joanie e il vicino anziano:** di persona, in un bar vicino alla palestra. Raccontare di Howard Joanie +1, tacere nessun effetto; col Complesso Sara lo difende.
+- **Palestra:** aiutare la nuova iscritta Confidence +1 per tutte, rifiutare nessun effetto. Il livello 3 con Simon (panca coi manubri, +1/+2) passa dal 36 al 33; chi lo fa il 33 trova il 36 un livello 4, da progettare allora.
+- **Jacob:** appena Josh esce scrive lui; ha chiuso apposta il locale di venerdì. Terzo appuntamento: le scuse davanti al portone da cui lei se ne andò, per le bugie e non per aver desiderato altre; credergli Jacob +2, «metà della verità» Jacob +1 e Confidence +1; nessun bacio. Rientro: Corruption +1 e segreto; dopo Josh, Suspicion +2 e la scusa della passeggiata; niente Mark né Howard. L'alibi di Joanie previsto il 25/11 decade: Joanie è con Josh.
+- **Messaggio di Joanie:** «All sorted. I did it. Don't ask x»; Josh dice solo «She's a good friend.»
+- **Abito:** camicetta chiara e pantaloni grigi, per riusare le CG del terrazzino.
+
 ### Barbara · Ramo Bimbo modulare e finale alternativo (Jody, 11/12/2026)
 
 **Stato: architettura narrativa definitivamente approvata, da implementare in un lotto successivo.** Questa decisione prevale sulle precedenti condizioni del fumo in faccia del 33 e del 36 e sulle ipotesi di trasformazione a soglie successive. Le giornate Bimbo non vanno ancora scritte: iniziare la loro produzione soltanto quando il quinto episodio sarà effettivamente raggiungibile nel calendario ordinario.

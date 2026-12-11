@@ -104,10 +104,12 @@ label barbara_ingresso(ufficio="Barbara's office"):
 ## --- Missione 2: massaggio alle spalle (Interest 20, Corruption 10) -------------------------
 
 label barbara_missione_02:
-    $ suono("telefono_vibra")
-    $ cg("Sara reads Barbara's summons at her newsroom desk", "images/cg/ep2/barbara_m02_00_convocazione.webp")
-    n "The message on her screen is four words long. {i}My office, please. Now.{/i}"
-    sp "I signed it. When she calls, I go. That's what I signed."
+    ## Nella visita spontanea (Gattina) Barbara non ha scritto nessun messaggio.
+    if not barbara_visita_spontanea:
+        $ suono("telefono_vibra")
+        $ cg("Sara reads Barbara's summons at her newsroom desk", "images/cg/ep2/barbara_m02_00_convocazione.webp")
+        n "The message on her screen is four words long. {i}My office, please. Now.{/i}"
+        sp "I signed it. When she calls, I go. That's what I signed."
     call barbara_ingresso("Barbara's office — 12:10 p.m.")
     $ cg("Barbara in her office armchair and Sara in the intern uniform", "images/cg/barbara/m02_poltrona.webp")
     n "Barbara is in the armchair instead of behind the desk. She has taken off her necklace and is holding it in her lap as if it weighed something."
@@ -143,9 +145,11 @@ label barbara_missione_02:
 
 ## --- Missione 8: le bozze (Interest 25, Corruption 15) ------------------------------------
 label barbara_missione_08:
-    $ suono("telefono_vibra")
-    $ cg("The summons lighting up Sara's phone among the morning proofs", "images/cg/ep2/barbara_m08_00_convocazione.webp")
-    n "Barbara's message arrives without a greeting. {i}My office. Before lunch, please.{/i}"
+    ## Nella visita spontanea (Gattina) Barbara non ha scritto nessun messaggio.
+    if not barbara_visita_spontanea:
+        $ suono("telefono_vibra")
+        $ cg("The summons lighting up Sara's phone among the morning proofs", "images/cg/ep2/barbara_m08_00_convocazione.webp")
+        n "Barbara's message arrives without a greeting. {i}My office. Before lunch, please.{/i}"
     call barbara_ingresso("Barbara's office — Before lunch")
     $ cg("Barbara in the armchair with galley proofs; Sara in the intern uniform", "images/cg/barbara/m08_bozze.webp")
     ba "I need to get through these before they send a second pile."
@@ -168,5 +172,54 @@ label barbara_missione_08:
             s "I can help with the proofs. I'd rather leave it there today."
             ba "All right. Tell me if you see yesterday's headline. I keep asking them to take it out."
             n "Barbara hands her half the pile. They find the headline on page three."
+    $ via_cg()
+    return
+
+
+## --- Opzione Gattina (Jody, 24/11, 09/12 e 11/12/2026) -------------------------------------
+## Dal 33, con Interest Barbara sopra 50: una visita spontanea al giorno. Solo se oggi Barbara
+## non ha convocato Sara e non è il giorno della firma. Si chiama dopo barbara_convocazione.
+default barbara_visita_spontanea = False
+
+label barbara_gattina:
+    if giorno < 33 or not sara_stagista or valore_interest("capa") <= 50 or _barbara_missione is not None:
+        return
+    menu:
+        sp "She hasn't called. I keep looking at the phone to check that she hasn't."
+        "Go up anyway.":
+            pass
+        "Work.":
+            return
+    $ _gattina_disponibili = barbara_missioni_disponibili()
+    if _gattina_disponibili:
+        $ _barbara_missione = renpy.random.choice(_gattina_disponibili)
+        $ barbara_visita_spontanea = True
+        if _barbara_missione not in (2, 8):
+            call barbara_ingresso from barbara_gattina_ingresso
+        call expression MISSIONI_BARBARA[_barbara_missione][0] from barbara_gattina_missione
+        $ barbara_visita_spontanea = False
+    else:
+        call barbara_gattina_te from barbara_gattina_dopo_te
+    return
+
+## La ventunesima scena: nessuna missione disponibile. Suggestiva, non esplicita.
+label barbara_gattina_te:
+    $ vai("redazione", "Barbara's office")
+    $ ambiente(None)
+    $ musica("barbara")
+    $ segna("barbara_gattina_te")
+    ba "I didn't send for you."
+    s "I know. Have you got anything for me to do?"
+    ba "Not a thing. I've got forty minutes and a pot of tea."
+    n "Barbara goes back to her page. Sara locks the door. Nobody's told her to."
+    $ cg("Barbara's office: a blouse folded over the back of a chair in the foreground, two teacups and a plate of biscuits on the desk; Sara seen from behind, bare shoulders above the chair back, Barbara across the desk turning a newspaper page towards her", "images/cg/ep3/d33_b2_te.webp")
+    n "She hangs her blouse on the back of the chair, then everything else on top of it, folded, because it's an office. Then she sits down and reaches for the biscuits."
+    ba "Aren't you cold?"
+    if giorno == 33:
+        s "A bit. Is that the Greene spread?"
+    else:
+        s "A bit. Is that tomorrow's front page?"
+    n "Barbara turns it round so she can see. They argue about a headline for half an hour. Sara wins. It's only on the stairs, buttoned to the neck, that her heart starts going."
+    sp "She didn't ask me to. That's the part I can't put anywhere."
     $ via_cg()
     return

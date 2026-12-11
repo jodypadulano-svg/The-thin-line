@@ -1687,6 +1687,107 @@
         }
       ],
       "review": "mapped 10/12/2026"
+    },
+    {
+      "id": "day-33",
+      "files": [
+        "game/episodio3/ep3_giorno33.rpy",
+        "game/episodio3/ep3_giorno29.rpy",
+        "game/percorsi/inchiesta_caselle.rpy",
+        "game/percorsi/palestra_sessioni.rpy",
+        "game/percorsi/barbara_convocazioni.rpy",
+        "game/percorsi/jacob_incontri.rpy",
+        "game/core/telefono_casa.rpy",
+        "game/test/test_giorno33.rpy",
+        "game/core/debug.rpy"
+      ],
+      "depends_on": [
+        "day-2",
+        "day-19",
+        "day-24",
+        "day-30",
+        "day-31",
+        "day-32",
+        "inquiry-grid",
+        "phone-engine",
+        "barbara-intern-missions"
+      ],
+      "facts": [
+        {
+          "fact": "ep3_d33_joanie_josh: Joanie e Josh escono insieme; messaggio «All sorted» e paul_abilitato nascosto; Sara non sa di che cosa hanno parlato",
+          "condition": "ep3_d32_joanie_parla",
+          "producer": "day-33",
+          "consumers": [
+            "ramo di Paul (da sviluppare)",
+            "giorno 34 (shopping con Joanie)"
+          ],
+          "source": "docs/narrative/giorno33-scheda-2026-12-11.md"
+        },
+        {
+          "fact": "inchiesta_registro_ospiti: gli ospiti della cena al Gaston sono in un registro tenuto dal segretario del circolo, in sede il lunedì",
+          "condition": "inchiesta attiva, giorno >= 33, inchiesta_ricevimento_foto",
+          "producer": "day-33",
+          "consumers": [
+            "giorno 36 (segretario del circolo)"
+          ],
+          "source": "docs/narrative/giorno33-scheda-2026-12-11.md"
+        },
+        {
+          "fact": "pause_terrazzino (parte da 2) +1; bimbo = 1, nascosto, dopo il primo fumo in faccia di Roberta (ep3_d33_fumo)",
+          "condition": "si ferma sul terrazzino; bimbo solo con Corruption > 50 all'arrivo",
+          "producer": "day-33",
+          "consumers": [
+            "giorno 36 (secondo fumo in faccia)"
+          ],
+          "source": "docs/narrative/giorno33-scheda-2026-12-11.md"
+        },
+        {
+          "fact": "ep3_d33_contratto_firmato: Sara si propone a Barbara (Corruption +10, Barbara +10, sara_stagista)",
+          "condition": "non stagista, dopo il fumo",
+          "producer": "day-33",
+          "consumers": [
+            "convocazioni di Barbara"
+          ],
+          "source": "docs/narrative/giorno33-scheda-2026-12-11.md"
+        },
+        {
+          "fact": "barbara_gattina: visita spontanea, una al giorno; una missione disponibile oppure barbara_gattina_te",
+          "condition": "giorno >= 33, stagista da prima, Interest Barbara > 50, nessuna convocazione oggi",
+          "producer": "day-33",
+          "consumers": [
+            "giorni lavorativi successivi"
+          ],
+          "source": "docs/narrative/giorno33-scheda-2026-12-11.md"
+        },
+        {
+          "fact": "simon_allenamento_livello = 3 (panca); palestra_aiuta_nell Confidence +1",
+          "condition": "livello 2 con la coppia attiva; Nell per tutte",
+          "producer": "day-33",
+          "consumers": [
+            "giorno 36 (livello 4 da progettare)"
+          ],
+          "source": "docs/narrative/giorno33-scheda-2026-12-11.md"
+        },
+        {
+          "fact": "ep3_d33_uscita_jacob: Corruption +1 e segreto; ep3_d33_tardi Suspicion +2; jacob_incontro_3 (jacob_3_creduto / jacob_3_meta). Altrimenti ep3_d33_romanzo, Confidence +1",
+          "condition": "uscita: ep3_d33_joanie_josh e Jacob in rubrica col percorso aperto, meno di tre incontri",
+          "producer": "day-33",
+          "consumers": [
+            "percorso di Jacob"
+          ],
+          "source": "docs/narrative/giorno33-scheda-2026-12-11.md"
+        },
+        {
+          "fact": "ep3_d33_joanie_sa_howard (Joanie +1): Joanie sa che Howard aspetta Sara sul pianerottolo",
+          "condition": "scelta al bar",
+          "producer": "day-33",
+          "consumers": [
+            "giorno 34 (shopping con Joanie)"
+          ],
+          "source": "docs/narrative/giorno33-scheda-2026-12-11.md"
+        }
+      ],
+      "review": "mapped 11/12/2026"
     }
   ]
 }

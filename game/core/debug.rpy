@@ -484,6 +484,60 @@ label debug_d30:
     return
 
 
+## Dalla console: jump debug_d33
+## Giorno 33 da solo: Corruption e contratto, l'inchiesta, la sera di Josh e l'incontro con Jacob.
+label debug_d33:
+    $ debug_azzera_stato()
+    python:
+        episodio = 3
+        giorno = 32
+        for _k, _v in (("amica", 20), ("amico", 20), ("ex", 20), ("howard", 55), ("simon", 30), ("capa", 60)):
+            percorso(_k).incontrato = True
+            percorso(_k).interest = _v
+            if _k not in rubrica:
+                rubrica.append(_k)
+        palestra_sessioni = 12
+        palestra_ultimo_giorno = 31
+        segna("simon_coppia_fatto")
+        simon_allenamento_livello = 2
+    menu:
+        "Day 33 — Barbara?"
+        "Not an intern, Corruption 55 (the smoke, the contract)":
+            $ sara_corruption = 55
+        "Intern, Interest 60, Corruption 55 (the smoke, Gattina)":
+            $ sara_corruption = 55
+            $ sara_stagista = True
+        "Intern, no task available (the tea)":
+            $ sara_corruption = 5
+            $ sara_stagista = True
+    menu:
+        "Day 33 — The investigation?"
+        "Active, ready for the guest book":
+            python:
+                for _f in ("ep2_d22_inchiesta_accettata", "ep2_d22_targa", "ep2_d23_nadia_luogo_ritrovamento",
+                           "inchiesta_altra_vittima", "inchiesta_vecchio_caso", "inchiesta_dawn_cliente",
+                           "inchiesta_hotel_gaston", "inchiesta_albergo_dettaglio", "inchiesta_enoteca_fermata",
+                           "inchiesta_ricevimento_foto"):
+                    segna(_f)
+        "Not active":
+            pass
+    menu:
+        "Day 33 — Tonight?"
+        "Josh stays home":
+            pass
+        "Josh out, Jacob's first date":
+            $ segna("ep3_d32_joanie_parla")
+        "Josh out, Jacob's second date":
+            $ segna("ep3_d32_joanie_parla")
+            $ jacob_incontri = 1
+        "Josh out, Jacob's third date":
+            $ segna("ep3_d32_joanie_parla")
+            $ jacob_incontri = 2
+    call expression "ep3_d33"
+    $ renpy.notify("DEBUG: fine del giorno 33")
+    return
+
+
 ## Dalla console: jump debug_d32
 ## Giorno 32 da solo: che cosa è successo mercoledì, l'inchiesta e il gradino di Howard.
 label debug_d32:

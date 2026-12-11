@@ -27,6 +27,9 @@ init python:
             return "inchiesta_enoteca"
         if store.giorno >= 32 and not fatto("inchiesta_ricevimento_foto"):
             return "inchiesta_ricevimento_foto"
+        ## Ponte del 33 (Jody, 11/12) verso il segretario del circolo del 36.
+        if store.giorno >= 33 and not fatto("inchiesta_registro_ospiti"):
+            return "inchiesta_registro"
         return None
 
     def inchiesta_attiva():
@@ -135,6 +138,8 @@ label inchiesta_sessione:
             call inchiesta_biglietto_anonimo
         "Look for the rowing club in the photo archive." if "inchiesta_ricevimento_foto" in _inchiesta_azioni:
             call inchiesta_ricevimento_foto
+        "Count the faces in the photograph." if "inchiesta_registro" in _inchiesta_azioni:
+            call inchiesta_registro
         "Ask the classifieds desk about Nadia." if "inchiesta_appartamento" in _inchiesta_azioni:
             call inchiesta_appartamento
     $ confidence(1, "Sara followed a lead on her own.")
@@ -580,5 +585,30 @@ label inchiesta_appartamento:
     "Letting agent" "Only the plumbing."
     n "Sara thanks him. She draws a line through it, and then, because it was hers, she leaves the words {i}good light{/i} where they are."
     $ segna("inchiesta_appartamento")
+    $ via_cg()
+    return
+
+
+## --- Il registro degli ospiti (risolutiva, dal 33, dopo la foto) · scheda del giorno 33 ---------------------
+## Ponte verso il 36: la didascalia nominava solo i soci; gli ospiti firmavano un registro, tenuto dal
+## segretario del circolo. Nessun nome, nessuna accusa.
+label inchiesta_registro:
+    $ vai("redazione", "The newsroom — At Sara's desk")
+    $ ambiente("redazione")
+    $ musica("inchiesta")
+    $ barbara_cg_turno("Sara at her newsroom desk with the phone to her ear, a glossy black-and-white print of a formal dinner under a magnifying glass in front of her, a handwritten list of names beside it", "images/cg/ep3/d33_a1_registro.webp")
+    n "Sara counts the faces again. Then she counts the names."
+    sp "Forty-one names. Fifty-two people. And that's without the waiters."
+    n "She starts ringing. The sixth number belongs to a member's widow, who picks up as if she'd been sitting beside the phone since spring."
+    "Widow" "The dinner! Harold wore the same jacket eleven years running. They buried him in it."
+    s "There are people in the photograph who aren't in the caption."
+    "Widow" "Well, no. The paper printed the members. One didn't name the guests."
+    s "Why not?"
+    "Widow" "Some of them were wives, dear. And some of them weren't."
+    n "Sara looks at the girl by the service door, in her borrowed dress."
+    s "So nobody knows who they were."
+    "Widow" "Oh, somebody does. Guests signed the book, and so did whoever brought them. The club secretary keeps it. He's only in on Mondays. He was born forty, that man, and he's stuck to it."
+    sp "I copied out forty-one names. I've been reading the wrong list."
+    $ segna("inchiesta_registro_ospiti")
     $ via_cg()
     return

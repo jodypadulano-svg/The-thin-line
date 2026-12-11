@@ -60,6 +60,8 @@ init -4 python:
                    ("josh", "I'm asking the only girl.")]),
         32: (785, [("sara", "Eight pages on Richard Greene. Barbara's walking about like it's her wedding."),
                    ("josh", "Is there cake?"), ("sara", "There's a flatplan.")]),
+        33: (785, [("sara", "There's a biscuit tin in the newsroom kitchen with no biscuits in it. Somebody put the lid back on."),
+                   ("josh", "That's the saddest thing you've ever sent me.")]),
     }
 
     ## Giorno 9: la risposta data dal giocatore (assente nei salvataggi precedenti al 10/12).
