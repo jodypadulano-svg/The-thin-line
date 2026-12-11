@@ -523,14 +523,14 @@ label debug_d33:
             pass
     menu:
         "Day 33 — Tonight?"
-        "Josh stays home":
+        "[nome_compagno] stays home":
             pass
-        "Josh out, Jacob's first date":
+        "[nome_compagno] out, Jacob's first date":
             $ segna("ep3_d32_joanie_parla")
-        "Josh out, Jacob's second date":
+        "[nome_compagno] out, Jacob's second date":
             $ segna("ep3_d32_joanie_parla")
             $ jacob_incontri = 1
-        "Josh out, Jacob's third date":
+        "[nome_compagno] out, Jacob's third date":
             $ segna("ep3_d32_joanie_parla")
             $ jacob_incontri = 2
     call expression "ep3_d33"
