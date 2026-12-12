@@ -538,6 +538,56 @@ label debug_d33:
     return
 
 
+## Dalla console: jump debug_d34
+## Giorno 34 da solo: Corruption (chi telefona), Joanie, il gradino di Howard e le pagine di Darius.
+label debug_d34:
+    $ debug_azzera_stato()
+    python:
+        episodio = 3
+        giorno = 33
+        for _k, _v in (("amica", 20), ("amico", 20), ("howard", 40)):
+            percorso(_k).incontrato = True
+            percorso(_k).interest = _v
+            if _k not in rubrica:
+                rubrica.append(_k)
+    menu:
+        "Day 34 — Who calls?"
+        "Corruption 55 (Sara calls Joanie)":
+            $ sara_corruption = 55
+        "Corruption 50 (Joanie calls)":
+            $ sara_corruption = 50
+    menu:
+        "Day 34 — Joanie?"
+        "Knows about Daniel, talked to [nome_compagno]":
+            python:
+                segna("ep3_d31_bacio_daniel")
+                segna("ep3_d32_joanie_bacio")
+                segna("paul_abilitato")
+        "Nothing":
+            pass
+    menu:
+        "Day 34 — Howard?"
+        "Pyjamas done, Interest 40 (Sara chooses)":
+            $ howard_visite = 7
+        "Pyjamas done, Savior Complex":
+            python:
+                howard_visite = 7
+                complesso_crocerossina = True
+        "Album next":
+            $ howard_visite = 5
+    menu:
+        "Day 34 — Darius?"
+        "He read the pages and was right":
+            python:
+                segna("ep2_d24_darius_pagine")
+                segna("ep3_d31_darius_ha_ragione")
+        "No pages":
+            pass
+    call expression "ep3_d34"
+    $ renpy.notify("DEBUG: fine del giorno 34")
+    return
+
+
 ## Dalla console: jump debug_d32
 ## Giorno 32 da solo: che cosa è successo mercoledì, l'inchiesta e il gradino di Howard.
 label debug_d32:

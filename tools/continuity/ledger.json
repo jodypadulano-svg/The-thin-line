@@ -1788,6 +1788,67 @@
         }
       ],
       "review": "mapped 11/12/2026"
+    },
+    {
+      "id": "day-34",
+      "files": [
+        "game/episodio3/ep3_giorno34.rpy",
+        "game/episodio3/ep3_giorno29.rpy",
+        "game/percorsi/howard_abito.rpy",
+        "game/test/test_giorno34.rpy",
+        "game/core/debug.rpy"
+      ],
+      "depends_on": [
+        "day-18",
+        "day-24",
+        "day-26",
+        "day-30",
+        "day-31",
+        "day-32",
+        "day-33",
+        "phone-engine"
+      ],
+      "facts": [
+        {
+          "fact": "abito_gala = \"azzurro\" (sobrio) o \"nero\" (audace, Corruption +1): l'abito del ricevimento",
+          "condition": "sempre, alla boutique",
+          "producer": "day-34",
+          "consumers": [
+            "giorno 35 (ricevimento: Daniel, Magnus, Howard)",
+            "step 8 di Howard recuperato dopo il 34"
+          ],
+          "source": "docs/narrative/giorno34-scheda-2026-12-12.md"
+        },
+        {
+          "fact": "howard_abito_fatto: step 8, Sara prova l'abito da Howard (azzurro Howard +2; nero video, Howard +3, Corruption +1); howard_visite 7 -> 8",
+          "condition": "howard_visite == 7, entra (senza scelta con Crocerossina o Interest Howard > 45)",
+          "producer": "day-34",
+          "consumers": [
+            "giorno 37 (serve un'altra idea per chi ha fatto lo step 8)",
+            "pose allo step 9 (bloccate fino al pernottamento)"
+          ],
+          "source": "docs/narrative/giorno34-scheda-2026-12-12.md"
+        },
+        {
+          "fact": "ep3_d34_darius_aperta: Sara confida a Darius che nel romanzo mette cose che desidera",
+          "condition": "sceglie «Open up.»",
+          "producer": "day-34",
+          "consumers": [
+            "giorno 37 (cena con Darius)"
+          ],
+          "source": "docs/narrative/giorno34-scheda-2026-12-12.md"
+        },
+        {
+          "fact": "ep3_d34_sera: \"casa\" (tenerezza, Josh +2) o \"passeggiata\" (Josh +1); il libro firmato da Imogen Vale; Sara e Josh amici d'infanzia",
+          "condition": "sempre",
+          "producer": "day-34",
+          "consumers": [
+            "giorno 35 (flashback dell'infanzia)"
+          ],
+          "source": "docs/narrative/giorno34-scheda-2026-12-12.md"
+        }
+      ],
+      "review": "mapped 12/12/2026"
     }
   ]
 }
