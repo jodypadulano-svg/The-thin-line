@@ -381,9 +381,66 @@ Note (proposta): i due si guardano **solo** (nessun contatto fisico, nessun baci
 | `chiavi_ciotola` | G5, Sara prende le chiavi dalla ciotola | *A bunch of house keys picked up from a ceramic bowl on a wooden cabinet, a short jingle, quiet hallway.* |
 | `accendino` | G4, il fumo fuori dal bar | *A lighter flicked twice outdoors at night, the second time it catches, a soft first inhale.* |
 | `citofono` | G7, arriva Darius | *Old apartment intercom buzzer pressed twice, then once more for a long time, heard from inside the flat.* |
+| `citofono_sara` | G8, Sara rientra da sola | Due squilli brevi ricavati dal primo squillo di `citofono`, separati da 0,23 secondi. |
 | `dadi` | G24, Josh esce | *Dadi da gioco in un sacchetto di stoffa, lo zaino chiuso con la zip.* ✅ |
 | `jukebox` | Jacob #1 | *Moneta in un vecchio jukebox, il braccio meccanico, il disco che cade, crepitio della puntina.* ✅ |
 | `applausi_jazz` | G24, fine della canzone | *Applauso caldo di una trentina di persone in un piccolo club.* ✅ |
 | `carta_hamburger` | G24, Simon | *Sacchetto di carta e hamburger scartato all'aperto.* ✅ |
 | `serranda` | Jacob #1, uscita | *Serranda metallica abbassata a mano, il colpo finale, il lucchetto.* ✅ |
 | `gemito_sara` | G28, culmine di Sara da sola (con la CG F2b) | *A young woman's breathy moan of pleasure, rising and catching, ending in a short delighted cry that melts into a soft breathless laugh. Intimate, close, warm, joyful, no words, no music, 3 seconds.* (Jody 04/12) ✅ |
+
+
+## Giorno 35 «Friends Who Stay» (13/12/2026, bozze da approvare)
+
+Il sonoro dei video lo mettiamo noi: le clip escono dai generatori **senza audio** (Jody, 13/12). Servono due brani nuovi, entrambi su Mureka.
+
+**daniel_ricevimento** ✅ (fatta da Jody con Mureka il 13/12/2026, «Secret Garden», 3:12, OGG q4 in `game/audio/musica/daniel_ricevimento.ogg`; certificato di proprietà, opera n. 177094969524225: il PDF resta in Download di Jody e non nel repo perché contiene l'email personale) — **canzone con voce** (voce femminile sexy come le altre canzoni di Daniel, Jody 21/11), per i video del bacio in giardino V1, V2, V3. Non diegetica: cresce senza interrompersi, nel filmato non si ferma (`filmato(..., stop_music=False)`) e il gioco la lascia andare finché arriva la voce dalla terrazza. Modalità **Song**, durata 2:30-3:00, la voce un po' indietro (sotto ci sono i dialoghi). Il testo è originale; la prima strofa è la bozza già nella scheda del giorno 35.
+
+Stile:
+```
+Slow, tender and sultry dream-pop and late-night soul ballad sung by a young woman with a warm, low, breathy, intimate voice, close to the microphone, almost whispered, a little shy and a little dangerous. Soft heartbeat-like kick, velvety bass, warm Rhodes piano, glassy guitar swells, a distant string pad that keeps rising and never stops. Night garden after a party, a far-away murmur of voices, the feeling of a secret kiss behind a hedge. Slow tempo, around 66 BPM. Ends on a long fading breath.
+```
+
+Testo (originale, scritto per il gioco):
+```
+[Verse 1]
+Say it quiet, say it slow
+I've been learning how to wait
+Every room is full of faces
+You're the only one I'd take
+
+[Pre-Chorus]
+Past the hedge the whole world hums
+Let it hum, I'm not afraid
+
+[Chorus]
+One more breath and then I'll turn you
+Back into the light and day
+But right here, in the dark and the green
+Nobody's watching, nobody's seen
+
+[Verse 2]
+Your voice is low, your hands are sure
+I forget the name I came in with
+Every clock out there can count the hour
+I'll be late and I'll call it a gift
+
+[Chorus]
+One more breath and then I'll turn you
+Back into the light and day
+But right here, in the dark and the green
+Nobody's watching, nobody's seen
+
+[Bridge]
+Someone's calling from the stairs
+Let them call, let them call
+
+[Outro]
+Say it quiet... say it slow...
+```
+
+**valzer_ballo** ✅ (fatto da Jody con Mureka il 13/12/2026, «Valzer with Daniel», 3:02, OGG q4 in `game/audio/musica/valzer_ballo.ogg`; certificato di proprietà, opera n. 177094709739521: il PDF resta in Download di Jody e non nel repo perché contiene l'email personale) — strumentale (Jody, 13/12: il sonoro del filmato del ballo lo mettiamo noi). Valzer **diegetico** suonato dal piccolo ensemble d'archi e dal pianoforte a coda del salone: va bene sotto tutti e tre i balli (Josh, Daniel, Magnus) e sotto il filmato muto di 28 s. Modalità **Instrumental**, durata 1:30-2:00, loop senza stacchi.
+```
+Instrumental elegant slow Viennese waltz in 3/4 for a small string ensemble (two violins, viola, cello) and a grand piano, played live in a ballroom: warm, unhurried, romantic and a little sensual, a graceful rising melody, rubato swells, soft pizzicato on the off beats, a tender piano figure under the strings. Gold chandeliers, polished parquet, a distant murmur of a party. Slow tempo, around 84 BPM. Seamless loop, no vocals, no drums.
+```
+Nel codice (solo dopo l'ok di Jody): `ep3_d35_ballo` oggi parte con `daniel_villa`; con `valzer_ballo` il filmato andrebbe chiamato con `stop_music=False`, così il valzer continua da solo sotto il video.

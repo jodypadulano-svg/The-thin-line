@@ -139,7 +139,7 @@ label ep1_d1_redazione:
             $ cg("Barbara looks Sara over", "images/cg/ep1/d1_04b_barbara_scollatura.webp")
             ba "You're welcome, darling. I always think."
 
-    $ vai("redazione", "The newsroom — 10:30 a.m.")
+    $ vai("redazione", "The newsroom — 9:35 a.m.")
     $ musica("redazione")
     $ suono("tazza")
     ## C1
@@ -203,7 +203,7 @@ label ep1_d1_redazione:
             je "Oh. Okay! Next time, then. There's always a next time."
             n "She says it like a promise."
 
-    $ vai("redazione", "The newsroom — 4:55 p.m.")
+    $ vai("redazione", "The newsroom — 5:00 p.m.")
     $ musica("redazione")
     ## E1
     $ cg("Golden late-afternoon light: Sara leaves her desk at five o'clock sharp", "images/cg/ep1/d1_07_le_17.webp")
@@ -301,8 +301,9 @@ label ep1_d1_sera:
             ch "THAT's my girl."
         "Say yes, with a sigh.":
             s "Fine. But if I die on a treadmill, I'm haunting you."
-            ch "Deal. Wear something cute."
+            ch "Deal."
 
+    ch "Wear something cute."
     sp "Something cute. For the gym."
     sp "With Joanie, saying no has never really been an option."
     return

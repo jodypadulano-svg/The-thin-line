@@ -1,0 +1,33 @@
+Lavori su The Thin Line (C:\Users\Jody\the-thin-line). Compito: scrivere i prompt di tutte le CG e dei video del giorno 35 «Friends Who Stay». Non generi immagini (le genera Jody con Mage o Imagen), non tocchi il codice, non fai commit.
+
+PRIMA DI TUTTO leggi: CLAUDE.md, docs/vademecum-regole-fondamentali.md, docs/regole-di-lavoro.md (punti 4, 5, 7, 8), docs/visione-artistica.md, e in docs/decisioni.md le quattro voci del giorno 35 e la voce «Giorno 34 · Q&A sulla giornata» (regola dell'abito nero). Poi:
+- docs/narrative/giorno35-scheda-2026-12-12.md (battute approvate, sezione «Immagini»);
+- game/episodio3/ep3_giorno35.rpy: le didascalie di cg() sono la base dei prompt e i NOMI DEI FILE vanno usati identici;
+- docs/prompt-immagini/inquadrature-giorno-34.md: è il modello di formato da copiare (frase fissa, tabella personaggi con «Frase fissa», abiti, tabella delle CG con colonna «Allega», ordine di lavoro, stato);
+- tools/immagini/allegati.py e tools/immagini/scheda.py: la scheda che scrivi deve funzionare con loro.
+
+COSA PRODURRE
+1. docs/prompt-immagini/inquadrature-giorno-35.md, nel formato del 34.
+2. Per ogni CG il file tools/immagini/_prompt_d35_<codice>.txt generato con: python tools/immagini/allegati.py 35 <codice> --txt tools/immagini/_prompt_d35_<codice>.txt (e --variante azzurro / nero dove serve). Controlla che non stampi avvisi di riferimenti mancanti.
+
+ELENCO DELLE IMMAGINI: prendilo dal codice, non solo dalla scheda (il codice ne ha qualcuna in più: d35_r8b_dopo_brindisi, d35_d2_dopo, d35_r17b_taxi_silenzio).
+- File fissi: grep -o 'images/cg/ep3/d35_[a-z0-9_]*' game/episodio3/ep3_giorno35.rpy | sort -u
+- Doppia variante d'abito via d35_img("..."): c1_abito, r2_magnus, r3_daniel, d1_giardino, d2_dopo, r11a_josh, r11b_daniel, r11c_magnus → file d35_<nome>_azzurro.webp e d35_<nome>_nero.webp.
+- Tre video: images/video/ep3/d35_bacio_daniel_primo.webm (~45 s), d35_bacio_daniel_lungo.webm (~45 s), d35_bacio_daniel.webm (~20 s, meno intenso). Per ognuno: fotogramma di partenza (una CG), regia secondo la nota docs/narrative/daniel-first-kiss-party-2026-11-20.md MA in giardino, di nascosto, dietro una siepe sotto un pergolato (Q&A 12/12), musica non diegetica (canzone di Daniel, testo originale, mai «nello stile di»), primi piani su sguardi e respiri, poi inquadratura che si allarga sulla villa illuminata lontana. Video = momento importante: taglio cinematografico.
+
+REGOLE DA RISPETTARE NEI PROMPT
+- Riferimenti ufficiali: Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg e Josh_ufficiale/Josh_character_sheet_ufficiale.webp. Nella frase di Sara sempre «large breasts, same large bust size as in the reference images» (Mage tende a ridurlo).
+- Josh ora ha 27 anni (F1 cambiato il 12/12): la frase fissa del 34 dice ancora «Josh, 25», nella scheda del 35 scrivi 27.
+- Abiti del gala: riferimenti in riferimenti/scene/giorno34/ (abito_gala_sobrio_azzurro.png, abito_gala_audace_nero.png) e le CG già fatte game/images/cg/ep3/d34_b2_azzurro.webp e d34_h2_howard_nero.webp come riferimento di taglio. Regola di Jody per OGNI immagine col nero: un po' di side boob e un po' di nipple contour sotto il jersey aderente, schiena nuda, spacchi fino all'anca; nessuna nudità, seno mai scoperto. Attenzione: _prompt_d34_b3.txt è precedente alla regola e dice il contrario, non copiarlo.
+- A4: Lily (nuova, magra, seno molto grande, abito bianco aderente, età adulta non dichiarata, ruolo ambiguo) non deve mai sembrare più notevole di Sara.
+- Pranzo da Hugo: Sara in maglione morbido e jeans (come d34_a1_telefono). La carezza e il pollice sul labbro: tensione silenziosa, nessuna sensualità esplicita, Sara immobile.
+- Richard Greene: c'è la foto del 32 (game/images/cg/ep3/d32_b2_greene_foto.webp) come riferimento del volto. Il cerchio nero sul polso sinistro solo in d35_r5_calice, piccolo, senza enfasi.
+- Flashback F1–F4: acquerello più caldo e sbiadito, come un ricordo. F1 mostra Sara e Josh bambini: scena del tutto innocente, inquadratura larga, nessun dettaglio del corpo; se Mage la rifiuta (minors), proponi a Jody un'alternativa (per esempio solo il muretto col libro e un cerotto, senza i bambini) invece di insistere. F2–F4: Sara e Josh giovani adulti, prima del gioco.
+- Personaggi o luoghi senza foglio (Lily, Tomasz, la villa di Magnus, casa Barnett): indica quale CG va fatta per prima e fa da riferimento alle successive, come nel 34. Hugo e Samantha: cerca i loro riferimenti in riferimenti/attori/ e nelle CG del giorno 14 (game/images/cg/ep2/d14_*).
+- Niente «adult» né «mature face» nei prompt (decisione 26/11).
+- Ordine di lavoro: prima quelle che vede ogni giocata (pranzo, arrivo, Greene, Lily, flashback, brindisi, buffet, ballo, capannello, spilla, taxi, letto), poi le varianti per stato/abito, in coda i video.
+
+COME CONSEGNARE A JODY
+- Un prompt alla volta, nel testo finale del messaggio (il testo prima degli strumenti non gli arriva), con sotto l'elenco completo dei file da allegare (percorsi assoluti da allegati.py).
+- A ogni immagine che Jody restituisce e che controlli: python tools/immagini/stato_giorno.py 35 --breve e dagli la percentuale.
+- Se una didascalia del codice va cambiata per far tornare l'immagine, proponilo a Jody: non modificarla da solo.

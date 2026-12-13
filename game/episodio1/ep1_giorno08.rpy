@@ -45,6 +45,7 @@ label ep1_d8_redazione:
         "Focus on the piece.":
             $ confidence(1, "Sara turns three hundred dull words into something good.")
             n "She turns the phone over and doesn't touch it again until lunch."
+            $ luogo_corrente = "The newsroom — 12:30 p.m."
             n "By half past twelve the cycle lanes have a beginning, a middle and an end, and one sentence she's genuinely proud of."
             sp "Nobody will read it. But it's good."
         "Chat with Joanie under the desk.":
@@ -55,6 +56,7 @@ label ep1_d8_redazione:
             n "{i}Darius is an angel. Tell him I said so. Actually don't, he'll be unbearable.{/i}"
             n "{i}Also: wear something cute tonight. Not the tent.{/i}"
             sp "I'm a professional journalist. I'm hiding under my desk."
+            $ luogo_corrente = "The newsroom — 3:55 p.m."
             n "The cycle lanes get finished at five to four, in a hurry. They're fine. Just fine."
     return
 
@@ -87,17 +89,10 @@ label ep1_d8_palestra:
 
 label ep1_d8_simon:
     ## Simon 4 e 5, tappa Simon 3 (Complicità): si ricorda di lei.
-    $ vai("palestra", "The gym — 6:05 p.m.")
+    $ vai("palestra", "The gym — 6:00 p.m.")
     $ musica("palestra")
     $ ambiente("palestra")
-    $ suono("armadietto")
-    if fatto("ep1_top_joanie"):
-        $ cg("Sara alone in front of the locker room mirror wearing Joanie's black top, the bench beside the lockers empty", "images/cg/ep1/d8_03b_spogliatoio_top.webp")
-        n "In the locker room she pulls out the black top. It never went back to Joanie, somehow. She puts it on before she can change her mind."
-    else:
-        $ cg("The gym locker room", "images/cg/ep1/d8_spogliatoio.webp")
-        n "In the locker room she pulls out her old t-shirt, looks at it for a long moment, and puts it on anyway. Baby steps."
-    $ cg("The weight room: Simon turning from the trainers' desk with a wide smile as Sara walks in alone, bag in hand", "images/cg/ep1/d8_04_simon_saluta.webp")
+    $ cg("Simon waves from the trainers' desk as Sara walks in alone, still in her coat, gym bag on her shoulder", "images/cg/ep1/d8_04_simon_saluta.webp")
     si "Hey, Sara! All on your own tonight?"
     s "Joanie abandoned me."
     si "Then I'm adopting you for half an hour. If you want."
@@ -108,7 +103,17 @@ label ep1_d8_simon:
     else:
         sp "He remembers me. He even remembers my name."
     si "Let's build you a proper beginner's plan, so next time you know exactly what to do. With or without Joanie."
+    s "Give me five minutes to change."
 
+    $ suono("armadietto")
+    if fatto("ep1_top_joanie"):
+        $ cg("Sara alone in front of the locker room mirror wearing Joanie's black top, the bench beside the lockers empty", "images/cg/ep1/d8_03b_spogliatoio_top.webp")
+        n "In the locker room she pulls out the black top. It never went back to Joanie, somehow. She puts it on before she can change her mind."
+    else:
+        $ cg("The gym locker room", "images/cg/ep1/d8_spogliatoio.webp")
+        n "In the locker room she pulls out her old t-shirt, looks at it for a long moment, and puts it on anyway. Baby steps."
+
+    $ luogo_corrente = "The gym — 6:05 p.m."
     $ cg("Simon showing Sara how to hold a dumbbell, at a professional distance", tuta_d8("05_manubrio"))
     n "He shows her how to hold the dumbbell, standing at a professional distance, explaining each movement like it matters."
     si "Elbow close to your body. No rush. The movement matters more than the weight."
@@ -122,7 +127,7 @@ label ep1_d8_simon:
             $ interest("simon", 5, "Simon will remember this evening.")
             $ cg("Simon's hand lightly correcting Sara's shoulder as she lifts the dumbbell", tuta_d8("06_spalla"))
             n "His fingers move her shoulder down, barely. A quick, technical touch."
-            sp "Joanie's right about one thing: he has sure hands."
+            sp "He's got such steady hands."
             sp "But it's his job. Nothing more."
         "«Fix the other one too?», with a smile." (corruption=7):
             $ interest("simon", 6, "Simon noticed your smile.")
@@ -135,12 +140,16 @@ label ep1_d8_simon:
             sp "What am I doing?"
         "«I'll do it myself, thanks. Just tell me how.»":
             $ interest("simon", 3, "Simon respects your space.")
+            $ segna("ep1_d8_solo_voce")
             si "No problem. Drop your shoulder... there. Perfect."
             $ nota_sara("simon", "He understood straight away that she'd rather not be touched.")
 
     $ vai("palestra", "The gym — 6:50 p.m.")
     $ cg("By the trainers' desk at the end of the session: Simon handing Sara a handwritten training plan, Sara red-faced and out of breath with her water bottle", tuta_d8("07_scheda"))
     n "Forty-five minutes later Sara can't feel her arms, and she's smiling like an idiot."
+    s "You know we went fifteen minutes over?"
+    si "You were just getting the hang of it."
+    s "Thanks for staying with me."
     si "Well done. Really. Here's your plan."
     n "He hands her a sheet of paper covered in neat handwriting. At the bottom, a phone number."
     si "If you've got questions about the exercises, text me. Anything. Even the stupid ones."
@@ -152,7 +161,7 @@ label ep1_d8_simon:
             $ interest("simon", 1, "Sara saved his number.")
             $ segna("simon_numero")
             $ da_numero("simon")
-            n "She types it into her phone right there, under «Simon gym», so she doesn't lose the sheet."
+            n "She saves the number under «Simon», just in case she loses the sheet."
             si "Good. Now I know you'll actually read the plan."
         "«Thanks. I'll ask Joanie.»":
             n "She folds the sheet and puts it in her bag."
@@ -169,7 +178,7 @@ label ep1_d8_simon:
 ## --- Sera: a casa --------------------------------------------------------------------
 
 label ep1_d8_casa:
-    $ vai("casa", "Home — 7:40 p.m.")
+    $ vai("casa", "Home — 7:40 p.m." if fatto("ep1_palestra_da_sola") else "Home — 6:50 p.m.")
     $ ambiente(None)
     $ musica("casa")
     $ cg("Dusk on the landing: warm light under Sara and Josh's brown door", "images/cg/ep1/d8_rientro_citofono.webp")
@@ -177,7 +186,7 @@ label ep1_d8_casa:
         n "She climbs the stairs with legs like jelly and doesn't even look for her keys: the light is on behind the door, [nome_compagno] is home."
     else:
         n "She climbs the stairs without even looking for her keys: the light is on behind the door, [nome_compagno] is home."
-    $ suono("citofono")
+    $ suono("citofono_sara")
     n "She rings, two short buzzes, the way she always does when he's in. Faster than digging through the bag."
     c "It's open!"
 
@@ -200,13 +209,22 @@ label ep1_d8_casa:
         c "So? Did Joanie kill you?"
         s "Joanie didn't come. She bailed. Something with Mark."
         c "And you went in on your own? Look at you."
+        if fatto("ep1_d8_solo_voce"):
+            sp "I told Simon I'd rather do it myself. He just talked me through it. I liked that."
+        elif fatto("ep1_d8_seconda_spalla"):
+            sp "And I asked Simon to fix my other shoulder. The one that was perfectly fine."
+        else:
+            sp "And now every time I lift my arm I can hear Simon saying «No rush»."
         menu:
-            sp "And Simon spent forty-five minutes fixing my shoulders."
+            sp "Do I tell him about Simon?"
             "Tell [nome_compagno] about the session with Simon.":
                 s "The trainer looked after me. Simon, the one from the bar. He made me a whole plan."
                 c "The huge guy? That's nice of him."
                 if fatto("ep1_d6_ride_simon"):
-                    n "He says it lightly. Then he looks at his plate for a second longer than he needs to."
+                    if fatto("ep1_d7_josh_precoce"):
+                        n "He says it lightly. Then he looks at his plate for a second longer than he needs to."
+                    else:
+                        n "He says it lightly. Then he looks back at his laptop for a second longer than he needs to."
                 else:
                     n "No joke hiding in it. He means it."
                 c "As long as he doesn't break you. I need you in one piece."

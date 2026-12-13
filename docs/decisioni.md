@@ -4,6 +4,10 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 8 · Redazione, Simon e rientro (Jody, 13/12/2026)
+
+Approvati i nove interventi sul lunedì. I cartelli seguono la consegna e il rientro. Simon saluta Sara prima del cambio, le dedica un quarto d'ora in più e compare alla tappa 3 del diario. Sara giudica il tocco in prima persona e a casa ricorda la scelta fatta. Il numero sulla scheda si salva come «Simon». Due squilli brevi per Sara. Lo sguardo di Josh segue il piatto o il portatile.
+
 ### Giorno 34 · Q&A sulla giornata (Jody, 12/12/2026)
 
 - **Abito nero audace, approvato da Jody (12/12/2026, deroga alla cautela del §7 sulle immagini):** B3 resta com'è. **Regola per ogni immagine con l'abito nero (B3, H2, V1 e le successive):** si devono vedere un po' di side boob (il fianco del seno scoperto dal giro-manica basso) e un po' di nipple contour (il contorno del capezzolo sotto il jersey aderente), oltre alla schiena nuda e allo spacco fino all'anca. Motivo: dal giorno 35 i giocatori si aspettano di avere qualcosa in più. Vale come riferimento per H2 e il video V1. Restano esclusi nudo e parti intime esplicite: il seno non è mai scoperto, il capezzolo è solo un contorno sotto il tessuto.
@@ -19,6 +23,19 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 - **Sera, Josh:** due biglietti per il reading di un'autrice che Sara ama, in una libreria del centro, poi una cena semplice. Scelta finale: tornare a casa, dove c'è tenerezza senza sesso (si addormentano abbracciati parlando di libri), Josh +2; oppure una passeggiata a parlare di libri, Josh +1.
 
 **Da verificare in implementazione:** abiti di Jody e loro nomi nel guardaroba; chi recupera lo step 8 dopo il 34 (variante «Howard le chiede di mostrargli un abito elegante», decisione del 09/12); nome dell'autrice e della libreria; telefono la sera; conteggio delle 120 battute.
+
+### Giorno 35 · Q&A sui punti aperti (Jody, 12/12/2026)
+
+**Stato: approvato; prevale sulle due voci del 35 qui sotto dove le contraddice.** Battute della [scheda del 35](narrative/giorno35-scheda-2026-12-12.md) approvate da Jody il 12/12. **Codice scritto il 12/12** (`ep3_giorno35.rpy`, sfondi `casa_barnett` e `villa_magnus`, `debug_d35`, test `giorno35` passato su cinque rami, ledger `day-35`); 354 battute nel file del giorno (soglia 120). CG e video da fare. Vale anche per le due voci del 35 qui sotto (serata e pranzo).
+
+- **Titolo:** «Friends Who Stay».
+- **Momento con Daniel:** in **giardino, di nascosto** (angolo dietro una siepe alta, sotto un pergolato), non più in un luogo esposto: cambia la regia della [nota del 20/11](narrative/daniel-first-kiss-party-2026-11-20.md) su questo punto. Musica del bacio **non diegetica**: una canzone di Daniel (`daniel_ricevimento`, testo originale) solo nei video. Il bacio lo interrompe **una voce dalla terrazza** che chiama Daniel per il brindisi; si staccano entrambi, nessuno li vede. Daniel resta il più composto (D3), Sara vorrebbe restare.
+- **Sigillo di Magnus:** una **chiave**. **Niente indizio dell'inchiesta al 35**: Sara non collega la spilla alle foto del Gaston (la CG del 32 non ha il segnaposto); la pista di Magnus resta al 36 col segretario del circolo. La scelta «chiedere chi sono quelle donne» resta per tutti.
+- **Ballo:** Sara balla sempre (Josh, Daniel o Magnus), nessuna quarta scelta. Nel salone suona un complesso senza cantante.
+- **Abiti:** al pranzo maglione e jeans; Lily in abito bianco aderente.
+- **Capannello:** per tutti; senza il 2° sfottò Daniel punzecchia Josh da solo e Josh ride.
+- **Ricordo della festa della scuola** davanti all'abito azzurro: tenuto.
+- **Notte:** nessuna sessione di telefono.
 
 ### Giorno 35 · Q&A sulla serata (Jody, 12/12/2026)
 
@@ -52,7 +69,7 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 - **Greene:** Hugo lo conosce come cliente importante della banca ma non è invitato al ricevimento. Gli brucia, e non lo dice mai.
 - **A tavola:** Hugo sostiene che Greene si è fatto da sé e che chi nasce povero e non sale è perché non ci prova abbastanza. Samantha obietta con calore; Josh la pensa come lei ma tace (I1). Sara sceglie: dare ragione a Hugo (Interest Hugo +2 nascosto) oppure dire la sua (Confidence +1).
 - **Soli:** Josh va a lavare i piatti con Samantha. Hugo dà a Sara tre ordini di fila; a ogni passo il giocatore può smettere (Hugo chiude la conversazione freddo, nessun effetto). Obbedendo, Sara esegue e dice esattamente «Yes, Hugo.» (A6): **1)** avvicinarsi e sedersi accanto a lui (+2 nascosto); **2)** tenere sotto controllo Josh stasera, perché il ricevimento è una grande occasione e non vuole che «quell'impiastro» del figlio rovini qualcosa (+1); **3)** se Daniel le parla, ascoltarlo (+1). Battute dei tre ordini da scrivere.
-- **Carezza:** solo se dopo i tre «Yes, Hugo.» l'Interest Hugo è **≥ 12**. Hugo le carezza una guancia e si complimenta con lei; si sente il battito del cuore di Sara. Tre scelte di fila: restare ferma o scostarsi (scostarsi chiude la scena senza effetti). Ogni volta che resta ferma: **Hugo +2 nascosto e Corruption +1**. Alla terza il pollice di Hugo arriva sul suo labbro.
+- **Carezza:** solo se dopo i tre «Yes, Hugo.» l'Interest Hugo è **≥ 12**. Hugo le carezza una guancia e si complimenta con lei; si sente il battito del cuore di Sara. Tre scelte di fila: restare ferma o scostarsi (scostarsi chiude la scena senza effetti). Ogni volta che resta ferma: **Hugo +2 nascosto e Corruption +1**. Alla terza il pollice di Hugo arriva sul suo labbro. **Aggiunta del 13/12 (Jody): il pollice.** Dopo la terza volta ferma, video A (carezza, pollice sulle labbra chiuse, «Open.»), poi scelta «Part your lips.» (Hugo +3, Corruption +1, flag `ep3_d35_hugo_aperto`) o «Keep them closed.» (la scena finisce). Aprendo: video B («Suck it.») e scelta in **ambra** «Suck.» o «Pull away.»: la scena può finire fino a «Suck it.» incluso. «Suck.»: Hugo +5, Corruption +2, flag `ep3_d35_hugo_disponibile` (Sara ha fatto capire che è disponibile a giocare con Hugo), video C («Good girl.»), scelta unica «Behave like daddy's girl.» (senza effetti) e video D (lei succhia guardandolo; «We'll have a lot of fun together, girl.» / «Yes, Hugo.»). Nessuna deroga al vademecum.
 - **Chiusura:** rientra Samantha. Non vede nulla, ma Sara ha il cuore in gola.
 
 **Da verificare in implementazione:** abito del pranzo e cambio per il ricevimento; battute; CG (tavola, Sara seduta accanto a Hugo, carezza, pollice sul labbro, rientro di Samantha) ed effetto sonoro del battito.
@@ -1240,6 +1257,34 @@ Scelte fatte da Claude per rendere il gioco giocabile, non ancora confermate da 
 - **P5 — Valori scelti applicando il lotto A1-A10**: Confidence iniziale 20; soglia «gesti carini verso Josh» a Interest 30; quattro abiti iniziali sobri; Corruption +1 per guardare Joanie con Simon e +2 per tenere il segreto dell'editore; Confidence +2 scrivere, +3 entrare in palestra da sola; Suspicion +3 per ogni segreto; due frasi 🔒 di prova (Simon 5 con Corruption 15, editore con Confidence 25).
 
 ## Applicate
+
+### Giorno 7 · Darius, il pomeriggio e le luci della notte (Jody, 13/12/2026)
+
+Darius ha 27 anni come Josh (I1). Rimane il ricordo delle pacche sulla schiena da quando avevano sedici anni. Josh dorme fino alle undici in via eccezionale dopo la serata al Lantern. Se torna su Simon a letto, Sara ripensa alla battuta della colazione. I cartelli seguono la scrittura fino alle 17:30 oppure la passeggiata fino al tramonto. Nel ramo dell'iniziativa la lampada si spegne subito e Sara si rimette la maglietta prima dell'ultima inquadratura a letto. In entrambi i rami la luce di Howard resta visibile sopra i dialoghi.
+
+### Giorno 6 · La spesa, Simon e la luce di Howard (Jody, 13/12/2026)
+
+Sara è grata a Howard per aver portato tre borse dal pianerottolo alla cucina. Ricorda la sua schiena se gliene ha chiesto il giorno prima. Scrive a Josh alle 9:15, lui risponde alle 10:31 e il pane è già in casa. Simon chiama Joanie per nome. Sara ricorda la maglietta grigia e si accorge che lui ha seguito il suo allenamento anche se sbaglia di due minuti. Il prompt C3 recepisce i dati di S1. Al rientro la luce sotto la porta verde si spegne a schermo e Sara si preoccupa per il sonno di Howard.
+
+### Giorno 5 · La patente, il pranzo e il rientro (Jody, 13/12/2026)
+
+La foto e il «NO.» di Josh sono delle 8:25. Lo storico include anche la conferma di Sara. La macchina si guasta alle dieci e i due condividono l'insalata dopo l'intervento di Daniel. Josh rientra alle 19:15. Durante il film la sua gratitudine dipende dalla risposta di Sara in ufficio. Al rientro dall'enoteca il cuscino è sotto la testa di Josh. Aggiornata l'intestazione per la scelta su Daniel del 21/11.
+
+### Giorno 4 · L'articolo, il pranzo e i due rami della sera (Jody, 13/12/2026)
+
+Barbara conosce solo l'articolo proposto mercoledì. Jessica colloca la lettura del pezzo sul cinema poco dopo le nove. La chat con Josh segna le 13:00. Al Copper Room i cartelli seguono la serata, l'inquadratura all'arrivo esclude il vino di Sara e il saluto precede il taxi, in primo piano notturno. Dopo la serata in casa torna il ricordo del ciondolo. La camicetta resta nel ramo dell'aperitivo.
+
+### Giorno 3 · Riunione, cena e rientro (Jody, 13/12/2026)
+
+L'invito del martedì è personale e lascia spazio alle cene precedenti di Emma. Nella chat di mercoledì Sara scherza sulle tende. Daniel ha già del rosso e ne ordina altre due bottiglie. Sara può scegliere il risotto e bere lo stesso vino. Se minimizza il romanzo, Daniel scherza sulla pubblicità che le fa il compagno. Se ne parla e lunedì ha scritto, Sara racconta del tentativo senza svelare cosa ci sia dietro la porta. Il rientro passa dall'auto alla cucina con la CG serale di casa.
+
+### Giorno 2 · Spogliatoio, cena aziendale e chat sulle piante (Jody, 13/12/2026)
+
+Sara commenta il top ad alta voce. A casa riconosce l'espressione di Josh e lo trova più nervoso del solito. Nella chat del martedì Sara lascia le piante a Joanie e l'annaffiatoio a Josh. Aggiornato anche lo storico dei vecchi salvataggi.
+
+### Giorno 1 · Orari in redazione e telefonata di Joanie (Jody, 13/12/2026)
+
+Roberta porta il cappuccino alle 9:35, mezz'ora dopo le 9:05. Sara esce alle 17:00, come nell'immagine E1. Joanie dice «Wear something cute.» dopo entrambe le risposte di Sara. Punteggi e appuntamento del martedì invariati.
 
 ### Giorno 24 · Vestito di Sara all’uscita dal locale di Jacob (Jody, 08/12/2026)
 

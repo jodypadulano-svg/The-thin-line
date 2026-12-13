@@ -78,4 +78,9 @@ T-009 è una discrepanza verificata fra commento e implementazione; le altre ric
 | T-037 | sistemata (01/12, idem). Chat Darius A4: legata alla sera del giorno 17, dopo la cena del giorno 16. |
 | T-038 | sistemata (01/12, idem). Chat Joanie A2: resa generica («I need a new dress», «one of these days after work»). |
 | T-039 | sistemata (01/12, idem). Chat Simon A1: il giorno dopo ogni allenamento reale (14, 16, 18, 21 se c'è stata la palestra del 20, 24). |
+| T-040 | sistemata (13/12). Chat di Josh, giorno 2. Le piante si vedono nel soggiorno. Josh chiede cosa tocchi a lui e Sara gli lascia l'annaffiatoio. Corrette anche le due risposte già salvate al caricamento. |
+| T-041 | sistemata (13/12). Chat di Josh, giorno 3. Sara gli affida il compito di riappendere la tenda. Anche lo storico già salvato riceve la nuova battuta al caricamento. |
+| T-042 | sistemata (13/12). Giorno 4, chat interattiva di Josh. La barra e i nuovi messaggi segnano le 13:00. L'ora precedente torna alla chiusura della chat. |
+| T-043 | sistemata (13/12). Giorno 5, foto e «NO.» alle 8:25 a quattro secondi di distanza. Seguono l'invito di Josh e il sì di Sara. Al caricamento viene aggiornato anche il vecchio scambio di tre messaggi. |
+| T-044 | sistemata (13/12). Giorno 6, Sara scrive alle 9:15 prima della spesa. Josh si sveglia e risponde alle 10:31. Alle 10:32 Sara gli dice che il pane è in cucina. Al caricamento si aggiornano anche i due messaggi di Sara nel vecchio storico. |
 

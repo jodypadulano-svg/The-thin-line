@@ -1,0 +1,10 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+Medium shot by the fireplace of the grand salon, warm firelight. Richard Greene, 56, exactly as in the reference photograph: swept-back silver hair, easy wide smile, shorter than the other men, dark dinner jacket with a white shirt, raises a champagne flute in his left hand towards Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, with a warm teasing smile, so the inside of his left wrist turns a little towards the viewer; he wears a dark dinner jacket and on that wrist, half hidden by the white shirt cuff, a small black circle tattoo about the size of a coin, tiny and unremarked, one detail among many and not at the centre of the frame. In the foreground edge Sara wears the long black jersey gown of the first image, cut exactly as in the second and third images: high halter neck, bare shoulders and bare back, two very high side slits up to the hip, the sides of her bust slightly bare at the low armholes and the faint outline of her nipples under the tight jersey; breasts never bare, no nudity; she is seen three-quarter from the side, chest up, a raised eyebrow as she smiles back. If a last image is supplied, keep its fireplace exactly. Exactly two people.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\riferimenti\scene\giorno35\abito_gala_nero_v2.webp
+2. C:\Users\Jody\the-thin-line\game\images\cg\ep3\d34_b3_nero.webp
+3. C:\Users\Jody\the-thin-line\game\images\cg\ep3\d34_h2_howard_nero.webp
+4. C:\Users\Jody\the-thin-line\game\images\cg\ep3\d32_b2_greene_foto.webp
+5. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+6. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

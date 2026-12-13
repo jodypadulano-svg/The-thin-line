@@ -157,8 +157,9 @@ Close-up of the same elegant woman in her forties from the reference image, shor
 
 | ID | File | Inquadratura | Allega | Quando compare |
 |---|---|---|---|---|
-| D1 ✅ | `d3_14_auto` (+ `_audace`) | Dentro l'auto di notte, Josh guida, Sara lo guarda | luogo `auto_notte` | inizio e fine scena |
+| D1 ✅ | `d3_14_auto` (+ `_audace` e `_nero`) | Dentro l'auto di notte, Josh guida, Sara lo guarda | luogo `auto_notte` | fino a «They drive the rest of the way without the radio.» |
 | D2 ✅ | `d3_15_josh_guida` | Primo piano di Josh alla guida | D1 | la risposta di Josh e la frase su suo padre |
+| D3 ✅ | `d4_soggiorno_sera` (riuso) | Appartamento di sera, cucina in vista | casa | dal rientro ai pensieri finali di Sara |
 
 **D1**
 ```

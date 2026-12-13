@@ -52,6 +52,7 @@ label ep1_d4_redazione:
     sp "Pretty. I've never noticed it before."
 
     $ musica("redazione")
+    $ luogo_corrente = "The newsroom — 9:40 a.m."
     $ cg("Jessica twirling beside Sara's desk in a new fitted red dress, a thin gold heart pendant at her throat, beaming", "images/cg/ep1/d4_03_jessica_vestito.webp")
     n "Half an hour later Jessica stops by. Or rather, she makes an entrance."
     je "Sara. Be honest. Honest honest. What do you think?"
@@ -84,7 +85,7 @@ label ep1_d4_redazione:
     je "It's a gift. You get one when you... when you belong. You'll see."
     sp "When you belong. To what? The paper?"
     if fatto("ep1_d3_proposta_cinema"):
-        je "Oh, and don't worry about Barbara. She read your cinema thing at seven this morning. She told Roberta it was «delicious»."
+        je "Oh, and don't worry about Barbara. She read your cinema piece just after nine. She told Roberta it was «delicious»."
         je "She'll never tell you. That's how she is. She makes you wait."
         $ confidence(1, "Barbara liked the cinema piece.")
         sp "Delicious. She said delicious."
@@ -107,6 +108,8 @@ label ep1_d4_pausa_josh:
     return
 
 label chat_josh_d4:
+    ## Ora della chat e dei messaggi, ripristinata al return. Nessuna sessione libera.
+    $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + 13 * 60)
     $ chat_aperta = "josh"
     show screen telefono_chat("josh")
     $ msg("josh", "Survived the morning?")
@@ -169,13 +172,15 @@ label ep1_d4_aperitivo:
     $ vai("bar_aperitivo", "The Copper Room — 7:00 p.m.")
     $ musica("aperitivo")
     $ ambiente("bar")
-    $ cg("A cosy cocktail bar at golden hour: the girls from the newsroom crowded around a low table full of colourful drinks; Sara among them, laughing a little stiffly", "images/cg/ep1/d4_06_bar_colleghe.webp")
+    ## Dal punto di vista di Sara. Il calice sulla destra resta fuori campo.
+    $ cg("Sara's view of her five colleagues at the corner table in the evening sun", "images/cg/ep1/d4_06_bar_colleghe.webp", crop=(0.0, 0.06, 0.75, 0.75))
     n "The Copper Room is the kind of bar where the cocktails have names longer than the newspaper's headlines. The girls from the office have taken the corner table, like every Thursday."
     n "Jessica, Roberta, the two girls from layout, the intern from the website. All women. Sara is starting to get used to it."
     je "Sara! You came! I told you she'd come, Roberta."
     ro "You did. You always know."
     sp "It's nice. It's... nice. Why do I feel like I'm being interviewed?"
 
+    $ luogo_corrente = "The Copper Room — 7:30 p.m."
     $ cg("Barbara making an entrance into the cocktail bar, leopard coat, red lips, every head at the corner table turning toward her", "images/cg/ep1/d4_07_barbara_arriva.webp")
     $ musica("barbara")
     n "At half past seven the door opens and the temperature of the room changes."
@@ -185,9 +190,10 @@ label ep1_d4_aperitivo:
     sp "Barbara. Here. She didn't look at me all day."
 
     $ cg("Barbara leaning over Sara at the low table, holding out a pink cocktail in a coupe glass, her red-nailed hand light on Sara's shoulder", "images/cg/ep1/d4_08_barbara_drink.webp")
-    ba "And you. The girl with the cinema."
-    if not fatto("ep1_d3_proposta_cinema"):
-        ba "Or rather the girl with the car park. Very solid. Very... grey."
+    if fatto("ep1_d3_proposta_cinema"):
+        ba "And you. The girl with the cinema."
+    else:
+        ba "And you. The girl with the car park. Very solid. Very... grey."
     n "Barbara holds out a pink cocktail in a wide glass. Her hand rests on Sara's shoulder. It stays there."
     ba "I ordered for you. You look like someone who always orders the same thing. Tonight you don't."
 
@@ -239,6 +245,7 @@ label ep1_d4_aperitivo:
             sp "There she is. Who?"
 
     ## Jessica e Roberta escono a fumare: lo stesso gesto del terrazzino (giorno 2).
+    $ luogo_corrente = "The Copper Room — 9:00 p.m."
     $ cg("Through the bar window: Jessica and Roberta smoking on the pavement outside, lips puckered tightly, exhaling slow, identical ribbons of smoke", "images/cg/ep1/d4_10_fumo_vetrina.webp")
     $ suono("accendino")
     n "At nine Jessica and Roberta step outside to smoke. Through the window Sara watches them light up."
@@ -260,16 +267,21 @@ label ep1_d4_aperitivo:
     $ retroscena("capa", "At the drinks Barbara and Jessica exchanged a look about Sara: «not yet».")
     call fine_retroscena
 
-    $ cg("A cosy cocktail bar at golden hour: the girls from the newsroom crowded around a low table full of colourful drinks; Sara among them, laughing a little stiffly", "images/cg/ep1/d4_06_bar_colleghe.webp")
+    $ luogo_corrente = "The Copper Room — 10:00 p.m."
+    $ cg("Close-up of Barbara at the table, the city lights behind her", "images/cg/ep1/d4_11_barbara_sguardo.webp", crop=(0.42, 0.01, 0.57, 0.57))
     $ musica("aperitivo")
-    n "At ten Barbara pays for everyone, kisses the air next to every cheek and disappears into a taxi."
-    n "Before she goes, she stops next to Sara. Close. Her perfume is heavy, sweet, expensive."
+    n "At ten Barbara pays for everyone. Then she leans across the table towards Sara."
+    n "Close enough for Sara to catch her perfume. Heavy, sweet, expensive."
     ba "Delicious, by the way."
     if fatto("ep1_d3_proposta_cinema"):
         sp "The cinema piece. She means the cinema piece."
         sp "...Doesn't she?"
-    else:
+    elif fatto("ep1_d4_drink_barbara") or fatto("ep1_d4_lasciarsi_andare"):
         sp "Delicious? The drink? Me?"
+    else:
+        sp "Eight hundred words on concrete. Delicious?"
+        sp "...Does she mean me?"
+    n "Barbara kisses the air beside each cheek and disappears into a taxi."
     $ tappa("capa", 1)
     return
 
@@ -346,10 +358,15 @@ label ep1_d4_notte:
             ## N-069: rimasta ad acqua tutta la sera.
             s "Water. All night."
             c "Better."
-    $ cg("Bedside light: Sara touches the base of her throat, thinking of Jessica's gold heart", "images/cg/ep1/d4_notte_gesto_gola.webp")
+        $ cg("Bedside light: Sara touches the base of her throat, thinking of Jessica's gold heart", "images/cg/ep1/d4_notte_gesto_gola.webp")
+    else:
+        ## Dopo la serata in maglione, il ricordo del ciondolo visto al mattino.
+        $ zoom_cg("Sara remembers the little gold heart at Jessica's throat", "images/cg/ep1/d4_03_jessica_vestito.webp", (943, 113, 400, 225))
+        n "In bed, Sara sees Jessica twirl again. A flash of gold against the red."
     n "Before she switches off the light, she touches her own throat. Where Jessica wears the little gold heart."
     sp "When you belong."
     sp "Belong to what?"
+    scene bg nero with dissolve
     c "Love you."
     s "Love you more."
     return

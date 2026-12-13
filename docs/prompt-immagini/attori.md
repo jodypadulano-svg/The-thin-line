@@ -130,11 +130,11 @@ High-quality 3D render in the style of a premium adult visual novel, Daz3D Iray 
 ```
 
 ## Darius — `@darius`
-Dalla [scheda](../personaggi/darius.md): 22-24 anni, migliore amico di Josh dalle superiori, tranquillo, simpatico, apparentemente affidabile. Dettagli **(P)**.
+Dalla [scheda](../personaggi/darius.md): 27 anni, migliore amico di Josh dalle superiori, tranquillo, simpatico, apparentemente affidabile. Dettagli **(P)**.
 
 **Ritratto 4:5** (stile all'inizio, come per Josh)
 ```
-High-quality 3D render in the style of a premium adult visual novel, Daz3D Iray look. Portrait of Darius, an adult man aged 23, friendly and calm face, warm brown skin, short black curly hair, neat short beard, dark brown eyes, an easy relaxed smile that inspires trust, wearing a dark green casual overshirt over a white t-shirt. Head-and-shoulders framing, looking at the camera. Realistic skin with subtle subsurface scattering, soft cinematic lighting, shallow depth of field, clean neutral light-gray studio background, sharp focus on the face.
+High-quality 3D render in the style of a premium adult visual novel, Daz3D Iray look. Portrait of Darius, an adult man aged 27, friendly and calm face, warm brown skin, short black curly hair, neat short beard, dark brown eyes, an easy relaxed smile that inspires trust, wearing a dark green casual overshirt over a white t-shirt. Head-and-shoulders framing, looking at the camera. Realistic skin with subtle subsurface scattering, soft cinematic lighting, shallow depth of field, clean neutral light-gray studio background, sharp focus on the face.
 ```
 
 ## Barbara — `@barbara`

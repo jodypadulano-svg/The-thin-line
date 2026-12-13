@@ -1,0 +1,9 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+The kitchen of the first image on a Saturday morning, soft daylight. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images,, in a soft jumper and jeans like the second image, stands by the window with a phone to her ear, one hand on the sill, resolved. Behind her at the hob Josh, 25, exactly as in the character sheet: slim, gentle face, messy tousled wavy brown hair, black rectangular glasses, light freckles,, in a grey sweatshirt, stirs a pan and whistles, unaware. Exactly two people.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\riferimenti\luoghi\casa_cucina.webp
+2. C:\Users\Jody\the-thin-line\game\images\cg\ep2\d27_a1_pensierosa.webp
+3. C:\Users\Jody\the-thin-line\riferimenti\attori\Josh_ufficiale\Josh_character_sheet_ufficiale.webp
+4. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+5. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

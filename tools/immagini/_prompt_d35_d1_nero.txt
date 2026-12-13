@@ -1,0 +1,10 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+The garden of Magnus's villa at dusk, a deep blue sky, exactly as in the last image if supplied: stone steps down from a lit terrace, a tall clipped hedge taller than a man, behind it a hidden corner under an unlit wooden pergola, the lit villa far up the steps with every window gold. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, wears the long black jersey gown of the first image, cut exactly as in the second and third images: high halter neck, bare shoulders and bare back, two very high side slits up to the hip, the sides of her bust slightly bare at the low armholes and the faint outline of her nipples under the tight jersey; breasts never bare, no nudity. She turns, startled, three-quarter to the viewer, as Daniel, 43, exactly as in the reference: slicked-back dark hair greying at the temples, short dark beard, blue eyes, assured and elegant, black dinner jacket with a crisp white shirt and black bow tie, in his black dinner jacket steps round the end of the hedge with his hands in his pockets, his eyes on her, a faint smile. Exactly two people.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\riferimenti\scene\giorno35\abito_gala_nero_v2.webp
+2. C:\Users\Jody\the-thin-line\game\images\cg\ep3\d34_b3_nero.webp
+3. C:\Users\Jody\the-thin-line\game\images\cg\ep3\d34_h2_howard_nero.webp
+4. C:\Users\Jody\the-thin-line\riferimenti\attori\daniel_acquerello_candidato.webp
+5. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+6. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

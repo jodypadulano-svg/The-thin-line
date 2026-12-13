@@ -37,6 +37,28 @@ testsuite telefono_casa:
         $ aggiorna_josh(14)
         assert eval contatti_casa() == ["josh", "mum", "dad"]
         assert eval chat_log["josh"][0][1].startswith("I'm so sorry") and chat_log["josh"][0][4] == 1
+        $ _casa_d2 = [m for m in chat_log["josh"] if _giorno_messaggio_josh(m) == 2]
+        assert eval [m[1] for m in _casa_d2[1:]] == ["And what do I get?", "The watering can."]
+        $ _casa_d3 = [m for m in chat_log["josh"] if _giorno_messaggio_josh(m) == 3]
+        assert eval _casa_d3[-1] == ("sara", "Fine. You're putting it back up.", None, 787, 3)
+        $ _casa_d5 = [m for m in chat_log["josh"] if _giorno_messaggio_josh(m) == 5]
+        assert eval [m[3] for m in _casa_d5] == [505, 505, 506, 507]
+        assert eval _casa_d5[0][2] == "images/cg/ep1/d5_01_patente.webp" and _casa_d5[1][1] == "NO."
+        assert eval _casa_d5[-1] == ("sara", "Deal. The bad coffee had better be good.", None, 507, 5)
+        $ _casa_d6 = [m for m in chat_log["josh"] if _giorno_messaggio_josh(m) == 6]
+        assert eval [m[3] for m in _casa_d6] == [555, 631, 632]
+        assert eval _casa_d6[1][1] == "I'm awake. Is there bread?" and _casa_d6[2][1] == "In the kitchen. Save me the crusty end."
+        $ _casa_originale = list(chat_log["josh"])
+        $ _casa_idx = chat_log["josh"].index(_casa_d2[1])
+        $ chat_log["josh"][_casa_idx:_casa_idx+2] = [("josh", "We don't have plants.", None, 786, 2), ("sara", "Then she gets nothing.", None, 787, 2)]
+        $ chat_log["josh"][chat_log["josh"].index(_casa_d3[-1])] = ("sara", "We've got blinds.", None, 787, 3)
+        $ _casa_idx = chat_log["josh"].index(_casa_d5[0])
+        $ chat_log["josh"][_casa_idx:_casa_idx+4] = [m[:3] + (505 + i, 5) for i, m in enumerate(_casa_d5[:3])]
+        $ chat_log["josh"][chat_log["josh"].index(_casa_d6[0])] = _casa_d6[0][:3] + (630, 6)
+        $ chat_log["josh"][chat_log["josh"].index(_casa_d6[2])] = ("sara", "There will be.", None, 632, 6)
+        $ _aggiorna_storico_josh()
+        $ _aggiorna_storico_josh()
+        assert eval chat_log["josh"] == _casa_originale
         assert eval max(m[4] for m in chat_log["josh"] if len(m) > 4 and m[4] != 18) == 13
         $ aggiorna_josh(31)
         $ _casa_n = len(chat_log["josh"])

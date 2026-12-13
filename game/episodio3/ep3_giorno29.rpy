@@ -12,9 +12,10 @@ label ep3_inizio:
     call ep3_d32 from ep3_dopo_giorno32
     call ep3_d33 from ep3_dopo_giorno33
     call ep3_d34 from ep3_dopo_giorno34
+    call ep3_d35 from ep3_dopo_giorno35
     $ musica(None, dissolvenza=0)
     scene bg nero with fade
-    n "End of Day 34."
+    n "End of Day 35."
     return
 
 

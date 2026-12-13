@@ -1,0 +1,9 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+The dark bedroom of the first image at night, a thin stripe of city light from the window and faint rain streaking the glass. Josh, 27, exactly as in the character sheet: slim, gentle face, messy tousled wavy brown hair, black rectangular glasses, light freckles, lies asleep on his back with his black rectangular glasses still on his nose, mouth a little open. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, lies beside him in a plain white night T-shirt, awake with her eyes open, looking at the ceiling, thoughtful, one hand resting on her breastbone. The pale powder-blue floor-length gown of the second image, with its square neckline and ruffled bell cuffs, is draped over a chair, softly lit by the thin stripe of city light. Exactly two people.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\riferimenti\luoghi\casa_camera_mattina.webp
+2. C:\Users\Jody\the-thin-line\riferimenti\scene\giorno35\abito_gala_azzurro_v2.webp
+3. C:\Users\Jody\the-thin-line\riferimenti\attori\Josh_ufficiale\Josh_character_sheet_ufficiale.webp
+4. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+5. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

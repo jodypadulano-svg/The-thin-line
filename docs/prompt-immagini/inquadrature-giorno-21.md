@@ -24,7 +24,7 @@ Decisioni: [registro](../decisioni.md), «Giorno 21». Codice: `game/episodio2/e
 | Chi | Riferimento (`riferimenti/attori/`) | Frase fissa |
 |---|---|---|
 | Sara | `sara_acquerello_riferimento_v2_capelli_mossi.webp` | Sara, 27, softly wavy dark chestnut-brown hair to the shoulders, mostly brown with only subtle copper highlights, **definitely not red, not auburn, not curly** (Mage tende a farli rossi: se escono rossi, inpaint solo dei capelli), freckles, brown eyes, slim, bust exactly as large as in the reference |
-| Darius | `darius_acquerello_candidato.webp` | Darius, 25, exactly as in the reference, easy friendly face |
+| Darius | `darius_acquerello_candidato.webp` | Darius, 27, exactly as in the reference, easy friendly face |
 | Joanie | `joanie_acquerello_riferimento.webp` | Joanie, 27, dark brown wavy hair with a full fringe, small gold hoops, no freckles |
 | Josh | `josh_acquerello_candidato.webp` | Josh, 25, exactly as in the reference, gentle face |
 

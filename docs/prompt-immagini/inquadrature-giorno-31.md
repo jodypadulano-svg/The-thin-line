@@ -19,7 +19,7 @@ Ordine di lavoro: M1–M3, Q1–Q4, P1–P4, G1–G5, F1, H1, D0–D6 (Daniel; D
 | Howard | `howard_acquerello_candidato.webp` | Howard, 64, exactly as in the reference: short, heavy, round face, thinning grey hair, round wire glasses, beige cardigan over a checked shirt, brown trousers |
 | Barbara | `barbara_acquerello_candidato.webp` | Barbara, 63, exactly as in the reference: voluminous red hair, red lipstick, curvy, tall, leopard-print jacket |
 | Daniel | `daniel_acquerello_candidato.webp` | Daniel, 43, exactly as in the reference, assured, elegant |
-| Darius | `darius_acquerello_candidato.webp` | Darius, 25, exactly as in the reference: Black, medium-length frizzy hair, streetwear |
+| Darius | `darius_acquerello_candidato.webp` | Darius, 27, exactly as in the reference: Black, medium-length frizzy hair, streetwear |
 | Simon | `simon_acquerello_candidato.webp` | Simon, 30, exactly as in the reference, athletic, very tall |
 | Jacob | `jacob_acquerello_riferimento.webp` | Jacob, 31, exactly as in the reference: very tall and broad, shaved head, goatee without a moustache, heavy ring on his hand |
 | Joanie | `joanie_acquerello_riferimento.webp` | Joanie, 27, exactly as in the reference, no freckles |

@@ -9,7 +9,7 @@ Riferimenti: [Bibbia narrativa](../bibbia-narrativa.md) · [Registro delle decis
 
 - **Nome:** Darius.
 - **Ruolo:** migliore amico di Josh e **settimo percorso relazionale** previsto dalla bibbia narrativa; non è un personaggio aggiuntivo né un nono percorso.
-- **Età indicativa:** giovane adulto, in una fascia coerente con Josh e Sara (indicativamente **22–24 anni**); età precisa ancora da fissare.
+- **Età:** 27 anni, come Josh e Sara (Jody, 13/12/2026, [vademecum I1](../vademecum-regole-fondamentali.md#i--darius)).
 - **Legame con Josh:** si conoscono **dai tempi delle superiori** (non dall'infanzia e non soltanto da adulti). Hanno alle spalle anni di amicizia e Josh si fida profondamente di lui.
 - **Carattere di partenza:** tranquillo, simpatico, apparentemente affidabile, non un seduttore plateale o un provocatore arrogante. La sua audacia emerge soltanto lungo la diramazione attivata.
 - **Legame con Sara all'inizio:** si conoscono da anni e si vogliono bene, ma il rapporto passa soprattutto attraverso Josh. Non sono già grandi confidenti e non hanno un'intimità autonoma particolare.

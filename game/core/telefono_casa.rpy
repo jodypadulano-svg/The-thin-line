@@ -13,18 +13,22 @@ init -4 python:
 
     NOMI_CASA = {"mum": "Mum", "dad": "Dad"}
 
-    ## giorno -> (minuto del primo messaggio, [(chi, testo[, immagine])])
+    ## Un minuto iniziale (+1 per riga) oppure gli orari espliciti dello scambio.
+    ## giorno -> (orario, [(chi, testo[, immagine])])
     JOSH_JOURNAL = {
         1: (785, [("sara", "I'm so sorry. I was clearing space and I deleted our whole chat. All of it."),
                   ("josh", "Even the goat?"), ("sara", "Especially the goat.")]),
         2: (785, [("sara", "Joanie's dragging me to the gym tonight. If I don't come back, she gets my plants."),
-                  ("josh", "We don't have plants."), ("sara", "Then she gets nothing.")]),
+                  ("josh", "And what do I get?"), ("sara", "The watering can.")]),
         3: (785, [("sara", "What do I wear to meet your boss?"),
-                  ("josh", "Anything. You'd look good in a curtain."), ("sara", "We've got blinds.")]),
-        5: (505, [("sara", "", "images/cg/ep1/d5_01_patente.webp"), ("josh", "NO."),
-                  ("josh", "You are an angel. A saint. Lunch? My office is ten minutes from yours. I'll buy you the bad coffee from the machine.")]),
-        6: (630, [("sara", "Gone shopping. You were diagonal. I didn't want to disturb the geometry."),
-                  ("josh", "I'm awake. Is there bread?"), ("sara", "There will be.")]),
+                  ("josh", "Anything. You'd look good in a curtain."), ("sara", "Fine. You're putting it back up.")]),
+        ## T-043: «NO.» arriva quattro secondi dopo la foto, sempre alle 8:25.
+        5: ((505, 505, 506, 507), [("sara", "", "images/cg/ep1/d5_01_patente.webp"), ("josh", "NO."),
+                  ("josh", "You are an angel. A saint. Lunch? My office is ten minutes from yours. I'll buy you the bad coffee from the machine."),
+                  ("sara", "Deal. The bad coffee had better be good.")]),
+        ## T-044: Sara esce alle 9:15. Josh risponde alle 10:31, dopo la visita di Howard.
+        6: ((555, 631, 632), [("sara", "Gone shopping. You were diagonal. I didn't want to disturb the geometry."),
+                  ("josh", "I'm awake. Is there bread?"), ("sara", "In the kitchen. Save me the crusty end.")]),
         8: (785, [("josh", "Daniel smiled at me in the lift. Should I be worried?"), ("sara", "Check your pockets.")]),
         9: (920, [("josh", "Bad news. Daniel's put me on until nine. Maybe later. Don't wait up for dinner, I'll grab something. Sorry sorry sorry.")]),
         10: (785, [("sara", "Any news of my keys?"), ("josh", "Your doorman is investigating.")]),
@@ -80,6 +84,50 @@ init -4 python:
             return m[4]
         return 18 if m[1].startswith(_JOSH_D18) else 4
 
+    def _messaggi_journal_josh(g):
+        orario, righe = JOSH_JOURNAL[g]
+        if g == 9:
+            righe = righe + JOSH_JOURNAL_D9.get(fatto("ep1_d9_risposta_josh"), [])
+        messaggi = []
+        for i, r in enumerate(righe):
+            minuto = orario[i] if isinstance(orario, tuple) else orario + i
+            messaggi.append((r[0], r[1], r[2] if len(r) > 2 else None, minuto, g))
+        return messaggi
+
+    def _aggiorna_storico_josh():
+        """T-040, T-041, T-043 e T-044: corregge solo le versioni precedenti del journal."""
+        log = store.chat_log.get("josh", [])
+        risposte = {
+            (2, "josh", "We don't have plants."): 1,
+            (2, "sara", "Then she gets nothing."): 2,
+            (3, "sara", "We've got blinds."): 2,
+        }
+        sabato = _messaggi_journal_josh(6)
+        for i, m in enumerate(log):
+            if len(m) > 4:
+                if m[4] == 6:
+                    if m == sabato[0][:3] + (630, 6):
+                        log[i] = sabato[0]
+                    elif m == ("sara", "There will be.", None, 632, 6):
+                        log[i] = sabato[2]
+                    continue
+                indice = risposte.get((m[4], m[0], m[1]))
+                if indice is not None:
+                    _, righe = JOSH_JOURNAL[m[4]]
+                    testo = righe[indice][1]
+                    log[i] = (m[0], testo) + tuple(m[2:])
+
+        ## Il vecchio venerdì conteneva tre messaggi consecutivi, uno al minuto.
+        venerdi = [i for i, m in enumerate(log) if _giorno_messaggio_josh(m) == 5]
+        if len(venerdi) == 3:
+            inizio = venerdi[0]
+            nuovi = _messaggi_journal_josh(5)
+            vecchi = [m[:3] + (505 + i, 5) for i, m in enumerate(nuovi[:3])]
+            if log[inizio:inizio + 3] == vecchi:
+                log[inizio:inizio + 3] = nuovi
+
+    config.after_load_callbacks.append(_aggiorna_storico_josh)
+
     def aggiorna_josh(fino):
         """Aggiunge al journal i giorni mancanti, in ordine con i messaggi di trama già scambiati."""
         if not store.telefono_libero:
@@ -88,11 +136,7 @@ init -4 python:
         for g in sorted(JOSH_JOURNAL):
             if g > fino or g in store.josh_journal_giorni:
                 continue
-            minuto, righe = JOSH_JOURNAL[g]
-            if g == 9:
-                righe = righe + JOSH_JOURNAL_D9.get(fatto("ep1_d9_risposta_josh"), [])
-            for i, r in enumerate(righe):
-                nuovi.append((r[0], r[1], r[2] if len(r) > 2 else None, minuto + i, g))
+            nuovi.extend(_messaggi_journal_josh(g))
             store.josh_journal_giorni.append(g)
         if nuovi:
             store.chat_log["josh"] = sorted(nuovi + list(store.chat_log.get("josh", [])), key=_giorno_messaggio_josh)

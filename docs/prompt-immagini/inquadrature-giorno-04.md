@@ -67,14 +67,14 @@ The newsroom from the reference image at lunchtime, almost empty, soft midday li
 
 | ID | File | Inquadratura | Allega | Quando compare |
 |---|---|---|---|---|
-| C1 ✅ | `d4_06_bar_colleghe` | Il tavolo d'angolo del bar, le colleghe coi cocktail, Sara un po' rigida | `bar_aperitivo`, `@jessica_wc`, `@roberta_wc` | arrivo; ritorno alla fine |
+| C1 ✅ | `d4_06_bar_colleghe` | Il tavolo visto da Sara. In gioco il ritaglio esclude Sara e il suo calice sulla destra | `bar_aperitivo`, `@jessica_wc`, `@roberta_wc` | solo all'arrivo, ore 19 |
 | C2 ✅ | `d4_07_barbara_arriva` | Barbara entra nel bar, cappotto leopardato, tutte si girano | `bar_aperitivo`, `@barbara_wc` | l'ingresso |
 | C3 ✅ | `d4_08_barbara_drink` | Barbara china su Sara, le porge un cocktail rosa, la mano sulla spalla | C1, C2 | il drink, la scelta |
 | C4 ✅ | `d4_09_sara_bar` | Primo piano di Sara al tavolo, bicchiere in mano, guance un po' rosse, fra risata e prudenza | C1 | controcampo, la seconda scelta |
 | C4v ✅ | `d4_09_sara_bar_acqua` | **Variante di C4** con un bicchiere d'acqua (solo se ha rifiutato il drink di Barbara) | C4 | controcampo, ramo del rifiuto |
 | C4b ✅ | `d4_09b_sara_ride` | **Variante di C4**: Sara ride di gusto con la testa all'indietro (solo «lasciarsi andare») | C4 | «There she is» |
 | C5 ✅ | `d4_10_fumo_vetrina` | Attraverso la vetrina: Jessica e Roberta fumano fuori, labbra arricciate, fumo identico | `bar_aperitivo`, `20_fumo_jessica` (giorno 2) | il fumo |
-| C6 ✅ | `d4_11_barbara_sguardo` | Retroscena: Barbara al tavolo guarda Sara; fuori Jessica guarda Barbara e annuisce | C1, C5 | «Not yet» |
+| C6 ✅ | `d4_11_barbara_sguardo` | Barbara al tavolo, Jessica fuori dalla vetrina. Al saluto si stringe su Barbara | C1, C5 | intera alle 21 per «Not yet», primo piano alle 22 per «Delicious» |
 
 **C1**
 ```
@@ -128,6 +128,10 @@ The living room from the reference image at night: on the sofa @josh_wc in a T-s
 ```
 
 ---
+
+## E. Notte
+
+Dopo l'aperitivo si vedono `d4_notte_rientro_aperitivo` e `d4_notte_gesto_gola`. Dopo D1 o D2, al posto della camicetta bianca si rivede il dettaglio del ciondolo di A3 come ricordo. In entrambi i casi si passa al nero quando Sara spegne la luce.
 
 ## Luogo nuovo (prima delle scene, senza personaggi)
 

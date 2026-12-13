@@ -1,0 +1,9 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+Howard's cluttered front room of the first image in afternoon daylight. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, stands in the middle of the room in the pale powder-blue floor-length gown of the second image, square neckline and ruffled bell sleeves, a little self-conscious, one hand holding a sleeve. Howard, 64, exactly as in the reference: short, heavy, round face, thinning grey hair, round wire glasses, beige cardigan over a checked shirt, brown corduroy trousers, sits in his armchair in his beige cardigan, hands on his knees, gazing up at her as at a film. Exactly two people.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\riferimenti\luoghi\casa_howard.webp
+2. C:\Users\Jody\the-thin-line\riferimenti\scene\giorno34\abito_gala_sobrio_azzurro.png
+3. C:\Users\Jody\the-thin-line\riferimenti\attori\howard_acquerello_candidato.webp
+4. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+5. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

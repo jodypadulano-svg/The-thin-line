@@ -5,11 +5,11 @@
 | Giorno | Chat |
 |---|---|
 | 1 lun | S: I'm so sorry. I was clearing space and I deleted our whole chat. All of it. · J: Even the goat? · S: Especially the goat. |
-| 2 mar | S: Joanie's dragging me to the gym tonight. If I don't come back, she gets my plants. · J: We don't have plants. · S: Then she gets nothing. |
-| 3 mer | S: What do I wear to meet your boss? · J: Anything. You'd look good in a curtain. · S: We've got blinds. |
+| 2 mar | S: Joanie's dragging me to the gym tonight. If I don't come back, she gets my plants. · J: And what do I get? · S: The watering can. |
+| 3 mer | S: What do I wear to meet your boss? · J: Anything. You'd look good in a curtain. · S: Fine. You're putting it back up. |
 | 4 gio | Già nel gioco (`chat_josh_d4`, con le risposte del giocatore) |
-| 5 ven | S: [foto della patente] · J: NO. · J: You are an angel. A saint. Lunch? My office is ten minutes from yours. I'll buy you the bad coffee from the machine. (già nel gioco, come narrazione) |
-| 6 sab | S: Gone shopping. You were diagonal. I didn't want to disturb the geometry. · J: I'm awake. Is there bread? · S: There will be. |
+| 5 ven | 8:25 S: [foto della patente] · 8:25 J: NO. · 8:26 J: You are an angel. A saint. Lunch? My office is ten minutes from yours. I'll buy you the bad coffee from the machine. · 8:27 S: Deal. The bad coffee had better be good. |
+| 6 sab | 9:15 S: Gone shopping. You were diagonal. I didn't want to disturb the geometry. · 10:31 J: I'm awake. Is there bread? · 10:32 S: In the kitchen. Save me the crusty end. |
 | 7 dom | — |
 | 8 lun | J: Daniel smiled at me in the lift. Should I be worried? · S: Check your pockets. |
 | 9 mar | J: Bad news. Daniel's put me on until nine… (già nel gioco, con la risposta del giocatore) |

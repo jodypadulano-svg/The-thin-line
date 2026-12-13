@@ -1,0 +1,11 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+The same bedroom as the first image in late-afternoon golden light, the wardrobe with its tall mirror on one side; if a last image is supplied, keep its room and composition exactly. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, wears the long black jersey gown of the second image, cut exactly as in the third and fourth images: high halter neck, bare shoulders and bare back, two very high side slits up to the hip, and at the low armholes the sides of her bust slightly bare, with the faint outline of her nipples showing through the tight jersey. Her breasts are never bare, no nudity. She stands three-quarter to the mirror, her bare back reflected in it, looking over her shoulder with a startled half-smile. In the open doorway Josh, 27, exactly as in the character sheet: slim, gentle face, messy tousled wavy brown hair, black rectangular glasses, light freckles, stands frozen in his good white shirt, his tie hanging loose and undone, staring at her and then tearing his eyes down to the carpet, ears pink. Exactly two people, plus Sara's reflection.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\riferimenti\luoghi\casa_camera_mattina.webp
+2. C:\Users\Jody\the-thin-line\riferimenti\scene\giorno35\abito_gala_nero_v2.webp
+3. C:\Users\Jody\the-thin-line\game\images\cg\ep3\d34_b3_nero.webp
+4. C:\Users\Jody\the-thin-line\game\images\cg\ep3\d34_h2_howard_nero.webp
+5. C:\Users\Jody\the-thin-line\riferimenti\attori\Josh_ufficiale\Josh_character_sheet_ufficiale.webp
+6. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+7. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

@@ -127,7 +127,7 @@ Hugo si chiama **Hugo Barnett**, ha **56 anni**, è nato il **19 settembre** ed 
 ## I — Darius
 
 ### I1 — Identità e dati anagrafici
-Darius si chiama **Darius Zedman**, ha **25 anni**, è nato il **25 dicembre** ed è alto **178 cm**.
+Darius si chiama **Darius Zedman**, ha **27 anni** (Jody, 13/12/2026), è nato il **25 dicembre** ed è alto **178 cm**.
 
 ## J — Jacob
 

@@ -24,6 +24,16 @@ init python:
         return base
 
 
+## CG originale 800x457. Due ombre locali spengono l'alone e la fessura
+## sotto la porta verde, senza oscurare l'ingresso di Sara sulla sinistra.
+define d6_pianerottolo_notte = "images/cg/ep1/d6_rientro_notte_pianerottolo.webp"
+define d6_taglio_rientro = (80, 94, 640, 360)
+image d6_soglia_spenta = Composite(
+    (800, 457),
+    (0, 0), d6_pianerottolo_notte,
+    (438, 280), Transform(Composite((120, 60), (13, 16), Solid("#122b39e6", xysize=(94, 27))), blur=6),
+    (446, 310), Transform(Composite((104, 20), (4, 6), Solid("#091520", xysize=(96, 8))), blur=1.5))
+
 label ep1_d6:
     call nuovo_giorno(6, "Saturday")
     call ep1_d6_spesa
@@ -63,8 +73,12 @@ label ep1_d6_spesa:
     s "He works hard all week."
     ho "Of course. Of course he does."
 
+    if fatto("ep1_d5_howard_minuto"):
+        sp "Three heavy bags, with that back of his. That was sweet of him."
+    else:
+        sp "My fingers were going numb. Thank goodness he took those bags."
+
     menu:
-        sp "He carried three bags up three flights. At his age."
         "Thank him.":
             $ interest("howard", 1)
             s "Thank you, Howard. Really. You saved my arms."
@@ -73,7 +87,7 @@ label ep1_d6_spesa:
         "Insist on making him a coffee.":
             $ interest("howard", 2, "Howard will remember that coffee.")
             $ segna("ep1_d6_caffe_howard")
-            s "At least let me make you a coffee. I insist."
+            s "Thank you, Howard. Let me make you a coffee. I insist."
             ho "Oh, no, no, I couldn't... well. If you insist."
             $ cg("The kitchen: Sara at the stove with her back to the room, filling a moka pot; Howard sitting at the kitchen table, his cardigan buttoned wrong, looking around", "images/cg/ep1/d6_04_moka.webp")
             n "Sara fills the moka and puts it on the stove, her back to the room. Howard sits at the kitchen table and looks around as if he were in a museum."
@@ -166,10 +180,10 @@ label ep1_d6_locale:
     $ cg("A busy bar on Saturday night: warm lights, a small dance floor at the back; Sara, Josh and Joanie at a high table with three drinks", vestito_d6("11_locale"))
     n "The Lantern is loud, warm and crowded: a long bar, a dance floor the size of a living room, music that makes the glasses hum."
     n "They've just got their drinks when someone calls Joanie's name from the bar."
-    si "Hey! My athletes!"
+    si "Joanie! Hey! My athletes!"
     $ cg("Simon at the bar in a fitted dark shirt with the sleeves rolled up, a beer in hand, grinning and waving: relaxed, nothing like the trainer at the gym", "images/cg/ep1/d6_12_simon_bancone.webp")
     $ incontra("simon")
-    n "It takes Sara a second to recognise him. No tracksuit, no whistle-voice. A dark shirt with the sleeves rolled up, a beer, a grin."
+    n "It takes Sara a second to recognise him. No grey T-shirt, no whistle-voice. A dark shirt with the sleeves rolled up, a beer, a grin."
     ch "Simon! Come here! This is [nome_compagno], Sara's boyfriend."
     si "Nice to meet you, man. Keep an eye on her: at the gym she's got scary potential."
     c "Really? She didn't tell me."
@@ -186,7 +200,7 @@ label ep1_d6_locale:
     else:
         if fatto("ep1_top_joanie"):
             si "Didn't recognise you without the black top."
-            s "Took me a second, too. Where's the tracksuit?"
+            s "Took me a second, too. Where's the grey T-shirt?"
         else:
             si "Didn't recognise you without the tent."
             s "The tent is resting. It had a hard week."
@@ -231,7 +245,7 @@ label ep1_d6_locale:
             si "Bet you're the type who gives up on page fifty, though. Like on the treadmill at minute ten."
             s "Excuse me? Minute twelve."
             si "Prove it. Monday. No excuses."
-            sp "He remembers how long I lasted on the treadmill."
+            sp "He was paying attention. And those last two minutes nearly killed me."
         "Laugh a little too much at Simon's jokes.":
             $ interest("simon", 3, "Simon liked making you laugh.")
             $ corruption(1, "Sara forgets herself for a moment.")
@@ -259,10 +273,13 @@ label ep1_d6_locale:
     $ vai("pianerottolo", "The landing — 1:40 a.m.")
     $ ambiente(None)
     $ musica("notte")
-    $ cg("The empty landing at night: Sara's brown door ajar, a line of light under Howard's closed green door", "images/cg/ep1/d6_rientro_notte_pianerottolo.webp")
+    ## La soglia resta sopra la finestra del dialogo in entrambe le inquadrature.
+    $ cg("The empty landing at night: Sara's brown door ajar, a line of light under Howard's closed green door", d6_pianerottolo_notte, crop=d6_taglio_rientro)
     n "They climb the stairs in silence, giggling, her shoes in her hand. [nome_compagno] opens the door with his keys."
+    show expression Transform("d6_soglia_spenta", crop=d6_taglio_rientro, xysize=(config.screen_width, config.screen_height)) as cg_corrente
+    with Dissolve(0.15)
     n "On the landing, the line of light under Howard's green door goes out as they pass."
-    sp "He's still awake. At this hour. Poor man, he can't sleep either."
+    sp "He's still awake. At this hour. Poor man, he can't sleep."
     if fatto("ep1_d6_ride_simon"):
         sp "I laughed too much tonight. Did I? It was just a funny story."
         sp "[nome_compagno] was quiet in the taxi. He's tired. That's all."

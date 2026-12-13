@@ -54,8 +54,8 @@ Outside a small city gym at dusk, a glowing neon sign above the glass entrance (
 
 | ID | File | Inquadratura | Allega | Quando compare |
 |---|---|---|---|---|
-| C0 ✅ | `d8_03b_spogliatoio_top` | Sara sola davanti allo specchio con il top nero e i capelli in coda alta. Sul lato sinistro si vedono gli armadietti e la panca vuota: Joanie le ha dato buca. | `d2_06_top_specchio` (ambiente, posa e top), `d8_06b_seconda_spalla_top` (capelli) | entrando da sola in palestra, se ha già il top di Joanie |
 | C1 | `d8_04_simon_saluta` | Sala pesi: Simon si gira dal bancone degli istruttori con un gran sorriso mentre Sara entra da sola, borsa in mano (ancora vestita da fuori) | `palestra_sala`, `d2_10_simon_saluta`, Sara | «Go in anyway» |
+| C0 ✅ | `d8_03b_spogliatoio_top` | Sara sola davanti allo specchio con il top nero e i capelli in coda alta. Sul lato sinistro si vedono gli armadietti e la panca vuota: Joanie le ha dato buca. | `d2_06_top_specchio` (ambiente, posa e top), `d8_06b_seconda_spalla_top` (capelli) | Dopo il saluto C1 se ha già il top di Joanie. Altrimenti si vede `d8_spogliatoio`. |
 | D2 | `d8_05_manubrio` (+ `_top`) | Simon le mostra come impugnare il manubrio, a distanza professionale | `palestra_sala`, `d2_11_fiatone` / `_top`, Simon | «Go in anyway» |
 | D3 | `d8_06_spalla` (+ `_top`) | La mano di Simon le corregge appena la spalla mentre solleva il manubrio | D2 | scelta «Sure» |
 | D3b ✅ | `d8_06b_seconda_spalla` (+ `_top`) | Sara abbassa il manubrio e incrocia lo sguardo di Simon con un mezzo sorriso, mentre lui tiene le mani sulle sue spalle | D3 | scelta «Fix the other one too», dopo «Yes, ma'am» |

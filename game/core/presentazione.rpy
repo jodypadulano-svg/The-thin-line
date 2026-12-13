@@ -29,6 +29,8 @@ image bg casa_genitori = Solid("#2b2624")   ## casa di Sally e Andrew (giorno 28
 image bg albergo = Solid("#2a2420")         ## Hotel Gaston (inchiesta, dal giorno 30)
 image bg galleria = Solid("#28262b")        ## mostra di manifesti (Darius, giorno 31)
 image bg mercatino = Solid("#2a2419")       ## mercatino serale sul fiume (Simon, giorno 31)
+image bg casa_barnett = Solid("#2a2622")    ## casa di Hugo e Samantha (giorno 35)
+image bg villa_magnus = Solid("#26222b")    ## villa di Magnus: salone, giardino, corridoio (giorno 35)
 
 
 ## Cartello del luogo (in alto a sinistra) -------------------------------------
@@ -117,12 +119,13 @@ screen segnaposto_cg(descrizione):
         text "[[CG] " + descrizione size 26 color "#ffffff88" italic True
 
 init python:
-    def cg(descrizione, immagine=None):
+    def cg(descrizione, immagine=None, crop=None):
         """Mostra la CG della scena. Se il file esiste lo mostra a tutto
         schermo; altrimenti mostra la didascalia [CG] come segnaposto.
+        crop facoltativo: (x, y, larghezza, altezza) in frazioni della CG.
         Uso: $ cg("descrizione", "images/cg/ep1/d1_01_armadio.webp")"""
         if immagine and renpy.loadable(immagine):
-            renpy.show("cg_corrente", what=Transform(immagine, fit="cover", xysize=(config.screen_width, config.screen_height)))
+            renpy.show("cg_corrente", what=Transform(immagine, crop=crop, fit="cover", xysize=(config.screen_width, config.screen_height)))
             renpy.with_statement(dissolve)
         else:
             renpy.show_screen("segnaposto_cg", descrizione=descrizione)

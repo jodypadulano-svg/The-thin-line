@@ -94,7 +94,7 @@ The bedroom doorway of the apartment from the reference image: @josh_wc in a dar
 |---|---|---|---|---|
 | C1 | `d6_10_ciotola` | Primo piano della ciotola: un solo mazzo rimasto, la mano di Josh che lo prende | A3 | uscendo di casa (sempre) |
 | C2 | `d6_11_locale` | Il locale pieno: Sara, Josh e Joanie a un tavolo alto con tre bicchieri | `locale`, Sara, Josh, Joanie | arrivo |
-| C3 | `d6_12_simon_bancone` | Simon al bancone in camicia scura, maniche arrotolate, birra in mano, saluta sorridendo | `locale`, `@simon_wc` | «Hey! My athletes!» |
+| C3 | `d6_12_simon_bancone` | Simon al bancone in camicia scura, maniche arrotolate, birra in mano, saluta sorridendo | `locale`, `@simon_wc` | «Joanie! Hey! My athletes!» |
 | C4 | `d6_13_simon_racconta` | Simon al tavolo alto racconta a gesti; Joanie piegata dalle risate, Josh ride, Sara lo osserva incuriosita | C2, C3 | gli aneddoti |
 | C5 | `d6_14_ballare` | Bordo della pista: Josh tende la mano a Sara, un po' timido; Simon dietro, a metà frase | C2 | la scelta |
 | C6 | `d6_15_ballo_josh` | Sara e Josh ballano malissimo e felici in mezzo alla gente, lei ride a testa indietro | C5 | scelta «Dance with Josh» |
@@ -111,7 +111,7 @@ The busy bar from the reference image on a Saturday night, warm amber lights and
 ```
 **C3**
 ```
-The long bar counter of the busy bar from the reference image at night: @simon_wc, a very muscular man in his mid-twenties, not very tall, broad shoulders, short dark-brown hair, strong wide jaw, in a fitted dark charcoal shirt with the sleeves rolled up over big forearms and dark jeans, a beer bottle in one hand, turns from the counter grinning and waving the other hand high: relaxed, loose, completely different from a gym trainer. Warm amber lights, blurred crowd. Visible pencil sketch lines, soft watercolor washes with gentle color bleeding, textured paper grain. No readable text, no logos, no signature. Same art style as the reference images. Clearly a hand-painted illustration, not photorealistic. Wide 16:9 composition.
+The long bar counter of the busy bar from the reference image at night: @simon_wc, a very muscular 30-year-old man, 184 cm tall, broad shoulders, short dark-brown hair, strong wide jaw, in a fitted dark charcoal shirt with the sleeves rolled up over big forearms and dark jeans, a beer bottle in one hand, turns from the counter grinning and waving the other hand high: relaxed, loose, completely different from a gym trainer. Warm amber lights, blurred crowd. Visible pencil sketch lines, soft watercolor washes with gentle color bleeding, textured paper grain. No readable text, no logos, no signature. Same art style as the reference images. Clearly a hand-painted illustration, not photorealistic. Wide 16:9 composition.
 ```
 **C4**
 ```
@@ -135,6 +135,10 @@ The high round table in the busy bar from the reference image: @sara_wc in a kne
 ```
 
 ---
+
+## D. Rientro sul pianerottolo
+
+Alle 1:40 si usa `d6_rientro_notte_pianerottolo.webp` (800 × 457). Ren'Py tiene la soglia sopra la finestra dei dialoghi e spegne la luce sotto la porta verde con una dissolvenza di 0,15 secondi. Se cambia la composizione della CG, riallineare le ombre di `d6_soglia_spenta` e il ritaglio `d6_taglio_rientro`.
 
 ## Luoghi nuovi (prima delle scene, senza personaggi)
 

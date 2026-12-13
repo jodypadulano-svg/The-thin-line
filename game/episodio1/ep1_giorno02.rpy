@@ -250,7 +250,7 @@ label ep1_d2_palestra:
             $ segna("ep1_top_joanie")
             $ cg("Sara in front of the locker room mirror in the tight black top, surprised by herself", "images/cg/ep1/d2_06_top_specchio.webp")
             n "Sara turns to the mirror. For a second she doesn't recognize the woman looking back."
-            sp "Oh. Oh, wow. That's... a lot of me."
+            s "Oh. Oh, wow. That's... a lot of me."
             ch "That's {i}exactly{/i} enough of you. See? You look amazing."
             sp "[nome_compagno] has never seen me like this. Nobody has."
 
@@ -358,13 +358,13 @@ label ep1_d2_sera:
     c "I'm proud of you. Seriously."
     n "He sits on the arm of the sofa. He's smiling, but he keeps turning his phone over in his hands."
     $ cg("Josh sitting on the arm of the sofa, nervous, turning his phone in his hands", "images/cg/ep1/d2_17_josh_invito.webp")
-    c "I've got news that will make you forget the pain. Tomorrow night there's the company dinner. And this year partners are invited too."
+    c "I've got news that'll make you forget the pain. The company dinner's tomorrow night. I'd love you to come with me."
     $ cg("Sara on the sofa with the ice pack, curious and a little wary", "images/cg/ep1/d2_18_sara_invito.webp")
     s "So I'm finally meeting the famous boss?"
     $ cg("Josh sitting on the arm of the sofa, nervous, turning his phone in his hands", "images/cg/ep1/d2_17_josh_invito.webp")
     c "Daniel. He's... a type. Difficult. But he's the one who matters. If I make a good impression, it's important for me."
     $ cg("Sara on the sofa with the ice pack, curious and a little wary", "images/cg/ep1/d2_18_sara_invito.webp")
-    sp "I've never heard him talk about work with that face."
+    sp "I know that look. He's even more nervous than usual tonight."
 
     menu:
         sp "A company dinner. With Daniel."

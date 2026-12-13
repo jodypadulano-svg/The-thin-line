@@ -7,73 +7,311 @@
         "game/episodio1/ep1_giorno01.rpy"
       ],
       "depends_on": [],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "facts": [
+        {
+          "fact": "Redazione alle 9:05, cappuccino di Roberta alle 9:35 e uscita alle 17:00 come sull'orologio della CG E1.",
+          "condition": "sempre",
+          "producer": "day-1",
+          "consumers": [],
+          "source": "game/episodio1/ep1_giorno01.rpy (ep1_d1_redazione, N-112 e N-114)"
+        },
+        {
+          "fact": "Joanie passa in redazione martedì alle 17:00 per la palestra. Dice «Wear something cute.» prima che Sara ripensi alle sue parole.",
+          "condition": "entrambe le risposte di Sara, Interest Joanie +1 solo con la risposta entusiasta",
+          "producer": "day-1",
+          "consumers": ["day-2"],
+          "source": "game/episodio1/ep1_giorno01.rpy (ep1_d1_sera, N-113)"
+        }
+      ],
+      "review": "Verificati orari in redazione e telefonata di Joanie. Mappatura parziale."
     },
     {
       "id": "day-2",
       "files": [
-        "game/episodio1/ep1_giorno02.rpy"
+        "game/episodio1/ep1_giorno02.rpy",
+        "game/images/cg/ep1/d2_16_divano_dolori.webp"
       ],
       "depends_on": [
         "day-1"
       ],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "facts": [
+        {
+          "fact": "Sara commenta ad alta voce il top davanti allo specchio e Joanie le risponde.",
+          "condition": "ep1_top_joanie",
+          "producer": "day-2",
+          "consumers": [],
+          "source": "game/episodio1/ep1_giorno02.rpy (ep1_d2_palestra, N-115)"
+        },
+        {
+          "fact": "Sara riconosce il nervosismo di Josh e lo trova più intenso del solito prima della cena con Daniel.",
+          "condition": "sempre, prima del bivio sulla cena",
+          "producer": "day-2",
+          "consumers": ["day-3"],
+          "source": "game/episodio1/ep1_giorno02.rpy (ep1_d2_sera, N-116)"
+        },
+        {
+          "fact": "In casa ci sono piante. Nel journal del martedì Sara scherza lasciandole a Joanie e assegnando a Josh l'annaffiatoio.",
+          "condition": "CG serale sempre, storico di Josh visibile con telefono_libero dal giorno 14",
+          "producer": "day-2",
+          "consumers": ["phone-engine"],
+          "source": "game/images/cg/ep1/d2_16_divano_dolori.webp e game/core/telefono_casa.rpy (JOSH_JOURNAL[2], T-040)"
+        }
+      ],
+      "review": "Controllati il commento sul top, il nervosismo di Josh e la chat sulle piante. Mappatura parziale."
     },
     {
       "id": "day-3",
       "files": [
-        "game/episodio1/ep1_giorno03.rpy"
+        "game/episodio1/ep1_giorno03.rpy",
+        "game/images/cg/ep1/d4_soggiorno_sera.webp",
+        "docs/prompt-immagini/inquadrature-giorno-03.md"
       ],
-      "depends_on": [],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "depends_on": ["day-1", "day-2"],
+      "facts": [
+        {
+          "fact": "Daniel sa che Sara scrive. Se lei gli racconta la trama ricorda il tentativo di lunedì solo con ep1_prologo_scrive. Se minimizza, lui scherza sulla pubblicità del compagno.",
+          "condition": "ep1_d3_romanzo_daniel distingue racconto e risposta evasiva",
+          "producer": "day-3",
+          "consumers": ["day-4", "day-5"],
+          "source": "game/episodio1/ep1_giorno03.rpy (ep1_d3_cena, N-117 e N-121)"
+        },
+        {
+          "fact": "L'invito personale del martedì è compatibile con le cene precedenti di Emma. Daniel ordina altro rosso. Sara beve rosso con il risotto o con il menu degustazione.",
+          "condition": "risotto solo con ep1_d3_ordina_da_sola, vino indipendente dall'abito",
+          "producer": "day-3",
+          "consumers": ["day-5"],
+          "source": "game/episodio1/ep1_giorno02.rpy e ep1_giorno03.rpy (N-118, N-119, N-122)"
+        },
+        {
+          "fact": "Sara ripensa al foglio di calcolo in cucina dopo il tragitto in auto. La CG di casa mostra le tende citate nel journal.",
+          "condition": "entrambi i rami in auto, chat del giorno 3 visibile dal 14 con telefono_libero",
+          "producer": "day-3",
+          "consumers": ["phone-engine"],
+          "source": "game/episodio1/ep1_giorno03.rpy (ep1_d3_auto, N-120) e game/core/telefono_casa.rpy (T-041)"
+        }
+      ],
+      "review": "Controllati i sette raccordi del 13/12. Mappatura parziale."
     },
     {
       "id": "day-4",
       "files": [
-        "game/episodio1/ep1_giorno04.rpy"
+        "game/episodio1/ep1_giorno04.rpy",
+        "game/core/presentazione.rpy",
+        "docs/prompt-immagini/inquadrature-giorno-04.md",
+        "game/images/cg/ep1/d4_03_jessica_vestito.webp",
+        "game/images/cg/ep1/d4_06_bar_colleghe.webp",
+        "game/images/cg/ep1/d4_11_barbara_sguardo.webp",
+        "game/images/cg/ep1/d4_notte_gesto_gola.webp"
       ],
-      "depends_on": [],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "depends_on": ["day-1", "day-2", "day-3", "phone-engine"],
+      "facts": [
+        {
+          "fact": "Barbara conosce il cinema solo se Sara lo propone. Consegna alle 9, lettura dopo le 9, Jessica alle 9:40. Nell'altro ramo Barbara conosce il parcheggio.",
+          "condition": "ep1_d3_proposta_cinema, saluto al bar solo con ep1_aperitivo_accettato",
+          "producer": "day-3",
+          "consumers": ["day-4", "day-12", "day-13"],
+          "source": "game/episodio1/ep1_giorno03.rpy e ep1_giorno04.rpy (N-123, N-124)"
+        },
+        {
+          "fact": "La chat obbligatoria di pranzo con Josh segna le 13:00. Le risposte restano nello storico senza una seconda chat del giovedì.",
+          "condition": "sempre, risposte iniziali secondo ep1_d3_consola, programma serale secondo ep1_aperitivo_accettato",
+          "producer": "day-4",
+          "consumers": ["phone-engine"],
+          "source": "game/episodio1/ep1_giorno04.rpy (chat_josh_d4, T-042) e game/core/telefono_casa.rpy"
+        },
+        {
+          "fact": "Alle 19 si vedono solo le colleghe. Barbara arriva alle 19:30. Alle 21 Jessica e Roberta fumano. Alle 22 Barbara dice «Delicious» prima del taxi.",
+          "condition": "ep1_aperitivo_accettato. Sara resta all'acqua se mancano sia ep1_d4_drink_barbara sia ep1_d4_lasciarsi_andare",
+          "producer": "day-4",
+          "consumers": ["day-5"],
+          "source": "game/episodio1/ep1_giorno04.rpy (ep1_d4_aperitivo, N-125, N-126, N-127, N-129)"
+        },
+        {
+          "fact": "Dopo l'aperitivo Sara rientra con le scarpe in mano e indossa ancora la camicetta. Dopo la serata a casa in maglione si rivede il ciondolo di Jessica.",
+          "condition": "ep1_aperitivo_accettato oppure serata libera con ep1_d4_capitolo_tre o ep1_d4_sera_josh",
+          "producer": "day-4",
+          "consumers": ["day-5"],
+          "source": "game/episodio1/ep1_giorno04.rpy (ep1_d4_notte, N-128)"
+        }
+      ],
+      "review": "Rivisti gli otto raccordi del 13/12. Mappatura parziale."
     },
     {
       "id": "day-5",
       "files": [
-        "game/episodio1/ep1_giorno05.rpy"
+        "game/episodio1/ep1_giorno05.rpy",
+        "game/images/cg/ep1/d5_01_patente.webp",
+        "game/images/cg/ep1/d5_05_josh_patente.webp",
+        "game/images/cg/ep1/d5_josh_aspetta_divano.webp"
       ],
-      "depends_on": [],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "depends_on": ["day-1", "day-3", "day-4", "phone-engine"],
+      "facts": [
+        {
+          "fact": "Sara fotografa la patente alle 8:25. Josh risponde nello stesso minuto e Sara conferma il pranzo alle 8:27. La macchina si rompe alle 10. Dopo che Daniel se ne va, i due condividono l'insalata.",
+          "condition": "sempre, storico di sola lettura dal giorno 14 con telefono_libero",
+          "producer": "day-5",
+          "consumers": ["phone-engine"],
+          "source": "game/episodio1/ep1_giorno05.rpy (N-130, N-134) e game/core/telefono_casa.rpy (T-043)"
+        },
+        {
+          "fact": "Se Sara si ferma, Howard parla delle scarpe dopo l'aperitivo, della luce in cucina dopo la scrittura o della TV dopo la serata sul divano.",
+          "condition": "ep1_d5_howard_minuto, poi ep1_aperitivo_accettato oppure ep1_d4_capitolo_tre oppure ep1_d4_sera_josh",
+          "producer": "day-5",
+          "consumers": ["day-6"],
+          "source": "game/episodio1/ep1_giorno05.rpy (ep1_d5_howard)"
+        },
+        {
+          "fact": "Josh rientra alle 19:15. Durante il film ringrazia Sara per averlo difeso oppure per aver lasciato correre in ufficio.",
+          "condition": "rientro sempre, ringraziamento con ep1_d5_film_josh secondo ep1_d5_risposta_daniel",
+          "producer": "day-5",
+          "consumers": ["day-7", "day-9", "day-12"],
+          "source": "game/episodio1/ep1_giorno05.rpy (N-131, N-132, flag della risposta a Daniel)"
+        },
+        {
+          "fact": "Con Joanie, ammettere che Daniel è attraente dà Corruption +1. Al rientro Josh dorme con la testa sul cuscino.",
+          "condition": "ep1_d5_joanie, punto solo con ep1_d5_daniel_bello",
+          "producer": "day-5",
+          "consumers": ["day-6", "day-12"],
+          "source": "game/episodio1/ep1_giorno05.rpy e game/images/cg/ep1/d5_josh_aspetta_divano.webp (N-133, N-135)"
+        }
+      ],
+      "review": "Rivisti i sette punti del 13/12. Mappatura parziale."
     },
     {
       "id": "day-6",
       "files": [
-        "game/episodio1/ep1_giorno06.rpy"
+        "game/episodio1/ep1_giorno06.rpy",
+        "game/images/cg/ep1/d6_01_scale_borse.webp",
+        "game/images/cg/ep1/d6_02_howard_aiuta.webp",
+        "game/images/cg/ep1/d6_05_furto.webp",
+        "game/images/cg/ep1/d6_rientro_notte_pianerottolo.webp",
+        "game/images/cg/ep1/d2_10_simon_saluta.webp",
+        "docs/prompt-immagini/inquadrature-giorno-06.md"
       ],
-      "depends_on": [],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "depends_on": ["day-2", "day-5", "phone-engine"],
+      "facts": [
+        {
+          "fact": "Sara scrive alle 9:15. Alle 10:10 è sul pianerottolo con la spesa e alle 10:15 Josh dorme. Josh chiede del pane alle 10:31 e Sara gli risponde alle 10:32 che è in cucina.",
+          "condition": "sempre, storico in sola lettura dal giorno 14 con telefono_libero",
+          "producer": "day-6",
+          "consumers": ["phone-engine"],
+          "source": "game/core/telefono_casa.rpy (T-044) e game/episodio1/ep1_giorno06.rpy (ep1_d6_spesa)"
+        },
+        {
+          "fact": "Howard prende tre borse sul pianerottolo. Sara lo ringrazia in entrambi i rami. Howard porta via la biancheria rosa e le chiavi col portachiavi a penna. Sara ignora il furto.",
+          "condition": "schiena solo con ep1_d5_howard_minuto, caffè solo con ep1_d6_caffe_howard, furto sempre",
+          "producer": "day-6",
+          "consumers": ["day-9"],
+          "source": "game/episodio1/ep1_giorno06.rpy (ep1_d6_spesa, N-136)"
+        },
+        {
+          "fact": "Simon chiama Joanie per nome. Sara ricorda la maglietta grigia di Simon. Se parlano del romanzo, Simon stima dieci minuti sul tapis roulant e Sara precisa dodici. Josh sente la battuta su pagina 51.",
+          "condition": "saluto e ricordo sempre, battuta sulla maglietta con ep1_top_joanie e abito grigio, romanzo con ep1_d6_parla_simon",
+          "producer": "day-6",
+          "consumers": ["day-7", "day-8"],
+          "source": "game/episodio1/ep1_giorno06.rpy (N-137, N-139, N-140) e docs/prompt-immagini/inquadrature-giorno-06.md (C3, N-142)"
+        },
+        {
+          "fact": "All'1:40 Josh apre con le sue chiavi. La luce sotto la porta verde si spegne e Sara pensa che Howard non riesca a dormire.",
+          "condition": "tutti e tre i rami al Lantern, con entrambi i vestiti",
+          "producer": "day-6",
+          "consumers": ["day-9"],
+          "source": "game/episodio1/ep1_giorno06.rpy (ep1_d6_locale, N-138 e N-141)"
+        }
+      ],
+      "review": "Rivisti gli otto punti del 13/12. Mappatura parziale."
     },
     {
       "id": "day-7",
       "files": [
-        "game/episodio1/ep1_giorno07.rpy"
+        "game/episodio1/ep1_giorno07.rpy",
+        "game/images/cg/ep1/d7_07_panchina.webp",
+        "game/images/cg/ep1/d7_09_iniziativa.webp",
+        "game/images/cg/ep1/d7_notte_sara_sveglia.webp",
+        "game/images/cg/ep1/d6_rientro_notte_pianerottolo.webp",
+        "docs/personaggi/darius.md",
+        "docs/prompt-immagini/inquadrature-giorno-07.md",
+        "docs/vademecum-regole-fondamentali.md"
       ],
-      "depends_on": [],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "depends_on": ["day-5", "day-6"],
+      "facts": [
+        {
+          "fact": "Dopo il Lantern Josh dorme eccezionalmente fino alle 11. Darius e Josh hanno 27 anni e si salutano così da quando ne avevano sedici.",
+          "condition": "sempre",
+          "producer": "day-7",
+          "consumers": [],
+          "source": "game/episodio1/ep1_giorno07.rpy (ep1_d7_darius, N-143, N-150) e docs/vademecum-regole-fondamentali.md (F1, I1)"
+        },
+        {
+          "fact": "Sara nota che Josh torna sulla simpatia di Simon dopo averci già scherzato a colazione.",
+          "condition": "ep1_d6_ride_simon",
+          "producer": "day-7",
+          "consumers": [],
+          "source": "game/episodio1/ep1_giorno07.rpy (ep1_d7_darius ed ep1_d7_sera, N-144)"
+        },
+        {
+          "fact": "Se scrive, Sara apre la porta del romanzo alle 16:15 e finisce alle 17:30. Se va al fiume con il compagno, si siedono sulla panchina al tramonto.",
+          "condition": "ep1_d7_scrive oppure ep1_d7_gita. Solo scrivendo si può ottenere ep1_d7_scena_audace",
+          "producer": "day-7",
+          "consumers": ["day-13"],
+          "source": "game/episodio1/ep1_giorno07.rpy (ep1_d7_pomeriggio, N-145, N-146)"
+        },
+        {
+          "fact": "La lampada si spegne prima del bacio. Josh si addormenta sul petto di Sara e lei si rimette la maglietta. In entrambe le conclusioni la luce sotto la porta verde resta accesa.",
+          "condition": "ep1_d7_iniziativa con Josh almeno a 30 comporta ep1_d7_josh_precoce. Chiusura sul pianerottolo anche con ep1_d7_dorme",
+          "producer": "day-7",
+          "consumers": ["day-8", "day-20"],
+          "source": "game/episodio1/ep1_giorno07.rpy (ep1_d7_sera, N-147, N-148, N-149)"
+        }
+      ],
+      "review": "Rivisti gli otto punti approvati il 13/12. Mappatura parziale."
     },
     {
       "id": "day-8",
       "files": [
-        "game/episodio1/ep1_giorno08.rpy"
+        "game/episodio1/ep1_giorno08.rpy",
+        "game/core/stato.rpy",
+        "game/audio/suoni/citofono_sara.ogg"
       ],
-      "depends_on": [],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "depends_on": ["day-2", "day-6", "day-7", "phone-engine"],
+      "facts": [
+        {
+          "fact": "Il pezzo sulle piste ciclabili è pronto alle 12:30 se Sara si concentra, alle 15:55 se chatta con Joanie.",
+          "condition": "scelta in redazione",
+          "producer": "day-8",
+          "consumers": [],
+          "source": "game/episodio1/ep1_giorno08.rpy (ep1_d8_redazione, N-158)"
+        },
+        {
+          "fact": "Simon saluta Sara in cappotto prima dello spogliatoio. Lei indossa il top se ep1_top_joanie, altrimenti la maglietta. Allenamento dalle 18:05 alle 18:50, un quarto d'ora in più del previsto. Simon le prepara la scheda, raggiunge la tappa 3 e la invita per sabato.",
+          "condition": "ep1_palestra_da_sola. Ricorda pagina 51 solo con ep1_d6_parla_simon",
+          "producer": "day-8",
+          "consumers": ["day-12", "day-13", "day-25", "phone-simon"],
+          "source": "game/episodio1/ep1_giorno08.rpy (ep1_d8_simon, N-151, N-152, N-156) e game/core/stato.rpy (TAPPE)"
+        },
+        {
+          "fact": "Sara può chiedere una correzione solo a voce oppure accettare il tocco su una o entrambe le spalle. Il pensiero a casa segue la scelta. Il giudizio sulle mani è suo.",
+          "condition": "ep1_palestra_da_sola. ep1_d8_solo_voce ed ep1_d8_seconda_spalla si escludono. La seconda spalla richiede Corruption almeno 7",
+          "producer": "day-8",
+          "consumers": ["day-12", "phone-simon"],
+          "source": "game/episodio1/ep1_giorno08.rpy (ep1_d8_simon ed ep1_d8_casa, N-154, N-155)"
+        },
+        {
+          "fact": "Il numero è scritto sulla scheda. Solo Save it aggiunge Simon alla rubrica già il lunedì.",
+          "condition": "ep1_palestra_da_sola per la scheda, simon_numero per il salvataggio",
+          "producer": "day-8",
+          "consumers": ["day-12", "day-15", "phone-simon"],
+          "source": "game/episodio1/ep1_giorno08.rpy (ep1_d8_simon, N-157) e game/core/telefono.rpy (da_numero)"
+        },
+        {
+          "fact": "Rientro alle 19:40 dopo l'allenamento o alle 18:50 senza palestra. Due squilli brevi, Josh è già a casa e Sara non cerca le chiavi. Se gli racconta di Simon e al locale aveva riso con lui, Josh guarda il piatto a cena oppure il portatile sul divano.",
+          "condition": "ep1_palestra_da_sola per l'allenamento, ep1_d7_josh_precoce per la cena, ep1_d6_ride_simon per lo sguardo quando Sara racconta. Se tace su Simon si attiva ep1_d8_tace_simon",
+          "producer": "day-8",
+          "consumers": ["day-9", "day-12", "day-13"],
+          "source": "game/episodio1/ep1_giorno08.rpy (ep1_d8_casa, N-153, N-158, N-159)"
+        }
+      ],
+      "review": "Rivisti i nove punti approvati il 13/12. Mappatura parziale."
     },
     {
       "id": "day-9",
@@ -1164,6 +1402,7 @@
     {
       "id": "phone-engine",
       "files": [
+        "docs/narrative/chat-josh-giorni1-31-2026-12-10.md",
         "game/core/telefono.rpy",
         "game/core/telefono_temporizzato.rpy",
         "game/test/test_telefono_tipi.rpy",
@@ -1174,7 +1413,7 @@
         "game/images/ui/telefono/mum.webp",
         "game/images/ui/telefono/dad.webp"
       ],
-      "depends_on": [],
+      "depends_on": ["day-2", "day-3"],
       "facts": [
         {
           "fact": "chat di casa: Josh (journal, sola lettura, dal giorno 1), Mum e Dad (uno scambio per sessione); chat_log josh/mum/dad fuori da contatti()",
@@ -1846,6 +2085,120 @@
             "giorno 35 (flashback dell'infanzia)"
           ],
           "source": "docs/narrative/giorno34-scheda-2026-12-12.md"
+        }
+      ],
+      "review": "mapped 12/12/2026"
+    },
+    {
+      "id": "day-35",
+      "files": [
+        "game/episodio3/ep3_giorno35.rpy",
+        "game/episodio3/ep3_giorno29.rpy",
+        "game/core/presentazione.rpy",
+        "game/core/debug.rpy",
+        "game/test/test_giorno35.rpy"
+      ],
+      "depends_on": [
+        "day-14",
+        "day-16",
+        "day-24",
+        "day-25",
+        "day-31",
+        "day-32",
+        "day-34"
+      ],
+      "facts": [
+        {
+          "fact": "ep3_d35_stato_daniel A/B/C: A nessuna uscita serale con Daniel (ep2_d24_appuntamento/ep3_d31_primo/secondo), B uscita senza bacio, C bacio_daniel",
+          "condition": "letto all'inizio del giorno",
+          "producer": "day-35",
+          "consumers": [
+            "arrivo, giardino, brindisi, ballo del 35"
+          ],
+          "source": "docs/narrative/giorno35-scheda-2026-12-12.md"
+        },
+        {
+          "fact": "abito_gala (azzurro/nero) consumato: commenti di Josh, Magnus, Daniel; varianti delle CG d35_*_azzurro/nero",
+          "condition": "sempre",
+          "producer": "day-35",
+          "consumers": [
+            "giorno 37 (step 8 di Howard con l'abito del ricevimento)"
+          ],
+          "source": "docs/narrative/giorno35-scheda-2026-12-12.md"
+        },
+        {
+          "fact": "interest_hugo (nascosto): Greene +2, tre ordini +2/+1/+1 con «Yes, Hugo.» (A6); carezza con interest_hugo >= 12, +2 e Corruption +1 per ogni volta ferma; ep3_d35_hugo_ordini 0-3, ep3_d35_hugo_carezza 0-3; pollice (13/12): aprire le labbra Hugo +3 e Corruption +1 (ep3_d35_hugo_aperto), succhiare (ambra) Hugo +5 e Corruption +2 (ep3_d35_hugo_disponibile)",
+          "condition": "pranzo dai genitori di Josh",
+          "producer": "day-35",
+          "consumers": [
+            "giorno 37 (pranzo con Hugo)",
+            "finale segreto di Hugo"
+          ],
+          "source": "docs/narrative/giorno35-scheda-2026-12-12.md"
+        },
+        {
+          "fact": "ep3_d35_bacio_daniel; nello stato B è il primo bacio e imposta bacio_daniel",
+          "condition": "stato B con abito nero o stato C, scelta «Flirt.» in giardino",
+          "producer": "day-35",
+          "consumers": [
+            "giorno 36 (pranzo con Joanie)",
+            "giorni successivi che leggono bacio_daniel"
+          ],
+          "source": "docs/narrative/giorno35-scheda-2026-12-12.md"
+        },
+        {
+          "fact": "video del ballo con Daniel (d35_ballo_daniel.webm), solo effetto visivo, nessun flag",
+          "condition": "ballo con Daniel, abito nero e interesse Daniel >= 60 prima dei +2 del ballo (soglia scelta da Jody, prima 65; massimo teorico senza chat 67, da control_solo_storia.ods)",
+          "producer": "day-35",
+          "consumers": [],
+          "source": "decisione di Jody del 12/12/2026"
+        },
+        {
+          "fact": "ep3_d35_ballo_daniel e ep3_d35_ballo (josh/daniel/magnus)",
+          "condition": "ballo, sempre una scelta",
+          "producer": "day-35",
+          "consumers": [
+            "giorno 36 (pranzo con Joanie invece di Jessica)"
+          ],
+          "source": "docs/narrative/giorno35-scheda-2026-12-12.md"
+        },
+        {
+          "fact": "ep3_d35_alleanza e ep3_d35_sfotto 0-3: Josh ride e incassa (F2), nessuna Suspicion; al 3° in taxi è silenzioso",
+          "condition": "solo dopo il bacio",
+          "producer": "day-35",
+          "consumers": [
+            "giorni successivi (umore di Josh, da decidere)"
+          ],
+          "source": "docs/narrative/giorno35-scheda-2026-12-12.md"
+        },
+        {
+          "fact": "ep3_d35_brindisi_merito: Daniel riconosce pubblicamente il consiglio del 32, Daniel +3 una sola volta; Josh lo viene a sapere",
+          "condition": "ep3_d32_daniel_brindisi",
+          "producer": "day-35",
+          "consumers": [
+            "giorno 36 (conversazione sul ricevimento)"
+          ],
+          "source": "docs/narrative/giorno35-scheda-2026-12-12.md"
+        },
+        {
+          "fact": "Sara ha visto la spilla d'oro col sigillo di Magnus (una chiave), «I give one to friends who stay.»; ep3_d35_spilla_domanda; nessun indizio dell'inchiesta",
+          "condition": "sempre",
+          "producer": "day-35",
+          "consumers": [
+            "percorso Magnus (cerchia)",
+            "giorno 36 (pista del segretario del circolo)"
+          ],
+          "source": "docs/narrative/giorno35-scheda-2026-12-12.md"
+        },
+        {
+          "fact": "Sara e Josh amici d'infanzia; flashback della notte di pioggia dopo Jacob; Sara conosce Lily e Richard Greene (cerchio nero sul polso visibile, non notato)",
+          "condition": "sempre",
+          "producer": "day-35",
+          "consumers": [
+            "percorso Magnus",
+            "inchiesta The Circle"
+          ],
+          "source": "docs/narrative/giorno35-scheda-2026-12-12.md"
         }
       ],
       "review": "mapped 12/12/2026"

@@ -588,6 +588,56 @@ label debug_d34:
     return
 
 
+## Dalla console: jump debug_d35
+## Giorno 35 da solo: stato di Daniel (A/B/C), abito del gala, Hugo, brindisi del 32.
+label debug_d35:
+    $ debug_azzera_stato()
+    python:
+        episodio = 3
+        giorno = 34
+        for _k, _v in (("daniel", 40), ("editore", 30)):
+            percorso(_k).incontrato = True
+            percorso(_k).interest = _v
+            if _k not in rubrica:
+                rubrica.append(_k)
+    menu:
+        "Day 35 — Daniel?"
+        "A: no evening out with him":
+            pass
+        "B: jazz club on the 24th, no kiss":
+            $ ep2_d24_appuntamento = "daniel"
+        "B: the restaurant on the 31st, no kiss":
+            python:
+                ep2_d24_appuntamento = "daniel"
+                ep2_d31_appuntamento = "daniel"
+                segna("ep3_d31_secondo", "daniel")
+                segna("daniel_appuntamento_2")
+        "C: kissed him on the 31st":
+            python:
+                ep2_d24_appuntamento = "daniel"
+                ep2_d31_appuntamento = "daniel"
+                segna("daniel_appuntamento_2")
+                segna("ep3_d31_bacio_daniel")
+                segna("bacio_daniel")
+    menu:
+        "Day 35 — Dress?"
+        "Black":
+            $ abito_gala = "nero"
+        "Blue":
+            $ abito_gala = "azzurro"
+    menu:
+        "Day 35 — Hugo and the toast?"
+        "Hugo 8 (caress possible), toast advice given":
+            python:
+                interest_hugo = 8
+                segna("ep3_d32_daniel_brindisi")
+        "Hugo 0, no toast call":
+            $ interest_hugo = 0
+    call expression "ep3_d35"
+    $ renpy.notify("DEBUG: fine del giorno 35")
+    return
+
+
 ## Dalla console: jump debug_d32
 ## Giorno 32 da solo: che cosa è successo mercoledì, l'inchiesta e il gradino di Howard.
 label debug_d32:

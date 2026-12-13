@@ -182,8 +182,8 @@ label ep1_d3_cena:
 
     ## L'ordinazione: Daniel decide per tutti.
     $ cg("Close-up of Daniel leaning back in his chair, wine glass in hand, amused, looking straight at Sara", "images/cg/ep1/d3_11_daniel_brinda.webp")
-    n "Daniel doesn't open the wine list. He hands it back to the waiter without looking at it."
-    da "Two bottles of the red I had last time. And the tasting menu for everyone. Trust me, it's the only thing worth eating here."
+    n "Daniel hands the wine list straight back to the waiter and raises the glass of red he was drinking when they arrived."
+    da "Two more bottles of this for the table. Same vintage as last time. And the tasting menu for everyone. Trust me, it's the only thing worth eating here."
     n "Nods all around the table. Nobody has opened a menu."
     da "Unless the lady has a preference, of course. Sara?"
     menu:
@@ -195,7 +195,7 @@ label ep1_d3_cena:
         "Order something else, just for herself.":
             $ confidence(1, "Sara doesn't let him decide for her.")
             $ segna("ep1_d3_ordina_da_sola")
-            s "Actually, I'd like the risotto. And a glass of white, please."
+            s "The red sounds good. I'd like the risotto instead of the tasting menu, please."
             n "The waiter looks at Daniel for a fraction of a second, as if asking permission. Then he writes it down."
             da "A woman who knows what she wants. How rare. And how refreshing."
             sp "It's a risotto. Not a declaration of independence."
@@ -216,7 +216,7 @@ label ep1_d3_cena:
         sp "Why does he want to know?"
         "Laugh it off: «It's just a hobby.»":
             s "Oh, it's nothing. A hobby. Three chapters and a lot of coffee."
-            da "Three chapters is more than most people ever write. Don't sell yourself short, Sara. Nobody else will do it for you."
+            da "Three chapters is more than most people ever write. Give yourself some credit, Sara. You can't leave all the publicity to him."
             sp "Was that advice, or a dig at [nome_compagno]? With him I can't tell."
         "Tell him about it, with passion.":
             $ confidence(1)
@@ -226,7 +226,10 @@ label ep1_d3_cena:
             s "And she has to decide whether to open it. Whether the life behind it is better than the one she has."
             n "Daniel has stopped smiling. He's listening, chin on his hand, as if nobody else were at the table."
             da "And does she open it?"
-            s "I don't know yet. That's the problem."
+            if fatto("ep1_prologo_scrive"):
+                s "I spent an hour on Monday writing what she might find on the other side. I still can't get her to turn the handle."
+            else:
+                s "I don't know yet. That's the problem."
             da "Then I'll have to read it when you find out."
     call inizio_retroscena
     rs "Daniel takes a sip of wine. He won't forget the word «novel». He never forgets anything that might be useful."
@@ -391,7 +394,11 @@ label ep1_d3_auto:
             sp "And yet tonight, for the first time, I wanted him to be someone else."
 
     $ cg("Night, inside the car: Josh driving in silence, both hands on the wheel, the city lights sliding over his face; Sara looking at him", vestito_d3("14_auto"))
-    n "They drive the rest of the way without the radio. When they get home [nome_compagno] goes straight to bed. Sara stays in the dark kitchen a little longer, still in her dress."
+    n "They drive the rest of the way without the radio."
+    $ ambiente(None)
+    $ vai("casa", "Home — night")
+    $ cg("The flat at night, the light above the stove still on", "images/cg/ep1/d4_soggiorno_sera.webp")
+    n "[nome_compagno] goes straight to bed. Sara lingers in the kitchen, still in her dress."
     sp "A spreadsheet. He said [nome_compagno] conquered me with a spreadsheet."
     sp "What an idiot."
     n "She doesn't know why she's still thinking about it."

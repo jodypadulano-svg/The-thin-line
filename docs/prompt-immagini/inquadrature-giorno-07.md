@@ -2,7 +2,7 @@
 
 Bozza di lavoro | 19 novembre 2026 · Testo del giorno 7 in `game/episodio1/ep1_giorno07.rpy` (da rivedere con Jody). Stesse regole dei giorni 1-6: un cambio d'immagine ogni 3-4 battute, inquadrature che si alternano e si ripetono. Formato **16:9, 2K**, stesso stile. ✅ = fatta.
 
-**Character:** `@sara_wc`, `@josh_wc`. **Darius:** se hai creato `@darius_wc` usalo; altrimenti allega `riferimenti/attori/darius_acquerello_candidato.webp` (ragazzo nero, 23 anni, capelli crespi di media lunghezza, pizzetto corto, streetwear). Prima comparsa: va fissato bene adesso, tornerà al giorno 16.
+**Character:** `@sara_wc`, `@josh_wc`. **Darius:** se hai creato `@darius_wc` usalo; altrimenti allega `riferimenti/attori/darius_acquerello_candidato.webp` (ragazzo nero, 27 anni, capelli crespi di media lunghezza, pizzetto corto, streetwear). Prima comparsa: va fissato bene adesso, tornerà al giorno 16.
 **Josh:** usa `@josh_wc` e una scena recente (es. `d6_09_josh_vede`). **Non** allegare `josh_figura_intera`: è il vecchio Josh, senza occhiali.
 **Per il viso di Sara** allega sempre anche una Sara recente (es. `d6_07_vestito_grigio`). Nei prompt: *same face, hair and bust size as in the reference images, natural unpainted nails*.
 **Doppie immagini:** dove ci sono due versioni della stessa scena, chiedile in un solo prompt (*Produce two separate images of exactly the same scene…*): ha funzionato col giorno 6. Al giorno 7 non servono: nessuna scena cambia con le scelte precedenti.
@@ -19,7 +19,7 @@ Bozza di lavoro | 19 novembre 2026 · Testo del giorno 7 in `game/episodio1/ep1_
 Blocco di stile (in fondo a ogni prompt):
 `Visible pencil sketch lines, soft watercolor washes with gentle color bleeding, textured paper grain. No readable text, no logos, no signature. Same art style as the reference images. Clearly a hand-painted illustration, not photorealistic. Wide 16:9 composition.`
 
-Totale: **13 immagini** (10 iniziali, C2b, C2c e B1b), più **1 luogo nuovo**: il sentiero lungo il fiume (prompt in fondo). Le immagini dei rami si vedono solo con certe scelte (colonna «Quando compare»).
+Il giorno 7 usa **15 immagini proprie** e riprende il pianerottolo del giorno 6 per la chiusura. Il luogo nuovo è il sentiero lungo il fiume.
 
 ---
 
@@ -38,7 +38,7 @@ The living room of the apartment from the reference image on a lazy Sunday morni
 ```
 **A2**
 ```
-The small entrance hall of the apartment from the reference image, the front door open onto the landing: Darius from the reference image, a young Black man about 23 with medium-length frizzy hair and a short goatee, in a denim jacket over a dark green hoodie, a thin silver chain and khaki cargo trousers, holds a paper bag of pastries in one hand and pulls Josh into a back-slapping hug, laughing; @josh_wc in a faded navy T-shirt and pyjama bottoms laughs too, glasses askew. In the background @sara_wc in her cream cardigan and pyjamas leans on the kitchen doorway with her mug, smiling fondly. Old friends, warm and noisy. Same face, hair and bust size as in the reference images for Sara, natural unpainted nails. Visible pencil sketch lines, soft watercolor washes with gentle color bleeding, textured paper grain. No readable text, no logos, no signature. Same art style as the reference images. Clearly a hand-painted illustration, not photorealistic. Wide 16:9 composition.
+The small entrance hall of the apartment from the reference image, the front door open onto the landing: Darius from the reference image, a 27-year-old Black man with medium-length frizzy hair and a short goatee, in a denim jacket over a dark green hoodie, a thin silver chain and khaki cargo trousers, holds a paper bag of pastries in one hand and pulls Josh into a back-slapping hug, laughing; @josh_wc in a faded navy T-shirt and pyjama bottoms laughs too, glasses askew. In the background @sara_wc in her cream cardigan and pyjamas leans on the kitchen doorway with her mug, smiling fondly. Old friends, warm and noisy. Same face, hair and bust size as in the reference images for Sara, natural unpainted nails. Visible pencil sketch lines, soft watercolor washes with gentle color bleeding, textured paper grain. No readable text, no logos, no signature. Same art style as the reference images. Clearly a hand-painted illustration, not photorealistic. Wide 16:9 composition.
 ```
 **A3**
 ```
@@ -55,7 +55,8 @@ The apartment building landing from the reference image: on the stairs going dow
 
 | ID | File | Inquadratura | Allega | Quando compare |
 |---|---|---|---|---|
-| B1 | `d7_05_scrivere` | Sara scrive al tavolo vicino alla finestra, assorta, capelli raccolti con una matita; dietro, Josh addormentato sul divano col joypad sul petto | `casa_soggiorno_sera`, `d1_08_capitolo_tre`, Sara, Josh | scelta «Write» |
+| B0 | `d7_pomeriggio_scelta` | Sara al portatile, Josh alla finestra propone una passeggiata | soggiorno | scelta delle 14:30 |
+| B1 | `d7_05_scrivere` | Sara scrive al tavolo vicino alla finestra. Josh dorme sul divano col joypad sul petto | `casa_soggiorno_sera`, `d1_08_capitolo_tre`, Sara, Josh | «Write», apertura della porta alle 16:15 e fine della scrittura alle 17:30 |
 | B1b ✅ | `d7_05b_romanzo_soglia` | Nel romanzo, in soggettiva dalla soglia: una mano sullo stipite, l'uomo si ferma vicino alla protagonista, il suo viso resta fuori campo | B1 (stile e luce) | scelta «She lets him come closer, without asking his name» |
 | B2 | `d7_06_fiume` | Il sentiero sul fiume: Sara e Josh mano nella mano con due coni gelato, Josh indica le anatre | `fiume`, Sara, Josh | scelta «A walk by the river» |
 | B3 | `d7_07_panchina` | Una panchina sul fiume all'ora d'oro: Sara con la testa sulla spalla di Josh, occhi socchiusi | `fiume`, B2 | scelta «A walk by the river» |
@@ -80,10 +81,12 @@ A wooden bench on the riverside path from the reference image at golden hour, th
 | ID | File | Inquadratura | Allega | Quando compare |
 |---|---|---|---|---|
 | C1 | `d7_08_letto` | Camera, abat-jour accesa: Josh supino guarda il soffitto, Sara su un fianco appoggiata al gomito lo ascolta | `casa_camera_mattina` (di notte), Sara, Josh | sempre |
-| C2 | `d7_09_iniziativa` | Al buio, solo la luce del lampione dalle tende: Sara si china su Josh e lo bacia sorridendo, le mani di lui nei suoi capelli | C1 | scelta «Take the initiative» |
+| C2 | `d7_09_iniziativa` | Prima il dettaglio della lampada spenta e degli occhiali, poi l'immagine intera al bacio | C1 | scelta «Take the initiative» |
 | C2b | `d7_11_maglietta` | Al buio: Sara a cavalcioni su Josh si sfila la maglietta bianca, a seno nudo, controluce, sorride; Josh la guarda incantato | C2, Sara | scelta «Take the initiative» (decisione 19/11) |
 | C2c | `d7_12_scusa` | Al buio: Josh supino con l'avambraccio sugli occhi, mortificato; Sara accanto, il piumone stretto al petto, gli accarezza i ricci sorridendo | C2b | scelta «Take the initiative» |
+| C2d | `d7_notte_sara_sveglia` | Sara ha rimesso la maglietta bianca. Josh dorme accanto a lei | C2c | dopo la rassicurazione |
 | C3 | `d7_10_dormono` | Al buio: dormono abbracciati a cucchiaio, il viso di lui nei capelli di lei; una striscia di luce sul piumone | C1 | scelta «She's tired: sleep» |
+| C4 | `d6_rientro_notte_pianerottolo` | Ritaglio sulla porta verde con la luce accesa sopra la finestra dei dialoghi | giorno 6 | chiusura comune |
 
 **C1**
 ```

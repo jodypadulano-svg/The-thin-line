@@ -28,7 +28,8 @@ label ep1_d7_darius:
     $ ambiente(None)
     $ musica("casa")
     $ cg("The living room on a lazy Sunday morning: Josh in a T-shirt and pyjama bottoms, hair a mess, pressing the intercom button by the door; Sara on the sofa with a mug, wrapped in a cardigan", "images/cg/ep1/d7_01_citofono.webp")
-    n "Sunday. The flat smells of coffee and of last night's perfume. [nome_compagno] has been awake for twenty minutes and is still not entirely convinced about it."
+    n "The flat smells of coffee and last night's perfume. [nome_compagno] is usually up early on Sundays. After last night at the Lantern, he slept until eleven."
+    n "He's been awake for twenty minutes and is still not entirely convinced about it."
     $ suono("citofono")
     n "The intercom buzzes. Twice, then once more, long."
     c "That's Darius. Only Darius rings like that."
@@ -107,8 +108,9 @@ label ep1_d7_pomeriggio:
             $ segna("ep1_d7_scrive")
             s "Can I have the afternoon? I think I'm close. With the door."
             c "Go. I'll be on the sofa, being elderly."
+            $ luogo_corrente = "Home — 4:15 p.m."
             $ cg("Sara writing at the table by the window in the afternoon light, completely absorbed; in the background Josh asleep on the sofa with a game controller on his chest", "images/cg/ep1/d7_05_scrivere.webp")
-            n "She writes for three hours without looking up. Her heroine opens the door at a quarter past four."
+            n "At a quarter past four, her heroine finally opens the door."
             n "On the other side there's a room Sara didn't know she'd imagined: warm, full of someone else's things, and with no way to tell how long she's been standing there."
             sp "Oh. That's it. That's what was behind the door."
             n "And in the room, by the window, someone is waiting for her heroine. A man. He hasn't turned round yet."
@@ -128,10 +130,12 @@ label ep1_d7_pomeriggio:
                     n "Sara writes it in one breath. When she reads it back her cheeks are burning, and she glances at the sofa as if she'd been caught."
                     sp "It's fiction. It's {i}her{/i}, not me."
                     sp "...I'm not reading this one to anybody."
+            $ luogo_corrente = "Home — 5:30 p.m."
+            n "Sara stretches. She's been writing for three hours."
             if fatto("ep1_d6_parla_simon"):
                 sp "Page fifty-one. I'm well past it now."
                 sp "Not that I'm going to bring it to anyone. Obviously."
-            n "When she finally stretches, [nome_compagno] is asleep on the sofa, the controller rising and falling on his chest."
+            n "[nome_compagno] is asleep on the sofa, the controller rising and falling on his chest."
         "A walk by the river with [nome_compagno].":
             $ interest("josh", 2, "A Sunday just for the two of them.")
             $ segna("ep1_d7_gita")
@@ -143,6 +147,7 @@ label ep1_d7_pomeriggio:
             c "That duck is judging me."
             s "That duck has seen you dance."
             c "Everyone has seen me dance. Darius has a video."
+            $ luogo_corrente = "The river — sunset"
             $ cg("A bench by the river at golden hour: Sara with her head on Josh's shoulder, eyes half closed, Josh looking at the water", "images/cg/ep1/d7_07_panchina.webp")
             n "They end up on a bench, her head on his shoulder, the ice cream long gone."
             c "When the novel comes out, we'll come here and read the reviews out loud. To the ducks."
@@ -173,7 +178,7 @@ label ep1_d7_sera:
         c "Your trainer's funny, by the way."
         s "He's not my trainer."
         c "I know. I'm just saying. He's funny."
-        sp "He's been holding that sentence since last night."
+        sp "He made a joke of it at breakfast. It doesn't sound like a joke now."
 
     menu:
         sp "He's tired. He's worried. And he's right here."
@@ -181,7 +186,9 @@ label ep1_d7_sera:
             $ interest("josh", 2, "Sara chose him tonight.")
             $ confidence(1, "Sara dared to start it herself.")
             $ segna("ep1_d7_iniziativa")
-            n "Sara reaches over and switches off the lamp. Then she doesn't move back to her side of the bed."
+            n "[nome_compagno] puts his glasses on the bedside table. Sara reaches across him for the switch."
+            $ cg("The lamp goes dark beside his glasses. Streetlight through the curtains", "images/cg/ep1/d7_09_iniziativa.webp", crop=(0.23, 0.02, 0.38, 0.38))
+            n "The lamp clicks off. Sara stays where she is."
             c "Oh. Hello."
             s "Hello. Stop thinking about Daniel."
             c "Who's Daniel?"
@@ -209,9 +216,11 @@ label ep1_d7_sera:
             c "I'll make it up to you. I promise."
             s "I know. Sleep."
             $ segna("ep1_d7_josh_precoce")
+            n "A few minutes later he's asleep, his cheek warm against her chest."
+            n "She eases his head onto the pillow, fishes her T-shirt off the floor and slips it back on."
             scene bg nero with fade
             $ cg("Sara lies awake in the cool streetlight while Josh sleeps beside her", "images/cg/ep1/d7_notte_sara_sveglia.webp")
-            n "In a few minutes he's asleep, heavy and warm, one arm across her."
+            n "He stirs just enough to slip an arm around her."
             n "Sara stays awake, staring at the ceiling in the dark."
             sp "I started it. I don't usually start it."
             sp "It's nothing. It's stress. It happens to everyone, the internet says so, and the internet knows everything."
@@ -225,7 +234,8 @@ label ep1_d7_sera:
             sp "Tomorrow: work. Then the gym. Simon said no excuses."
             sp "Joanie will drag me. Joanie always drags me."
 
-    show expression Transform("images/cg/ep1/d6_rientro_notte_pianerottolo.webp", crop=(380, 105, 400, 225), xysize=(config.screen_width, config.screen_height)) as cg_corrente
-    with dissolve
+    ## Domenica la luce resta accesa. La soglia è sopra la finestra dei dialoghi.
+    $ luogo_corrente = "The landing — later that night"
+    $ cg("Light under Howard's closed green door", d6_pianerottolo_notte, crop=(335, 185, 400, 225))
     n "Next door, behind a green door, a light stays on long after theirs goes out."
     return

@@ -1,0 +1,9 @@
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. No readable text, watermarks, logos or UI.
+A boutique changing room, the shop of the first image, soft light. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, wears the pale powder-blue floor-length gown copied exactly from the second image: a smooth fitted bodice with a high, modest square neckline sitting at the collarbones with no cleavage visible, long sleeves with ruffled bell cuffs, a simple A-line skirt falling straight to the floor, no corset, no pointed waist. She faces the tall gilded mirror, seen three-quarters from behind with her reflection in the mirror, one hand lightly touching the neckline. Her reflected expression is soft and thoughtful, a small uncertain half-smile, moved but not sad, not crying. Just behind her shoulder Joanie, 27, exactly as in the reference, no freckles, in a dark leather jacket over a dark top and burgundy trousers, head on one side, looks at Sara with a gentle smile. Exactly two people, plus Sara's reflection.
+
+References, in order:
+1. C:\Users\Jody\the-thin-line\riferimenti\luoghi\boutique.webp
+2. C:\Users\Jody\the-thin-line\riferimenti\scene\giorno34\abito_gala_sobrio_azzurro.png
+3. C:\Users\Jody\the-thin-line\riferimenti\attori\joanie_acquerello_riferimento.webp
+4. C:\Users\Jody\the-thin-line\riferimenti\attori\Sara_ufficiale\Sara_character_sheet_ufficiale_v2.jpg
+5. C:\Users\Jody\the-thin-line\riferimenti\attori\sara_acquerello_riferimento_v2_capelli_mossi.webp

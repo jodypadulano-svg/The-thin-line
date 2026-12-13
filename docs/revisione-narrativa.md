@@ -80,7 +80,7 @@
 - **Percorso:** cena aziendale, scelta «Order something else, just for herself», seguita da «Change the subject, gracefully».
 - **Evidenze:** [giorno 3, righe 183–202](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno03.rpy#L183-L202): Daniel ordina il rosso per la tavola, ma Sara può ordinare per sé un risotto e un bicchiere di bianco. [Righe 275–281](https://github.com/jodypadulano-svg/The-thin-line/blob/main/game/episodio1/ep1_giorno03.rpy#L275-L281): Sara dice «This wine is wonderful. Who chose it?»; Daniel risponde «I did. Obviously» e descrive il suo rosso. Il dialogo è identico anche quando Sara ha ordinato il bianco da sola. Non è mostrato che abbia assaggiato il rosso.
 - **Correzione proposta:** usare la condizione `ep1_d3_ordina_da_sola` già esistente e adattare le battute, oppure farle chiedere del rosso servito agli altri, senza sostenere di averlo bevuto. Conservare la funzione della scena: Daniel riesce comunque a riportare la conversazione sulla propria superiorità e su Josh.
-- **Stato:** sistemata. Sara chiede a Daniel cosa gli abbia fatto ordinare di nuovo il rosso. La battuta vale anche se ha scelto il bianco e prepara la frecciata a Josh.
+- **Stato:** sistemata. Sara chiede a Daniel cosa gli abbia fatto ordinare di nuovo il rosso. Dal 13/12 beve il rosso anche con il risotto (N-119).
 
 ### N-011 — Giorno 4: il ricordo di Jessica risale a due o tre mesi prima
 - **Classificazione:** probabile incoerenza cronologica; priorità bassa.
@@ -634,3 +634,133 @@ Ogni nuova voce avrà un identificativo stabile, classificazione (contraddizione
 - **Evidenze:** trovate da tools/controlli_coerenza.py: 14 stringhe visibili al giocatore (motivi dei punteggi ai giorni 18, 21, 22; retroscena di Howard al giorno 12; due anteprime dell'episodio 2 al giorno 13).
 - **Stato:** sistemata. Tutte usano [nome_compagno].
 
+## Giorno 1 (13/12/2026)
+
+### N-112 — Cappuccino di Roberta
+- **Stato:** sistemata. Il cartello indica le 9:35, mezz'ora dopo le 9:05.
+
+### N-113 — Consiglio di Joanie sul look per la palestra
+- **Stato:** sistemata. «Wear something cute.» è ora fuori dal menu, prima del pensiero di Sara in entrambi i rami.
+
+### N-114 — Uscita dalla redazione
+- **Stato:** sistemata. Cartello, narrazione e orologio della CG E1 indicano le 17:00.
+
+## Giorno 2 (13/12/2026)
+
+### N-115 — Joanie risponde a un pensiero di Sara
+- **Stato:** sistemata. Se prova il top, Sara dice ad alta voce «Oh. Oh, wow. That's... a lot of me.»
+
+### N-116 — Il nervosismo di Josh quando parla di Daniel
+- **Stato:** sistemata. Sara riconosce l'espressione di Josh. A sorprenderla è quanto lui sia nervoso questa sera.
+
+## Giorno 3 (13/12/2026)
+
+### N-117 — L'ora di scrittura del lunedì
+- **Stato:** sistemata. Se racconta il romanzo a Daniel e ha scritto lunedì, Sara ricorda il tentativo. La scelta della protagonista resta aperta.
+
+### N-118 — Le cene precedenti di Emma
+- **Stato:** sistemata. Il martedì Josh invita Sara senza suggerire che i partner siano ammessi per la prima volta.
+
+### N-119 — Il vino nel calice di Sara
+- **Stato:** sistemata. Il risotto rimane una scelta personale e il vino è rosso con tutti e tre gli abiti.
+
+### N-120 — Dall'auto alla cucina
+- **Stato:** sistemata. Al rientro si interrompe la pioggia sull'auto e cambiano il cartello e l'immagine.
+
+### N-121 — Il commento di Daniel sui tre capitoli
+- **Stato:** sistemata. Daniel riconosce il lavoro di Sara e scherza sul compagno che le fa pubblicità.
+
+### N-122 — Il calice di Daniel prima dell'ordine
+- **Stato:** sistemata. Daniel sta già bevendo il rosso e ordina altre due bottiglie per il tavolo.
+
+## Giorno 4 (13/12/2026)
+
+### N-123 — L'idea rimasta nel quaderno
+- **Stato:** sistemata. Al bar Barbara cita il cinema solo con `ep1_d3_proposta_cinema`. Altrimenti parla del parcheggio.
+
+### N-124 — Consegna e lettura dell'articolo
+- **Stato:** sistemata. Consegna alle 9:00, lettura poco dopo le nove, Jessica alla scrivania alle 9:40.
+
+### N-125 — Il vino prima della scelta
+- **Stato:** sistemata. All'arrivo si vedono solo le colleghe. Se Sara resta all'acqua e ha scritto del parcheggio, alla fine si chiede se Barbara parli dell'articolo o di lei.
+
+### N-126 — La luce del tramonto alle 22
+- **Stato:** sistemata. Per il saluto si usa il primo piano notturno di Barbara, con Jessica fuori campo.
+
+### N-127 — Il cartello del Copper Room
+- **Stato:** sistemata. Gli orari seguono arrivo, ingresso di Barbara, pausa sigaretta e saluto alle 19:00, 19:30, 21:00 e 22:00.
+
+### N-128 — La camicetta dopo la serata in maglione
+- **Stato:** sistemata. Dopo il romanzo o il divano, Sara ricorda il ciondolo di Jessica. Il gesto alla gola rimane in entrambi i percorsi.
+
+### N-129 — Il saluto di Barbara
+- **Stato:** sistemata. Barbara paga, dice «Delicious» a Sara, saluta il gruppo e prende il taxi.
+
+## Giorno 5 (13/12/2026)
+
+### N-130 — La promessa del caffè
+- **Stato:** sistemata. La macchina si rompe alle dieci, dopo l'invito della mattina. A pranzo si vede il foglio attaccato alla macchina.
+
+### N-131 — Rientro dal lavoro
+- **Stato:** sistemata. Cartello e narrazione indicano entrambi le 19:15.
+
+### N-132 — Il ringraziamento sul divano
+- **Stato:** sistemata. Con `ep1_d5_risposta_daniel` Josh ringrazia Sara per averlo difeso. Altrimenti apprezza la sua discrezione e Sara ricorda il colletto.
+
+### N-133 — Il cuscino al rientro dall'enoteca
+- **Stato:** sistemata. Come nella CG, Josh ha la testa appoggiata al cuscino.
+
+### N-134 — Il pranzo prima del retroscena
+- **Stato:** sistemata. Dopo che Daniel si allontana, Sara e Josh condividono l'insalata alla scrivania prima che lei torni in redazione.
+
+### N-135 — Intestazione del ramo con Joanie
+- **Stato:** sistemata. Il commento riporta la scelta del 21/11 e il punto di Corruption per `ep1_d5_daniel_bello`.
+
+## Giorno 6 (13/12/2026)
+
+### N-136 — Le tre rampe di scale
+- **Stato:** sistemata. Sara sale le scale da sola. Howard le prende tre borse sul pianerottolo. Lei gli è grata in entrambi i rami e pensa alla schiena di lui se ne hanno parlato venerdì.
+
+### N-137 — I minuti sul tapis roulant
+- **Stato:** sistemata. Simon dice dieci e Sara lo corregge con dodici. La colpisce che lui abbia prestato attenzione.
+
+### N-138 — Il sonno di Howard
+- **Stato:** sistemata. Sara pensa che Howard fatichi a dormire, senza suggerire che succeda anche a lei.
+
+### N-139 — Il ricordo della palestra
+- **Stato:** sistemata. La narrazione e la risposta condizionale di Sara richiamano la maglietta grigia di Simon del giorno 2.
+
+### N-140 — Il saluto al bancone
+- **Stato:** sistemata. Simon chiama Joanie per nome prima di salutare entrambe.
+
+### N-141 — La luce sotto la porta verde
+- **Stato:** inserita la dissolvenza locale al rientro, comune a tutte le scelte del locale.
+
+### N-142 — Dati di Simon nel prompt C3
+- **Stato:** sistemata. Il prompt riporta 30 anni e 184 cm come da S1. L'illustrazione resta invariata.
+
+## Giorno 7 (13/12/2026)
+
+### N-143 — Risveglio della domenica
+- **Stato:** sistemata. Josh si alza eccezionalmente alle undici dopo la notte al Lantern. Il sabato resta la sua mattina abituale per dormire fino a tardi.
+
+### N-144 — Il secondo commento di Josh su Simon
+- **Stato:** sistemata. Con `ep1_d6_ride_simon` Sara confronta il tono di Josh a letto con la battuta a colazione.
+
+### N-145 — Tre ore di scrittura
+- **Stato:** sistemata. Sara inizia alle 14:30, la protagonista apre la porta alle 16:15 e Sara si stiracchia alle 17:30 in entrambe le versioni della scena.
+
+### N-146 — Il tramonto sulla panchina
+- **Stato:** sistemata. Il cartello delle 15:30 lascia posto a «The river — sunset».
+
+### N-147 — La lampada in camera
+- **Stato:** sistemata. Con «Take the initiative» si vede la lampada spenta accanto agli occhiali prima delle battute che precedono il bacio.
+
+### N-148 — La maglietta bianca
+- **Stato:** sistemata. Quando Josh si addormenta, Sara gli posa la testa sul cuscino e rimette la maglietta prima dell'inquadratura finale a letto.
+
+### N-149 — La luce di Howard
+- **Stato:** sistemata. In entrambi i rami la soglia illuminata resta sopra il riquadro di testo e il cartello indica il pianerottolo.
+
+### N-150 — Età di Darius
+- **Stato:** allineati I1, scheda e prompt ai 27 anni confermati da Jody. Il ricordo di Josh e Darius a sedici anni è coerente e rimane invariato.

@@ -5,7 +5,8 @@
 ## [nome_compagno]'s driving licence forgotten on the hall cabinet. Lunch break:
 ## [nome_compagno]'s office, Daniel 2. Evening: [nome_compagno] is tired, a film
 ## on the sofa or out with Joanie (decision 18/11: Joanie asks about the company
-## dinner and teases Sara about Daniel, no new choices or scores).
+## dinner and teases Sara about Daniel). Decision 21/11: admitting he's
+## attractive gives Corruption +1 and sets ep1_d5_daniel_bello.
 ## Seeds: the key bowl by the door (Howard steals the keys on day 6), Howard
 ## knows Sara's timetable, Daniel crosses the floor to be in that doorway.
 ## Draft for Jody's review. Game text in English; comments in Italian.
@@ -97,10 +98,10 @@ label ep1_d5_ufficio:
     $ musica("casa")
     $ ambiente("ufficio")
     $ cg("An open-plan corporate office with glass walls: Josh at his desk among spreadsheets, jumping up with relief as Sara arrives holding up the driving licence", "images/cg/ep1/d5_05_josh_patente.webp")
-    n "[nome_compagno]'s floor smells of carpet and printer toner. Rows of desks, glass walls, a coffee machine that has been broken since spring."
+    n "[nome_compagno]'s floor smells of carpet and printer toner. Rows of desks, glass walls, a handwritten note taped to the coffee machine."
     c "My hero."
     s "Your licence. And you owe me a coffee."
-    c "The machine's broken. I owe you a coffee in a place with a machine that works. Tonight, maybe? I'll be..."
+    c "The machine broke at ten. I owe you a coffee in a place with a machine that works. Tonight, maybe? I'll be..."
     $ cg("Daniel leaning against the frame of a glass door, a paper coffee cup in hand, amused, watching the two of them", "images/cg/ep1/d5_06_daniel_stipite.webp")
     $ musica("daniel")
     da "He'll be here until seven, I'm afraid. Good afternoon, Sara."
@@ -140,6 +141,10 @@ label ep1_d5_ufficio:
     s "Not with everyone. With you."
     $ nota_sara("daniel", "Arrogant in daylight too. He never misses a chance.")
 
+    c "Still got five minutes for lunch?"
+    s "Depends. Are you going to eat all those cherry tomatoes?"
+    n "He pulls up a chair for her. They share his salad at his desk until Sara has to hurry back to the paper."
+
     call inizio_retroscena
     $ cg("Behind the scenes: Daniel in his glass corner office, standing at the window with his coffee, watching Sara leave the building on the street below", "images/cg/ep1/d5_09_daniel_finestra.webp")
     rs "Ten minutes earlier, from his corner office, Daniel saw Sara cross the street with something small in her hand."
@@ -153,7 +158,7 @@ label ep1_d5_ufficio:
 ## --- Sera: film con Josh o fuori con Joanie ------------------------------------------
 
 label ep1_d5_sera:
-    $ vai("casa", "Home — 7:40 p.m.")
+    $ vai("casa", "Home — 7:15 p.m.")
     $ ambiente(None)
     $ musica("casa")
     $ cg("Josh slumped on the sofa still in his work shirt, tie loosened, eyes closed, a remote in his hand; Sara in the doorway with her phone", "images/cg/ep1/d5_10_josh_stanco.webp")
@@ -183,7 +188,11 @@ label ep1_d5_film:
     $ cg("The sofa at night: Sara and Josh under one blanket, a bowl of popcorn between them, both laughing at the TV (screen not visible)", "images/cg/ep1/d5_11_film_divano.webp")
     n "The film is terrible. Something explodes every four minutes; the hero never loses his sunglasses."
     n "[nome_compagno] laughs at all the wrong moments, and Sara laughs at him laughing."
-    c "Thank you for today. The licence. And for... you know. Daniel."
+    if fatto("ep1_d5_risposta_daniel"):
+        c "Thank you for today. The licence. And for sticking up for me in front of Daniel."
+    else:
+        c "Thanks for bringing my licence. And for letting it go when Daniel started."
+        s "Why do you think I spent so long fixing your collar?"
     s "He doesn't get to talk to you like that."
     c "He's my boss. He gets to talk to me however he likes."
     sp "No. He doesn't."
@@ -286,7 +295,7 @@ label ep1_d5_joanie:
     $ ambiente(None)
     $ musica("notte")
     $ cg("Sara gently covers Josh, asleep on the sofa in his work clothes", "images/cg/ep1/d5_josh_aspetta_divano.webp")
-    n "When Sara gets home, the television is talking to nobody. [nome_compagno] is asleep on the sofa, a cushion over his face, still in his work shirt."
+    n "When Sara gets home, the television is talking to nobody. [nome_compagno] is asleep on the sofa, his head on a cushion, still in his work shirt."
     n "She covers him with the blanket and turns off the TV."
     if fatto("ep1_d3_risposta_daniel") or fatto("ep1_d5_risposta_daniel"):
         sp "Men like that are bored to death. Then one day someone says no."

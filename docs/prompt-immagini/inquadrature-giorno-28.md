@@ -19,7 +19,7 @@ Cartella base: `C:\Users\Jody\the-thin-line\`. Regole come nella [scheda del gio
 | Andrew | `andrew_acquerello_candidato_v2.webp` + CG `ep2/d14_02_tavola.webp` | Andrew, 50, Sara's father, exactly as in the reference: shy, slightly awkward, kind eyes |
 | Magnus | `magnus_acquerello_candidato_v2.jpg` | Magnus, 71, exactly as in the reference |
 | Jacob | `jacob_acquerello_riferimento.webp` | Jacob, 31, exactly as in the reference, very tall |
-| Darius | `darius_acquerello_candidato.webp` | Darius, 25, exactly as in the reference |
+| Darius | `darius_acquerello_candidato.webp` | Darius, 27, exactly as in the reference |
 | Daniel | `daniel_acquerello_candidato.webp` | Daniel, 43, exactly as in the reference |
 | Roberta | `roberta_acquerello_riferimento.webp` | Roberta, 27, exactly as in the reference |
 | Joanie | `joanie_acquerello_riferimento.webp` | Joanie, 27, exactly as in the reference, no freckles |
