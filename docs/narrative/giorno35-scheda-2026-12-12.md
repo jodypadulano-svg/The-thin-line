@@ -1,6 +1,6 @@
 # Giorno 35 · domenica · «Friends Who Stay» · scheda (12/12/2026)
 
-**Stato: battute approvate da Jody il 12/12; codice scritto il 12/12 (`game/episodio3/ep3_giorno35.rpy`).** Scaletta e regole dai Q&A del 12/12 ([decisioni.md](../decisioni.md): «Giorno 35 · Q&A sulla serata», «Giorno 35 · Q&A sul pranzo dai genitori di Josh», «Giorno 35 · Q&A sui punti aperti») e dai nodi dell'11/12.
+**Stato: battute approvate da Jody il 12/12; codice scritto il 12/12 (`game/episodio3/ep3_giorno35.rpy`); il 13/12 immagini e video finiti e provati in gioco da Jody, aggiunto il momento del pollice di Hugo (video A-D, scelta in ambra «Suck.», flag `ep3_d35_hugo_disponibile`).** Scaletta e regole dai Q&A del 12/12 ([decisioni.md](../decisioni.md): «Giorno 35 · Q&A sulla serata», «Giorno 35 · Q&A sul pranzo dai genitori di Josh», «Giorno 35 · Q&A sui punti aperti») e dai nodi dell'11/12.
 
 **Regola 0:** nessuna deroga al vademecum. Punti sorvegliati: **A4** (Lily ha un seno molto grande, ma Sara resta la più notevole: Josh lo dice), **A6** (ogni obbedienza a Hugo = esegue + «Yes, Hugo.»), **D2/D3** (Daniel sempre in controllo, anche nel bacio è il più lucido), **F1** (Josh 27 anni, amico d'infanzia), **F2** (Josh ride e incassa ogni sfottò), visione §4 (il bacio come scoperta, non caduta), §8 (Josh e la sua sofferenza senza sentenza). Nessuna parte intima.
 

@@ -620,6 +620,12 @@ label debug_d35:
                 segna("ep3_d31_bacio_daniel")
                 segna("bacio_daniel")
     menu:
+        "Day 35 — Daniel's interest?"
+        "40 (normal)":
+            pass
+        "60 (dance video possible with the black dress)":
+            $ percorso("daniel").interest = 60
+    menu:
         "Day 35 — Dress?"
         "Black":
             $ abito_gala = "nero"
