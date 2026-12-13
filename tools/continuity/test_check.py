@@ -260,3 +260,269 @@ class DayEightContinuityTests(unittest.TestCase):
         self.assertIn('suono("citofono_sara")', self.home)
         self.assertIn('suono("citofono")', source("game/episodio1/ep1_giorno07.rpy"))
         self.assertTrue((ROOT / "game/audio/suoni/citofono_sara.ogg").is_file())
+
+
+class DayNineContinuityTests(unittest.TestCase):
+    def setUp(self):
+        scene = source("game/episodio1/ep1_giorno09.rpy")
+        self.work, rest = scene.split("label ep1_d9_chiusa_fuori:")
+        self.landing, self.visit = rest.split("label ep1_d9_da_howard:")
+
+    def test_howard_diary_and_age(self):
+        state = source("game/core/stato.rpy")
+        stages = ast.literal_eval(state.split("TAPPE = ", 1)[1].split("\n    }", 1)[0] + "\n}")
+        self.assertIn('tappa("howard", 3)', self.visit)
+        self.assertIn("locked out", stages["howard"][3])
+        self.assertIn("you're sixty-four", self.visit)
+        self.assertIn("Howard White ha **64 anni**", source("docs/personaggi/howard.md"))
+
+    def test_call_then_text_before_evening(self):
+        self.assertNotIn('suono("telefono_vibra")', self.landing)
+        self.assertLess(self.landing.index('suono("chiamata_uscita")'), self.landing.index("fifth ring"))
+        self.assertTrue((ROOT / "game/audio/suoni/chiamata_uscita.ogg").is_file())
+        self.assertLess(self.visit.index("[D9_MESSAGGIO_HOWARD]"), self.visit.index("The mess."))
+        self.assertIn("I'm next door at Howard's.", source("game/core/telefono_casa.rpy"))
+
+    def test_chat_clock(self):
+        cues = ['"irritata"', "3:40 p.m.", "twenty minutes to arrive",
+                "renpy.dynamic(telefono_minuti_ora=giorno * 1440 + d9_ora_joanie())",
+                "telefono_minuti_ora % 60", 'show screen telefono_chat("amica")']
+        positions = [self.work.index(cue) for cue in cues]
+        self.assertEqual(positions, sorted(positions))
+        self.assertNotIn("telefono_minuti_fine", self.work)
+        self.assertIn("renpy.has_image(immagine, exact=True)", source("game/core/telefono.rpy"))
+
+    def test_sitting_room_before_and_after_comfort(self):
+        room = "images/cg/ep1/d9_soggiorno_howard.webp"
+        self.assertTrue((ROOT / "game" / room).is_file())
+        before, after = self.visit.split("label ep1_d9_abbraccio_finito:")
+        self.assertLess(before.index("d9_06_caffe"), before.index(room))
+        self.assertLess(before.index(room), before.index("slips off her coat"))
+        self.assertLess(before.index("slips off her coat"), before.index("d9_07_pianto"))
+        self.assertLess(after.index(room), after.index("photos of his mother"))
+
+
+class DayTenContinuityTests(unittest.TestCase):
+    def setUp(self):
+        scene = source("game/episodio1/ep1_giorno10.rpy")
+        self.flow, rest = scene.split("label ep1_d10_barbara:")
+        self.morning, rest = rest.split("label ep1_d10_jessica:")
+        self.lunch, rest = rest.split("label ep1_d10_oroscopi:")
+        self.afternoon, self.home = rest.split("label ep1_d10_sera:")
+
+    def test_wednesday_and_horoscopes(self):
+        calls = ["call ep1_d10_" + name for name in ("barbara", "jessica", "oroscopi", "sera")]
+        self.assertEqual([line.strip() for line in self.flow.splitlines() if "call ep1_d10_" in line], calls)
+        meeting, desk = self.morning.split("9:50 a.m.")
+        self.assertIn("9:30 a.m.", meeting)
+        self.assertIn('if not fatto("ep1_d3_proposta_cinema"):', meeting.split("Riverside cinema")[0])
+        self.assertIn("on my desk by four", desk)
+        self.assertIn("1:10 p.m.", self.lunch)
+        self.assertLess(self.afternoon.index("2:05 p.m."), self.afternoon.index("Scorpio, her own sign"))
+        self.assertLess(self.afternoon.index("3:56 p.m."), self.afternoon.index("all twelve horoscopes on Barbara's desk"))
+        self.assertIn("**Scorpione**", source("docs/personaggi/sara.md"))
+
+    def test_shoulder_and_silent_acceptance(self):
+        memory, choices = self.morning.split('"Accept without a word.":')
+        bar, office = memory.split('if fatto("ep1_aperitivo_accettato"):')[1].split("else:")
+        self.assertIn("Her hand on my shoulder", bar)
+        self.assertIn("neckline", office)
+        quiet, objection = choices.split('"Point out it isn\'t her job.":')
+        self.assertIn("Sara nods", quiet)
+        self.assertNotRegex(quiet, r'(?m)^\s*s "')
+        self.assertIn('segna("ep1_d10_non_mio_compito")', objection)
+
+    def test_collar_and_doorbell(self):
+        closeup, replies = self.morning.split("Horoscopes need air.")
+        self.assertLess(closeup.index("d10_01b_bottone"), closeup.index("Barbara has drawn her hand away"))
+        self.assertEqual(replies.split('sp "The button."')[0].count("Sara's face as Barbara walks away"), 2)
+        for scene, image in ((self.lunch, "d10_03_jessica_libri"), (self.afternoon, "d10_02_oroscopi")):
+            opened, closed = scene.split('if fatto("ep1_d10_bottone_aperto"):')[1].split("else:", 1)
+            self.assertIn(image + "_aperto.webp", opened)
+            self.assertIn(image + ".webp", closed)
+        landing = self.home.split("d10_05_cena")[0]
+        self.assertIn('suono("citofono_sara")', landing)
+        self.assertRegex(landing, r'if not fatto\("ep1_d10_bottone_aperto"\):\s+n "Inside, Sara .*undoes the top button')
+
+    def test_howard_visit_and_shared_wall(self):
+        dinner, night = self.home.split("The bedroom — 11:50 p.m.")
+        full, brief = dinner.split('"Play it down.":')
+        cues = ['if fatto("ep1_d9_aiuto_pulire"):', "I offered to go round", "He made coffee",
+                "And then he cried", 'if fatto("ep1_d9_abbraccio"):', "So I hugged him",
+                "he could knock on our door", "photos of his mum", 'if fatto("ep1_howard_caffe")']
+        positions = [full.index(cue) for cue in cues]
+        self.assertEqual(positions, sorted(positions))
+        for reply in ("si", "forse", "no"):
+            self.assertIn(f'fatto("ep1_howard_caffe") == "{reply}"', full)
+        self.assertNotIn("ep1_howard_caffe", brief)
+        for branch in (full, brief):
+            self.assertRegex(branch, r'if complesso_crocerossina:\s+sp "And .*hand')
+        self.assertIn('if not fatto("ep1_d9_abbraccio"):', night)
+        self.assertLess(night.index("a bedspring creaks"), night.index("his bed was so close to ours"))
+
+
+class DayElevenContinuityTests(unittest.TestCase):
+    def setUp(self):
+        scene = source("game/episodio1/ep1_giorno11.rpy")
+        self.lunch, rest = scene.split("label ep1_d11_chiavi:")
+        self.keys, rest = rest.split("label ep1_d11_visita:")
+        self.visit, rest = rest.split("label ep1_d11_secondo_bottone:")
+        self.button, self.secret = rest.split("label ep1_d11_retroscena:")
+
+    def test_lunch_and_reading(self):
+        together, alone = self.lunch.split('"Eat alone, and write.":')
+        self.assertIn("I saw her look.", together)
+        self.assertLess(alone.index("ambiente(None)"), alone.index("The square — 1:00 p.m."))
+        sunday, today = alone.split('if fatto("ep1_d7_scrive"):')[1].split('else:', 1)
+        self.assertIn("wrote on Sunday", sunday)
+        self.assertLess(today.index('fatto("ep1_d4_capitolo_tre")'), today.index("She opened it."))
+        self.assertLess(today.index("She opened it."), today.index("a drawer"))
+        self.assertIn("The square — 2:00 p.m.", today)
+        drawer, door = self.visit.split('if fatto("ep1_d11_pranzo_sola"):')[1].split("else:", 1)
+        self.assertIn("opening a drawer", drawer)
+        self.assertRegex(door, r'if fatto\("ep1_d7_scena_audace"\):\s+n ".*She stops there\.')
+
+    def test_keys_and_messages(self):
+        self.assertLess(self.keys.index("little pen hitting the bowl"), self.keys.index("got the days mixed up"))
+        self.assertEqual(self.keys.count("Howard smiling in the doorway"), 2)
+        self.assertLess(self.keys.index('segna("ep1_d11_numero_howard")'), self.keys.index('da_numero("howard")'))
+        self.assertIn("[D11_RITARDO_JOSH]", self.keys)
+        self.assertIn("Howard found them behind the post boxes!", self.keys)
+        self.assertLess(self.visit.index('segna("ep1_d11_uscita_anticipata")'), self.visit.index("[D11_RIENTRO_SARA]"))
+        for name in ("D11_CAFFE_SARA", "D11_CAFFE_HOWARD"):
+            self.assertIn("[" + name + "]", self.visit)
+            self.assertRegex(source("game/core/telefono_casa.rpy"), name + r' = ".*[Bb]ehind the post boxes')
+
+    def test_second_look(self):
+        self.assertEqual(self.visit.count("call ep1_d11_secondo_bottone"), 2)
+        self.assertNotIn("jump ep1_d11_", self.visit)
+        self.assertIn("This time she pretends", self.visit)
+        self.assertIn("Once again she pretends", self.visit)
+        two, one = self.button.split("else:")
+        for branch, count, image in ((one, 1, "d11_09a"), (two, 2, "d11_09b")):
+            self.assertIn(f'segna("ep1_d11_bottoni", {count})', branch)
+            self.assertIn(image, branch)
+            for effect in ('corruption(1,', 'interest("josh", -1,', 'interest("howard", 1,'):
+                self.assertEqual(branch.count(effect), 1)
+        self.assertNotIn("another button", one)
+
+    def test_homecoming(self):
+        landing, home = self.keys.split("Home — 7:40 p.m.")
+        self.assertEqual(landing.count('suono("bussare")'), 2)
+        self.assertLess(landing.rindex('suono("bussare")'), landing.index("d11_06_josh_howard"))
+        self.assertTrue((ROOT / "game/audio/suoni/bussare.ogg").is_file())
+        self.assertIn("pick up her boots", landing)
+        self.assertRegex(home, r'(?m)^    if fatto\("ep1_d11_bottoni"\):\s+\$ cg\(.*d11_camicetta_specchio')
+        self.assertIn("d11_sara_pantofole_rosa", home)
+        self.assertEqual(home.count("Strange evening."), 1)
+        self.assertNotIn("Howard washes one cup", self.visit)
+        self.assertLess(self.secret.index('if fatto("ep1_d11_visita"):'), self.secret.index("Howard washes one cup"))
+        self.assertLess(self.secret.index("Howard washes one cup"), self.secret.index("d11_07_copia"))
+
+
+class DayTwelveContinuityTests(unittest.TestCase):
+    def setUp(self):
+        scene = source("game/episodio1/ep1_giorno12.rpy")
+        self.flow, rest = scene.split("label ep1_d12_articolo:")
+        self.morning, rest = rest.split("label ep1_d12_tazze:")
+        self.cups, rest = rest.split("label ep1_d12_scaletta:")
+        self.ladder, rest = rest.split("label ep1_d12_bonus_pov:")
+        self.drawer, rest = rest.split("label ep1_d12_ritorno:")
+        self.home, rest = rest.split("label ep1_d12_telefonata:")
+        self.call, rest = rest.split("label ep1_d12_parla_simon:")
+        self.simon, self.daniel = rest.split("label ep1_d12_parla_daniel:")
+
+    def test_article_messages(self):
+        first, second = self.morning.split('"Send it to Joanie first.":')
+        self.assertIn('segna("ep1_d12_primo_josh")', first)
+        self.assertIn("[D12_JOSH_PRIMO[2]]", first)
+        self.assertIn('segna("ep1_d12_prima_joanie")', second)
+        self.assertIn("[D12_VOCALE_JOANIE[0]]", second)
+        self.assertIn("[D12_JOSH_SECONDO]", second)
+        self.assertIn('\n    $ d12_archivia_joanie()', second)
+        self.assertIn("[D12_RITARDO_JOSH]", second)
+
+    def test_return_and_calendar(self):
+        calls = ["call ep1_d12_" + name for name in ("ritorno", "ritaglio", "josh", "calendario", "telefonata")]
+        positions = [self.flow.index(call) for call in calls]
+        self.assertEqual(positions, sorted(positions))
+        self.assertIn('if fatto("ep1_d11_rifiuta_invito") and fatto("ep1_d12_rifiuta_invito"):', self.flow)
+        self.assertIn('segna("ep1_d12_secondo_sherry")', self.cups)
+        self.assertIn("hands clasped under his chin", self.cups)
+        self.assertIn('if fatto("ep1_d12_scaletta") or fatto("ep1_d12_secondo_sherry"):', self.home)
+        self.assertIn("Home — 7:15 p.m.", self.home)
+        self.assertIn("Home — 7:45 p.m.", self.home)
+        for time in ("21:10", "19:30", "20:10"):
+            self.assertIn("«J " + time + "»", self.home)
+        for branch in (self.ladder, self.drawer):
+            self.assertIn("third copy", branch)
+
+    def test_ladder_and_collar(self):
+        before, after = self.ladder.split("Light floods the corridor")
+        self.assertNotIn("call ep1_d12_bonus_pov", before)
+        self.assertIn('if valore_interest("howard") >= 15:', after)
+        bonus, joke = after.split("call ep1_d12_bonus_pov")
+        for image in ("d12_04_scaletta.webp", "d12_04b_scaletta_scalza.webp"):
+            self.assertIn(image + '", crop=', before)
+            self.assertLess(joke.index(image), joke.index("Sara looks down"))
+        self.assertIn("He stares too.", joke)
+        self.assertLess(self.call.index("ep1_d11_bottoni"), self.call.index("ep1_d10_bottone_aperto"))
+        self.assertRegex(self.call, r'else:\s+sp "A whole life of buttoning')
+
+    def test_joanie_knowledge(self):
+        known, new = self.daniel.split('if fatto("ep1_d5_joanie"):')[1].split("else:", 1)
+        self.assertIn("First you answer him back", known)
+        self.assertIn("I answered Daniel back", new)
+        self.assertIn('elif fatto("ep1_d8_solo_voce"):', self.simon)
+        self.assertIn('elif fatto("ep1_d6_parla_simon"):', self.simon)
+        self.assertIn("first evening at the gym", self.simon)
+        self.assertLess(self.simon.index("Put his number at the bottom"), self.simon.index("Please tell me you saved it"))
+        self.assertIn('if fatto("simon_numero"):', self.simon)
+
+
+class DayThirteenContinuityTests(unittest.TestCase):
+    def setUp(self):
+        scene = source("game/episodio1/ep1_giorno13.rpy")
+        self.day, rest = scene.split("label ep1_d13_festa:")
+        self.party, rest = rest.split("label ep1_d13_terrazza:")
+        self.terrace, rest = rest.split("label ep1_d13_chiude_sara:")
+        self.refusal, rest = rest.split("label ep1_d13_cerniera:")
+        self.zip, rest = rest.split("label ep1_d13_ritorno:")
+        self.home, rest = rest.split("label ep1_d13_notte:")
+        self.night = rest.split("label ep1_teaser:")[0]
+        self.video = rest.split("label ep1_d13_videoclip:")[1]
+
+    def test_saturday_memories(self):
+        self.assertIn('if fatto("ep1_d3_sobrio") and fatto("ep1_d5_joanie"):', self.day)
+        hands = self.day.split('segna("ep1_d13_mani_simon")')[1]
+        self.assertLess(hands.index('if fatto("ep1_d8_solo_voce")'), hands.index('s "Show me. Hands on.'))
+        self.assertLess(hands.index('s "Show me. Hands on.'), hands.index("d13_04_mani_simon"))
+        self.assertIn("He was telling me what he does.", self.party)
+        self.assertIn("At dinner you said he never talks about me.", self.party)
+        door, coffee = self.party.split('if fatto("ep1_d3_romanzo_daniel"):')[1].split("else:", 1)
+        self.assertIn("door that wasn't there before", door)
+        self.assertIn("Three chapters and a lot of coffee", coffee)
+        self.assertIn("One outgoing call", self.party)
+        self.assertIn("light of the bedside lamp", self.home)
+        self.assertIn("reaches out from under the covers", self.home)
+
+    def test_terrace_paths(self):
+        for version in (self.terrace, self.video):
+            self.assertIn("And you smiled. Did you see the way he looked at you?", version)
+            before, after = version.split('"Let him do it.":')
+            self.assertNotIn("d13_11_cerniera", before)
+            self.assertIn("VC_PP_DANIEL", before)
+            self.assertIn('segna("ep1_d13_cerniera")', after)
+            self.assertIn("call ep1_d13_chiude_sara", after)
+        self.assertIn('segna("ep1_d13_cerniera_da_sola")', self.refusal)
+        self.assertNotIn("d13_11_cerniera", self.refusal)
+        self.assertNotIn("musica(None", self.terrace)
+        self.assertIn('filmato("images/video/ep1/d13_11_cerniera.webm", stop_music=False)', self.zip)
+
+    def test_phone_events(self):
+        self.assertIn('d13_archivia("amica", D13_MANI, 20 * 60 + 15)', self.party)
+        self.assertIn('d13_archivia("amica", D13_ROSSETTO, 23 * 60 + 20)', self.terrace)
+        self.assertLess(self.night.index("renpy.dynamic(telefono_minuti_ora="), self.night.index("REPORT. NOW."))
+        self.assertLess(self.night.index("hide screen telefono_chat"), self.night.index("d13_testo_daniel()"))
+        self.assertIn('d13_archivia("daniel", _d13_sms_daniel, D13_ORA_NOTTE)', self.night)
+        self.assertIn("«[_d13_sms_daniel]»", self.night)

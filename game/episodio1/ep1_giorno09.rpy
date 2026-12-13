@@ -75,11 +75,15 @@ label ep1_d9_lavoro:
             $ interest("josh", -1, "Sara let her irritation show.")
             $ segna("ep1_d9_risposta_josh", "irritata")
             n "{i}Again? It's the second time this month. Does Daniel know you have a life?{/i}"
+            $ luogo_corrente = "The newsroom — 3:40 p.m."
             $ suono("notifica")
             n "The answer takes twenty minutes to arrive: {i}I know. I'm sorry. It's not up to me.{/i}"
             sp "I know it isn't. That's what annoys me."
 
     ## Corr +1 aggiunta il 21/11 (Jody): Joanie e la foto di Simon.
+    ## Come al giorno 4, l'ora di questa chat si ripristina al return.
+    $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + d9_ora_joanie())
+    $ luogo_corrente = "The newsroom — 3:%02d p.m." % (telefono_minuti_ora % 60)
     $ suono("telefono_vibra")
     n "Five minutes later the phone buzzes again. Joanie this time, with a photo and no context."
     $ chat_aperta = "amica"
@@ -129,8 +133,10 @@ label ep1_d9_chiusa_fuori:
     n "Wallet. Notebook. Three pens, none of them silver. A lip balm. A receipt from the Lantern. No keys."
     sp "When did I last use them? Saturday? Since Saturday [nome_compagno] has always opened the door. Always."
     sp "First the underwear, now the keys. What is wrong with me?"
-    $ suono("telefono_vibra")
-    n "She calls [nome_compagno]. He answers on the fifth ring, in a whisper, from the middle of a meeting."
+    $ suono("chiamata_uscita")
+    n "She calls [nome_compagno]."
+    stop sound fadeout 0.05
+    n "He answers on the fifth ring, in a whisper, from the middle of a meeting."
     c "I can't leave, love. Daniel's right here. Nine o'clock, I swear, I'll run."
     sp "Nine. It's quarter to six."
     n "She's still sitting on the doormat, gathering her things, when the green door next to hers opens."
@@ -156,6 +162,8 @@ label ep1_d9_da_howard:
     $ musica("howard")
     $ ambiente("tv_howard")
     $ cg("Howard's living room: dark and stuffy, curtains drawn, piles of old newspapers, dirty plates on the table, an armchair moulded by years of the same body, the television murmuring", "images/cg/ep1/d9_05_casa_howard.webp")
+    n "Before she puts her bag down, Sara texts [nome_compagno]."
+    n "{i}[D9_MESSAGGIO_HOWARD]{/i}"
     n "The flat is the mirror image of theirs, and the opposite in every other way."
     n "The curtains are drawn. Newspapers are stacked on the chairs, on the floor, on the radiator. There are plates on the table with something dried on them. The air is thick, old, closed."
     sp "Oh God. Don't breathe through your nose, Sara. And smile."
@@ -183,6 +191,9 @@ label ep1_d9_da_howard:
     $ suono("tazza")
     n "Howard makes coffee in chipped mugs and doesn't ask her anything. He talks."
     n "About the factory where he worked for thirty-one years. About his mother, whom he looked after until the end. About dinners in front of the television."
+    $ cg("Howard's sitting room, the armchair facing the television", "images/cg/ep1/d9_soggiorno_howard.webp")
+    n "They take their mugs back into the sitting room. Sara slips off her coat and drapes it over the back of the chair he cleared for her."
+    n "Howard settles into his armchair. For a moment they both watch the telly."
     ho "At my age you stop hoping, you know. You get up, you eat, you watch the telly, you go to bed. And tomorrow, the same."
     ho "I always thought there'd be someone. A woman. Someone to cook for. Someone to tell about my day."
     ho "Then one day you look up and you're sixty-four, and the someone never came."
@@ -273,6 +284,8 @@ label ep1_d9_da_howard:
                             n "Eventually Sara rises, gently disentangling herself. Howard would have stayed like that indefinitely."
 
 label ep1_d9_abbraccio_finito:
+    $ luogo_corrente = "Howard's flat — later that evening"
+    $ cg("The television flickers across the newspapers in Howard's sitting room", "images/cg/ep1/d9_soggiorno_howard.webp")
     $ nota_sara("howard", "A lonely man. She feels enormously tender towards him.")
     n "The rest of the evening passes slowly, and not unpleasantly. Howard shows her photos of his mother. He makes her a cheese sandwich that she eats out of politeness, and then out of hunger."
     sp "He's sweet, in his way. A little sad. A little strange. But sweet."

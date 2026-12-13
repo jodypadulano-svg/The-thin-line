@@ -70,7 +70,8 @@ init -10 python:
         "simon":  ["Still a stranger.", "The personal trainer at the gym.", "A kind trainer who remembers her name.",
                    "He made her a plan. Going to the gym on her own feels a little easier now."],
         "daniel": ["Still a stranger.", "Her partner's arrogant boss.", "Maybe it's not just arrogance."],
-        "howard": ["Still a stranger.", "The slightly odd neighbour.", "A lonely man she feels sorry for."],
+        "howard": ["Still a stranger.", "The slightly odd neighbour.", "A lonely man she feels sorry for.",
+                   "He made her coffee and a cheese sandwich when she was locked out. She keeps picturing him eating alone."],
         "editore": ["Still a stranger.", "A publisher who listened to her dream."],
     }
 

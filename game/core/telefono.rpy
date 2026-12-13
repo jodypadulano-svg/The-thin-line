@@ -341,7 +341,7 @@ init -5 python:
     def da_numero(chiave):
         if chiave not in store.rubrica:
             store.rubrica.append(chiave)
-            _annuncia_testo("New contact: {}".format(nome_percorso(percorso(chiave))))
+            _annuncia_testo("New contact: {}".format(nome_mittente(chiave)))
 
     def ha_numero(chiave):
         return chiave in store.rubrica
@@ -367,6 +367,59 @@ init -5 python:
 
     def slot_libero():
         return store.telefono_libero and store.giorno_slot != store.giorno
+
+    ## Messaggi di trama del sabato. Le notifiche narrate non aprono una chat
+    ## interattiva e non assegnano premi di avvio o di risposta.
+    D13_MANI = "Is he looking? Of course he's looking. Describe the hands. ALL the details."
+    D13_ROSSETTO = "Bathroom. Lipstick. Then walk past him slowly. SLOWLY. Not to do anything. Just to see his face."
+    D13_ORA_NOTTE = 72
+
+    def d13_testo_daniel():
+        if fatto("ep1_d13_cerniera"):
+            if fatto("ep1_d13_pranzo_forse"):
+                return "You tilted your head. And you said maybe. Both of those were yes, Sara."
+            return "I can still feel the zip under my fingers. Can you?"
+        if fatto("ep1_d13_pranzo_forse"):
+            return "Fifty pages for him. One lunch for me. That's a fair price, isn't it?"
+        return "You closed it yourself. Brave girl. Goodnight, Sara."
+
+    def d13_archivia(chi, testo, minuto):
+        log = store.chat_log.setdefault(chi, [])
+        riga = (chi, testo, None, minuto, 13)
+        # L'1:12 conclude la giornata narrativa 13, dopo i messaggi della villa.
+        for i, m in enumerate(log):
+            if len(m) < 5 or m[4] is None:
+                continue
+            if m[4] == 13 and m[0] == chi and m[3] == minuto:
+                return
+            if m[4] > 13 or (m[4] == 13 and minuto != D13_ORA_NOTTE
+                              and (m[3] is None or m[3] == D13_ORA_NOTTE or m[3] > minuto)):
+                log.insert(i, riga)
+                return
+        log.append(riga)
+
+    def _aggiorna_storico_festa_d13():
+        # Nei salvataggi precedenti la chat notturna è già presente, senza ora.
+        # Non ricostruiamo le risposte di Sara e non anticipiamo il finale.
+        log = store.chat_log.get("amica", [])
+        rapporto = next((i for i, m in enumerate(log) if len(m) >= 5 and m[4] == 13
+                         and m[:2] == ("amica", "REPORT. NOW.")), None)
+        if rapporto is not None:
+            for i in range(rapporto, len(log)):
+                m = log[i]
+                if len(m) < 5 or m[4] != 13:
+                    break
+                if m[3] is None:
+                    log[i] = m[:3] + (D13_ORA_NOTTE, 13)
+        if rapporto is not None or fatto("ep1_d13_biglietto"):
+            d13_archivia("amica", D13_MANI, 20 * 60 + 15)
+        if rapporto is not None or fatto("ep1_d13_cerniera") or fatto("ep1_d13_cerniera_da_sola"):
+            d13_archivia("amica", D13_ROSSETTO, 23 * 60 + 20)
+        if (store.giorno > 13 and (fatto("ep1_d13_cerniera") or fatto("ep1_d13_cerniera_da_sola"))
+                and (fatto("ep1_d13_pranzo_forse") or fatto("ep1_d13_pranzo_no"))):
+            d13_archivia("daniel", d13_testo_daniel(), D13_ORA_NOTTE)
+
+    config.after_load_callbacks.append(_aggiorna_storico_festa_d13)
 
     ## --- Messaggi a schermo ---------------------------------------------------------
 
@@ -405,6 +458,8 @@ init -5 python:
             return "Sara"
         if chi == "josh":
             return store.nome_compagno
+        if chi == "howard" and fatto("ep1_d11_numero_howard"):
+            return "Howard (next door)"
         if chi in NOMI_CASA:
             return NOMI_CASA[chi]
         return nome_percorso(percorso(chi))
@@ -835,7 +890,7 @@ screen telefono():
                                         xsize 330
                                         yalign 0.5
                                         spacing 2
-                                        text nome_percorso(percorso(k)) style "tel_testo" size 26 color ("#2a171e" if stato != "vuoto" else "#a08a93")
+                                        text nome_mittente(k) style "tel_testo" size 26 color ("#2a171e" if stato != "vuoto" else "#a08a93")
                                         if ultimo:
                                             text ultimo style "tel_piccolo" size 18
                                         if stato == "risposta":
@@ -900,6 +955,7 @@ init python:
 screen telefono_chat(k):
     zorder 40
     $ log = chat_log.get(k, [])
+    $ oggi_chat = 14 if giorno == 13 and telefono_minuti_ora == 13 * 1440 + D13_ORA_NOTTE else giorno
     ## Il journal di Josh si legge tutto, fino al giorno 1.
     $ inizio = 0 if k == "josh" else max(0, len(log) - 30)
     $ scelte_h = tel_altezza_scelte()
@@ -928,13 +984,16 @@ screen telefono_chat(k):
                             $ immagine = messaggio[2] if len(messaggio) > 2 else None
                             $ minuto = messaggio[3] if len(messaggio) > 3 else None
                             $ giorno_msg = messaggio[4] if len(messaggio) > 4 else None
+                            ## Dopo mezzanotte è già domenica sul calendario del telefono.
+                            if giorno_msg == 13 and minuto == D13_ORA_NOTTE and k in ("amica", "daniel"):
+                                $ giorno_msg = 14
                             if giorno_msg is not None and giorno_msg != giorno_prima:
                                 $ giorno_prima = giorno_msg
                                 frame:
                                     xalign 0.5
                                     padding (16, 5)
                                     background tel_pezzo("etichetta", 13)
-                                    text ("Today" if giorno_msg == giorno else TEL_GIORNI[(giorno_msg - 1) % 7]) style "tel_piccolo"
+                                    text ("Today" if giorno_msg == oggi_chat else TEL_GIORNI[(giorno_msg - 1) % 7]) style "tel_piccolo"
                             frame:
                                 xalign (1.0 if chi == "sara" else 0.0)
                                 xmaximum 410
@@ -944,7 +1003,7 @@ screen telefono_chat(k):
                                     spacing 2
                                     if chi == "josh" and k != "josh":
                                         text nome_mittente(chi) style "tel_piccolo" color "#3f6fa8"
-                                    if immagine and renpy.loadable(immagine):
+                                    if immagine and (renpy.loadable(immagine) or renpy.has_image(immagine, exact=True)):
                                         add Transform(immagine, xysize=(364, 208), fit="contain")
                                     if testo:
                                         text testo style "tel_testo"

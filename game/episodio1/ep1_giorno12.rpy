@@ -15,7 +15,7 @@
 ##   bulb and the stepladder, his first body joke) if she went in. A refusal is
 ##   rifiuto_howard=True. With the Savior Complex she can't say no to everyday
 ##   requests (taking her shoes off for the ladder), and it feels like a dream.
-## Draft by Claude, 21/11/2026: to review with Jody.
+## Revisione del 13/12/2026: telefonata, storici, visita a Howard e regia.
 ## Game text in English; comments in Italian.
 ## CG: docs/prompt-immagini/inquadrature-giorno-12.md. Finché mancano,
 ## compare la didascalia [CG].
@@ -26,7 +26,12 @@ label ep1_d12:
     $ pagina_articolo = "7" if fatto("ep1_d3_proposta_cinema") else "11"
     call ep1_d12_articolo
     call ep1_d12_howard
+    if fatto("ep1_d12_visita"):
+        call ep1_d12_ritorno
+        call ep1_d12_ritaglio
     call ep1_d12_josh
+    if fatto("ep1_d11_rifiuta_invito") and fatto("ep1_d12_rifiuta_invito"):
+        call ep1_d12_calendario
     call ep1_d12_telefonata
     return
 
@@ -74,6 +79,7 @@ label ep1_d12_articolo:
 
     $ cg("Close-up of Sara's hands holding her phone over the open newspaper: a photo of the article on the screen, her thumb hovering over the send button, a grey ink smudge on her fingertip", "images/cg/ep1/d12_02_telefono.webp")
     n "Then she takes a photo of the page. Then another, because in the first one her thumb is in it."
+    $ luogo_corrente = "The newsroom — 8:46 a.m."
     sp "Who first?"
 
     menu:
@@ -81,24 +87,31 @@ label ep1_d12_articolo:
         "Send it to [nome_compagno] first.":
             $ interest("josh", 1, "Sara sends her first article to [nome_compagno] first.")
             $ segna("ep1_d12_primo_josh")
+            $ _d12_didascalia = d12_didascalia_articolo()
+            n "{i}[_d12_didascalia]{/i}"
             $ suono("notifica")
-            n "{i}Page [pagina_articolo]. Look who's in the paper.{/i}"
             n "The reply arrives in under a minute. He's supposed to be in a meeting."
-            c "{i}OH MY GOD{/i}"
-            c "{i}I'm in a meeting. I'm reading it under the table. I'm going to cry in front of the sales team.{/i}"
-            c "{i}I'm so proud of you I could burst. Printing it. Putting it on my monitor. Everybody is going to see it.{/i}"
+            c "{i}[D12_JOSH_PRIMO[0]]{/i}"
+            c "{i}[D12_JOSH_PRIMO[1]]{/i}"
+            c "{i}[D12_JOSH_PRIMO[2]]{/i}"
             sp "He's going to make everybody in that office read it. Even the ones who don't read."
+            $ luogo_corrente = "The newsroom — 8:47 a.m."
             n "She sends it to Joanie a minute later. Joanie replies with eleven exclamation marks and a voice message that is mostly screaming."
         "Send it to Joanie first.":
             $ interest("amica", 1, "Sara sends her first article to Joanie first.")
             $ segna("ep1_d12_prima_joanie")
+            $ _d12_didascalia = d12_didascalia_articolo()
+            n "{i}[_d12_didascalia]{/i}"
             $ suono("notifica")
-            n "{i}Page [pagina_articolo]. Don't laugh.{/i}"
             n "Fourteen seconds. A voice message. Sara holds the phone a good ten centimetres from her ear."
-            ch "{i}WHO'S LAUGHING? WHO IS LAUGHING? I'm buying ten copies. I'm buying the newsagent. I'm framing it in my bathroom!{/i}"
-            ch "{i}My best friend is a JOURNALIST. A real one. With a NAME.{/i}"
+            ch "{i}[D12_VOCALE_JOANIE[0]]{/i}"
+            ch "{i}[D12_VOCALE_JOANIE[1]]{/i}"
             sp "She's been telling me I could do this since we were at college."
-            n "Then she sends it to [nome_compagno]. He's in a meeting, so it's a few minutes before he answers: {i}AMAZING. Printing it. So proud of you.{/i}"
+            $ luogo_corrente = "The newsroom — 8:48 a.m."
+            n "Two minutes after Joanie, she sends the photo to [nome_compagno]."
+            $ luogo_corrente = "The newsroom — 8:51 a.m."
+            n "He's in a meeting, so it's a few minutes before he answers: {i}[D12_JOSH_SECONDO]{/i}"
+    $ d12_archivia_joanie()
     $ nota_sara("capa", "My first real piece came out. Barbara left a note on it: she liked it, and she'll never say so out loud.")
 
     $ vai("redazione", "The newsroom — 11:30 a.m.")
@@ -122,7 +135,7 @@ label ep1_d12_howard:
     $ suono("telefono_vibra")
     show expression Transform("images/cg/ep1/d8_rientro_citofono.webp", crop=(980, 150, 1664, 936), xysize=(config.screen_width, config.screen_height)) as cg_corrente
     with dissolve
-    n "On the stairs, a message from [nome_compagno]: {i}Daniel wants the big contract signed before his party tomorrow. Eight o'clock. Then I'm ALL yours, Miss Front Page.{/i}"
+    n "On the stairs, a message from [nome_compagno]: {i}[D12_RITARDO_JOSH]{/i}"
     sp "Page [pagina_articolo]. But I'll take Front Page."
     n "She's taking out her keys, her own keys, when the green door opens."
     $ musica("howard")
@@ -158,16 +171,6 @@ label ep1_d12_howard:
             $ segna("ep1_d12_rifiuta_invito")
             ho "Of course. Of course. Not tonight. The bottle has waited since 1990, it can wait a few more days."
             n "He presses one of the three papers into her hands, the one to keep, and closes the green door very gently."
-            if fatto("ep1_d11_rifiuta_invito"):
-                ## Due rifiuti di fila: il retroscena mostra la strategia (21/11).
-                call inizio_retroscena
-                $ cg("Retroscena: Howard's untidy kitchen, a cheap wall calendar by the fridge with small pencil marks on many days; Howard writing on it with a stubby pencil, back to the viewer", "images/cg/ep1/d12_07_calendario.webp")
-                rs "In Howard's kitchen, next to the fridge, there's a calendar from the chemist's. Free, with a kitten for every month."
-                rs "On some days there's a small pencil mark. A «J» and a time. «J 21». «J 20». «J 19:30»."
-                rs "Every evening [nome_compagno] has come home late this month, through the wall, on the stairs. Howard has written it down."
-                rs "Tonight he writes «J 20». Then he smiles at the kitten. No hurry. There'll be another late evening. There always is."
-                $ retroscena("howard", "He keeps a calendar of the evenings [nome_compagno] comes home late. He's in no hurry.")
-                call fine_retroscena
     return
 
 
@@ -178,19 +181,22 @@ label ep1_d12_tazze:
     $ segna("ep1_d12_visita")
     $ vai("casa_howard", "Howard's flat — 6:40 p.m.")
     $ ambiente("tv_howard")
-    $ cg("Howard's living room a little tidier than before: newspapers stacked in a corner, two brand-new white cups with price stickers on the table; Sara on the sofa reading the newspaper aloud, Howard in his armchair listening, hands clasped", "images/cg/ep1/d12_08_tazze_lettura.webp")
+    $ cg("The new cups with the price stickers still on", "images/cg/ep1/d12_08_tazze_lettura.webp", crop=(0.39, 0.687, 0.31, 0.31))
     n "The flat is different from Tuesday. Not clean, not really. But the newspapers are stacked in a corner, and there's a window open a crack."
     n "On the table, two white cups, still with the price stickers on the bottom."
     ho "Bought them for guests. Well. For a guest. They've been sitting there since yesterday, looking at me."
     ## Niente Complesso qui: col Complesso al giorno 11 non poteva rifiutare il caffè.
     n "The bottle from 1990 turns out to be sweet sherry. They drink it from the new cups, because Howard doesn't own two matching glasses."
     ho "Read it to me. Out loud. I want to hear it in your voice."
-    n "So she reads him her own article, sitting on his sofa, the paper on her knees. Howard listens without moving, his cup halfway to his mouth."
+    $ cg("Howard's living room a little tidier than before: newspapers stacked in a corner, two brand-new white cups with price stickers on the table; Sara on the sofa reading the newspaper aloud, Howard in his armchair listening, hands clasped", "images/cg/ep1/d12_08_tazze_lettura.webp")
+    n "She reads him her own article, sitting on his sofa, the paper on her knees. Howard leans forward, hands clasped under his chin. Neither of them touches the sherry again until she's finished."
     ho "You're a special girl, Sara. I don't say that to everyone. I don't say anything to anyone, actually."
 
+    $ luogo_corrente = "Howard's flat — 7:10 p.m."
     menu:
         sp "Another sherry?"
         "Another glass.":
+            $ segna("ep1_d12_secondo_sherry")
             $ interest("howard", 2, "Sara stayed to celebrate with him.")
             n "The second sherry lasts half an hour. He tells her about Lorna, who almost married him in 1987, and about his mother's cat."
             n "Sara laughs more than she expected to. It's a strange place to celebrate. It's not a bad one."
@@ -200,8 +206,6 @@ label ep1_d12_tazze:
             n "He doesn't insist. He never insists. He just looks at her, grateful, until she feels guilty for leaving."
     $ ambiente(None)
     $ nota_sara("howard", "He bought three copies of my article and made me read it to him. Sherry from 1990, in his new cups.")
-    call ep1_d12_ritaglio
-    call ep1_d12_ritorno
     return
 
 
@@ -236,21 +240,22 @@ label ep1_d12_scaletta:
         n "She's already stepping out of her shoes. The floor is cold under her tights."
         sp "It's safer. He's right. It's nothing."
         $ segna("ep1_d12_scalza")
-        $ cg("Howard's dim corridor: Sara barefoot on a small stepladder in her work skirt and blouse, stretching up to change a light bulb, her shoes left at the foot of the ladder; Howard below, both hands on the ladder, looking up at her", "images/cg/ep1/d12_04b_scaletta_scalza.webp")
+        $ cg("Howard steadies the ladder, Sara's heels on the floor", "images/cg/ep1/d12_04b_scaletta_scalza.webp", crop=(0.24, 0.26, 0.72, 0.72))
     else:
-        $ cg("Howard's dim corridor: Sara on a small stepladder in her work skirt and blouse, stretching up to change a light bulb; Howard below, both hands on the ladder, looking up at her", "images/cg/ep1/d12_04_scaletta.webp")
+        $ cg("Howard steadies the ladder as Sara climbs in her shoes", "images/cg/ep1/d12_04_scaletta.webp", crop=(0.24, 0.26, 0.72, 0.72))
     n "She climbs. Three steps aren't much, but the ladder wobbles, and Howard's hands close on it at once, firm, just under her knees."
     n "She stretches up. The old bulb is stiff. She has to reach, on her toes, arms over her head."
     n "Below her, Howard has gone very quiet."
 
-    ## Bonus (Jody, 21/11): il punto di vista di Howard dal fondo della scala, coi suoi
-    ## pensieri. Solo per chi ha investito molto su Howard: Interest Howard 15 o più
-    ## (massimo possibile qui: 18). Vale come segreto trovato.
-    if valore_interest("howard") >= 15:
-        call ep1_d12_bonus_pov
-
     ho "Careful, careful. I've got you."
     n "The old bulb comes out. The new one goes in. Light floods the corridor, yellow and sudden."
+    ## Il bonus mostra la luce accesa. Alla fine si torna alla stessa variante della scala.
+    if valore_interest("howard") >= 15:
+        call ep1_d12_bonus_pov
+    if fatto("ep1_d12_scalza"):
+        $ cg("Howard's newly lit corridor: Sara barefoot on a small stepladder in her work skirt and blouse, stretching up to change a light bulb, her shoes left at the foot of the ladder; Howard below, both hands on the ladder, looking up at her", "images/cg/ep1/d12_04b_scaletta_scalza.webp")
+    else:
+        $ cg("Howard's newly lit corridor: Sara on a small stepladder in her work skirt and blouse, stretching up to change a light bulb; Howard below, both hands on the ladder, looking up at her", "images/cg/ep1/d12_04_scaletta.webp")
     n "And in the light, Sara looks down, and sees exactly where Howard is looking. It isn't the bulb."
     ho "Well. I was worried you'd tip over, you know."
     ho "All that weight at the top, and such little feet."
@@ -284,7 +289,7 @@ label ep1_d12_scaletta:
             n "She puts a hand on his shoulder to climb down. She doesn't need it. She leaves it there one step longer than she needs to."
             sp "What am I doing? I'm joking with him. About {i}that{/i}."
             sp "And it's... funny. It's fun. Nobody makes jokes like that with me. Everybody either stares, or pretends not to."
-            sp "He does neither. He just says it."
+            sp "He stares too. Only he says what he's thinking."
         "Climb down and change the subject.":
             $ interest("howard", 1, "Sara changed his light bulb.")
             $ segna("ep1_d12_cambia_discorso")
@@ -300,18 +305,18 @@ label ep1_d12_scaletta:
             sp "He knows. He knows he went too far, and he's pretending he didn't. Good."
             sp "...Is it good?"
 
-    $ cg("Howard's sofa: two small glasses of dark sherry raised in a toast, the cut-out article lying on the coffee table between them; Sara laughing, Howard beaming", "images/cg/ep1/d12_06_brindisi.webp")
+    $ cg("The clipping and the bottle on Howard's coffee table", "images/cg/ep1/d12_06_brindisi.webp", crop=(0.51, 0.75, 0.25, 0.25))
+    n "By the time Sara sits down, Howard has cut her article out of the third copy, the one he bought «just in case». He lays it beside the bottle and holds up a tiny pair of scissors."
+    ho "Mum's recipe scissors. Still the sharpest pair in the house."
     n "The bottle from 1990 turns out to be sweet sherry. Howard owns two glasses that almost match."
+    $ cg("Howard's sofa: two small glasses of dark sherry raised in a toast, the cut-out article lying on the coffee table between them; Sara laughing, Howard beaming", "images/cg/ep1/d12_06_brindisi.webp")
     ho "To the writer."
     s "To the light bulb."
     ho "To both. To the light bulb, and to the writer, and to the day she came in and fixed my house."
-    n "On the coffee table, the article. He has already cut it out, very carefully, with the scissors his mother used for her recipes."
     if fatto("ep1_d12_ride_battuta"):
         n "Twice more, while they drink, he makes a joke. Smaller. Testing. Twice more she laughs."
     $ ambiente(None)
     $ nota_sara("howard", "I changed his light bulb. From the bottom of the ladder he made a joke about my... about me. Out loud.")
-    call ep1_d12_ritaglio
-    call ep1_d12_ritorno
     return
 
 
@@ -342,9 +347,12 @@ label ep1_d12_bonus_pov:
 ## --- Retroscena: il ritaglio nel cassetto ----------------------------------------------------
 
 label ep1_d12_ritaglio:
+    $ luogo_corrente = ""
     call inizio_retroscena
     $ cg("Retroscena: Howard's bedside drawer at night under a yellow lamp: a neatly cut newspaper article laid on a folded square of pale pink lace, next to a shiny new brass key", "images/cg/ep1/d12_09_ritaglio.webp")
-    rs "Later, when she's gone, Howard opens the drawer of his bedside table."
+    if not fatto("ep1_d12_scaletta"):
+        rs "Howard has cut her article out of the third copy, the one he bought «just in case», with his mother's recipe scissors."
+    rs "He opens the drawer of his bedside table."
     rs "The pink lace. The new key. And now, folded once, her article, with her name in small capitals."
     rs "He reads her name with his finger, the way she did this morning. He doesn't know she did that. It doesn't matter."
     $ retroscena("howard", "He keeps Sara's article in his drawer, with the key and the pink lace.")
@@ -355,13 +363,16 @@ label ep1_d12_ritaglio:
 ## --- Ritorno a casa dopo la visita -------------------------------------------------------------
 
 label ep1_d12_ritorno:
-    $ vai("casa", "Home — 7:45 p.m.")
+    if fatto("ep1_d12_scaletta") or fatto("ep1_d12_secondo_sherry"):
+        $ vai("casa", "Home — 7:45 p.m.")
+    else:
+        $ vai("casa", "Home — 7:15 p.m.")
     $ musica("casa")
     if fatto("ep1_d12_scalza"):
         $ cg("Sara looks down at her stockinged feet, carrying her heels in the hallway", "images/cg/ep1/d12_rientro_scarpe_in_mano.webp")
     else:
         $ cg("Sara's keys back in the ceramic bowl by the door", "images/cg/ep1/d11_chiavi_ritrovate_ciotola.webp")
-    n "She opens her own door with her own keys at a quarter to eight. The flat is quiet and smells of nothing at all after Howard's."
+    n "She opens her own door with her own keys. The flat is quiet and smells of nothing at all after Howard's."
     if fatto("ep1_d12_scalza"):
         n "It's only in the hallway that she realises she's holding her shoes in her hand. She walked out of his flat, and across the landing, barefoot."
         sp "When did I take them off? On the ladder. He said it was safer."
@@ -398,6 +409,22 @@ label ep1_d12_josh:
     n "They eat on the sofa, straight from the boxes. He makes her read the best bits out loud, then the worst bits, then the bits in between."
     c "Tomorrow, the party. Daniel's villa. Everybody who matters. And now I get to say «my girlfriend, the journalist»."
     sp "Tomorrow. Daniel's villa. I still haven't got a dress."
+    return
+
+
+## --- Due rifiuti consecutivi: solo ora Howard conosce l'ora di rientro di Josh.
+
+label ep1_d12_calendario:
+    $ luogo_corrente = ""
+    $ musica("howard")
+    call inizio_retroscena
+    $ cg("Retroscena: Howard's untidy kitchen, a cheap wall calendar by the fridge with small pencil marks on many days; Howard writing on it with a stubby pencil, back to the viewer", "images/cg/ep1/d12_07_calendario.webp")
+    rs "In Howard's kitchen, next to the fridge, there's a calendar from the chemist's. Free, with a kitten for every month."
+    rs "On some days there's a small pencil mark. A «J» and a time. Tuesday, «J 21:10». Thursday, «J 19:30»."
+    rs "Every evening [nome_compagno] has come home late this month, through the wall, on the stairs. Howard has written it down."
+    rs "Tonight, the moment he heard the key turn next door, he checked his watch. Now he writes «J 20:10». Then he smiles at the kitten. No hurry. There'll be another late evening. There always is."
+    $ retroscena("howard", "He keeps a calendar of the evenings [nome_compagno] comes home late. He's in no hurry.")
+    call fine_retroscena
     return
 
 
@@ -457,7 +484,14 @@ label ep1_d12_telefonata:
             s "You are not."
             ch "Ten o'clock. Shave your legs. Love you. Bye!"
             sp "Let them look."
-            sp "A whole life of buttoning everything up to the collar. One night wouldn't kill me."
+            if fatto("ep1_d11_bottoni") == 2:
+                sp "Two buttons yesterday. I didn't need Joanie to talk me into those."
+            elif fatto("ep1_d11_bottoni"):
+                sp "I can still see Howard's face when I undid that button yesterday."
+            elif fatto("ep1_d10_bottone_aperto"):
+                sp "I left that button open all day on Wednesday. Barbara smiled when she saw it."
+            else:
+                sp "A whole life of buttoning everything up to the collar. One night wouldn't kill me."
         "Laugh at her.":
             $ segna("ep1_d12_ride_joanie")
             s "Jo. It's a work party with my boyfriend's boss. It's not the Oscars."
@@ -490,15 +524,28 @@ label ep1_d12_parla_simon:
         s "Monday, when you stood me up... he fixed my shoulder. Then I asked him to do the other one."
         ch "Was there something wrong with the other one?"
         s "No. I just wanted his hand there a little longer."
+    elif fatto("ep1_d8_solo_voce"):
+        s "On Monday he asked if he could move my shoulder. I said I'd rather he just told me how."
+        s "And he did. No fuss. I liked that."
     elif fatto("ep1_palestra_da_sola"):
         s "Monday, when you stood me up... he was nice. He showed me what I was doing wrong with my shoulder. He's very... careful."
+    elif fatto("ep1_d6_parla_simon"):
+        s "I didn't even go in on Monday. But I keep thinking about Saturday at the Lantern. He wanted to read page fifty-one."
+        ch "And here I thought we were done talking about your writing."
     else:
-        s "He's just... nice. At the gym. He remembers things. What I said, what I lift."
-    if fatto("simon_numero"):
-        ch "And he gave you his number."
-        ## N-080: il numero era in fondo alla scheda d'allenamento (giorno 8).
-        s "Everybody gets a plan. It's on the plan."
-        ch "He gave {i}you{/i} his number, on the plan, in his own handwriting."
+        s "Remember that first evening at the gym? You said he'd remembered my name after one hello."
+        ch "And you said it was his job."
+        s "I know. I still liked it."
+    if fatto("ep1_palestra_da_sola"):
+        ## Simon scrive il numero in entrambi i rami. Solo uno lo salva in rubrica.
+        s "He wrote out a training plan for me. Put his number at the bottom, too."
+        ch "In his own handwriting? Please tell me you saved it."
+        if fatto("simon_numero"):
+            s "In case I lose the sheet. That's all."
+            ch "Of course. Terrible things happen to paper."
+        else:
+            s "No. I told him I'd ask you if I got stuck."
+            ch "Oh, babe. I was trying to get you to go without me."
     if fatto("ep1_d8_tace_simon"):
         s "And I didn't tell [nome_compagno] about the session. I don't even know why. There was nothing to tell."
         ch "That's exactly why you didn't tell him. When there's really nothing, you tell."
@@ -508,11 +555,11 @@ label ep1_d12_parla_simon:
         ch "I know everything."
     ## Seme del giorno 17 (21/11): Joanie e Simon. Una pausa, niente di più.
     n "On the line, for half a second, Joanie goes quiet. Just half a second too long."
-    ch "...He is careful with his hands. That's true."
+    ch "...He's got such careful hands."
     n "Then she laughs, loud, the way she always does, and the half second is gone."
     sp "What was that?"
     sp "Nothing. It's late. It was nothing."
-    $ nota_sara("simon", "I told Joanie about Simon. She knew already, before I said a word.")
+    $ nota_sara("simon", "I told Joanie about Simon. She guessed who I meant before I even said his name.")
     return
 
 
@@ -525,7 +572,12 @@ label ep1_d12_parla_daniel:
     ch "«Not bad». From a man like that, «not bad» is a marriage proposal."
     s "Jo!"
     if fatto("ep1_d5_risposta_daniel"):
-        ch "First you answer him back in front of the whole office, now he's reading your stuff. He's {i}keeping track{/i} of you, babe."
+        if fatto("ep1_d5_joanie"):
+            ch "First you answer him back in front of the whole office, now he's reading your stuff. He's {i}keeping track{/i} of you, babe."
+        else:
+            s "Last Friday, when I dropped off [nome_compagno]'s licence, I answered Daniel back. In front of the whole office."
+            ch "You did WHAT? And you sat on that for a week?"
+            s "He laughed. And he said he'd remember me."
         sp "«I remember everything. Especially the people who answer back.»"
     if fatto("ep1_d5_daniel_bello"):
         ch "And let's not forget: «he's not ugly». Your words. I have them engraved."

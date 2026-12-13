@@ -316,37 +316,166 @@
     {
       "id": "day-9",
       "files": [
-        "game/episodio1/ep1_giorno09.rpy"
+        "game/episodio1/ep1_giorno09.rpy",
+        "game/core/stato.rpy",
+        "game/audio/suoni/chiamata_uscita.ogg",
+        "game/images/cg/ep1/d9_soggiorno_howard.webp",
+        "game/images/cg/ep1/d2_03_pranzo_scrive.webp",
+        "docs/personaggi/howard.md"
       ],
-      "depends_on": [],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "depends_on": ["day-5", "day-6", "day-7", "day-8", "phone-engine"],
+      "facts": [
+        {
+          "fact": "Howard a 64 anni sa del turno lungo di martedì perché domenica ha sentito Josh. Conserva nel cassetto le chiavi e la biancheria prese sabato. Sara ignora il furto.",
+          "condition": "sempre, retroscena riservato al giocatore",
+          "producer": "day-9",
+          "consumers": ["day-10", "day-11"],
+          "source": "game/episodio1/ep1_giorno09.rpy (ep1_d9_mattina), docs/personaggi/howard.md (O1, N-110)"
+        },
+        {
+          "fact": "Josh conferma il turno alle 15:20. Cuore e foto del panino subito oppure scuse alle 15:40. Joanie manda la foto di Simon cinque minuti dopo, alle 15:25 o 15:45. La chat di trama non consuma tempo libero.",
+          "condition": "ep1_d9_risposta_josh dolce oppure irritata. Solo lo zoom imposta ep1_d9_zoom_simon. Il pensiero su venerdì richiede ep1_d5_risposta_daniel",
+          "producer": "day-9",
+          "consumers": ["day-12", "phone-engine", "phone-amica"],
+          "source": "game/episodio1/ep1_giorno09.rpy (ep1_d9_lavoro, N-162), game/core/telefono_casa.rpy (T-045, T-046)"
+        },
+        {
+          "fact": "Sara si scopre senza chiavi alle 17:45 e chiama Josh. Alle 18 lo avvisa che aspetta da Howard. Josh sa dove ha trascorso le tre ore. Al rientro si offre di aprirle finché non ritroverà le chiavi.",
+          "condition": "sempre. Il richiamo al caffè di sabato dipende da ep1_d6_caffe_howard. Lo storico di Josh è consultabile dal giorno 14",
+          "producer": "day-9",
+          "consumers": ["day-10", "day-11", "phone-engine"],
+          "source": "game/episodio1/ep1_giorno09.rpy (ep1_d9_chiusa_fuori, ep1_d9_da_howard, ep1_d9_sera, N-161, N-163), game/core/telefono_casa.rpy (T-045)"
+        },
+        {
+          "fact": "Prima visita. Sara si toglie il cappotto dopo il caffè. Dal pianto simulato si torna sempre al soggiorno prima delle foto. La tappa 3 del diario registra l'ospitalità. Solo il giocatore sa che il pianto era finto.",
+          "condition": "howard_visite = 1. Offerta di pulire con ep1_d9_aiuto_pulire. Con ep1_d9_abbraccio solo tre prolungamenti attivano complesso_crocerossina e bloccano il rifiuto esplicito. ep1_howard_caffe conserva si, forse o no",
+          "producer": "day-9",
+          "consumers": ["day-10", "day-11", "day-12", "howard-housework"],
+          "source": "game/episodio1/ep1_giorno09.rpy (ep1_d9_da_howard, ep1_d9_abbraccio_finito, ep1_d9_sera, N-160, N-164, N-165) e game/core/stato.rpy (TAPPE)"
+        }
+      ],
+      "review": "Rivisti i nove punti del 13/12. Mappatura parziale."
     },
     {
       "id": "day-10",
       "files": [
-        "game/episodio1/ep1_giorno10.rpy"
+        "game/episodio1/ep1_giorno10.rpy",
+        "docs/personaggi/sara.md",
+        "docs/prompt-immagini/inquadrature-giorno-10.md",
+        "game/images/cg/ep1/d3_01_riunione.webp",
+        "game/images/cg/ep1/d10_01_barbara_cartella.webp",
+        "game/audio/suoni/citofono_sara.ogg"
       ],
-      "depends_on": [],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "depends_on": ["day-1", "day-3", "day-4", "day-8", "day-9"],
+      "facts": [
+        {
+          "fact": "Alla riunione del mercoledì alle 9:30 Sara riceve il pezzo sul consiglio comunale. Se non aveva proposto il cinema ritrova l'appunto e ricorda la promessa della settimana scorsa.",
+          "condition": "Riunione sempre, promessa solo senza ep1_d3_proposta_cinema",
+          "producer": "day-10",
+          "consumers": [],
+          "source": "game/episodio1/ep1_giorno10.rpy (ep1_d10_barbara, N-166)"
+        },
+        {
+          "fact": "Alle 9:50 Barbara aggiunge gli oroscopi e apre il colletto. Sara ricorda la mano sulla spalla all'aperitivo oppure il commento del primo lunedì. Accetta in silenzio o protesta. La scelta sul bottone vale fino al rientro.",
+          "condition": "ep1_aperitivo_accettato per la spalla. ep1_d10_non_mio_compito solo se protesta. ep1_d10_bottone_aperto governa entrambe le immagini diurne e il gesto a casa",
+          "producer": "day-10",
+          "consumers": ["day-11", "day-13", "phone-capa"],
+          "source": "game/episodio1/ep1_giorno10.rpy (ep1_d10_barbara, ep1_d10_jessica, ep1_d10_oroscopi, ep1_d10_sera, N-167, N-168, N-170, N-171)"
+        },
+        {
+          "fact": "Alle 13:10 Jessica mette via Anna Karenina. Sara scrive gli oroscopi dopo pranzo e li consegna alle 15:56. Lo Scorpione è il suo segno e anticipa il ritrovamento delle chiavi.",
+          "condition": "ep1_d10_jessica_chiesto per la domanda, altrimenti Sara legge la nota a margine. Consegna sempre",
+          "producer": "day-10",
+          "consumers": ["day-11"],
+          "source": "game/episodio1/ep1_giorno10.rpy (ep1_d10_jessica, ep1_d10_oroscopi, N-169), docs/personaggi/sara.md (A1, N-077)"
+        },
+        {
+          "fact": "Sara suona due volte. Se racconta la visita, Josh sente della pulizia solo se offerta, poi del pianto, della consolazione, delle fotografie e della risposta al caffè. Sara non parla della mano. Dal cigolio capisce quanto è vicino il letto di Howard.",
+          "condition": "ep1_d10_racconta_howard segue ep1_d9_aiuto_pulire, ep1_d9_abbraccio ed ep1_howard_caffe (si, forse, no). Con ep1_d10_minimizza_howard tace il pianto. Con complesso_crocerossina il pensiero sulla mano resta privato. Solo senza abbraccio ricorda le sue parole sul muro",
+          "producer": "day-10",
+          "consumers": [],
+          "source": "game/episodio1/ep1_giorno10.rpy (ep1_d10_sera, N-172, N-173, N-174)"
+        }
+      ],
+      "review": "Rivisti i dieci punti del 13/12. Mappatura parziale."
     },
     {
       "id": "day-11",
       "files": [
-        "game/episodio1/ep1_giorno11.rpy"
+        "game/episodio1/ep1_giorno11.rpy",
+        "docs/prompt-immagini/inquadrature-giorno-11.md",
+        "game/audio/suoni/bussare.ogg"
       ],
-      "depends_on": [],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "depends_on": ["day-1", "day-4", "day-6", "day-7", "day-9", "day-10", "phone-engine"],
+      "facts": [
+        {
+          "fact": "Con Roberta la novità è che Barbara le ha parlato del bottone. In piazza Sara scrive quattro pagine fino al cassetto. A Howard legge il cassetto o la porta, tenendo per sé il passaggio privato.",
+          "condition": "ep1_d11_pranzo_roberta con ep1_d10_bottone_aperto oppure ep1_d11_pranzo_sola. Senza ep1_d7_scrive apre la porta oggi, ricordando la maniglia solo con ep1_d4_capitolo_tre. Lettura solo con ep1_d11_visita, taglio prima di ep1_d7_scena_audace",
+          "producer": "day-11",
+          "consumers": ["day-13"],
+          "source": "game/episodio1/ep1_giorno11.rpy (ep1_d11_pranzo, ep1_d11_visita, N-176, N-177, N-182)"
+        },
+        {
+          "fact": "Howard restituisce le chiavi. Sara ricorda la ciotola e la penna ma accetta la versione delle cassette. La copia di mercoledì resta segreta. Solo con l'abbraccio Sara capisce la battuta.",
+          "condition": "Restituzione e copia sempre. ep1_d11_abbraccio attiva ep1_d11_capisce_howard. ep1_d11_numero_howard salva Howard (next door)",
+          "producer": "day-11",
+          "consumers": ["day-12", "phone-howard", "phone-engine"],
+          "source": "game/episodio1/ep1_giorno11.rpy (ep1_d11_chiavi, ep1_d11_retroscena, N-175), game/core/telefono.rpy (nome_mittente, T-048)"
+        },
+        {
+          "fact": "Josh avvisa alle 18:20. Se Sara entra, gli comunica alle 18:50 del caffè e delle cassette. Se torna subito a casa lo avvisa alle 18:51. Senza visita gli racconta tutto a voce. Josh bussa alle 19:30.",
+          "condition": "ep1_d11_visita per il messaggio, ep1_d11_pantofole per il testo suggerito da Howard, ep1_d11_uscita_anticipata per il rientro. Storico dal giorno 14 con telefono_libero",
+          "producer": "day-11",
+          "consumers": ["phone-engine"],
+          "source": "game/episodio1/ep1_giorno11.rpy (ep1_d11_chiavi, ep1_d11_visita, N-181), game/core/telefono_casa.rpy (_messaggi_journal_josh, _aggiorna_storico_josh, T-047)"
+        },
+        {
+          "fact": "La visita incrementa howard_visite. A ogni bottone aperto Corr +1, Josh -1, Howard +1. Al rientro Josh porta gli stivaletti se Sara ha le pantofole. Lo specchio resta indipendente. Howard conserva la tazza usata solo dopo la visita.",
+          "condition": "Secondo caffè ed ep1_d11_capisce_howard per i due sguardi. ep1_d11_bottoni assente, 1 o 2. Con complesso_crocerossina niente rifiuti ed ep1_d11_pantofole. Senza visita, tazze intatte",
+          "producer": "day-11",
+          "consumers": ["day-12", "day-13", "phone-howard"],
+          "source": "game/episodio1/ep1_giorno11.rpy (ep1_d11_visita, ep1_d11_secondo_bottone, ep1_d11_chiavi, ep1_d11_retroscena, N-178, N-179, N-180, N-183)"
+        }
+      ],
+      "review": "Rivisti i dodici punti del 13/12. Mappatura parziale."
     },
     {
       "id": "day-12",
       "files": [
-        "game/episodio1/ep1_giorno12.rpy"
+        "game/episodio1/ep1_giorno12.rpy",
+        "docs/prompt-immagini/inquadrature-giorno-12.md",
+        "game/images/cg/ep1/d12_02_telefono.webp"
       ],
-      "depends_on": [],
+      "depends_on": ["day-1", "day-2", "day-3", "day-4", "day-5", "day-6", "day-8", "day-9", "day-10", "day-11", "phone-engine"],
       "facts": [
+        {
+          "fact": "Il primo pezzo importante è il cinema a pagina 7 o il parcheggio a pagina 11. Sara manda la foto a entrambi. Solo il primo destinatario riceve la didascalia e guadagna un punto. Josh annuncia il ritardo alle 18:30.",
+          "condition": "ep1_d3_proposta_cinema per pagina 7. ep1_d12_primo_josh alle 8:46, Joanie alle 8:47. Con ep1_d12_prima_joanie alle 8:46 arriva la promessa della cornice e Josh riceve la foto alle 8:48. Senza scelta nota si conserva solo il ritardo",
+          "producer": "day-12",
+          "consumers": ["phone-engine", "phone-amica", "day-13"],
+          "source": "game/episodio1/ep1_giorno12.rpy (ep1_d12_articolo, ep1_d12_howard), game/core/telefono_casa.rpy (_d12_articolo, d12_archivia_joanie, _aggiorna_storico_josh, T-049, T-050)"
+        },
+        {
+          "fact": "Dopo il rifiuto del giovedì, Howard ascolta a mani giunte e offre un secondo sherry. Altrimenti Sara cambia la lampadina. Dopo il rientro di Sara si vede il ritaglio della terza copia con la chiave e il pizzo.",
+          "condition": "ep1_d12_visita. Con howard_visite >= 2 prima della visita si attiva ep1_d12_scaletta. Bonus con Interest Howard >= 15 dopo l'accensione. ep1_d12_scalza per la variante senza scarpe. Rientro alle 19:45 con ep1_d12_scaletta o ep1_d12_secondo_sherry, altrimenti alle 19:15",
+          "producer": "day-12",
+          "consumers": ["day-13", "phone-howard"],
+          "source": "game/episodio1/ep1_giorno12.rpy (ep1_d12_tazze, ep1_d12_scaletta, ep1_d12_ritorno, ep1_d12_ritaglio, N-188, N-190, N-191, N-192, N-193)"
+        },
+        {
+          "fact": "Josh rientra alle 20:10 e racconta il giudizio di Daniel. Howard annota l'ora effettiva dopo il rientro, accanto a martedì 21:10 e giovedì 19:30.",
+          "condition": "Rientro sempre, calendario solo con ep1_d11_rifiuta_invito ed ep1_d12_rifiuta_invito",
+          "producer": "day-12",
+          "consumers": ["day-13"],
+          "source": "game/episodio1/ep1_giorno12.rpy (ep1_d12_josh, ep1_d12_calendario, N-187)"
+        },
+        {
+          "fact": "Sara racconta a Joanie solo ora della risposta in ufficio se non è andata in enoteca. Distingue la correzione a voce e la seconda spalla. Racconta del numero scritto sulla scheda anche se non lo ha salvato. Ricorda i bottoni secondo le sue scelte.",
+          "condition": "ep1_d12_parla_daniel segue ep1_d5_risposta_daniel ed ep1_d5_joanie. ep1_d12_parla_simon segue ep1_d8_seconda_spalla, ep1_d8_solo_voce, ep1_palestra_da_sola, simon_numero o ep1_d6_parla_simon. Con ep1_d12_consiglio_joanie precedenza a ep1_d11_bottoni su ep1_d10_bottone_aperto",
+          "producer": "day-12",
+          "consumers": ["day-13", "day-17"],
+          "source": "game/episodio1/ep1_giorno12.rpy (ep1_d12_telefonata, ep1_d12_parla_simon, ep1_d12_parla_daniel, N-184, N-185, N-186, N-189)"
+        },
         {
           "fact": "Joanie di solito telefona dopo le 22",
           "condition": "Abitudine, compatibile con il messaggio «REPORT. NOW.» letto nella scena delle 01:12 del giorno 13.",
@@ -357,18 +486,58 @@
           "source": "docs/decisioni.md (telefonate serali di Joanie)"
         }
       ],
-      "review": "pending semantic mapping"
+      "review": "Rivisti i dodici punti del 13/12. Mappatura parziale."
     },
     {
       "id": "day-13",
       "files": [
-        "game/episodio1/ep1_giorno13.rpy"
+        "game/episodio1/ep1_giorno13.rpy",
+        "docs/prompt-immagini/inquadrature-giorno-13.md",
+        "game/images/cg/ep1/d13_10c_daniel_pp.webp",
+        "game/images/cg/ep1/d13_10d_sara_pp.webp",
+        "game/images/video/ep1/d13_11_cerniera.webm",
+        "game/audio/musica/daniel_seduzione.ogg"
       ],
       "depends_on": [
-        "day-12"
+        "day-3",
+        "day-5",
+        "day-7",
+        "day-8",
+        "day-11",
+        "day-12",
+        "phone-engine"
       ],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "facts": [
+        {
+          "fact": "Joanie collega il blu alla cena solo dopo l'enoteca. Lo scambio sui sei vestiti cade alle 11:15–11:17 prima del rientro. In palestra Sara può ripensare alla correzione a voce del lunedì.",
+          "condition": "ep1_d3_sobrio ed ep1_d5_joanie per il blu. ep1_d13_palestra, Corr >= 15, ep1_d13_mani_simon ed ep1_d8_solo_voce per il ricordo",
+          "producer": "day-13",
+          "consumers": ["phone-engine", "phone-simon"],
+          "source": "game/episodio1/ep1_giorno13.rpy (ep1_d13_shopping, ep1_d13_simon, N-194, N-195), game/core/telefono_casa.rpy (T-052)"
+        },
+        {
+          "fact": "Josh consiglia a Sara di ridere e poi ride davanti ai clienti. Se Sara sorride, Josh la vede. Daniel aveva già sentito parlare del romanzo alla cena. Dopo la presentazione di Magnus chiama il proprio numero dal telefono di Sara.",
+          "condition": "ep1_d13_sorride per lo sguardo di Josh. Con ep1_d3_romanzo_daniel Daniel ricorda la porta, altrimenti tre capitoli e caffè. ep1_d13_biglietto per il biglietto di Magnus",
+          "producer": "day-13",
+          "consumers": ["day-14", "day-15", "phone-daniel", "phone-editore"],
+          "source": "game/episodio1/ep1_giorno13.rpy (ep1_d13_festa, ep1_d13_terrazza, ep1_d13_videoclip, N-196, N-197, N-198, T-051)"
+        },
+        {
+          "fact": "Sulla terrazza la musica continua anche nella versione a clic. Solo il sì porta alla CG e al video della cerniera. Il rifiuto usa i due primi piani separati. Al rientro Sara tiene il biglietto alla luce della lampada e Josh le prende la mano se lei gliene parla.",
+          "condition": "ep1_d13_vestito_audace per l'opzione videoclip. ep1_d13_cerniera oppure ep1_d13_cerniera_da_sola in entrambe le versioni. ep1_d13_detto_josh richiede Interest Josh >= 30",
+          "producer": "day-13",
+          "consumers": ["day-14", "day-18", "phone-daniel"],
+          "source": "game/episodio1/ep1_giorno13.rpy (ep1_d13_terrazza, ep1_d13_videoclip, ep1_d13_chiude_sara, ep1_d13_ritorno, N-199, N-200, N-201)"
+        },
+        {
+          "fact": "Joanie scrive alla villa alle 20:15 e 23:20. Alle 01:12 Sara risponde in chat, poi Daniel scrive per primo. La chat mostra domenica. Nei salvataggi il giorno narrativo resta 13.",
+          "condition": "I quattro testi di Daniel combinano ep1_d13_cerniera o ep1_d13_cerniera_da_sola con ep1_d13_pranzo_forse o ep1_d13_pranzo_no. Il recupero dopo il giorno 13 richiede entrambe le scelte. Nessun premio chat",
+          "producer": "day-13",
+          "consumers": ["day-14", "day-18", "phone-engine", "phone-amica", "phone-daniel"],
+          "source": "game/episodio1/ep1_giorno13.rpy (ep1_d13_notte), game/core/telefono.rpy (d13_archivia, d13_testo_daniel, _aggiorna_storico_festa_d13, T-053, T-054, T-055)"
+        }
+      ],
+      "review": "Rivisti i punti 1–7 e 9–14 del 13/12. Montaggio escluso per decisione di Jody. Mappatura parziale."
     },
     {
       "id": "day-14",
@@ -1413,14 +1582,17 @@
         "game/images/ui/telefono/mum.webp",
         "game/images/ui/telefono/dad.webp"
       ],
-      "depends_on": ["day-2", "day-3"],
+      "depends_on": ["day-2", "day-3", "day-11", "day-12", "day-13"],
       "facts": [
         {
           "fact": "chat di casa: Josh (journal, sola lettura, dal giorno 1), Mum e Dad (uno scambio per sessione); chat_log josh/mum/dad fuori da contatti()",
-          "condition": "telefono_libero (giorno 14) e sessione a minuti; ep1_d9_risposta_josh (dolce/irritata) sceglie la risposta del 9",
+          "condition": "telefono_libero (giorno 14) e sessione a minuti. ep1_d9_risposta_josh (dolce/irritata) sceglie la risposta del 9. Visita, pantofole e uscita anticipata determinano i messaggi dell'11",
           "producer": "phone-engine",
           "consumers": [
             "day-9",
+            "day-11",
+            "day-12",
+            "day-13",
             "day-18"
           ],
           "source": "docs/narrative/chat-josh-giorni1-31-2026-12-10.md; docs/narrative/chat-mamma-papa-2026-12-10.md"

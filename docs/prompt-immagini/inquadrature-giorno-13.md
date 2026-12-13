@@ -1,6 +1,8 @@
 # The Thin Line — Inquadrature del giorno 13
 
-Bozza di lavoro | 21 novembre 2026 · Testo del giorno 13 in `game/episodio1/ep1_giorno13.rpy` (bozza da rivedere con Jody). Stesse regole dei giorni precedenti. Formato **16:9, 2K**, stesso stile. ✅ = fatta.
+Revisione del 13 dicembre 2026 · Testo del giorno 13 in `game/episodio1/ep1_giorno13.rpy`. Stesse regole dei giorni precedenti. Formato **16:9, 2K**, stesso stile. ✅ = fatta.
+
+**Regia del 13/12.** In palestra le mani di Simon compaiono dopo la richiesta di Sara. Sulla terrazza i primi piani separati di Daniel e Sara precedono la scelta. La riserva del video C è Sara con la giacca. E2 e il filmato della cerniera sono riservati all'accettazione. Se Sara fa da sola, il primo piano esclude il vestito e segue il controcampo di Daniel. In F2 la lampada è accesa. Quando Josh si volta, si stringe su Sara e il biglietto mantenendo la variante del vestito.
 
 **Character:** `@sara_wc`, `@josh_wc`, `@daniel_wc`, Joanie: allega `riferimenti/attori/joanie_acquerello_riferimento.webp` (Jody, 21/11: *dark brown wavy shoulder-length hair with a full fringe, warm brown eyes, small gold hoop earrings, tanned, athletic and curvy*), `@simon_wc` (o `simon_acquerello_candidato.webp`), Magnus: `riferimenti/attori/magnus_acquerello_candidato_v2.jpg` (o `magnus_ritratto.webp`).
 **Per il viso di Sara** allega sempre `riferimenti/attori/sara_acquerello_riferimento.webp` e `d12_01_giornale` (castana mossa, corretta), **mai** una Sara recente non controllata. Frase dei capelli: *shoulder-length darker chestnut-brown wavy hair with only faint copper highlights, no orange, not red, centre parting, no bangs, freckles*. **Seno:** solo *same large bust size as in the reference images*.

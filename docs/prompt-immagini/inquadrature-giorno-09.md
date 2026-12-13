@@ -24,11 +24,13 @@ Totale: **13 immagini** (9 originali, 3 condizionali per l'abbraccio e la foto d
 |---|---|---|---|---|
 | A1 | `d9_01_spioncino` | Retroscena: dallo spioncino (fish-eye), Sara e Josh scendono le scale la mattina, Josh chiude la porta marrone | `pianerottolo`, Sara, Josh | retroscena (sempre) |
 | A2 | `d9_02_messaggio_josh` | Redazione, pomeriggio: Sara alla scrivania legge un messaggio, una piccola ruga tra le sopracciglia | `redazione`, Sara | sempre |
+| A2a | `d9_panino_josh` | Dettaglio del panino sulla scrivania | Ritaglio in Ren'Py di `d2_03_pranzo_scrive` | Nello storico di Josh, insieme al cuore, solo dopo la risposta affettuosa |
 | A2b ✅ | `d9_02b_foto_simon` | Foto social della palestra: Simon a metà sollevamento, la maglietta aderente scura di sudore | `palestra_sala`, `d8_04_simon_saluta` | nella chat di Joanie; ingrandimento con «Zoom in. For science.» |
 | B1 | `d9_03_senza_chiavi` | Pianerottolo all'imbrunire: Sara accovacciata sullo zerbino davanti alla porta marrone, la borsa svuotata tutto intorno | `pianerottolo`, Sara | sempre |
 | B2 | `d9_04_howard_porta` | Howard sulla soglia della porta verde, in cardigan, guarda giù verso Sara con una preoccupazione esagerata | `pianerottolo`, Howard, B1 | sempre |
 | C1 | `d9_05_casa_howard` | Il soggiorno di Howard: buio, tende tirate, pile di giornali, piatti sporchi, la poltrona sformata, la TV accesa; Sara sulla soglia col cappotto, Howard che sposta giornali | `casa_howard`, Sara, Howard | sempre |
 | C2 | `d9_06_caffe` | Il tavolo di cucina di Howard: lui versa il caffè in due tazze sbeccate, Sara seduta col cappotto ancora addosso, la tazza in mano per educazione | `casa_howard`, C1 | sempre |
+| C2b | `d9_soggiorno_howard` | Campo del soggiorno senza personaggi | Copia di `riferimenti/luoghi/casa_howard.webp` | Al rientro dalla cucina e dopo la consolazione, in tutti i rami |
 | C3 | `d9_07_pianto` | Howard nella poltrona col viso tra le mani, le spalle che tremano; Sara sul bordo della sedia, protesa verso di lui, commossa | `casa_howard`, C1 | sempre |
 | C4 | `d9_08_soglia` | La porta di Howard: lui le tiene aperta la porta e la guarda dal basso con occhi lucidi e speranzosi; dall'altra parte del pianerottolo la porta marrone è aperta e ne esce luce | `pianerottolo`, C3 | sempre |
 | D1 | `d9_09_josh_abbraccio` | L'ingresso di casa: Josh in camicia e cravatta allentata stringe forte Sara; la borsa caduta a terra | `d6_03_chiavi_ciotola` (l'ingresso), Josh, Sara | sempre |

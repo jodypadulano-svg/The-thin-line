@@ -16,21 +16,23 @@ Bozza di lavoro | 21 novembre 2026 · Testo del giorno 10 in `game/episodio1/ep1
 Blocco di stile (in fondo a ogni prompt):
 `Visible pencil sketch lines, soft watercolor washes with gentle color bleeding, textured paper grain. No readable text, no logos, no signature. Same art style as the reference images. Clearly a hand-painted illustration, not photorealistic. Wide 16:9 composition.`
 
-Totale: **7 immagini**, nessun luogo nuovo (redazione, cucina di casa, camera).
+La giornata usa **10 immagini dedicate** e tre immagini già disponibili. Il passaggio dal colletto al volto di Barbara e poi a quello di Sara usa due ritagli di A1. Dopo il pranzo con Jessica si passa agli oroscopi.
 
 ---
 
 | ID | File | Inquadratura | Allega | Quando compare |
 |---|---|---|---|---|
+| A0 | `d3_01_riunione` | Barbara con l'elenco degli incarichi, al centro del tavolo | Ritaglio della riunione del giorno 3 | Alle 9:30. Alle 9:50 e alla consegna si usa `redazione_base`. |
 | A1 ✅ | `d10_01_barbara_cartella` | Barbara si china sulla scrivania di Sara e le butta davanti una cartella gonfia; Sara alza gli occhi dal caffè, presa alla sprovvista | `redazione`, Sara, `@barbara_wc` | sempre |
 | A1b ✅ | `d10_01b_bottone` | Primo piano: la mano di Barbara, unghie rosse lunghe, al colletto di Sara; due dita sbottonano il primo bottone, un'unghia le sfiora la clavicola; Sara immobile, labbra socchiuse | A1, Sara, `@barbara_wc` | sempre (aggiunta 21/11) |
 | A1c ✅ | `d10_01c_sara_bottone` | Primo piano di Sara alla scrivania: la sua mano si ferma al colletto aperto e lei accenna un sorriso | `d10_02_oroscopi_aperto` | scelta «Leave it open. All day.» |
-| A2 ✅ | `d10_02_oroscopi` | Pomeriggio: Sara alla scrivania, mento sulla mano, scrive gli oroscopi con un sorriso mezzo colpevole e mezzo divertito | `redazione`, Sara | sempre |
-| A2 ✅ | `d10_02_oroscopi_aperto` | Come A2, ma la camicetta aperta sul seno (bottone lasciato aperto) | — | se `ep1_d10_bottone_aperto` (fatta 21/11) |
-| B1 ✅ | `d10_03_jessica_libri` | Pausa pranzo, redazione semivuota: Jessica in ginocchio accanto a uno scatolone butta dentro vecchi libri; in cima un grosso romanzo russo consumato; Sara in piedi che la guarda | `redazione`, Sara, `@jessica_wc` | sempre |
+| B1 ✅ | `d10_03_jessica_libri` | Jessica in ginocchio accanto allo scatolone dei libri, Sara in piedi che la guarda | `redazione`, Sara, `@jessica_wc` | Alle 13:10 se Sara ha richiuso il colletto |
 | B1 ✅ | `d10_03_jessica_libri_aperto` | Come B1, Sara con la camicetta aperta (bottone lasciato aperto) | — | se `ep1_d10_bottone_aperto` (fatta 21/11) |
 | B2 ✅ | `d10_04_note_margine` | Primo piano: il vecchio romanzo aperto tra le mani di Sara, i margini pieni di piccole note a matita | B1 | solo se Sara «lascia perdere» |
-| C1 ✅ | `d10_05_cena` | La cucina la sera: Sara e Josh al tavolino con due piatti di pasta, lui proteso verso di lei con un sorriso curioso e canzonatorio, lei che ride | `casa_cucina`, Sara, Josh | sempre |
+| A2 ✅ | `d10_02_oroscopi` | Sara alla scrivania, mento sulla mano, scrive gli oroscopi | `redazione`, Sara | Alle 14:05 se ha richiuso il colletto |
+| A2 ✅ | `d10_02_oroscopi_aperto` | Come A2 con il bottone aperto | — | Alle 14:05 se `ep1_d10_bottone_aperto` |
+| C0 | `d8_rientro_citofono` | Pianerottolo, luce sotto la porta marrone | Giorno 8 | Alle 19:30, due squilli di Sara |
+| C1 ✅ | `d10_05_cena` | Sara e Josh al tavolino con due piatti di pasta, lui proteso verso di lei con un sorriso curioso e canzonatorio, lei che ride | `casa_cucina`, Sara, Josh | Sempre. Se il bottone era chiuso Sara lo apre entrando a casa. |
 | C2 ✅ | `d10_06_letto_muro` | La camera al buio: Josh addormentato su un fianco, Sara sveglia sulla schiena, occhi aperti, guarda il muro accanto al letto | `casa_camera_mattina` (di notte), Sara, Josh | sempre |
 
 **A1 — `d10_01_barbara_cartella`**

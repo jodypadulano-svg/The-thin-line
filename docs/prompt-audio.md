@@ -31,6 +31,7 @@ Bozza di lavoro | 17 novembre 2026 · Musica generata con **Mureka** (piano con 
 | `locale` | Il locale «The Lantern» il sabato sera, con Simon (giorno 6) | ✅ |
 | `daniel_villa` | La festa nella villa di Daniel: sexy, lussuosa (giorno 13) | ✅ |
 | `daniel_seduzione` | Daniel e Sara soli: la terrazza e la cerniera (giorno 13). **Canzone con voce femminile** | ✅ |
+| `d13_11_cerniera.webm` | G13, filmato muto dopo il sì di Sara. La canzone prosegue nella versione a clic, anche scegliendo «Skip the scene». Nel videoclip la musica si ferma durante il menu e riprende dopo la scelta. | ✅ |
 | `daniel_notte` | Il messaggio di Daniel all'1:12, chiusura dell'Episodio 1 (giorno 13) | ✅ |
 | `chiusura_ep1` | Il montaggio dopo i titoli: un ritratto per ogni strada (giorno 13). **Canzone con voce femminile** | ✅ |
 | `darius_caffe` | Giorno 14, caffè con Darius. Entra quando Darius si ricorda della porta del romanzo di Sara. | ✅ |
@@ -381,7 +382,9 @@ Note (proposta): i due si guardano **solo** (nessun contatto fisico, nessun baci
 | `chiavi_ciotola` | G5, Sara prende le chiavi dalla ciotola | *A bunch of house keys picked up from a ceramic bowl on a wooden cabinet, a short jingle, quiet hallway.* |
 | `accendino` | G4, il fumo fuori dal bar | *A lighter flicked twice outdoors at night, the second time it catches, a soft first inhale.* |
 | `citofono` | G7, arriva Darius | *Old apartment intercom buzzer pressed twice, then once more for a long time, heard from inside the flat.* |
-| `citofono_sara` | G8, Sara rientra da sola | Due squilli brevi ricavati dal primo squillo di `citofono`, separati da 0,23 secondi. |
+| `citofono_sara` | G8 e G10, Sara rientra da sola | Due squilli brevi ricavati dal primo squillo di `citofono`, separati da 0,23 secondi. |
+| `chiamata_uscita` | G9, Sara chiama Josh dal pianerottolo | Cinque squilli a 425 Hz, ciascuno di 0,76 secondi. Se si avanza prima, il suono si interrompe alla risposta. |
+| `bussare` | G11, Josh bussa alla porta verde di Howard | Due colpi sintetici ravvicinati sul legno, 0,6 secondi. La serratura si sente solo alla porta di casa. |
 | `dadi` | G24, Josh esce | *Dadi da gioco in un sacchetto di stoffa, lo zaino chiuso con la zip.* ✅ |
 | `jukebox` | Jacob #1 | *Moneta in un vecchio jukebox, il braccio meccanico, il disco che cade, crepitio della puntina.* ✅ |
 | `applausi_jazz` | G24, fine della canzone | *Applauso caldo di una trentina di persone in un piccolo club.* ✅ |

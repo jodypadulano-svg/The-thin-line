@@ -1,0 +1,6 @@
+{"phenotype":{"gender":0.0,"age":0.5,"muscle":0.4,"weight":0.45,"proportions":1.0,"height":0.4,"cupsize":1.0,"firmness":0.8},
+ "targets":{"measure-waist-circ-decr":0.3,"buttocks-volume-incr":0.7,"measure-hips-circ-incr":0.2,"measure-thigh-circ-decr":0.15,"breast-volume-vert-up":0.4,"measure-bust-circ-incr":0.4,
+            "measure-shoulder-dist-decr":0.25,"upperlegs-height-incr":0.5,"lowerlegs-height-incr":0.4,"measure-napetowaist-dist-decr":0.4,
+            "head-scale-vert-incr":0.2,"head-scale-horiz-incr":0.15,"head-oval":0.5},
+ "hair":"culturalibre_hair_01/culturalibre_hair_01.mhclo",
+ "clothes":["female_casualsuit01/female_casualsuit01.mhclo","toigo_stiletto_booties/toigo_stiletto_booties.mhclo"]}

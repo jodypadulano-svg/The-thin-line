@@ -1,6 +1,6 @@
 # Chat di Josh — giorni 1–31
 
-**Approvata da Jody il 10/12/2026**, da applicare nel codice. Non interattiva, uguale per tutti, visibile dal giorno 14. S = Sara, J = Josh (`[nome_compagno]`). «Già nel gioco» = messaggio esistente, da mostrare qui com'è.
+**Approvata da Jody il 10/12/2026**. Storico di sola lettura visibile dal giorno 14. Le varianti seguono le scelte già fatte. S = Sara, J = Josh (`[nome_compagno]`). «Già nel gioco» = messaggio esistente, da mostrare qui com'è.
 
 | Giorno | Chat |
 |---|---|
@@ -12,11 +12,16 @@
 | 6 sab | 9:15 S: Gone shopping. You were diagonal. I didn't want to disturb the geometry. · 10:31 J: I'm awake. Is there bread? · 10:32 S: In the kitchen. Save me the crusty end. |
 | 7 dom | — |
 | 8 lun | J: Daniel smiled at me in the lift. Should I be worried? · S: Check your pockets. |
-| 9 mar | J: Bad news. Daniel's put me on until nine… (già nel gioco, con la risposta del giocatore) |
+| 9 mar | 15:20 J: Bad news. Daniel's put me on until nine… · S risponde subito. Se affettuosa, J invia ❤ e la foto del panino alle 15:20. Se irritata, J risponde alle 15:40. · 18:00 S: I'm next door at Howard's. He's making coffee. I'll wait here till you get home. |
 | 10 mer | S: Any news of my keys? · J: Your doorman is investigating. |
-| 11 gio | J: Daniel strikes again. An hour late, maybe more… (già nel gioco) |
-| 12 ven | J: Daniel wants the big contract signed before his party tomorrow… (già nel gioco) |
-| 13 sab | S: Joanie's put me in six dresses. · J: Did you get one? · S: I got one. You'll see. |
+| 11 gio | 18:20 J: Daniel strikes again. An hour late, maybe more. Sorry sorry sorry. Your doorman owes you. |
+| 11 gio, solo visita | 18:50 S: Howard found my keys!! Behind the post boxes of all places. Having a coffee next door. |
+| 11 gio, visita col Complesso, al posto della precedente | 18:50 S: I'm at Howard's for coffee. He found my keys!! They were behind the post boxes. See you in a bit. |
+| 11 gio, solo uscita anticipata | 18:51 S: Back home now. I got to use my own key ❤ |
+| 12 ven, Josh per primo | 8:46 S: foto con «Page 7. Look who's in the paper.» (pagina 11 per il parcheggio). J: OH MY GOD · I'm in a meeting. I'm reading it under the table. I'm going to cry in front of the sales team. · I'm so proud of you I could burst. Printing it. Putting it on my monitor. Everybody is going to see it. |
+| 12 ven, Joanie per prima | 8:48 S: foto senza didascalia. 8:51 J: AMAZING. Printing it. So proud of you. |
+| 12 ven, sempre | 18:30 J: Daniel wants the big contract signed before his party tomorrow. Eight o'clock. Then I'm ALL yours, Miss Front Page. |
+| 13 sab | 11:15 S: Joanie's put me in six dresses. · 11:16 J: Did you get one? · 11:17 S: I got one. You'll see. |
 | 14 dom | — |
 | 15 lun | S: Barbara's spread my article across the whole meeting table. I'm being very normal about it. · J: Are you? · S: No. |
 | 16 mar | S: If Joanie gets there before me tonight, hide the good wine. · J: Already hidden. She knows where. |

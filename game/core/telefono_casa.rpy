@@ -9,9 +9,63 @@ default casa_racconti = []             # racconti già fatti a Mum e Dad
 default casa_generici = {}             # chiave -> prossimo scambio generico
 default casa_scritti = []              # a chi Sara ha già scritto in questa sessione
 
+## Dettaglio del panino sulla scrivania, senza Sara o la redazione.
+image d9_panino_josh = Transform("images/cg/ep1/d2_03_pranzo_scrive.webp", crop=(1040, 747, 306, 175))
+## Solo la pagina fotografata, senza mostrare il telefono di Sara nella foto.
+image d12_foto_articolo = Transform("images/cg/ep1/d12_02_telefono.webp", crop=(0.737, 0.015, 0.26, 0.51))
+
 init -4 python:
 
     NOMI_CASA = {"mum": "Mum", "dad": "Dad"}
+
+    ## T-047: la scena e lo storico usano gli stessi testi.
+    D11_RITARDO_JOSH = "Daniel strikes again. An hour late, maybe more. Sorry sorry sorry. Your doorman owes you."
+    D11_CAFFE_SARA = "Howard found my keys!! Behind the post boxes of all places. Having a coffee next door."
+    D11_CAFFE_HOWARD = "I'm at Howard's for coffee. He found my keys!! They were behind the post boxes. See you in a bit."
+    D11_RIENTRO_SARA = "Back home now. I got to use my own key ❤"
+
+    ## T-049/050. Le risposte dipendono da chi riceve la foto per primo.
+    D12_JOSH_PRIMO = ("OH MY GOD",
+                      "I'm in a meeting. I'm reading it under the table. I'm going to cry in front of the sales team.",
+                      "I'm so proud of you I could burst. Printing it. Putting it on my monitor. Everybody is going to see it.")
+    D12_JOSH_SECONDO = "AMAZING. Printing it. So proud of you."
+    D12_VOCALE_JOANIE = ("WHO'S LAUGHING? WHO IS LAUGHING? I'm buying ten copies. I'm buying the newsagent. I'm framing it in my bathroom!",
+                         "My best friend is a JOURNALIST. A real one. With a NAME.")
+    D12_RITARDO_JOSH = "Daniel wants the big contract signed before his party tomorrow. Eight o'clock. Then I'm ALL yours, Miss Front Page."
+
+    def d12_didascalia_articolo():
+        pagina = "7" if fatto("ep1_d3_proposta_cinema") else "11"
+        testo = "Look who's in the paper." if fatto("ep1_d12_primo_josh") else "Don't laugh."
+        return "Page {}. {}".format(pagina, testo)
+
+    def _d12_articolo(chi):
+        josh_primo = fatto("ep1_d12_primo_josh")
+        if not josh_primo and not fatto("ep1_d12_prima_joanie"):
+            return []
+        primo = josh_primo if chi == "josh" else not josh_primo
+        minuto = 526 if primo else (528 if chi == "josh" else 527)
+        foto = ("sara", d12_didascalia_articolo() if primo else "", "d12_foto_articolo", minuto, 12)
+        if chi == "josh":
+            if primo:
+                return [foto] + [("josh", testo, None, minuto, 12) for testo in D12_JOSH_PRIMO]
+            return [foto, ("josh", D12_JOSH_SECONDO, None, 531, 12)]
+        if primo:
+            return [foto, ("amica", "Voice message · " + " ".join(D12_VOCALE_JOANIE), None, minuto, 12)]
+        return [foto, ("amica", "!!!!!!!!!!!", None, minuto, 12),
+                ("amica", "Voice message · (mostly screaming)", None, minuto, 12)]
+
+    def d12_archivia_joanie():
+        """Stessa operazione dopo la scena e nei vecchi salvataggi, senza punti chat."""
+        nuovi = _d12_articolo("amica")
+        if not nuovi:
+            return
+        log = store.chat_log.setdefault("amica", [])
+        if any(len(m) >= 5 and m[4] == 12 and m[2] == "d12_foto_articolo" for m in log):
+            return
+        i = next((i for i, m in enumerate(log) if len(m) >= 5 and m[4] is not None and m[4] > 12), len(log))
+        log[i:i] = nuovi
+
+    config.after_load_callbacks.append(d12_archivia_joanie)
 
     ## Un minuto iniziale (+1 per riga) oppure gli orari espliciti dello scambio.
     ## giorno -> (orario, [(chi, testo[, immagine])])
@@ -32,9 +86,9 @@ init -4 python:
         8: (785, [("josh", "Daniel smiled at me in the lift. Should I be worried?"), ("sara", "Check your pockets.")]),
         9: (920, [("josh", "Bad news. Daniel's put me on until nine. Maybe later. Don't wait up for dinner, I'll grab something. Sorry sorry sorry.")]),
         10: (785, [("sara", "Any news of my keys?"), ("josh", "Your doorman is investigating.")]),
-        11: (1095, [("josh", "Daniel strikes again. An hour late, maybe more. Sorry sorry sorry. Your doorman owes you.")]),
-        12: (1105, [("josh", "Daniel wants the big contract signed before his party tomorrow. Eight o'clock. Then I'm ALL yours, Miss Front Page.")]),
-        13: (900, [("sara", "Joanie's put me in six dresses."), ("josh", "Did you get one?"),
+        11: (1100, [("josh", D11_RITARDO_JOSH)]),
+        12: (1110, [("josh", D12_RITARDO_JOSH)]),
+        13: (675, [("sara", "Joanie's put me in six dresses."), ("josh", "Did you get one?"),
                    ("sara", "I got one. You'll see.")]),
         15: (785, [("sara", "Barbara's spread my article across the whole meeting table. I'm being very normal about it."),
                    ("josh", "Are you?"), ("sara", "No.")]),
@@ -68,12 +122,36 @@ init -4 python:
                    ("josh", "That's the saddest thing you've ever sent me.")]),
     }
 
-    ## Giorno 9: la risposta data dal giocatore (assente nei salvataggi precedenti al 10/12).
+    ## Giorno 9: Sara risponde subito. Josh risponde subito o dopo venti minuti.
+    ## Il messaggio delle 18 è comune anche ai vecchi salvataggi privi della scelta.
+    D9_MESSAGGIO_HOWARD = "I'm next door at Howard's. He's making coffee. I'll wait here till you get home."
     JOSH_JOURNAL_D9 = {
-        "dolce": [("sara", "Poor love. I'll keep the bed warm. Eat something that isn't from a machine."), ("josh", "❤")],
-        "irritata": [("sara", "Again? It's the second time this month. Does Daniel know you have a life?"),
-                     ("josh", "I know. I'm sorry. It's not up to me.")],
+        "dolce": [("sara", "Poor love. I'll keep the bed warm. Eat something that isn't from a machine.", None, 920, 9),
+                  ("josh", "❤", "d9_panino_josh", 920, 9)],
+        "irritata": [("sara", "Again? It's the second time this month. Does Daniel know you have a life?", None, 920, 9),
+                     ("josh", "I know. I'm sorry. It's not up to me.", None, 940, 9)],
     }
+
+    def _martedi_josh(scelta):
+        ora, righe = JOSH_JOURNAL[9]
+        primo = righe[0] + (None, ora, 9)
+        ultimo = ("sara", D9_MESSAGGIO_HOWARD, None, 18 * 60, 9)
+        return [primo] + JOSH_JOURNAL_D9.get(scelta, []) + [ultimo]
+
+    def d9_ora_joanie():
+        """La foto arriva cinque minuti dopo la risposta di Josh."""
+        scambio = JOSH_JOURNAL_D9.get(fatto("ep1_d9_risposta_josh"))
+        return (scambio[-1][3] if scambio else JOSH_JOURNAL[9][0]) + 5
+
+    def _aggiorna_ora_joanie_d9():
+        if fatto("ep1_d9_risposta_josh") not in JOSH_JOURNAL_D9:
+            return
+        log = store.chat_log.get("amica", [])
+        for i, m in enumerate(log):
+            if len(m) == 5 and m[4] == 9 and m[3] is None:
+                log[i] = m[:3] + (d9_ora_joanie(), 9)
+
+    config.after_load_callbacks.append(_aggiorna_ora_joanie_d9)
 
     ## I messaggi di trama dei vecchi salvataggi non hanno il giorno: sono del 4, salvo questi del 18.
     _JOSH_D18 = ("I'm having lunch with Daniel", "Daniel? Ok. Sure.", "That's good, actually.",
@@ -85,17 +163,25 @@ init -4 python:
         return 18 if m[1].startswith(_JOSH_D18) else 4
 
     def _messaggi_journal_josh(g):
-        orario, righe = JOSH_JOURNAL[g]
         if g == 9:
-            righe = righe + JOSH_JOURNAL_D9.get(fatto("ep1_d9_risposta_josh"), [])
+            return _martedi_josh(fatto("ep1_d9_risposta_josh"))
+        orario, righe = JOSH_JOURNAL[g]
         messaggi = []
         for i, r in enumerate(righe):
             minuto = orario[i] if isinstance(orario, tuple) else orario + i
             messaggi.append((r[0], r[1], r[2] if len(r) > 2 else None, minuto, g))
+        if g == 12:
+            return _d12_articolo("josh") + messaggi
+        if g == 11 and fatto("ep1_d11_visita"):
+            ## Conta quello che è successo giovedì, anche se il Complesso cambia.
+            testo = D11_CAFFE_HOWARD if fatto("ep1_d11_pantofole") else D11_CAFFE_SARA
+            messaggi.append(("sara", testo, None, 1130, 11))
+            if fatto("ep1_d11_uscita_anticipata"):
+                messaggi.append(("sara", D11_RIENTRO_SARA, None, 1131, 11))
         return messaggi
 
     def _aggiorna_storico_josh():
-        """T-040, T-041, T-043 e T-044: corregge solo le versioni precedenti del journal."""
+        """Corregge solo gli scambi riconosciuti delle versioni precedenti del journal."""
         log = store.chat_log.get("josh", [])
         risposte = {
             (2, "josh", "We don't have plants."): 1,
@@ -126,12 +212,48 @@ init -4 python:
             if log[inizio:inizio + 3] == vecchi:
                 log[inizio:inizio + 3] = nuovi
 
+        ## T-045: riconosciamo il vecchio scambio dalle righe effettivamente salvate.
+        ## Senza la risposta del giocatore non ricostruiamo una scelta arbitraria.
+        martedi = [i for i, m in enumerate(log) if _giorno_messaggio_josh(m) == 9]
+        if len(martedi) in (1, 3):
+            inizio = martedi[0]
+            fine = martedi[-1] + 1
+            for scelta in (None, "dolce", "irritata"):
+                nuovi = _martedi_josh(scelta)
+                vecchi = [m[:2] + (None, 920 + i, 9) for i, m in enumerate(nuovi[:-1])]
+                if log[inizio:fine] == vecchi:
+                    log[inizio:fine] = nuovi
+                    break
+
+        ## Il vecchio giovedì conteneva solo il ritardo delle 18:15.
+        giovedi = [i for i, m in enumerate(log) if _giorno_messaggio_josh(m) == 11]
+        if len(giovedi) == 1:
+            i = giovedi[0]
+            if log[i] == ("josh", D11_RITARDO_JOSH, None, 1095, 11):
+                log[i:i + 1] = _messaggi_journal_josh(11)
+
+        articolo = [i for i, m in enumerate(log) if _giorno_messaggio_josh(m) == 12]
+        if len(articolo) == 1:
+            i = articolo[0]
+            if log[i] == ("josh", D12_RITARDO_JOSH, None, 1105, 12):
+                log[i:i + 1] = _messaggi_journal_josh(12)
+
+        shopping = [i for i, m in enumerate(log) if _giorno_messaggio_josh(m) == 13]
+        if len(shopping) == 3:
+            i = shopping[0]
+            nuovi = _messaggi_journal_josh(13)
+            if log[i:i + 3] == [m[:3] + (900 + j, 13) for j, m in enumerate(nuovi)]:
+                log[i:i + 3] = nuovi
+
     config.after_load_callbacks.append(_aggiorna_storico_josh)
 
     def aggiorna_josh(fino):
         """Aggiunge al journal i giorni mancanti, in ordine con i messaggi di trama già scambiati."""
         if not store.telefono_libero:
             return
+        if fino >= 13 and 13 not in store.josh_journal_giorni:
+            ## Copre anche i vecchi salvataggi caricati durante il finale del 13.
+            _aggiorna_storico_festa_d13()
         nuovi = []
         for g in sorted(JOSH_JOURNAL):
             if g > fino or g in store.josh_journal_giorni:

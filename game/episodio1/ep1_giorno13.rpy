@@ -28,7 +28,7 @@
 ## Il vestito della festa cambia le immagini in cui si vede (come al giorno 3):
 ## base = il nero semplice; varianti _elegante e _audace.
 init python:
-    def cg13(descrizione, nome, varianti=("elegante", "audace")):
+    def cg13(descrizione, nome, varianti=("elegante", "audace"), crop=None):
         ## varianti: i vestiti che hanno un'immagine propria; gli altri usano la base.
         if fatto("ep1_d13_vestito_audace") and "audace" in varianti:
             v = "_audace"
@@ -36,7 +36,7 @@ init python:
             v = "_elegante"
         else:
             v = ""
-        cg(descrizione, "images/cg/ep1/%s%s.webp" % (nome, v))
+        cg(descrizione, "images/cg/ep1/%s%s.webp" % (nome, v), crop=crop)
 
 label ep1_d13:
     call nuovo_giorno(13, "Saturday")
@@ -57,8 +57,8 @@ label ep1_d13_shopping:
     $ musica("aperitivo")
     $ cg("A small, elegant boutique: Joanie holding three dresses up against Sara at once, grinning; Sara laughing, half-protesting, in front of a tall mirror", "images/cg/ep1/d13_01_boutique.webp")
     n "Joanie picks her up at ten on the dot, honks twice, and doesn't let her finish her coffee."
-    ## N-031: la cena aziendale si cita solo se il giorno 3 Sara ha messo il blu.
-    if fatto("ep1_d3_sobrio"):
+    ## Joanie ha indovinato il vestito della cena solo in enoteca.
+    if fatto("ep1_d3_sobrio") and fatto("ep1_d5_joanie"):
         ch "Villa of the year. Bosses, clients, money. You are not going in that navy thing from the company dinner."
     else:
         ch "Villa of the year. Bosses, clients, money. You are not going in that navy thing."
@@ -173,9 +173,12 @@ label ep1_d13_simon:
             $ interest("simon", 3, "Sara asks Simon to correct her, hands on.")
             $ corruption(1, "Sara likes his hands on her hips.")
             $ segna("ep1_d13_mani_simon")
-            $ cg("The gym: Sara at the bottom of a squat with an empty bar, Simon standing close behind her, his hands on her hips guiding her down; Sara's eyes half closed, a flush on her cheeks", "images/cg/ep1/d13_04_mani_simon.webp")
+            if fatto("ep1_d8_solo_voce"):
+                sp "On Monday I wanted him to talk me through it. He did, too. Didn't even blink."
+                sp "Today I want to feel where his hands would go."
             s "Show me. Hands on. I can't feel it otherwise."
             n "For a second he doesn't move. Then he steps in behind her and puts his hands on her hips. Big hands. Warm through the leggings."
+            $ cg("The gym: Sara at the bottom of a squat with an empty bar, Simon standing close behind her, his hands on her hips guiding her down; Sara's eyes half closed, a flush on her cheeks", "images/cg/ep1/d13_04_mani_simon.webp")
             si "Down. Slow. Back, not forward. Like you're sitting on something that isn't there."
             n "She goes down. His hands go with her, steady, sure. Then up."
             sp "Oh. Oh, I can feel it now."
@@ -250,7 +253,8 @@ label ep1_d13_festa:
 
     $ suono("telefono_vibra")
     n "Her phone, in her bag. Joanie, obviously."
-    ch "{i}Is he looking? Of course he's looking. Describe the hands. ALL the details.{/i}"
+    $ d13_archivia("amica", D13_MANI, 20 * 60 + 15)
+    ch "{i}[D13_MANI]{/i}"
     sp "The hands."
     n "She looks. She can't help it, now that Joanie's said it. Long fingers around the glass. A heavy watch. A hand that has never asked anybody for anything."
     sp "He's arrogant. Full stop."
@@ -277,7 +281,8 @@ label ep1_d13_festa:
     da "Gentlemen, [nome_compagno]. [nome_compagno] was on Harrow too. Weren't you, [nome_compagno]?"
     c "Yes. I... yes, the whole time."
     da "The whole time. Photocopies, mostly. Somebody has to love paper. Every team needs one."
-    n "The clients laugh. Somebody's wife laughs. [nome_compagno] laughs too, because he promised he would, and that's the worst part."
+    n "The clients laugh. Somebody's wife laughs. [nome_compagno] laughs too."
+    sp "«If Daniel says something, laugh. Please.» He was telling me what he does."
     $ cg("Sara weighs whether to answer Daniel in front of the clients", "images/cg/ep1/d13_sara_pensa_rispondere.webp")
     sp "Say something. Say something, Sara."
 
@@ -320,9 +325,16 @@ label ep1_d13_festa:
     $ musica("ristorante")
     $ cg("Daniel finds Sara by the bookshelves before introducing her to Magnus", "images/cg/ep1/d13_daniel_scaffali.webp")
     n "Half an hour later, Daniel finds her by the bookshelves, where she has gone to stop thinking."
-    da "There you are. Come. There's someone you should meet. [nome_compagno] tells me you write."
-    s "[nome_compagno] tells you...?"
-    da "He talks about you all the time. It's the only interesting thing he talks about. And I read your piece yesterday. «Not bad», I told him."
+    da "There you are. Come. There's someone you should meet. [nome_compagno] talks about your novel all the time."
+    s "At dinner you said he never talks about me."
+    da "And look how much I got him to tell me when I said that."
+    if fatto("ep1_d3_romanzo_daniel"):
+        da "And you told me about a door that wasn't there before."
+        sp "He remembers the door."
+    else:
+        da "Three chapters and a lot of coffee, wasn't it?"
+        sp "He remembers exactly how I tried to brush him off."
+    da "I read your piece yesterday. «Not bad», I told him."
     if fatto("ep1_d3_proposta_cinema"):
         da "It was better than «not bad». Ada and Walter. Row F. I'm not going to tell him that."
     else:
@@ -415,7 +427,7 @@ label ep1_d13_festa:
     n "He types, quick and sure. His phone buzzes once in his jacket. He hands hers back."
     da "There. Now we can reach each other. For the novel."
     $ da_numero("daniel")
-    n "Under «Daniel», on her screen, a missed call to a number she now has. And he has hers."
+    n "One outgoing call on her screen. «Daniel». Now she has his number. And he has hers."
     $ nota_sara("daniel", "He introduced me to a real publisher. He remembered I write. And he humiliated [nome_compagno] in front of everyone.")
     $ nota_sara("editore", "Magnus, a real publisher, wants my first fifty pages. «No more, no less.»")
     $ tappa("daniel", 2)
@@ -433,7 +445,8 @@ label ep1_d13_terrazza:
     with dissolve
     $ suono("telefono_vibra")
     n "Another message from Joanie."
-    ch "{i}Bathroom. Lipstick. Then walk past him slowly. SLOWLY. Not to do anything. Just to see his face.{/i}"
+    $ d13_archivia("amica", D13_ROSSETTO, 23 * 60 + 20)
+    ch "{i}[D13_ROSSETTO]{/i}"
     sp "Absolutely not."
     $ cg13("The villa's stone terrace at night, the lights of the town far below: Daniel leaning on the railing, turning his head as Sara steps out of the French windows, the party glowing behind her", "d13_10_terrazza")
     n "She goes out on the terrace instead, to breathe. The valley is black, with the lights of the town far below like spilled sugar."
@@ -446,7 +459,8 @@ label ep1_d13_terrazza:
                 call ep1_d13_videoclip
                 jump ep1_d13_terrazza_pranzo
             "Skip the scene.":
-                $ musica(None, dissolvenza=0)
+                ## Si passa alla versione a clic, sulla stessa canzone.
+                pass
     da "Escaping?"
     s "Breathing. It's allowed, I think. Even in your house."
     da "In my house almost everything is allowed. That's why people come."
@@ -456,7 +470,7 @@ label ep1_d13_terrazza:
     if fatto("ep1_d13_difende_josh"):
         da "You answered for him. Very sweet. Your voice shook."
     elif fatto("ep1_d13_sorride"):
-        da "And you smiled. Don't worry. I won't tell anyone. Least of all him."
+        da "And you smiled. Did you see the way he looked at you?"
     else:
         da "And you said nothing. I watched you say nothing. It was the most honest thing anyone said all night."
     sp "He's arrogant. Full stop."
@@ -478,6 +492,7 @@ label ep1_d13_terrazza:
     n "When she turns to go back in, the jacket slides a little off one shoulder. And she feels it: cool air, low on her back."
     sp "The zip. It's slipped. How long has it been open?"
     n "Daniel has already noticed. Of course he has. He's standing right behind her."
+    $ cg("Daniel on the terrace, waiting for Sara's answer", VC_PP_DANIEL)
     da "Don't move."
     da "Allow me."
 
@@ -489,14 +504,7 @@ label ep1_d13_terrazza:
             $ segna("ep1_d13_cerniera")
             call ep1_d13_cerniera
         "«I can do it myself.»":
-            $ segna("ep1_d13_cerniera_da_sola")
-            s "I can do it myself."
-            n "She reaches behind her back. Her fingers can't find the tab. She tries again. It goes up, crooked, in little jerks."
-            n "Daniel watches her do it, without helping, without moving. Smiling, as if he were watching a clock that he knows will strike."
-            da "Of course you can."
-            da "Next time, then."
-            sp "There won't be a next time."
-            sp "...He didn't even argue. Why didn't he argue?"
+            call ep1_d13_chiude_sara
 
     ## Porta 1: il segreto (Jody, 21/11).
 label ep1_d13_terrazza_pranzo:
@@ -540,6 +548,21 @@ label ep1_d13_terrazza_pranzo:
 
 ## --- La cerniera: il primo piano di Sara (Jody, 21/11) -----------------------------------
 
+label ep1_d13_chiude_sara:
+    $ segna("ep1_d13_cerniera_da_sola")
+    ## Il primo piano esclude il corsetto e vale per tutti e tre i vestiti.
+    $ cg("Sara decides to close the zip herself", VC_PP_SARA, crop=(0.355, 0.002, 0.572, 0.572))
+    s "I can do it myself."
+    n "She reaches behind her back. Her fingers can't find the tab. She tries again. It goes up, crooked, in little jerks."
+    $ cg("Daniel watches from a distance", VC_PP_DANIEL)
+    n "Daniel watches her do it, without helping, without moving. Smiling, as if he were watching a clock that he knows will strike."
+    da "Of course you can."
+    da "Next time, then."
+    sp "There won't be a next time."
+    sp "...He didn't even argue. Why didn't he argue?"
+    return
+
+
 label ep1_d13_cerniera:
     ## Regia (Jody): lui chiude la cerniera piano e le parla all'orecchio; noi vediamo
     ## il primo piano di Sara, eccitatissima. In cima, un bacio leggero sull'orecchio
@@ -560,7 +583,7 @@ label ep1_d13_cerniera:
     n "The zip reaches the top. His fingers rest there, at the nape of her neck, for a moment that lasts much longer than a moment."
     ## Il video (Jody, 22/11): il momento della cerniera fino al collo inclinato. Senza audio,
     ## così continua la canzone. Se il file manca, si va avanti con le CG.
-    $ filmato("images/video/ep1/d13_11_cerniera.webm")
+    $ filmato("images/video/ep1/d13_11_cerniera.webm", stop_music=False)
     n "Then he bends his head, and kisses her. Only her ear. A light, dry, almost polite kiss, just below the lobe."
 label ep1_d13_cerniera_collo:
     $ cg("Close-up of Sara at the moment of the kiss on the ear: her head tilting to the side, offering her neck, eyes closed, lips parted, a helpless, blissful expression", "images/cg/ep1/d13_11b_collo.webp")
@@ -607,7 +630,7 @@ label ep1_d13_ritorno:
     $ vai("camera", "The bedroom — 12:55 a.m.")
     $ musica("notte")
     $ cg13("The bedroom at night by the bedside lamp: Sara sitting on the edge of the bed in her party dress, turning a cream business card over in her fingers; Josh behind her, already under the covers, facing the wall", "d13_14_biglietto_letto")
-    n "At home [nome_compagno] undresses without turning on the light. Sara sits on the edge of the bed with Magnus's card in her hand."
+    n "By the time Sara sits on the edge of the bed, [nome_compagno] is under the covers, facing the wall. She turns Magnus's card over in the light of the bedside lamp."
     n "{i}Fifty pages. No more, no less.{/i}"
     c "You still up?"
 
@@ -617,11 +640,12 @@ label ep1_d13_ritorno:
             $ interest("josh", 2, "Sara shares her dream with [nome_compagno].")
             $ segna("ep1_d13_detto_josh")
             s "At the party I met a publisher. A real one. He wants to read my novel. Fifty pages."
-            n "[nome_compagno] turns over. In the dark she can't see his face, but she hears it change."
+            $ cg13("Sara and the card in the lamplight", "d13_14_biglietto_letto", crop=(0.49, 0.018, 0.50, 0.50))
+            n "[nome_compagno] turns over. His eyes go straight to the card, then up to her face."
             c "What? Sara, that's... that's amazing. I told you. Didn't I tell you?"
             c "...Daniel introduced you?"
             s "Yes. I know. I didn't expect it either."
-            n "He's quiet for a moment too long. Then he finds her hand under the covers and squeezes it."
+            n "He's quiet for a moment too long. Then he reaches out from under the covers and squeezes her free hand."
             c "Then I owe him one. Great. Just great."
         "Keep the card to herself, for now.":
             $ corruption(2, "Sara keeps a gift from Daniel's world to herself.")
@@ -652,6 +676,7 @@ label ep1_d13_notte:
     n "Sara can't sleep. [nome_compagno] is breathing slowly beside her, turned towards the wall."
     $ suono("telefono_vibra")
     n "The phone vibrates in her hand. Joanie."
+    $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D13_ORA_NOTTE)
     $ chat_aperta = "amica"
     show screen telefono_chat("amica")
     $ msg("amica", "REPORT. NOW.")
@@ -682,14 +707,9 @@ label ep1_d13_notte:
     $ suono("telefono_vibra")
     $ musica("daniel_notte")    ## il messaggio dell'1:12 (Jody, 21/11)
     n "Then a new message appears. A number saved a few hours ago."
-    if fatto("ep1_d13_cerniera") and fatto("ep1_d13_pranzo_forse"):
-        n "{i}Daniel: «You tilted your head. And you said maybe. Both of those were yes, Sara.»{/i}"
-    elif fatto("ep1_d13_cerniera"):
-        n "{i}Daniel: «I can still feel the zip under my fingers. Can you?»{/i}"
-    elif fatto("ep1_d13_pranzo_forse"):
-        n "{i}Daniel: «Fifty pages for him. One lunch for me. That's a fair price, isn't it?»{/i}"
-    else:
-        n "{i}Daniel: «You closed it yourself. Brave girl. Goodnight, Sara.»{/i}"
+    $ _d13_sms_daniel = d13_testo_daniel()
+    $ d13_archivia("daniel", _d13_sms_daniel, D13_ORA_NOTTE)
+    n "{i}Daniel: «[_d13_sms_daniel]»{/i}"
     sp "Daniel."
     sp "It's one in the morning. [nome_compagno] is right here."
     n "Her thumb hangs over the screen. She doesn't write anything. She doesn't put the phone down either."
@@ -972,7 +992,7 @@ label ep1_d13_videoclip:
     if fatto("ep1_d13_difende_josh"):
         $ vc_a(25); vc_riga("Daniel", "You answered for him. Your voice shook.", VC_DANIEL)
     elif fatto("ep1_d13_sorride"):
-        $ vc_a(25); vc_riga("Daniel", "And you smiled. I won't tell him.", VC_DANIEL)
+        $ vc_a(25); vc_riga("Daniel", "And you smiled. Did you see the way he looked at you?", VC_DANIEL)
     else:
         $ vc_a(25); vc_riga("Daniel", "And you said nothing. The most honest thing anyone said all night.", VC_DANIEL)
     $ vc_a(31); vc_riga("Daniel", "And you wore {i}that{/i}. For whom, Sara?", VC_DANIEL)
@@ -996,10 +1016,10 @@ label ep1_d13_videoclip:
     else:
         $ vc_a(113); vc_riga("Daniel", "«Concrete doesn't care. But it waits.» You've been waiting a long time too.", VC_DANIEL)
     ## Ritornello 2 (2:00): video C, le mani sui fianchi.
-    $ vc_a(120); vc_video("images/video/ep1/d13_vc_fianchi.webm", "images/cg/ep1/d13_11_cerniera.webp")
-    $ vc_a(135); vc_quadro("images/cg/ep1/d13_11_cerniera.webp"); vc_riga("Daniel", "Your zip.", VC_DANIEL)
+    $ vc_a(120); vc_video("images/video/ep1/d13_vc_fianchi.webm", VC_PP_SARA)
+    $ vc_a(135); vc_quadro(VC_PP_DANIEL); vc_riga("Daniel", "Your zip.", VC_DANIEL)
     $ vc_a(140); vc_riga("Daniel", "Don't move.", VC_DANIEL)
-    $ vc_a(144); vc_riga("Daniel", "Allow me.", VC_DANIEL)
+    $ vc_a(144); vc_quadro(VC_PP_SARA); vc_riga("Daniel", "Allow me.", VC_DANIEL)
     $ vc_a(149); vc_via(); vc_pausa(True)
 
     ## La scelta (la canzone si ferma e riparte dopo).
@@ -1015,13 +1035,6 @@ label ep1_d13_videoclip:
             $ vc_a(163)
             call ep1_d13_cerniera_collo
         "«I can do it myself.»":
-            $ segna("ep1_d13_cerniera_da_sola")
             $ vc_pausa(False)
-            s "I can do it myself."
-            n "She reaches behind her back. Her fingers can't find the tab. She tries again. It goes up, crooked, in little jerks."
-            n "Daniel watches her do it, without helping, without moving. Smiling, as if he were watching a clock that he knows will strike."
-            da "Of course you can."
-            da "Next time, then."
-            sp "There won't be a next time."
-            sp "...He didn't even argue. Why didn't he argue?"
+            call ep1_d13_chiude_sara
     return

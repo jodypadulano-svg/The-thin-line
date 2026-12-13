@@ -1,6 +1,6 @@
 # The Thin Line — Inquadrature del giorno 11
 
-Bozza di lavoro | 21 novembre 2026 · Testo del giorno 11 in `game/episodio1/ep1_giorno11.rpy` (da rivedere con Jody). Stesse regole dei giorni precedenti. Formato **16:9, 2K**, stesso stile. ✅ = fatta.
+Revisione del 13 dicembre 2026 · Testo del giorno 11 in `game/episodio1/ep1_giorno11.rpy`. Stesse regole dei giorni precedenti. Formato **16:9, 2K**, stesso stile. ✅ = fatta.
 
 **Character:** `@sara_wc`, `@josh_wc`, `@roberta_wc` (o `riferimenti/attori/roberta_acquerello_riferimento.webp`). **Howard:** `@howard_wc` se c'è, altrimenti allega `d9_04_howard_porta` e `d9_06_caffe`.
 **Per il viso di Sara** allega sempre `riferimenti/attori/sara_acquerello_riferimento.webp` e `d10_02_oroscopi` (castana mossa, corretta), **mai** una Sara recente non controllata. Frase dei capelli: *shoulder-length darker chestnut-brown wavy hair with only faint copper highlights, no orange, not red, centre parting, no bangs, freckles*. **Seno:** solo *same bust size as in the reference images*.
@@ -15,7 +15,9 @@ Bozza di lavoro | 21 novembre 2026 · Testo del giorno 11 in `game/episodio1/ep1
 Blocco di stile (in fondo a ogni prompt):
 `Visible pencil sketch lines, soft watercolor washes with gentle color bleeding, textured paper grain. No readable text, no logos, no signature. Same art style as the reference images. Clearly a hand-painted illustration, not photorealistic. Wide 16:9 composition.`
 
-Totale: **12 immagini** (la variante con le pantofole è stata tolta il 21/11: nella B3 i piedi di Sara sono nascosti dalla ringhiera), nessun luogo nuovo (redazione, pianerottolo, casa di Howard).
+Alle 13 si passa alla cucina o alla piazza. Dopo B2 o B2b si torna al viso di Howard in B1, escludendo le chiavi. Prima di B1 e quando Josh bussa si vede la porta verde chiusa da `d8_rientro_citofono`. B3 compare solo dopo l'apertura, a figura intera sul pianerottolo se Sara esce dalla visita e stretta sui tre volti se ha già lasciato il cappotto a casa. La ringhiera nasconde i piedi.
+
+Al rientro `d11_chiavi_ritrovate_ciotola` mostra le chiavi a casa. Se Sara porta le pantofole si vede `d11_sara_pantofole_rosa`. Se ha aperto almeno un bottone segue `d11_camicetta_specchio`, anche con le pantofole. Dopo il rifiuto `d11_howard_tazze_credenza` mostra le tazze inutilizzate. Dopo la visita compare nel retroscena prima di C1.
 
 ---
 
@@ -31,7 +33,7 @@ Totale: **12 immagini** (la variante con le pantofole è stata tolta il 21/11: n
 | B4 ✅ | `d11_08_tazze_nuove` | Il soggiorno di Howard un po' più in ordine: giornali impilati in un angolo, due tazze bianche nuove sul tavolo; Howard versa il caffè, Sara sul divano senza cappotto | `casa_howard`, `d9_06_caffe`, Sara | se accetta il caffè (step 2) |
 | B5 ✅ | `d11_09_sguardo` | Sul divano: Howard parla e la guarda sul petto invece che in faccia; Sara, tazza in mano, se ne accorge | B4 | se ha capito (abbraccio) e resta per il secondo caffè |
 | B5a ✅ | `d11_09a_un_bottone` | Come B5, un solo bottone aperto: il colletto e appena l'inizio della scollatura; lei mezzo sorriso imbarazzato, lui fermo a metà gesto | modifica di B5 | quando Sara ha aperto un bottone (fatta 21/11) |
-| B5b ✅ | `d11_09b_sguardo` | Howard versa il caffè, gli occhi fermi sul colletto aperto di Sara; lei regge lo sguardo, guance rosa, piccolo sorriso | B4 | secondo sguardo |
+| B5b ✅ | `d11_09b_sguardo` | Howard versa il caffè, gli occhi fermi sul colletto aperto di Sara, lei regge lo sguardo, guance rosa, piccolo sorriso | B4 | solo al secondo bottone aperto |
 | C1 ✅ | `d11_07_copia` | Retroscena: il comodino di Howard di notte sotto una lampada gialla; una sola chiave nuova di ottone su un pezzetto di pizzo rosa; il cassetto socchiuso | `casa_howard` | retroscena (sempre) |
 
 **A1 — `d11_01_roberta_invito`**

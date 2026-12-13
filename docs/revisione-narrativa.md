@@ -498,6 +498,7 @@ Ogni nuova voce avrà un identificativo stabile, classificazione (contraddizione
 ### N-077 — Giorni 10–11: Sara del Toro (vademecum A1)
 - **Evidenze:** Sara è nata l'11 novembre, quindi è dello Scorpione; la revisione del 21/11 (Toro) precede il vademecum.
 - **Stato:** sistemata. Oroscopo e battuta di Roberta passano a «Scorpio»; il testo della previsione resta.
+- **13/12:** allineati anche la scheda di Sara e i riferimenti a Madame Celeste nel registro. Resta invariata la simbologia dei percorsi.
 
 ### N-078 — Giorno 11: Howard «sixty-three» (vademecum O1)
 - **Stato:** sistemata. «sixty-four» in entrambi i rami.
@@ -627,8 +628,8 @@ Ogni nuova voce avrà un identificativo stabile, classificazione (contraddizione
 
 ## Percorso di Howard (01/12/2026)
 
-### N-110 — Scheda di Howard: 63 anni (vademecum O1)
-- **Stato:** segnalata. Il gioco usa già 64 anni; aggiunta una nota nella scheda, da allineare con Jody.
+### N-110 — Età di Howard (vademecum O1)
+- **Stato:** sistemata il 13/12. Scheda e registro allineati ai 64 anni già indicati da O1 e dal dialogo del giorno 9.
 
 ### N-111 — «Josh» scritto a mano in notifiche, retroscena e anteprime
 - **Evidenze:** trovate da tools/controlli_coerenza.py: 14 stringhe visibili al giocatore (motivi dei punteggi ai giorni 18, 21, 22; retroscena di Howard al giorno 12; due anteprime dell'episodio 2 al giorno 13).
@@ -764,3 +765,170 @@ Ogni nuova voce avrà un identificativo stabile, classificazione (contraddizione
 
 ### N-150 — Età di Darius
 - **Stato:** allineati I1, scheda e prompt ai 27 anni confermati da Jody. Il ricordo di Josh e Darius a sedici anni è coerente e rimane invariato.
+
+## Giorno 8 (13/12/2026)
+
+### N-151 — Diario di Simon
+- **Stato:** sistemata. La tappa 3 descrive la scheda e la prima volta da sola anche se Sara non salva il numero.
+
+### N-152 — Cappotto e cambio
+- **Stato:** sistemata. Saluto alle 18, poi spogliatoio in entrambi i rami. Primo esercizio alle 18:05.
+
+### N-153 — Lo sguardo di Josh
+- **Stato:** sistemata. Se Sara gli racconta di Simon e al locale aveva riso con lui, Josh guarda il piatto durante la cena oppure il portatile sul divano.
+
+### N-154 — La correzione della spalla
+- **Stato:** sistemata. Il pensiero a casa distingue istruzioni a voce, correzione semplice e seconda spalla. La variante di base resta compatibile con i salvataggi privi di `ep1_d8_solo_voce`.
+
+### N-155 — Le mani di Simon
+- **Stato:** sistemata. L'impressione è di Sara. Joanie non ne aveva parlato.
+
+### N-156 — Il quarto d'ora in più
+- **Stato:** sistemata. Alle 18:50 Sara nota che hanno superato la mezz'ora promessa e ringrazia Simon.
+
+### N-157 — Il contatto in rubrica
+- **Stato:** sistemata. Sara salva «Simon» nel caso perdesse la scheda. Se preferisce chiedere a Joanie tiene solo il foglio.
+
+### N-158 — Cartelli della redazione e del rientro
+- **Stato:** sistemata. Il pezzo è pronto alle 12:30 o alle 15:55. Sara rientra alle 18:50 se salta la palestra, alle 19:40 se si allena.
+
+### N-159 — Gli squilli di Sara
+- **Stato:** sistemata. `citofono_sara.ogg` contiene due squilli brevi. Il suono di Darius resta invariato.
+
+## Giorno 9 (13/12/2026)
+
+### N-160 — Diario di Howard
+- **Stato:** sistemata. La tappa 3 ricorda l'ospitalità e la solitudine che Sara percepisce, senza rivelarle l'inganno.
+
+### N-161 — Come fa Josh a sapere dove ha aspettato Sara
+- **Stato:** sistemata. Alle 18 Sara gli scrive appena entra da Howard. Il messaggio ricompare nello storico (T-045).
+
+### N-162 — Orologio della redazione
+- **Stato:** sistemata. Dopo la risposta irritata l'ora avanza alle 15:40. Joanie scrive cinque minuti dopo la risposta di Josh in entrambi i rami (T-046).
+
+### N-163 — Chiamata dal pianerottolo
+- **Stato:** sistemata. Un tono di chiamata in uscita precede la risposta di Josh.
+
+### N-164 — Dalla cucina alla poltrona
+- **Stato:** sistemata. I due portano le tazze in soggiorno. Sara si toglie il cappotto e lo appoggia sulla sedia liberata da Howard.
+
+### N-165 — Fine della consolazione
+- **Stato:** sistemata. Anche dopo un abbraccio interrotto, prima delle fotografie compare il soggiorno senza personaggi.
+
+## Giorno 10 (13/12/2026)
+
+### N-166 — Riunione del mercoledì
+- **Stato:** sistemata. Alle 9:30 si assegnano gli articoli. Solo chi aveva accettato il parcheggio ritrova la proposta del cinema rimasta sul quaderno.
+
+### N-167 — La mano di Barbara
+- **Stato:** sistemata. All'aperitivo del giorno 4 Barbara aveva toccato la spalla di Sara prima della scelta del drink. Se Sara non era andata, ricorda il commento del giorno 1.
+
+### N-168 — Accettare in silenzio
+- **Stato:** sistemata. Sara annuisce e attira a sé la cartella.
+
+### N-169 — Consegna degli oroscopi
+- **Stato:** sistemata. Pranzo alle 13:10, oroscopi alle 14:05 e consegna alle 15:56. Per il segno di Sara si veda N-077.
+
+### N-170 — Primo piano del bottone
+- **Stato:** sistemata. Al termine del gesto si passa al volto di Barbara, poi a quello di Sara quando la direttrice si allontana.
+
+### N-171 — Colletto a cena
+- **Stato:** sistemata. Solo se ha richiuso il colletto al lavoro, Sara lo apre di sua iniziativa al rientro.
+
+### N-172 — Citofono
+- **Stato:** sistemata. Sara suona due volte come al giorno 8.
+
+### N-173 — Racconto della visita
+- **Stato:** sistemata. Se racconta, Sara riprende l'eventuale offerta di pulire, il pianto, la consolazione scelta, le foto e la risposta al caffè. Il pensiero sulla mano resta privato.
+
+### N-174 — Il muro
+- **Stato:** sistemata. Solo se lo ha consolato a parole, Sara ripensa alla frase sul muro. La novità è quanto siano vicini i letti.
+
+## Giorno 11 (13/12/2026)
+
+### N-175 — Le chiavi dietro le cassette
+- **Sistemata.** Sara ricorda la penna e la ciotola del sabato ma dubita della data. Resta grata a Howard. Solo il giocatore sa del furto e della copia.
+
+### N-176 — Il romanzo sulla panchina
+- **Sistemata.** Se ha scritto domenica riprende dalla stanza. Altrimenti apre la porta oggi, con la maniglia calda solo se l'aveva già descritta. Il cassetto arriva alla quarta pagina.
+
+### N-177 — La lettura a Howard
+- **Sistemata.** Sara legge il cassetto se ha scritto a pranzo. Altrimenti, se domenica ha scritto il passaggio privato, si ferma prima.
+
+### N-178 — Il secondo sguardo
+- **Sistemata.** Testo, punti, notifiche e immagini seguono il numero di bottoni aperti. Il secondo rifiuto distingue le due scelte precedenti.
+
+### N-179 — Rientro con le pantofole
+- **Sistemata.** Josh porta gli stivaletti. Le pantofole e la camicetta possono comparire insieme. Sara nota il bottone preso male o l'asola sbagliata e ha un unico pensiero sul sogno.
+
+### N-180 — Ritorno dal menu
+- **Sistemata.** Le due opzioni che aprono un bottone al secondo sguardo chiamano una label esterna. Il rifiuto prosegue direttamente. Restano i vincoli del Complesso.
+
+### N-181 — Cosa sa Josh
+- **Sistemata.** Con la visita legge delle cassette e del caffè. Se Sara va via prima riceve anche l'aggiornamento. Senza visita Sara gli dà la notizia a casa. Vedi T-047.
+
+### N-182 — Pausa pranzo
+- **Sistemata.** Sara si stupisce della confidenza fatta a Roberta. La piazza ha orari propri e il rumore della redazione si interrompe.
+
+### N-183 — Porta e tazze
+- **Sistemata.** Primo piano dopo il saluto, porta chiusa quando Josh bussa e stretta di mano dopo l'apertura. La tazza usata compare nel retroscena solo dopo il rientro.
+
+## Giorno 12 (13/12/2026)
+
+### N-184 — La risposta a Daniel
+- **Sistemata.** Joanie ricorda la risposta in ufficio solo dopo la serata in enoteca. Se Sara è rimasta con Josh, gliela racconta al telefono.
+
+### N-185 — La scheda di Simon
+- **Sistemata.** È Sara a dire chi ha scritto il numero sulla scheda. Joanie le chiede se l'ha salvato.
+
+### N-186 — La palestra del lunedì
+- **Sistemata.** Restano distinti seconda spalla, indicazioni a voce e correzione normale. Se Sara non è entrata, ricorda pagina 51 o il primo incontro.
+
+### N-187 — Il calendario
+- **Sistemata.** Dopo due rifiuti, Howard annota le 20:10 dopo il rientro di Josh. Le annotazioni precedenti riportano martedì alle 21:10 e giovedì alle 19:30.
+
+### N-188 — Lo sguardo di Howard
+- **Sistemata.** Sara si diverte perché Howard dice quello che pensa e riconosce di averlo visto guardare.
+
+### N-189 — Il colletto
+- **Sistemata.** Se accetta il consiglio di Joanie, Sara ricorda prima gli eventuali bottoni del giovedì, poi, in loro assenza, quello del mercoledì.
+
+### N-190 — Le tre copie
+- **Sistemata.** Howard ritaglia il pezzo dalla terza copia, quella comprata per sicurezza.
+
+### N-191 — Il secondo sherry
+- **Sistemata.** Un solo sherry porta al rientro alle 19:15. Con il secondo o dopo la scaletta si rientra alle 19:45.
+
+### N-192 — Il bonus sulla scala
+- **Sistemata.** Lampadina fuori campo durante la salita. Bonus dopo l'accensione e ritorno alla scala con o senza scarpe.
+
+### N-193 — La lettura e il cassetto
+- **Sistemata.** Howard ascolta a mani giunte. Solo dopo il rientro di Sara il giocatore vede il ritaglio nel cassetto.
+
+## Giorno 13 (13/12/2026)
+
+### N-194 — Il vestito della cena
+- **Sistemata.** Joanie associa il blu alla cena solo se Sara lo aveva indossato e il giorno 5 erano uscite insieme.
+
+### N-195 — La correzione dello squat
+- **Sistemata.** Sara ricorda la richiesta di sole indicazioni a voce se lunedì aveva scelto così e oggi chiede a Simon il contatto.
+
+### N-196 — La risata di Josh
+- **Sistemata.** Sara riconosce il comportamento che lui le aveva suggerito nel parcheggio. Nessuna promessa di Josh.
+
+### N-197 — Il romanzo alla cena
+- **Sistemata.** Sara fa notare a Daniel la contraddizione. Lui richiama la porta o i tre capitoli e il caffè secondo il racconto del giorno 3.
+
+### N-198 — Il sorriso davanti ai clienti
+- **Sistemata.** In entrambe le versioni della terrazza Daniel richiama lo sguardo di Josh, che ha visto il sorriso.
+
+### N-199 — Il biglietto in camera
+- **Sistemata.** La lampada è accesa. Josh allunga la mano da sotto le coperte verso Sara ancora seduta.
+
+### N-200 — Musica sulla terrazza
+- **Sistemata.** La versione a clic conserva la canzone anche quando si salta il videoclip e durante il filmato muto della cerniera.
+
+### N-201 — La scelta sulla cerniera
+- **Sistemata.** Prima della risposta si vedono solo primi piani separati dopo il video C. Le due versioni condividono la regia del rifiuto. E2 compare solo se Sara accetta.
+
+Il punto 8 della revisione è escluso per decisione di Jody. Rimane il montaggio originale di Magnus.

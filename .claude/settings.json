@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tasklist)",
+      "Bash(tasklist *)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(Get-Content *)",
+      "PowerShell(Test-Path *)",
+      "PowerShell(Get-Process *)",
+      "Bash(ffprobe *)",
+      "Bash(bash tools/test.sh lint)",
+      "Bash(python tools/continuity/check.py --base main)",
+      "Bash(python3 tools/continuity/check.py --base main)",
+      "Bash(python -m unittest discover -s tools/continuity -p \"test_*.py\")",
+      "Bash(python3 -m unittest discover -s tools/continuity -p \"test_*.py\")",
+      "mcp__Claude_Browser__find",
+      "mcp__Claude_Browser__get_page_text",
+      "mcp__Claude_Browser__tabs_context",
+      "mcp__Claude_Browser__read_page",
+      "mcp__Claude_Browser__preview_logs",
+      "mcp__Claude_Browser__read_console_messages",
+      "mcp__terminal__read_terminal",
+      "mcp__ccd_session_mgmt__search_session_transcripts",
+      "mcp__ccd_settings__get_settings",
+      "mcp__mage__estimate_cost",
+      "mcp__mage__get_model",
+      "mcp__ccd_session_mgmt__list_sessions",
+      "mcp__ccd_session_mgmt__get_usage",
+      "mcp__mage__get_account",
+      "mcp__claude-in-chrome__tabs_context_mcp",
+      "mcp__claude-in-chrome__list_connected_browsers"
+    ]
+  }
+}

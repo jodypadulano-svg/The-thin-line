@@ -74,3 +74,16 @@ Regole fissate da Jody il 16 novembre 2026. Valgono sopra le abitudini di Claude
 - Il controllo verifica le sentinelle delle righe già corrette, l'indice `ledger.json` e, in automatico: «Josh» scritto a mano invece di `[nome_compagno]`, chat con un orario che nessuna sessione del telefono copre, giorni della settimana sbagliati nelle intestazioni, frasi contro il vademecum (`tools/continuity/canone_vietato.txt`). I flag letti ma mai impostati compaiono come avvisi «REVIEW».
 - Ogni volta che si corregge un errore di canone (età, altezza, date, fatti), si aggiunge una riga a `tools/continuity/canone_vietato.txt`, così quell'errore non può tornare.
 - Quando si scrive una scena o una chat che cita un fatto passato, si controlla che il flag o il giorno di quel fatto esista davvero; un avviso REVIEW su un flag va chiarito prima del commit.
+
+## 11. Revisione di coerenza a fine giornata (Jody, 13/12/2026)
+I controlli del punto 10 non leggono la storia: «TUTTO OK» significa che nessun errore già noto è tornato. Prima di dichiarare chiusa una giornata serve una rilettura, valida per qualsiasi AI (Claude e GPT).
+- La fa, quando possibile, chi non ha scritto la giornata: una sessione nuova o un altro modello. La avvia Jody o la si concorda con Jody. Mentre è in corso nessun altro modifica gli stessi file.
+- Si legge la giornata **percorso per percorso**, seguendo ogni bivio, compresi i salvataggi che arrivano dai giorni precedenti.
+- Cosa controllare:
+  - **Orari:** ore di scene, cartelli, messaggi, foto e chiamate, in ordine e compatibili tra loro.
+  - **Chi sa cosa:** nessuno reagisce a un fatto che non può conoscere, né «scopre» ciò che già sa.
+  - **Bivi:** ogni ricordo o allusione compare solo a chi ha vissuto quel fatto.
+  - **Messa in scena:** vestiti, oggetti, porte, luci, posizioni e musica.
+  - **Telefono:** storico, rubrica, chi chiama e chi riceve.
+- Ogni errore confermato va nel registro (`revisione-narrativa.md` o `revisione-incongruenze-telefono.md`), si corregge con l'approvazione richiesta dal vademecum e riceve una riga in `canone_vietato.txt` o un test.
+- Nel riepilogo di chiusura si dice se la revisione è stata fatta, da chi e cosa è rimasto aperto.

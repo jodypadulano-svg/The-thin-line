@@ -83,4 +83,15 @@ T-009 è una discrepanza verificata fra commento e implementazione; le altre ric
 | T-042 | sistemata (13/12). Giorno 4, chat interattiva di Josh. La barra e i nuovi messaggi segnano le 13:00. L'ora precedente torna alla chiusura della chat. |
 | T-043 | sistemata (13/12). Giorno 5, foto e «NO.» alle 8:25 a quattro secondi di distanza. Seguono l'invito di Josh e il sì di Sara. Al caricamento viene aggiornato anche il vecchio scambio di tre messaggi. |
 | T-044 | sistemata (13/12). Giorno 6, Sara scrive alle 9:15 prima della spesa. Josh si sveglia e risponde alle 10:31. Alle 10:32 Sara gli dice che il pane è in cucina. Al caricamento si aggiornano anche i due messaggi di Sara nel vecchio storico. |
+| T-045 | sistemata (13/12). Giorno 9, Josh risponde con cuore e foto alle 15:20 oppure si scusa alle 15:40. Alle 18 Sara gli comunica che lo aspetta da Howard. Al caricamento si correggono gli scambi riconosciuti, senza inventare la scelta nei vecchi salvataggi. |
+| T-046 | sistemata (13/12). Giorno 9, la foto di Joanie arriva alle 15:25 o alle 15:45. Il telefono usa l'ora della scena solo durante la chat. I vecchi messaggi senza ora vengono completati quando la scelta del giocatore è disponibile. |
+| T-047 | sistemata (13/12). Giorno 11, ritardo alle 18:20. Solo con la visita, caffè alle 18:50 con il testo scelto dal ramo. Solo con uscita anticipata, aggiornamento alle 18:51. Lo storico recupera le scelte anche al caricamento del vecchio messaggio delle 18:15. |
+| T-048 | sistemata (13/12). Se Sara salva il numero al giorno 11, notifica, rubrica e chat riportano «Howard (next door)». Il diario mantiene il nome del personaggio. |
+| T-049 | sistemata (13/12). Giorno 12, Josh riceve la foto per primo alle 8:46 e risponde in tre messaggi, oppure alle 8:48 e risponde alle 8:51. Avviso del ritardo alle 18:30. Il vecchio messaggio delle 18:25 viene aggiornato al caricamento. |
+| T-050 | sistemata (13/12). Giorno 12, Joanie riceve la foto alle 8:46 e risponde con il vocale sulla cornice, oppure alle 8:47 e risponde con undici punti esclamativi e un vocale. Trascrizione o descrizione in chat. Recupero anche nei vecchi salvataggi con scelta nota. |
+| T-051 | sistemata (13/12). Giorno 13, sul telefono di Sara la chiamata verso Daniel è in uscita. |
+| T-052 | sistemata (13/12). Shopping alle 11:15–11:17. Al caricamento si corregge il vecchio scambio delle 15 solo se le tre righe corrispondono. |
+| T-053 | sistemata (13/12). Le notifiche di Joanie alla villa sono anche nello storico delle 20:15 e 23:20. |
+| T-054 | sistemata (13/12). «REPORT. NOW.» e le risposte hanno l'ora 01:12 e si leggono sotto la domenica, pur restando nel giorno narrativo 13. Le risposte salvate rimangono invariate. |
+| T-055 | sistemata (13/12). Il messaggio di Daniel dell'1:12 segue le quattro combinazioni tra cerniera e pranzo. Il recupero dei vecchi salvataggi richiede entrambe le scelte e non anticipa la scena. |
 

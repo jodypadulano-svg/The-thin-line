@@ -1,6 +1,8 @@
 # The Thin Line — Inquadrature del giorno 12
 
-Bozza di lavoro | 21 novembre 2026 · Testo del giorno 12 in `game/episodio1/ep1_giorno12.rpy` (bozza da rivedere con Jody). Stesse regole dei giorni precedenti. Formato **16:9, 2K**, stesso stile. ✅ = fatta.
+Revisione del 13 dicembre 2026 · Testo del giorno 12 in `game/episodio1/ep1_giorno12.rpy`. Stesse regole dei giorni precedenti. Formato **16:9, 2K**, stesso stile. ✅ = fatta.
+
+**Regia del 13/12.** Le chat usano il ritaglio della pagina a destra in A2. B5 inizia sulle tazze, poi si allarga sulla lettura. B2 e B2b iniziano sulla scala, con la lampadina fuori campo. B2c può apparire solo dopo l'accensione. Si torna a B2 o B2b prima della battuta. Il dettaglio del ritaglio della terza copia precede il brindisi B4. C2 segue il rientro di Sara. C1 segue D1 solo dopo due rifiuti consecutivi.
 
 **Character:** `@sara_wc`, `@josh_wc`. **Howard:** `@howard_wc` se c'è, altrimenti allega `d11_04_howard_chiavi` e `d11_08_tazze_nuove`.
 **Per il viso di Sara** allega sempre `riferimenti/attori/sara_acquerello_riferimento.webp` e `d10_02_oroscopi` (castana mossa, corretta), **mai** una Sara recente non controllata. Frase dei capelli: *shoulder-length darker chestnut-brown wavy hair with only faint copper highlights, no orange, not red, centre parting, no bangs, freckles*. **Seno:** solo *same bust size as in the reference images*.
