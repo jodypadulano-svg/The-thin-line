@@ -4,6 +4,37 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 38 · Preventivo (Q&A di Jody, 13/12/2026)
+
+**Stato: preventivo di massima, salvato per decidere cosa preparare il 36 e il 37. Non è un lotto da applicare: niente scheda, codice, CG o test del 38 senza un nuovo via di Jody; le scelte si potranno rivedere.** Dove contraddice la tabella delle uscite del 25/11, vale come orientamento più recente.
+
+- **Mattina:** con l'inchiesta, pista utile e due infruttuose dopo il fotografo del 37; senza, lavoro sull'articolo con Barbara. Per tutti la pausa sigaretta, senza un nuovo step del fumo in faccia.
+- **Pranzo e palestra:** pranzo breve con Jessica, senza punti; palestra facoltativa (livello successivo con Simon o generico; quinta variante: braccia e spalle).
+- **Invito:** la mattina scrive chi ha già vissuto il secondo appuntamento, si accetta una persona sola; gli altri possono essere invitati da Sara con le soglie vigenti. Darius può farlo a voce la sera del 37.
+- **Daniel, terza uscita «A Different Life»** (modulare, senza presumere i fatti del 35; la casa sulla costa slitta a un'uscita successiva):
+  - Cena privata da amici di Daniel che non conoscono [nome_compagno]; lui la presenta solo per nome, la trattano come la sua compagna; la padrona di casa riconosce che Sara tiene testa a Daniel.
+  - «Come vi siete conosciuti?»: chiarire (0), lasciare l'equivoco (+1), alimentarlo (+3, Corruption +1). Quarta risposta «My boyfriend introduced us, actually.» solo dopo uno sfottò al 35 o il rincaro del 31.
+  - Invito a casa sua senza pretesti; fotografia ricevuta dagli amici: «He'd probably be hurt» (Daniel cambia argomento) · «say we look nice» (+1) · «offer to take a better one» (+3, Corruption +1).
+  - Gioco degli aneddoti, iniziato da Sara; messaggio affettuoso di [nome_compagno] dal D&D, senza umiliazioni né scoperta.
+  - «Where are you?» richiama il jazz club solo per chi ha vissuto quello scambio. Tetto della serata: Interest +10. La fotografia resta un aggancio futuro, senza effetti.
+  - **Intimità:** senza baci, possibile il primo (soglie vigenti); con baci, più romantico; con Interest ≥ 55 e Corruption ≥ 48, tappa 6b con scelta esplicita. **Mai la prima notte**, nemmeno oltre 65/55.
+  - Al saluto, solo se l'intimità è stata davvero raggiunta: «Next time, Sara, I don't want you looking at the clock.» La prima notte sarà un evento programmato da Daniel.
+  - **Aperti:** se chi non l'ha mai baciato viene invitato a casa; il gesto di comando a tavola (proposta di Claude); nomi degli amici; rientro dopo le 23:30 (regola vigente).
+- **Darius, terza uscita (solo amici, nessun quasi bacio):** serata a microfono aperto nel retro di una libreria; il gioco delle facce; lui ha iscritto Sara senza dirglielo: leggere (Confidence +1, Darius +2), far leggere a lui (+1) o rifiutare (nessun effetto, non insiste). Poi pioggia, portone, un cappotto, patatine e un aggettivo criticato. A casa lei racconta tutto a [nome_compagno]. La svolta: qualcuno oltre a lui l'ha trattata da scrittrice.
+- **Joanie, terza uscita (complicità, nessun bacio):** Sara resta a dormire: pigiama prestato, cibo da asporto, smalto, un film che nessuna guarda. «Chi ti fa questo effetto?»: una persona con una storia in corso, [nome_compagno] o nessuno; Joanie si accende se Sara parla di un altro (G2) e cambia discorso se parla di lui. Stesso letto; Sara resta sveglia a guardare Joanie senza capire perché (scelta di Claude per non ripetere Howard, da confermare). [nome_compagno] sa dov'è: niente bugie né Suspicion.
+- **Jacob:** chi non ha vissuto il terzo recupera il prossimo mancante. Chi l'ha vissuto ha il **quarto, «la stanza di sopra»**: la stanza spoglia sopra il locale, la scatola di quegli anni con un oggetto di Sara, un ballo col jukebox; con Interest ≥ 50 e Corruption ≥ 25 **primo bacio** (lui la bacia, lei ricambia e si stacca; video), poi taxi, ed è lei a scrivergli o no. Senza soglie, fino al ballo.
+- **Howard, prima notte** (regole del 10/12): aggiunta approvata la telefonata di [nome_compagno]: Howard la lascia suonare, gira il telefono e la mattina dice di essersi addormentato. Senza le condizioni: serata tranquilla col piatto di sua madre; col pigiama a casa propria, al saluto lui chiede di portarlo.
+- **Magnus:** nessuna uscita. Con un rapporto sul romanzo, nel tardo pomeriggio arriva un libro antico con un segnalibro, la riga «Tell me what she should have done.» e il sigillo (la chiave); Sara lo legge stasera, rimanda o lo nasconde. Nessun indizio dell'inchiesta.
+- **Sera a casa:** romanzo (Confidence +1); la protagonista prende un dettaglio della persona con cui Sara ha più confidenza: tenere la pagina, cancellarla o cambiare il nome; Josh chiede di leggere e lei decide.
+- **Titolo del giorno:** «Somewhere Else Tonight».
+- **Simon, terza uscita** (proposta di Jody; il primo bacio si sposta dallo spogliatoio della mappa al soggiorno di casa sua):
+  - Maglietta bianca e grembiule («With you. Slightly different thing.»); assaggi a occhi chiusi a turno; foto di Simon magrissimo a scuola; progressi o potenziale secondo la frequenza in palestra: «stay healthy» (0), «getting stronger» (+2), «how far I can go» (+3). Partecipare al gioco Simon +1. A cena Sara può chiedere di Joanie.
+  - Braccio di ferro, caduta sul tappeto, con Interest ≥ 50 e Corruption ≥ 15 lui si avvicina: lasciarsi baciare · «I saw you with Joanie.» (lui spiega come vive le cose; accettare Simon +2, Corruption +1, e bacio; oppure tornare a casa) · fermarlo. Bacio: Simon +3, Corruption +2.
+  - Dopo il bacio Sara lo ferma **sempre**; lui è sereno. Poi: «Just give me a little time» (+1, porta aperta) o «just friends» (palestra accessibile). Tetto +10.
+  - «I saw you with Joanie» vale anche per chi al 17 si è allontanata subito; non va legata al flag dello sguardo.
+  - **«Just friends» resta riapribile** (13/12): Simon non la cerca più in quel senso, deve fare Sara il passo.
+  - **Aperti:** sotto soglia (proposta: cadono, ridono, si rialzano); non ripetere il discorso su Joanie se già fatto a cena; coordinare con il terzo episodio Simon–Joanie del 36 e con il dialogo del 19; la chiave della palestra (proposta di Claude) decade salvo diversa indicazione.
+
 ### Giorno 8 · Redazione, Simon e rientro (Jody, 13/12/2026)
 
 Approvati i nove interventi sul lunedì. I cartelli seguono la consegna e il rientro. Simon saluta Sara prima del cambio, le dedica un quarto d'ora in più e compare alla tappa 3 del diario. Sara giudica il tocco in prima persona e a casa ricorda la scelta fatta. Il numero sulla scheda si salva come «Simon». Due squilli brevi per Sara. Lo sguardo di Josh segue il piatto o il portatile.
