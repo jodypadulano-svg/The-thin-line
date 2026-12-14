@@ -346,18 +346,15 @@ style quick_button_text:
 screen navigation(principale=False):
 
     vbox:
-        ## Nel menu iniziale i pulsanti stanno a destra, nella nebbia
-        ## dell'immagine (gui/main_menu.png); nei menu di gioco a sinistra.
+        ## Nel menu iniziale i pulsanti sono scritti sulle righe del taccuino
+        ## (vedi main_menu); nei menu di gioco stanno a sinistra.
         if principale:
             style_prefix "mm_navigation"
-            xalign 0.95
-            yalign 0.93
         else:
             style_prefix "navigation"
             xpos gui.navigation_xpos
             yalign 0.5
-
-        spacing gui.navigation_spacing
+            spacing gui.navigation_spacing
 
         if main_menu:
 
@@ -420,12 +417,19 @@ screen main_menu():
 
     add gui.main_menu_background
 
-    ## (La fascia scura a sinistra è tolta: i pulsanti stanno nella nebbia a destra.)
+    ## Le voci sono scritte a mano su un taccuino appoggiato nella nebbia a destra.
+    ## La pagina (gui/taccuino.png) si ridisegna con tools/interfaccia/taccuino.py:
+    ## righe e margine di quello script e gli stili mm_navigation vanno tenuti allineati.
+    fixed:
+        style "mm_taccuino"
+        at taccuino_inclinato
 
-    ## Il comando 'use' include un'altra schermata all'interno della corrente.
-    ## I contenuti effettivi del menu principale sono nella schermata di
-    ## navigazione.
-    use navigation(principale=True)
+        add "gui/taccuino.png"
+
+        ## Il comando 'use' include un'altra schermata all'interno della corrente.
+        ## I contenuti effettivi del menu principale sono nella schermata di
+        ## navigazione.
+        use navigation(principale=True)
 
     if gui.show_name:
 
@@ -456,22 +460,49 @@ style main_menu_vbox:
     xmaximum 1200
     ypos 0.56
 
-## Pulsanti del menu iniziale: scuri sulla nebbia chiara, con un bordo morbido.
-style mm_navigation_vbox is navigation_vbox
-style mm_navigation_button is navigation_button
-style mm_navigation_button_text is navigation_button_text
+## Taccuino del menu iniziale: pagina 440x520 dentro un'immagine 520x600
+## (40 px di bordo per ombra e spirale), righe ogni 60 px dalla y 132 della pagina,
+## margine rosso alla x 74. Le voci sono scritte in Caveat sulle prime sei righe.
+style mm_taccuino is empty
+style mm_taccuino:
+    xysize (520, 600)
+    xpos 1355
+    ypos 425
+
+transform taccuino_inclinato:
+    rotate -1.5
+    rotate_pad False
+    transform_anchor True
+
+style mm_navigation_vbox is vbox
+style mm_navigation_button is button
+style mm_navigation_button_text is button_text
 style mm_navigation_vbox:
-    spacing 6
+    xpos 40 + 92
+    ypos 40 + 132 - 60
+    spacing 0
 style mm_navigation_button:
-    xalign 1.0
+    xminimum 330
+    ysize 60
+    padding (0, 0)
+    background None
+    ## La freccetta rossa a matita compare nel margine accanto alla voce in hover.
+    hover_foreground Transform("gui/taccuino_freccia.png", xpos=-58, yalign=0.78)
+    selected_foreground Transform("gui/taccuino_freccia.png", xpos=-58, yalign=0.78)
 style mm_navigation_button_text:
-    xalign 1.0
-    size 34
-    idle_color "#3b1830"
-    hover_color "#c8385a"
-    selected_color "#c8385a"
-    insensitive_color "#3b183088"
-    outlines [(2, "#ffffffaa", 0, 0)]
+    font "fonts/Caveat-Regular.ttf"
+    size 52
+    xalign 0.0
+    yalign 1.0
+    yoffset 19
+    outlines []
+    ## Inchiostro blu-nero; in hover rosso e ripassato (grassetto); disattivata a matita.
+    idle_color "#2a2440"
+    hover_color "#b3243f"
+    selected_color "#b3243f"
+    insensitive_color "#2a24405c"
+    hover_font "fonts/Caveat-Bold.ttf"
+    selected_font "fonts/Caveat-Bold.ttf"
 
 style main_menu_text:
     properties gui.text_properties("main_menu", accent=True)
