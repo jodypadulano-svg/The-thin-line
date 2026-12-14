@@ -134,8 +134,8 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    E1([Fine Episodio 1]) --> M["Domenica mattina · messaggio di Daniel e ricordo della terrazza"]
-    M --> P["Pranzo · Hugo elogia Daniel e sminuisce Josh"]
+    E1([Fine Episodio 1]) --> M["Domenica mattina · quattro risposte interiori al messaggio di Daniel secondo cerniera e pranzo"]
+    M --> P["Pranzo · Hugo ripete la battuta di Daniel e Sara ripensa alla sua reazione del 13"]
     P --> Q{Reazione di Sara}
     Q -->|Lo difende · Josh +3, Confidence +1| V["Sally critica il vestito"]
     Q -->|Tace| V
@@ -147,7 +147,13 @@ flowchart TD
     S -->|Declina| H
     H --> C["In cucina · Sally consiglia a Sara di farsi una vita propria"]
     C --> T["Si sblocca il telefono libero"]
-    T --> J{"Sera · risposta all'invito di Daniel del giorno 13"}
+    T --> W["15:30 · Sara scrive la terrazza e lascia aperto il romanzo. Se ha promesso le pagine rimanda a lunedì"]
+    W --> D{"16:15 · latte e caffè con Darius · ha scritto il 7 o a pranzo l'11?"}
+    D -->|Sì| DA["Un minuto da sola prima dell'uomo alla finestra"]
+    D -->|No| B["La stanza immaginata oltre la porta"]
+    DA --> R1["Sulla strada di casa trova la prima frase · Darius +2 in tutto"]
+    B --> R1
+    R1 --> J{"Sera · risposta all'invito di Daniel del giorno 13"}
     J -->|Forse o Josh lo saprà| O["Chat di trama · Joanie mostra HYPNO e registra l'ordine"]
     J -->|Nessuna risposta registrata| F{"Slot facoltativo con la rubrica effettiva"}
     O --> F
@@ -165,15 +171,16 @@ flowchart TD
 flowchart TD
     D14([Fine del giorno 14]) --> R{Riunione di redazione}
     R -->|Ascolta| P["Allenamento con Joanie e Simon"]
-    R -->|Difende la sua idea · Confidence +1| P
-    P --> C{Si fa mostrare i pettorali?}
+    R -->|Propone un seguito · Confidence +1| B["Ada o il signor Bello secondo l'articolo del 12 · paragrafo per martedì"]
+    B --> P
+    P --> C{Si fa mostrare i cavi?}
     C -->|Declina| G["Gym squad · Simon in rubrica"]
     C -->|Accetta · Simon +2, Corruption +1| E{Ripetizione extra?}
     E -->|Posa le maniglie| G
     E -->|Si mostra di più · Corruption +1| G
     G --> F["21:30–22:00 · telefono libero a casa"]
     F --> J{"Josh ha letto il manoscritto senza permesso"}
-    J -->|Lo affronta · Josh -7| D["Conferma il pranzo con Daniel del 18"]
+    J -->|Lo affronta · Josh -7| D["Conferma il pranzo del 18 · Daniel riprende a scriverle e scade il forse con Joanie"]
     J -->|Lascia correre · Josh -3, Confidence -10| M["Sara riscrive il finale"]
     D --> M
     M --> I["Invia le 50 pagine a Magnus · Confidence +2, Magnus +1"]
@@ -183,10 +190,15 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    D15([Fine del giorno 15]) --> J{"Jessica riprende «quella cosa»"}
-    J -->|Chiede| H{"Hugo passa a riprendere la teglia"}
-    J -->|Lascia perdere| H
-    H -->|Saluta| A["Arrivano Joanie, Mark e Darius"]
+    D15([Fine del giorno 15]) --> PROP{"Sara ha proposto il seguito?"}
+    PROP -->|Sì| B["Paragrafo inviato e risposta di Barbara"]
+    B --> J{"Jessica riprende «quella cosa»"}
+    PROP -->|No| J
+    J -->|Chiede| J10["Ricorda il giorno 10 · domanda su «Maybe soon» solo se aveva insistito"]
+    J10 --> TIT["Titolo entro le 11:30"]
+    J -->|Lascia perdere| TIT
+    TIT --> H{"17:45 · Hugo passa a riprendere la teglia"}
+    H -->|Saluta| A["Arrivano Joanie e Mark, poi Darius coi biscotti"]
     H -->|Si ferma| C{"Ha litigato con Josh il 15?"}
     C -->|No| A
     C -->|Sì| O{"Hugo le dà ragione e le dice di sedersi"}
@@ -194,11 +206,13 @@ flowchart TD
     O -->|Resta in piedi| A
     A --> T{"Mark chiede del romanzo"}
     T -->|Sta vicina a Josh · Josh +1| S["Josh e Mark si scambiano il numero"]
-    T -->|Ride con Darius · Darius +1| S
-    T -->|Si confida con Joanie · Joanie +1| S
+    T -->|Ride con Darius · Darius +1| MIN["Il minuto da sola · chat secondo biglietto e messaggio sul cappotto"]
+    MIN --> S
+    T -->|Si confida con Joanie · Joanie +1| JO["Se ha promesso di avvisare Josh e confermato il pranzo, lo avviserà prima di andare"]
+    JO --> S
     S --> R["Retroscena · Josh parla a Darius di Jacob"]
     R --> F["Flashback · Sara e Josh"]
-    F --> P["Josh chiede a Darius di tenere la confidenza per sé"]
+    F --> P["Darius promette di tenere il segreto · nota nel diario del giocatore"]
     P --> TEL["22:00–23:00 · telefono libero a casa"]
     TEL --> D16([Fine del giorno 16])
 ```

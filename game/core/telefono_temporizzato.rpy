@@ -174,8 +174,10 @@ init -4 python:
             if not aperto.get("premio_risposta") or aperto.get("giorno", store.giorno) >= store.giorno:
                 continue
             if k == "daniel":
+                ## L'entrata ignorata scade come sempre. Se quella sera Sara ha
+                ## confermato il pranzo, Daniel può ancora prendere l'iniziativa.
                 abbandona_discorso(k)
-                store.daniel_tace = True
+                store.daniel_tace = not (aperto.get("giorno") == 15 and fatto("ep2_d18_pranzo_daniel_confermato"))
             elif k in SILENZIO and not aperto.get("sollecitato"):
                 aperto["silenzio"] = SILENZIO[k]
                 aperto["sollecitato"] = True    # una volta sola per messaggio

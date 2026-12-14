@@ -9,11 +9,17 @@ Generato da `tools/esporta_chat.py` dai file `game/percorsi/chat_*.rpy`. Non mod
 
 *Se scrive Sara:*
 
+*[if fatto("ep1_palestra_da_sola")]*  
 > **Sara:** Hi, it's Sara. From the gym. You said I could text you about the exercises... is that still ok?  
+*[else]*  
+> **Sara:** Hi, it's Sara. I got your number from Gym squad. Can I ask you about the dumbbell press?  
 
 **Pezzo 1**
 
+*[if fatto("ep1_palestra_da_sola")]*  
 > **Simon:** Of course! Joanie's friend. The shoulder, right?  
+*[else]*  
+> **Simon:** Of course! We slowed it down to three counts, remember?  
 > **Simon:** How's it feeling?  
 
 Scelte di Sara:
@@ -1036,16 +1042,16 @@ Scelte di Sara:
 
 *Se scrive Sara:*
 
-> **Sara:** Good evening. It's Sara. You asked for my number for Magnus... here I am.  
+> **Sara:** I saw your message after the party. Can we talk about the novel?  
 
 *Se scrive lui/lei:*
 
-> **Daniel:** Daniel. I promised Magnus I'd follow up on the novel. So: how many pages do you have?  
-> **Sara:** Good evening to you too. About a hundred and twenty.  
+> **Daniel:** I promised Magnus I'd follow up on the novel. So: how many pages do you have?  
+> **Sara:** Good evening to you too. About fifty. On a good day.  
 
 **Pezzo 1**
 
-> **Daniel:** A hundred and twenty pages and you hide them in a drawer. Typical.  
+> **Daniel:** Fifty pages and you hide them in a drawer. Typical.  
 > **Daniel:** Talent always apologises for existing. Mediocrity never does.  
 > *(Is that a compliment? It sounds like a lecture.)*  
 
@@ -1063,11 +1069,13 @@ Scelte di Sara:
 > **Daniel:** Did [nome_compagno] read them?  
 
 Scelte di Sara:
-- «Of course. He loves them.» — *Josh +1*
-  - → **Daniel:** Of course he does. He loves everything you do. That's not a review, that's a reflex.
-- «Not yet. He's always tired.»
+- «He's already claimed the first signed copy.» — *Josh +1*
+  - → **Daniel:** A loyal reader. I was asking about a critical one.
+- «Not that I know of. He's always tired.»
   - → **Daniel:** Tired. Yes, I've noticed. Goodnight, Sara.
   - → *(Why did I tell him that?)*
+- «He read part of an earlier draft.»
+  - → **Daniel:** And you changed it. Now I'm curious about both versions.
 
 
 ### daniel_a1 · A
@@ -1550,18 +1558,22 @@ Scelte di Sara:
 *Se scrive lui/lei:*
 
 > **Magnus:** Dear Sara, I am still waiting for those pages. I am a patient man, but I am not a young one. M.  
+> **Magnus:** *(ep2_pagine_magnus)* Dear Sara, your pages have arrived. I look forward to reading them. M.
 > **Sara:** I'm sorry. I wasn't sure they were good enough.  
+> **Sara:** *(ep2_pagine_magnus)* Thank you for letting me know.
 
 **Pezzo 1**
 
 > **Magnus:** I remember you. You talked about your novel the way people talk about a lover they are ashamed of.  
 > **Magnus:** I am still waiting for those pages. Whether they are good is my problem, not yours. M.  
+> **Magnus:** *(ep2_pagine_magnus)* I have your pages now. Whether they are good is my problem, not yours. M.
 
 Scelte di Sara:
 - «I'm afraid you'll hate them.»
   - → **Magnus:** Then I will tell you why, and you will write better ones. That is the whole profession. M.
-- «I'll send them this week. I promise.» — *calda, flag magnus_promessa_pagine*
+- «I'll send them this week. I promise.» — *flag magnus_promessa_pagine, calda*
   - → **Magnus:** A promise to an old man is a serious thing. I will hold you to it. M.
+  - → **Magnus:** *(ep2_pagine_magnus)* I have them. Thank you, Sara. M.
 
 
 `— punto di interruzione —`

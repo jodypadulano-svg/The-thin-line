@@ -932,3 +932,84 @@ Ogni nuova voce avrà un identificativo stabile, classificazione (contraddizione
 - **Sistemata.** Prima della risposta si vedono solo primi piani separati dopo il video C. Le due versioni condividono la regia del rifiuto. E2 compare solo se Sara accetta.
 
 Il punto 8 della revisione è escluso per decisione di Jody. Rimane il montaggio originale di Magnus.
+
+## Giorno 14 (13/12/2026)
+
+Revisione secondo la sezione 11 delle regole di lavoro, fatta da una sessione nuova (Claude) che non ha scritto la giornata. Punti 4 (chat «Did you see my article?» di Mamma e Papà) e 5 (lo stelo del bicchiere al brindisi) lasciati così per decisione di Jody.
+
+### N-202 — Dove si pranza
+- **Sistemata.** Il pranzo e la cucina sono a casa di Hugo e Samantha (Jody, 13/12): sfondo `casa_barnett` e cartelli «The Barnetts'». Samantha manda a casa il resto dell'arrosto nella teglia, che Hugo passa a riprendere il giorno 16. `d14_06_cucina.webp` rigenerata nella cucina dei Barnett (13/12).
+
+### N-203 — La sera della domenica
+- **Sistemata.** La chat con Joanie cade alle 18:40, al crepuscolo, con la CG `d14_07`. La sera passa fuori scena; alle 22 Sara prende il telefono alla scrivania (CG `d15_05_daniel`, già usata per le sessioni dei giorni 15 e 16).
+
+### N-203a — La lettura del messaggio di Daniel
+- **Sistemata (14/12).** Le quattro combinazioni tra cerniera e risposta all'invito hanno un pensiero distinto. Con cerniera e «forse», Sara contesta il secondo sì che Daniel le attribuisce.
+
+### N-203b — La battuta sulle fotocopie
+- **Sistemata (14/12).** Sara riconosce la battuta di Daniel nelle parole di Hugo. Ricorda come ha reagito sabato e cosa le ha detto Josh in auto. Se sorride di nuovo se ne accorge.
+
+### N-203c — La porta al caffè
+- **Sistemata (14/12).** Se Sara ha scritto il 7 o a pranzo l'11, parla dell'uomo alla finestra. Ricorda il cassetto solo se ha scritto l'11. Altrimenti, con la porta ancora chiusa, racconta a Darius come immagina la stanza.
+
+### N-203d — La frase sulla strada del ritorno
+- **Sistemata (14/12).** Se la stanza è già scritta Sara trova l'attacco del minuto da sola, altrimenti quello della stanza. La chat facoltativa riprende l'idea del minuto in entrambi i casi (T-057a).
+
+### N-203e — La promessa a Magnus
+- **Sistemata (14/12).** Se sabato ha promesso le pagine per domenica, Sara apre una mail e rimanda l'invio a lunedì per rileggere il finale. È la ragione che darà a Magnus il 15.
+
+### N-203f — Il manoscritto lasciato aperto
+- **Sistemata (14/12).** Prima di uscire per il latte Sara scrive la terrazza, rilegge tre volte l'ultima frase e lascia il portatile aperto. La lettura di Josh resta fuori scena fino al confronto del 15.
+
+## Giorno 15 (13/12/2026)
+
+Revisione secondo la sezione 11 di Claude, seconda lettura di Codex il 14/12 con le CG e le chat pertinenti (T-058a–e). La terrazza viene scritta il 14 (N-203f). Rimane il dubbio già segnalato sulla messa in scena di Gym squad come dialogo.
+
+### N-204 — Il biglietto di Magnus sulla scrivania
+- **Sistemata.** Se il giorno 13 Sara ha tenuto il biglietto per sé, resta nella tasca con la zip; sulla lampada c'è un cartoncino con l'indirizzo copiato, senza nome (compatibile con la CG `d15_04`).
+
+### N-205 — La chat di gruppo prima del gruppo
+- **Sistemata.** In palestra Joanie non nomina più una chat di gruppo che crea solo a fine allenamento.
+
+### N-205a — Dalla panca ai cavi
+- **Sistemata (14/12).** Dopo le distensioni Joanie propone di provare i cavi. Vedi anche T-058b.
+
+### N-205b — Il paragrafo per Barbara
+- **Sistemata (14/12).** Solo la proposta registra `ep2_d15_proposta_barbara`. Martedì Barbara risponde al paragrafo su Ada o il signor Bello secondo il pezzo del 12.
+
+### N-205c — Promessa e richiesta di Magnus
+- **Sistemata (14/12).** La promessa del 13 ha precedenza e Sara riconosce il ritardo. Altrimenti «as promised» vale solo se Sara ha davvero inviato la promessa via chat, anche se la risposta tarda. Negli altri casi usa «as requested».
+
+### N-205d — La tazza
+- **Sistemata (14/12).** Il tè è già in scena nella CG delle 21:30. Josh ritrova la tazza sul tavolo e Sara si accorge che il tè è freddo.
+
+## Giorno 16 (13/12/2026)
+
+Revisione di Claude e seconda lettura di Codex il 14/12, con le CG e le chat pertinenti (T-058f–g). Il paragrafo per Barbara è stato ripreso in N-205b.
+
+### N-206 — Le pagine per Magnus e il biglietto segreto
+- **Sistemata.** Se il giorno 13 Sara ha tenuto il biglietto per sé, a cena dice solo di aver finito le cinquanta pagine: non parla dell'invio né dell'editore davanti a Josh, e Josh e Mark non ne parlano. Il segreto `ep1_editore` resta tale.
+
+### N-206a — Gli oroscopi
+- **Sistemata (14/12).** Sara chiede a Jessica se l'ha mandata Barbara, che le aveva assegnato gli oroscopi il 10.
+
+### N-206b — Il ricordo di Jessica
+- **Sistemata (14/12).** Se Sara aveva insistito, ricorda «Maybe soon» e può chiederle cosa si prova. Altrimenti ricorda la frase sottolineata nella copia di Anna Karenina.
+
+### N-206c — Il titolo
+- **Sistemata (14/12).** La scadenza delle 11:30 e il consiglio di leggere il titolo ad alta voce precedono il ritorno alla scrivania in entrambi i percorsi.
+
+### N-206d — La visita di Hugo
+- **Sistemata (14/12).** Alle 17:45 Sara è appena rientrata dal lavoro e ha ancora la borsa in spalla. La teglia è sul tavolo come nella CG.
+
+### N-206e — L'arrivo di Darius
+- **Sistemata (14/12).** Dopo l'arrivo di Mark e Joanie si sente il segnale di Darius al citofono del giorno 7. Porta i due pacchetti di biscotti del 14.
+
+### N-206f — La risposta di Mark
+- **Sistemata (14/12).** Se Sara ha parlato dell'invio, Mark accenna all'attesa di una risposta senza attribuire un genere a chi leggerà le pagine.
+
+### N-206g — La promessa a Joanie
+- **Sistemata (14/12).** Sara intende avvertire Josh prima di andare a pranzo. Resta valido il messaggio dall'autobus giovedì mattina se conferma di andare.
+
+### N-206h — La confidenza su Jacob
+- **Sistemata (14/12).** La pagina di Darius registra il retroscena sotto «What you know». Il recupero nei vecchi salvataggi avviene dal journal delle 22 del 16 o dal giorno 17, senza duplicare la nota.

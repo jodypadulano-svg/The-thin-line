@@ -87,7 +87,7 @@ label chat_simon_t1_2:
             label tel_chat_simon_t1_2_4:
             if telefono_minuti_blocco("tel_chat_simon_t1_2_4", "ricevi", 1):
                 return
-            $ msg("simon", "Yeah. Me too. Sorry about that. I lost count on seven.")
+            $ msg("simon", "Yeah. Me too. I was supposed to be watching your elbows.")
             sp "He noticed. He noticed me noticing."
         "«Show me again next time?»":
             label tel_chat_simon_t1_2_5:

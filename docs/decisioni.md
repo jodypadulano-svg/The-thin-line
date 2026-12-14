@@ -1285,6 +1285,18 @@ Scelte fatte da Claude per rendere il gioco giocabile, non ancora confermate da 
 
 ## Applicate
 
+### Giorno 16 · Revisione incrociata (Jody, 14/12/2026)
+
+Applicati i dieci interventi (N-206a–h, T-058f–g). In redazione tornano Barbara, gli oroscopi e il bivio di Jessica del 10. Il titolo serve in entrambi i rami. Hugo arriva alle 17:45 e Darius suona come il 7. Mark ignora chi legge le pagine. Darius ricorda solo ciò che Sara ha detto a cena o scritto in chat. Sara promette di avvisare Josh prima di andare a pranzo. La confidenza su Jacob entra in «What you know» nella pagina di Darius.
+
+### Giorno 15 · Revisione incrociata (Jody, 14/12/2026)
+
+Applicati i nove interventi (N-205a–d, T-058a–e). Simon ricorda la lezione solo se Sara è entrata l'8. Joanie propone i cavi e la chat rispetta il numero di ripetizioni. Solo dopo la proposta Barbara riceve il paragrafo il 16. Le risposte a Daniel seguono la scoperta di Sara e la mail a Magnus distingue le promesse. La conferma interrompe il silenzio di Daniel e chiude il «forse» con Joanie. La tazza è già sul tavolo alle 21:30.
+
+### Giorno 14 · Continuità della domenica (Jody, 14/12/2026)
+
+Applicati i sei interventi (N-203a–f, T-057a). Il messaggio di Daniel e la reazione a Hugo riprendono le scelte del 13. Il caffè e la chat con Darius rispettano la stesura dei giorni 7 e 11. Prima della spesa Sara scrive la terrazza e lascia il romanzo aperto. Se aveva promesso le pagine a Magnus, decide di rimandare per rileggere il finale. La lettura di Josh resta una scoperta del lunedì.
+
 ### Giorno 13 · Revisione del sabato (Jody, 13/12/2026)
 
 Applicati i punti 1–7 e 9–14. Joanie ricorda il blu solo dopo l'enoteca. Sara riconsidera la correzione a voce del lunedì. La risata di Josh richiama il consiglio nel parcheggio. Daniel riprende il romanzo dalla cena, sa che Josh ha visto il sorriso e lascia una chiamata in uscita sul telefono di Sara. In camera la lampada è accesa. Gli storici includono lo shopping del mattino, i messaggi alla villa e la conversazione dell'1:12, con la variante di Daniel. La versione a clic conserva la musica. La regia della cerniera segue la scelta di Sara. Il punto 8 è escluso su richiesta di Jody. Il montaggio di Magnus rimane invariato.

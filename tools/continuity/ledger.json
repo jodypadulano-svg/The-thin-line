@@ -542,14 +542,56 @@
     {
       "id": "day-14",
       "files": [
-        "game/episodio2/ep2_giorno14.rpy"
+        "game/episodio2/ep2_giorno14.rpy",
+        "game/test/test_giorno14.rpy",
+        "docs/prompt-immagini/inquadrature-giorno-14.md",
+        "game/images/cg/ep2/d15_07_invio.webp",
+        "game/images/cg/ep2/d15_06_revisione.webp"
       ],
       "depends_on": [
+        "day-7",
+        "day-11",
         "day-12",
         "day-13"
       ],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "facts": [
+        {
+          "fact": "Sara ripensa ai due sì attribuiti da Daniel solo con cerniera e forse. Davanti a Hugo ricorda la battuta di Daniel e la propria reazione del sabato.",
+          "condition": "ep1_d13_cerniera e ep1_d13_pranzo_forse per i due sì. ep1_d13_difende_josh, ep1_d13_sorride o ep1_d13_tace per il ricordo in auto.",
+          "producer": "day-14",
+          "consumers": [],
+          "source": "game/episodio2/ep2_giorno14.rpy (ep2_d14, ep2_d14_pranzo, N-203a, N-203b)"
+        },
+        {
+          "fact": "Alle 15:30 Sara scrive la terrazza, rilegge tre volte l'ultima frase e lascia il portatile aperto prima della spesa. Se ha promesso le pagine per oggi, rimanda a lunedì per rivedere il finale. Invio e scoperta della lettura di Josh avvengono il 15.",
+          "condition": "stesura sempre, promessa per domenica solo con ep1_d13_magnus_pagine",
+          "producer": "day-14",
+          "consumers": ["day-15", "phone-editore"],
+          "source": "game/episodio2/ep2_giorno14.rpy (ep2_d14_manoscritto, N-203e, N-203f)"
+        },
+        {
+          "fact": "Al caffè Sara immagina la stanza oppure riprende la scena dell'uomo alla finestra. Tornando a casa trova la prima frase della stanza o del minuto da sola che vuole aggiungere.",
+          "condition": "stanza già scritta con ep1_d7_scrive o ep1_d11_pranzo_sola, cassetto solo con ep1_d11_pranzo_sola",
+          "producer": "day-14",
+          "consumers": ["phone-amico", "day-16"],
+          "source": "game/episodio2/ep2_giorno14.rpy (ep2_d14_darius, N-203c, N-203d)"
+        },
+        {
+          "fact": "Il pranzo delle due famiglie e la cucina con Sally sono a casa di Hugo e Samantha. Samantha manda a casa il resto dell'arrosto nella teglia che Hugo riprende il giorno 16. Il telefono si sblocca in cucina dopo pranzo.",
+          "condition": "sempre",
+          "producer": "day-14",
+          "consumers": ["day-16", "day-35", "phone-engine"],
+          "source": "game/episodio2/ep2_giorno14.rpy (ep2_d14_pranzo, ep2_d14_cucina, ep2_d14_darius, N-202), game/core/telefono.rpy (sblocca_telefono, T-056)"
+        },
+        {
+          "fact": "Alle 18:40 Josh è sotto la doccia e Joanie scrive del pranzo con Daniel e del maglione HYPNO (ordinato, arriva mercoledì 17). La sera passa fuori scena; alle 22 Josh è a letto e Sara usa il telefono alla scrivania fino alle 23.",
+          "condition": "chat del maglione con ep1_d13_pranzo_forse o ep1_d13_pranzo_no; ep2_d14_maglione_ordinato",
+          "producer": "day-14",
+          "consumers": ["day-16", "day-17", "phone-amica", "phone-howard"],
+          "source": "game/episodio2/ep2_giorno14.rpy (ep2_d14_sera, ep2_d14_maglione, N-203), game/core/telefono.rpy (D14_ORA_MAGLIONE, _aggiorna_storico_maglione_d14, T-057)"
+        }
+      ],
+      "review": "Revisione della sezione 11 del 13/12 (sessione nuova). Il 14/12 Codex ha riletto i bivi e amico_t1. Restano fuori dalla rilettura le altre chat dinamiche delle 22."
     },
     {
       "id": "day-15",
@@ -558,22 +600,111 @@
         "game/test/test_giorno15.rpy"
       ],
       "depends_on": [
-        "day-13"
+        "day-3",
+        "day-8",
+        "day-12",
+        "day-13",
+        "day-14"
       ],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "facts": [
+        {
+          "fact": "La proposta a Barbara riguarda Ada o il signor Bello. Solo se Sara la fa Barbara chiede un paragrafo per martedì.",
+          "condition": "ep2_d15_proposta_barbara, soggetto secondo ep1_d3_proposta_cinema",
+          "producer": "day-15",
+          "consumers": ["day-16"],
+          "source": "game/episodio2/ep2_giorno15.rpy (ep2_d15_redazione, N-205b)"
+        },
+        {
+          "fact": "Dopo la panca Joanie propone i cavi. Se Sara accetta fa una ripetizione assistita e al massimo una seconda.",
+          "condition": "ep2_d15_cavi_simon",
+          "producer": "day-15",
+          "consumers": ["phone-simon"],
+          "source": "game/episodio2/ep2_giorno15.rpy (ep2_d15_palestra, N-205a, T-058b)"
+        },
+        {
+          "fact": "La tazza è già sul tavolo alle 21:30. Sara scopre più tardi che Josh ha letto la bozza. Confermare il pranzo interrompe il silenzio di Daniel e chiude il forse con Joanie.",
+          "condition": "ep2_d15_josh_letto_di_nascosto dopo la confessione, ep2_d18_pranzo_daniel_confermato dopo il litigio",
+          "producer": "day-15",
+          "consumers": ["phone-amica", "phone-daniel", "phone-engine"],
+          "source": "game/episodio2/ep2_giorno15.rpy (N-205d, T-058c–e)"
+        },
+        {
+          "fact": "Josh ha letto il manoscritto domenica e lunedì sera ne parla a Sara. Il biglietto di Magnus è sulla lampada solo se Sara non l'ha tenuto segreto; altrimenti resta nella borsa e sulla lampada c'è l'indirizzo copiato senza nome. Sara rivede il finale e manda sempre le pagine a Magnus.",
+          "condition": "ep1_d13_biglietto_segreto per il biglietto nella borsa; ep1_d13_magnus_pagine per il giorno di ritardo",
+          "producer": "day-15",
+          "consumers": ["day-16", "day-17", "phone-editore"],
+          "source": "game/episodio2/ep2_giorno15.rpy (ep2_d15_casa, N-034, N-204)"
+        },
+        {
+          "fact": "Joanie crea Gym squad a fine allenamento e Simon entra in rubrica. Solo col litigio Sara conferma a Daniel il pranzo di giovedì alle 22:40; lui risponde alle 22:49.",
+          "condition": "ep2_d15_litigio_josh per ep2_d18_pranzo_daniel_confermato",
+          "producer": "day-15",
+          "consumers": ["day-16", "day-18", "phone-daniel", "phone-simon"],
+          "source": "game/episodio2/ep2_giorno15.rpy (ep2_d15_palestra, ep2_d15_daniel, N-205), game/core/telefono.rpy (D15_ORA_CONFERMA, D15_ORA_RISPOSTA, _aggiorna_storico_conferma_d15, T-058)"
+        }
+      ],
+      "review": "Revisione della sezione 11 del 13/12 (sessione nuova). Rilettura di Codex il 14/12 con CG e chat pertinenti di Simon, Daniel, Joanie e Magnus. Altre chat dinamiche non riesaminate."
     },
     {
       "id": "day-16",
       "files": [
-        "game/episodio2/ep2_giorno16.rpy"
+        "game/episodio2/ep2_giorno16.rpy",
+        "game/test/test_giorno16.rpy",
+        "game/core/diario.rpy"
       ],
       "depends_on": [
-        "day-15",
-        "day-14"
+        "day-1",
+        "day-7",
+        "day-10",
+        "day-13",
+        "day-14",
+        "day-15"
       ],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "facts": [
+        {
+          "fact": "Barbara aveva assegnato gli oroscopi. Sara ricorda la previsione di Jessica oppure la nota a margine. In entrambi i rami deve trovare il titolo entro le 11:30.",
+          "condition": "ep1_d10_jessica_chiesto per la previsione, altrimenti il libro",
+          "producer": "day-16",
+          "consumers": [],
+          "source": "game/episodio2/ep2_giorno16.rpy (ep2_d16_redazione, N-206a–c)"
+        },
+        {
+          "fact": "Hugo passa dopo il lavoro alle 17:45. Darius arriva dopo Mark e Joanie con i biscotti promessi domenica. Suona due volte brevemente e una a lungo. Mark ignora chi riceverà il testo.",
+          "condition": "sempre, attesa di una risposta solo se ep1_d13_biglietto_segreto è falso",
+          "producer": "day-16",
+          "consumers": ["phone-amico", "day-21"],
+          "source": "game/episodio2/ep2_giorno16.rpy (ep2_d16_hugo, ep2_d16_cena, N-206d–f)"
+        },
+        {
+          "fact": "Sara dice a Joanie che avviserà Josh prima di andare al pranzo. Se va, gli scrive giovedì mattina.",
+          "condition": "ep2_d16_confida_joanie, ep2_d15_litigio_josh, ep2_d18_pranzo_daniel_confermato ed ep1_d13_pranzo_no",
+          "producer": "day-16",
+          "consumers": ["day-18", "day-19", "phone-amica"],
+          "source": "game/episodio2/ep2_giorno16.rpy (ep2_d16_cena, N-206g), game/episodio2/ep2_giorno18.rpy (ep2_d18_avvisa_josh)"
+        },
+        {
+          "fact": "Josh confida a Darius la sua insicurezza su Jacob. Solo il giocatore lo sa. La nota si trova nella pagina di Darius e si recupera al caricamento dopo la scena.",
+          "condition": "tutti i rami, recupero dal journal serale del 16 o dal giorno 17",
+          "producer": "day-16",
+          "consumers": ["day-21"],
+          "source": "game/episodio2/ep2_giorno16.rpy (ep2_d16_retroscena), game/core/diario.rpy (D16_CONFIDENZA_JACOB, N-206h)"
+        },
+        {
+          "fact": "Barbara risponde al paragrafo ricevuto prima che Jessica si rivolga a Sara.",
+          "condition": "solo ep2_d15_proposta_barbara, Ada con ep1_d3_proposta_cinema, altrimenti il signor Bello",
+          "producer": "day-16",
+          "consumers": [],
+          "source": "game/episodio2/ep2_giorno16.rpy (ep2_d16_redazione, N-205b)"
+        },
+        {
+          "fact": "Hugo riprende la teglia dell'arrosto del pranzo di domenica dai Barnett. A cena Sara parla dell'invio delle pagine a un editore solo se Josh sa del biglietto di Magnus; altrimenti dice di averle finite.",
+          "condition": "ep1_d13_biglietto_segreto per la variante senza invio; ep2_d15_litigio_josh per il dialogo con Hugo e con Josh",
+          "producer": "day-16",
+          "consumers": ["day-17", "day-18", "phone-editore"],
+          "source": "game/episodio2/ep2_giorno16.rpy (ep2_d16_hugo, ep2_d16_cena, N-206)"
+        }
+      ],
+      "review": "Rilettura di Codex del 14/12 con i bivi dei giorni precedenti, le CG e le chat pertinenti. Copertura parziale delle chat facoltative."
     },
     {
       "id": "day-17",
@@ -1268,6 +1399,7 @@
     {
       "id": "phone-amica",
       "files": [
+        "tools/telefono/amica.txt",
         "game/percorsi/chat_amica.rpy",
         "game/percorsi/argomenti_amica.rpy"
       ],
@@ -1299,12 +1431,21 @@
         "day-25",
         "phone-engine"
       ],
-      "facts": [],
-      "review": "conservative dependencies until audited"
+      "facts": [
+        {
+          "fact": "La chat sul forse del pranzo scade alla conferma o dal 18, anche se lasciata in sospeso.",
+          "condition": "amica_t1, ep1_d13_pranzo_forse senza ep2_d18_pranzo_daniel_confermato e giorno < 18",
+          "producer": "phone-amica",
+          "consumers": ["phone-engine"],
+          "source": "tools/telefono/amica.txt e game/percorsi/argomenti_amica.rpy (T-058e)"
+        }
+      ],
+      "review": "Rilettura parziale del 14/12 per il giorno 15. Altre dipendenze conservative."
     },
     {
       "id": "phone-amico",
       "files": [
+        "tools/telefono/amico.txt",
         "game/percorsi/chat_amico.rpy",
         "game/percorsi/argomenti_amico.rpy"
       ],
@@ -1336,8 +1477,23 @@
         "day-25",
         "phone-engine"
       ],
-      "facts": [],
-      "review": "conservative dependencies until audited"
+      "facts": [
+        {
+          "fact": "Sia in entrata sia in uscita Sara parla della prima frase per il minuto da sola, trovata tornando dal caffè. La stanza potrebbe già essere scritta.",
+          "condition": "amico_t1, ESTRANEI, giorni 14 e 15, scade dopo il 15",
+          "producer": "phone-amico",
+          "consumers": ["day-16"],
+          "source": "tools/telefono/amico.txt e game/percorsi/argomenti_amico.rpy (amico_t1, T-057a)"
+        },
+        {
+          "fact": "Darius chiede dell'invio solo se ne ha sentito parlare a cena. Altrimenti chiede com'è stato finire le cinquanta pagine. Il cappotto è un ricordo solo se Sara gli ha scritto quella frase in amico_t1.",
+          "condition": "amico_t2 dopo ep2_d16_minuto_darius, ep1_d13_biglietto_segreto per la variante privata, messaggio effettivo in chat_log per il cappotto, anche alla ripresa",
+          "producer": "phone-amico",
+          "consumers": [],
+          "source": "tools/telefono/amico.txt, game/percorsi/argomenti_amico.rpy e game/percorsi/chat_amico.rpy (T-058f, T-058g)"
+        }
+      ],
+      "review": "Riletti amico_t1, amico_t2 e il riferimento alla stanza in amico_c1 il 14/12. Dipendenze conservative per le altre chat."
     },
     {
       "id": "phone-capa",
@@ -1410,8 +1566,16 @@
         "day-25",
         "phone-engine"
       ],
-      "facts": [],
-      "review": "conservative dependencies until audited"
+      "facts": [
+        {
+          "fact": "Sara può difendere Josh citando la copia firmata. Può dire che ha letto la bozza soltanto dopo averlo scoperto. Una risposta superata ancora da inviare riapre la scelta.",
+          "condition": "daniel_intro, ep2_d15_josh_letto_di_nascosto",
+          "producer": "phone-daniel",
+          "consumers": [],
+          "source": "game/percorsi/chat_daniel.rpy (chat_daniel_intro_2, T-058c)"
+        }
+      ],
+      "review": "Rilettura parziale del 14/12 per il giorno 15. Altre dipendenze conservative."
     },
     {
       "id": "phone-editore",
@@ -1449,6 +1613,13 @@
       ],
       "facts": [
         {
+          "fact": "La promessa vale da quando Sara la invia, anche se la risposta tarda. Nella mail il ritardo sulla scadenza del 13 ha precedenza su una promessa via chat. In assenza di entrambe Sara cita la richiesta.",
+          "condition": "magnus_promessa_pagine da editore_intro_attesa prima di ep2_pagine_magnus, ep1_d13_magnus_pagine per il ritardo",
+          "producer": "phone-editore",
+          "consumers": ["day-15"],
+          "source": "game/percorsi/chat_editore.rpy e game/episodio2/ep2_giorno15.rpy (N-205c)"
+        },
+        {
           "fact": "Magnus parla direttamente a Sara di cinema, collezionismo e matrimonio",
           "condition": "Nelle chat editore_a4, editore_a6 e editore_b1 ai livelli di rapporto già previsti. Sara non attribuisce a Daniel informazioni che non ha ricevuto in gioco.",
           "producer": "phone-editore",
@@ -1456,7 +1627,7 @@
           "source": "docs/decisioni.md (domande a Magnus)"
         }
       ],
-      "review": "conservative dependencies until audited"
+      "review": "Rilettura parziale del 14/12 per il giorno 15. Altre dipendenze conservative."
     },
     {
       "id": "phone-ex",
@@ -1535,6 +1706,8 @@
     {
       "id": "phone-simon",
       "files": [
+        "tools/telefono/simon.txt",
+        "game/percorsi/argomenti_simon.rpy",
         "game/percorsi/chat_simon.rpy"
       ],
       "depends_on": [
@@ -1565,8 +1738,16 @@
         "day-25",
         "phone-engine"
       ],
-      "facts": [],
-      "review": "conservative dependencies until audited"
+      "facts": [
+        {
+          "fact": "Simon ricorda la spalla solo dopo la lezione dell'8. Altrimenti Sara lo contatta da Gym squad per la panca. Ai cavi Simon si distrae senza contare sette ripetizioni.",
+          "condition": "ep1_palestra_da_sola per la spalla, ep2_d15_cavi_simon per simon_t1",
+          "producer": "phone-simon",
+          "consumers": [],
+          "source": "game/percorsi/chat_simon.rpy, tools/telefono/simon.txt e game/percorsi/argomenti_simon.rpy (T-058a, T-058b)"
+        }
+      ],
+      "review": "Rilettura parziale del 14/12 per il giorno 15. Altre dipendenze conservative."
     },
     {
       "id": "phone-engine",
@@ -1582,8 +1763,15 @@
         "game/images/ui/telefono/mum.webp",
         "game/images/ui/telefono/dad.webp"
       ],
-      "depends_on": ["day-2", "day-3", "day-11", "day-12", "day-13"],
+      "depends_on": ["day-2", "day-3", "day-11", "day-12", "day-13", "day-15"],
       "facts": [
+        {
+          "fact": "La conferma delle 22:40 permette a Daniel di riscrivere. Un messaggio libero rimasto in coda la stessa sera non riattiva il silenzio.",
+          "condition": "ep2_d18_pranzo_daniel_confermato, apertura in entrata il 15",
+          "producer": "phone-engine",
+          "consumers": ["phone-daniel"],
+          "source": "game/core/telefono_temporizzato.rpy (_telefono_silenzi, T-058d)"
+        },
         {
           "fact": "chat di casa: Josh (journal, sola lettura, dal giorno 1), Mum e Dad (uno scambio per sessione); chat_log josh/mum/dad fuori da contatti()",
           "condition": "telefono_libero (giorno 14) e sessione a minuti. ep1_d9_risposta_josh (dolce/irritata) sceglie la risposta del 9. Visita, pantofole e uscita anticipata determinano i messaggi dell'11",

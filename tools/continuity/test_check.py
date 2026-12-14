@@ -526,3 +526,152 @@ class DayThirteenContinuityTests(unittest.TestCase):
         self.assertLess(self.night.index("hide screen telefono_chat"), self.night.index("d13_testo_daniel()"))
         self.assertIn('d13_archivia("daniel", _d13_sms_daniel, D13_ORA_NOTTE)', self.night)
         self.assertIn("«[_d13_sms_daniel]»", self.night)
+
+
+class DayFourteenContinuityTests(unittest.TestCase):
+    def setUp(self):
+        self.scene = source("game/episodio2/ep2_giorno14.rpy")
+        self.morning, rest = self.scene.split("label ep2_d14_pranzo:")
+        self.lunch, rest = rest.split("label ep2_d14_cucina:")
+        self.afternoon, rest = rest.split("label ep2_d14_manoscritto:")
+        self.writing = rest.split("label ep2_d14_sera:")[0]
+
+    def test_sunday_message(self):
+        both = 'if fatto("ep1_d13_cerniera") and fatto("ep1_d13_pranzo_forse"):'
+        first, rest = self.morning.split(both)[1].split('elif fatto("ep1_d13_cerniera"):')
+        self.assertIn("Both of those were yes, Sara.", first)
+        self.assertIn('elif fatto("ep1_d13_pranzo_forse"):', rest)
+        self.assertIn("Brave girl.", rest)
+
+    def test_hugo_recalls_saturday(self):
+        memory, choices = self.lunch.split("menu:", 1)
+        for flag in ("difende_josh", "sorride", "tace"):
+            self.assertIn(f'fatto("ep1_d13_{flag}")', memory)
+        smile = choices.split('"Smile at Hugo\'s joke.":')[1].split('sally "')[0]
+        self.assertIn('if fatto("ep1_d13_sorride"):', smile)
+        self.assertIn("Twice.", smile)
+
+    def test_manuscript_before_milk(self):
+        self.assertLess(self.afternoon.index("call ep2_d14_manoscritto"), self.afternoon.index("d14_08a_latte_finito"))
+        monday = source("game/episodio2/ep2_giorno15.rpy")
+        ending = "His palm was warm. It was the one thing all evening she hadn't had to think about."
+        self.assertIn(ending, self.writing)
+        self.assertIn(ending, monday)
+        self.assertIn("aloud three times", self.writing)
+        promise, rest = self.writing.split('if fatto("ep1_d13_magnus_pagine"):')[1].split("else:", 1)
+        self.assertIn("He can have the pages on Monday", promise)
+        self.assertIn("leaving the laptop open", rest)
+        for flag in ("ep2_pagine_magnus", "ep2_d15_josh_letto_di_nascosto"):
+            self.assertNotIn(f'segna("{flag}")', self.scene)
+            self.assertIn(f'segna("{flag}")', monday)
+
+    def test_room_and_chat(self):
+        guard = 'if fatto("ep1_d7_scrive") or fatto("ep1_d11_pranzo_sola"):'
+        _, cafe, walk = self.afternoon.split(guard)
+        self.assertIn('if fatto("ep1_d11_pranzo_sola"):', cafe)
+        self.assertIn("Open a drawer.", cafe)
+        self.assertIn("I haven't got her to turn the handle yet.", cafe)
+        written, unwritten = walk.split("else:", 1)
+        self.assertIn("first line of that minute alone", written)
+        self.assertIn("first line of the room", unwritten)
+        for path in ("tools/telefono/amico.txt", "game/percorsi/argomenti_amico.rpy"):
+            chat = source(path)
+            self.assertEqual(chat.count("I found the first line for that minute alone"), 2)
+            self.assertIn("Been thinking about that room. Any luck since coffee?", chat)
+            self.assertIn("giorno in (14, 15)", chat)
+            self.assertIn("giorno > 15", chat)
+
+
+class DayFifteenContinuityTests(unittest.TestCase):
+    def setUp(self):
+        self.scene = source("game/episodio2/ep2_giorno15.rpy")
+
+    def test_follow_up_only_when_pitched(self):
+        listen, pitch = self.scene.split('"Pitch a follow-up.":')
+        self.assertNotIn('segna("ep2_d15_proposta_barbara")', listen)
+        self.assertIn('segna("ep2_d15_proposta_barbara")', pitch)
+        tuesday = source("game/episodio2/ep2_giorno16.rpy")
+        delivery = tuesday.split('if fatto("ep2_d15_proposta_barbara"):')[1].split('je "Have you got a minute?"')[0]
+        self.assertIn("sent Barbara the paragraph", delivery)
+        for day in (pitch, delivery):
+            self.assertIn('if fatto("ep1_d3_proposta_cinema"):', day)
+
+    def test_gym_memories_and_reps(self):
+        simon = source("game/percorsi/chat_simon.rpy").split("label chat_simon_intro_2:")[0]
+        self.assertEqual(simon.count('if fatto("ep1_palestra_da_sola"):'), 2)
+        self.assertIn("I got your number from Gym squad", simon)
+        self.assertIn("We slowed it down to three counts", simon)
+        self.assertIn("show Sara how to do that on the cables", self.scene)
+        for path in ("tools/telefono/simon.txt", "game/percorsi/argomenti_simon.rpy"):
+            self.assertIn("I was supposed to be watching your elbows.", source(path))
+
+    def test_mug_and_promise(self):
+        self.assertLess(self.scene.index("a mug of tea waiting"), self.scene.index("call telefono_minuti_sessione"))
+        self.assertIn("wraps her hand round the mug", self.scene)
+        letter = self.scene.split('if fatto("ep1_d13_magnus_pagine"):')[1]
+        overdue, other = letter.split('elif fatto("magnus_promessa_pagine"):')
+        promised, requested = other.split("else:", 1)
+        self.assertIn("a day later than promised", overdue)
+        self.assertIn("as promised", promised)
+        self.assertIn("as requested", requested)
+        magnus = source("game/percorsi/chat_editore.rpy")
+        self.assertLess(magnus.index('segna("magnus_promessa_pagine")'), magnus.index("label tel_chat_editore_intro_attesa_1_6:"))
+
+    def test_daniel_resume_and_joanie_expiry(self):
+        daniel = source("game/percorsi/chat_daniel.rpy")
+        queued = daniel.split("label tel_chat_daniel_intro_2_5:")[1].split("label tel_chat_daniel_intro_2_6:")[0]
+        self.assertIn('if fatto("ep2_d15_josh_letto_di_nascosto"):', queued)
+        self.assertLess(queued.index("jump tel_chat_daniel_intro_2_2"), queued.index('msg("sara"'))
+        self.assertIn("He read part of an earlier draft.", daniel)
+        self.assertIn("$ daniel_tace = False", self.scene.split("label ep2_d15_daniel:")[1])
+        for path in ("tools/telefono/amica.txt", "game/percorsi/argomenti_amica.rpy"):
+            line = next(row for row in source(path).splitlines() if "amica_t1" in row)
+            self.assertIn("and not fatto('ep2_d18_pranzo_daniel_confermato')", line)
+            self.assertIn("giorno >= 18 or fatto('ep2_d18_pranzo_daniel_confermato')", line)
+
+
+class DaySixteenContinuityTests(unittest.TestCase):
+    def setUp(self):
+        scene = source("game/episodio2/ep2_giorno16.rpy")
+        self.office, rest = scene.split("label ep2_d16_hugo:")
+        self.hugo, rest = rest.split("label ep2_d16_cena:")
+        self.dinner, self.after = rest.split("label ep2_d16_retroscena:")
+
+    def test_jessica_and_headline(self):
+        self.assertIn("Has Barbara sent you", self.office)
+        self.assertIn('if fatto("ep1_d10_jessica_chiesto"):', self.office)
+        self.assertIn("you said I'd feel it too", self.office)
+        self.assertIn("She chooses.", self.office)
+        self.assertIn('\n    s "Eleven thirty. And I still need a headline."', self.office)
+        self.assertLess(self.office.index("Eleven thirty."), self.office.index("tries the headline"))
+
+    def test_visitors(self):
+        self.assertIn("Home — Tuesday, 5:45 p.m.", self.hugo)
+        self.assertIn("barely got in from work", self.hugo)
+        self.assertIn('s "Yes, Hugo."', self.hugo)
+        self.assertLess(self.dinner.index('suono("citofono")'), self.dinner.index("d16_04_tavolata"))
+        self.assertIn("Two short buzzes and a long one.", self.dinner)
+        self.assertIn("packet of biscuits under each arm", self.dinner)
+        self.assertIn("And now you have to wait to hear back.", self.dinner)
+        self.assertIn("I'll tell him before I go to lunch.", self.dinner)
+
+    def test_darius_phone(self):
+        chat = source("game/percorsi/chat_amico.rpy")
+        self.assertIn('store.chat_log.get("amico", [])', chat)
+        self.assertIn('if fatto("ep1_d13_biglietto_segreto"):', chat)
+        coat = "She does. She sits on the bed and doesn't take her coat off."
+        self.assertIn(coat, chat)
+        for path in ("tools/telefono/amico.txt", "game/percorsi/argomenti_amico.rpy"):
+            text = source(path)
+            self.assertIn(coat, text)
+            self.assertIn("[d16_darius_ricordo()]", text)
+            self.assertIn("[d16_darius_pagine()]", text)
+            self.assertNotIn("I opened the sent copy just to look at my name.", text)
+
+    def test_private_diary(self):
+        note = 'retroscena("amico", D16_CONFIDENZA_JACOB)'
+        self.assertLess(self.after.index("It stays here."), self.after.index(note))
+        self.assertLess(self.after.index(note), self.after.index("call fine_retroscena"))
+        diary = source("game/core/diario.rpy")
+        self.assertIn("D16_CONFIDENZA_JACOB not in darius.sai_tu", diary)
+        self.assertNotIn("sa_sara.append(D16_CONFIDENZA_JACOB)", diary)

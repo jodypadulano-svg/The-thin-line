@@ -17,18 +17,18 @@ label chat_amico_t1:
     label tel_chat_amico_t1_1:
     if telefono_minuti_blocco("tel_chat_amico_t1_1", "invia", 1):
         return
-    $ msg("sara", "I wrote the first sentence of the room. On the way home from our coffee.")
+    $ msg("sara", "I found the first line for that minute alone. On the way home from our coffee.")
     return
 
 label chat_amico_t1_entrata:
     label tel_chat_amico_t1_entrata_1:
     if telefono_minuti_blocco("tel_chat_amico_t1_entrata_1", "ricevi", 1):
         return
-    $ msg("amico", "Did she get into the room yet?")
+    $ msg("amico", "Been thinking about that room. Any luck since coffee?")
     label tel_chat_amico_t1_entrata_2:
     if telefono_minuti_blocco("tel_chat_amico_t1_entrata_2", "invia", 1):
         return
-    $ msg("sara", "I wrote the first sentence on the way home.")
+    $ msg("sara", "I found the first line for that minute alone on the way home.")
     return
 
 label chat_amico_t1_1:
@@ -191,7 +191,7 @@ label chat_amico_t2_1:
             label tel_chat_amico_t2_1_4:
             if telefono_minuti_blocco("tel_chat_amico_t2_1_4", "ricevi", 1):
                 return
-            $ msg("amico", "It stuck. I've been thinking about that coat on the bed")
+            $ msg("amico", "[d16_darius_ricordo()]")
         "«It made my evening.»":
             label tel_chat_amico_t2_1_5:
             if telefono_minuti_blocco("tel_chat_amico_t2_1_5", "invia", 1):
@@ -214,16 +214,16 @@ label chat_amico_t2_2:
     label tel_chat_amico_t2_2_1:
     if telefono_minuti_blocco("tel_chat_amico_t2_2_1", "ricevi", 1):
         return
-    $ msg("amico", "What was it like, sending it? I'd have hit the button and then thrown the laptop in the river")
+    $ msg("amico", "[d16_darius_pagine()]")
     label tel_chat_amico_t2_2_2:
     if telefono_minuti_blocco("tel_chat_amico_t2_2_2", "scelta"):
         return
     menu (screen="scelta_telefono"):
-        "«I opened the sent copy just to look at my name.»":
+        "«I went back to the first page just to look at my name.»":
             label tel_chat_amico_t2_2_3:
             if telefono_minuti_blocco("tel_chat_amico_t2_2_3", "invia", 1):
                 return
-            $ msg("sara", "I opened the sent copy just to look at my name.")
+            $ msg("sara", "I went back to the first page just to look at my name.")
             label tel_chat_amico_t2_2_4:
             if telefono_minuti_blocco("tel_chat_amico_t2_2_4", "ricevi", 1):
                 return
@@ -556,11 +556,11 @@ label chat_amico_c1_3:
             if telefono_minuti_blocco("tel_chat_amico_c1_3_4", "ricevi", 1):
                 return
             $ msg("amico", "Where?")
-        "«With the coat on the bed.»":
+        "«In the room behind the door.»":
             label tel_chat_amico_c1_3_5:
             if telefono_minuti_blocco("tel_chat_amico_c1_3_5", "invia", 1):
                 return
-            $ msg("sara", "With the coat on the bed.")
+            $ msg("sara", "In the room behind the door.")
             label tel_chat_amico_c1_3_6:
             if telefono_minuti_blocco("tel_chat_amico_c1_3_6", "ricevi", 1):
                 return

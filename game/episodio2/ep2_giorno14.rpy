@@ -8,7 +8,12 @@ label ep2_d14:
     $ cg("Sara in her Sunday dress in the kitchen, phone beside her tea; Josh sets down a second cup", "images/cg/ep2/d14_01_mattina.webp")
 
     n "In the morning, Daniel's message is still the last thing he sent. Sara taps the thread and waits long enough for the screen to dim."
-    if fatto("ep1_d13_cerniera"):
+    if fatto("ep1_d13_cerniera") and fatto("ep1_d13_pranzo_forse"):
+        sp "«Both of those were yes, Sara.»"
+        n "She touches the spot just below her ear. For a second she's back on the terrace, waiting for him to do it again."
+        sp "I know what I wanted then. I'm still thinking about lunch."
+        sp "How did he get two yeses out of that?"
+    elif fatto("ep1_d13_cerniera"):
         n "She gathers her hair over one shoulder. In the quiet kitchen she can remember exactly where his mouth touched her ear."
     elif fatto("ep1_d13_pranzo_forse"):
         sp "I could still tell him I've changed my mind. I could tell him that right now."
@@ -33,7 +38,8 @@ label ep2_d14:
 
 
 label ep2_d14_pranzo:
-    $ vai("casa", "Sunday lunch — 12:30 p.m.")
+    ## Il pranzo è a casa di Hugo e Samantha (Jody, 13/12/2026).
+    $ vai("casa_barnett", "The Barnetts' — Sunday lunch, 12:30 p.m.")
     call telefono_fascia("pranzo", con_josh=True)
     $ cg("Wide shot of both families at Sunday lunch: Hugo at the head, Samantha beside him, Sally and Andrew opposite Sara and Josh", "images/cg/ep2/d14_02_tavola.webp")
 
@@ -54,17 +60,28 @@ label ep2_d14_pranzo:
     $ cg("Josh at the family table looking down at his plate, holding his fork above an untouched slice; Sara watches from beside him", "images/cg/ep2/d14_03_josh.webp")
     n "[nome_compagno] turns his fork over. At the toast last night, he'd done the same thing with the stem of his glass."
     sp "He's had practice letting a room laugh at him."
+    sp "Photocopies. Of all the jokes in the world, his father picks the same one as Daniel."
+    if fatto("ep1_d13_difende_josh"):
+        sp "Last night I spoke up and Daniel made it sound as if [nome_compagno] needed me to fight his battles."
+    elif fatto("ep1_d13_sorride"):
+        sp "«You smiled, Sara. I saw you.» I can still hear the wipers going in the silence after that."
+    elif fatto("ep1_d13_tace"):
+        sp "In the car he said neither of us had said a word. We could have the very same conversation on the way home today."
 
     menu:
         "Tell Hugo what [nome_compagno] did on Harrow.":
             $ interest("josh", 3)
             $ confidence(1)
+            if fatto("ep1_d13_difende_josh"):
+                sp "Give him the floor, Sara."
             s "He worked late for six weeks. I should know. I'm the one who kept reheating dinner."
             s "If you want to know how they got it signed, let him finish."
             n "Hugo puts another slice on his own plate. This time, when [nome_compagno] starts again, he gets to finish."
             n "Under the table, his knee touches hers and stays there."
         "Let the remark pass.":
             n "Sara puts a potato on her plate and passes the bowl to Andrew. By the time it reaches Hugo, he's asking for the gravy."
+            if fatto("ep1_d13_tace"):
+                sp "There. Another chance gone."
         "Smile at Hugo's joke.":
             $ interest("josh", -2)
             $ via_cg()
@@ -72,6 +89,10 @@ label ep2_d14_pranzo:
             n "Sara lets out a little laugh. Hugo catches her eye over his glass, the corner of his mouth lifting just enough for her to see."
             sp "For a second it feels like the two of us heard a different joke from everyone else."
             n "[nome_compagno] sees it. He puts down his fork to reach for water and doesn't pick it back up."
+            if fatto("ep1_d13_sorride"):
+                sp "Twice. And this time I was looking straight at his dad when I did it."
+            elif fatto("ep1_d13_difende_josh"):
+                sp "Last night I took on Daniel for saying that. Today I laughed."
 
     $ via_cg()
     $ cg("Sara and Sally at the table after the main course; Sally's eyes stop at the neckline of Sara's Sunday dress, Samantha nearby", "images/cg/ep2/d14_04_vestito.webp")
@@ -109,7 +130,7 @@ label ep2_d14_pranzo:
 
 
 label ep2_d14_cucina:
-    $ vai("casa", "The kitchen — after lunch")
+    $ vai("casa_barnett", "The Barnetts' kitchen — after lunch")
     $ cg("Sara and Sally side by side at the kitchen sink after lunch, plates stacked between them, the dining room out of sight", "images/cg/ep2/d14_06_cucina.webp")
     n "Sally puts the basket on the counter. Sara has already run the water."
     sally "Leave the plates in there a minute. You've just sat down for the first time all week, I expect."
@@ -127,7 +148,12 @@ label ep2_d14_cucina:
 
 
 label ep2_d14_darius:
-    $ vai("casa", "Home — Sunday afternoon")
+    $ vai("casa", "Home — Sunday, 3:30 p.m.")
+    $ cg("A mug and Sara's open laptop on the writing table", "images/cg/ep2/d15_07_invio.webp", crop=(0.622, 0.434, 0.369, 0.369))
+    ## La teglia che Hugo passa a riprendere il giorno 16.
+    n "Samantha has sent them home with the rest of the roast, still in its roasting dish under a sheet of foil. [nome_compagno] makes room for it in the fridge."
+    call ep2_d14_manoscritto
+    $ luogo_corrente = "Home — Sunday, 4:15 p.m."
     $ cg("Sara at the kitchen sink rinsing an empty milk jug, Josh nearby, afternoon light across the counter", "images/cg/ep2/d14_08a_latte_finito.webp")
     n "There's just enough milk left to turn the bottom of the jug white. Sara puts it back, takes it out again, and rinses it."
     c "I'll get some later."
@@ -159,31 +185,81 @@ label ep2_d14_darius:
     $ musica("darius_caffe")
     s "You remembered her."
     dr "You never told me what she found on the other side."
-    s "A room that feels like hers. The trouble is, somebody else lives in it."
-    dr "Does she know them?"
-    s "I was going to make her know them. Now I think I'd like her to have a minute on her own in there."
+    if fatto("ep1_d7_scrive") or fatto("ep1_d11_pranzo_sola"):
+        s "A room that feels like hers. The trouble is, somebody else lives in it."
+        s "I've got a man waiting by the window. As soon as she walks in, the whole scene belongs to him."
+        dr "What was she going to do before she saw him?"
+        if fatto("ep1_d11_pranzo_sola"):
+            s "Open a drawer. She's dying to know what's in there."
+        else:
+            s "I don't know. I went straight to him."
+        s "I think I'd like to give her a minute on her own in there first."
+    else:
+        s "I haven't got her to turn the handle yet."
+        dr "What do you see when you think about it?"
+        n "Sara looks past him at the square of sunlight on the floor."
+        s "A warm room. Full of someone else's things. I think she'd feel at home there."
+        dr "Is anyone in it?"
+        s "Maybe. But I'd like her to have a minute on her own in there first."
     n "He stirs his coffee. She waits for him to ask her what happens next."
     dr "I'd want a minute too."
-    n "Sara looks down at her cup. She's been trying to explain that minute to herself all week."
+    n "Sara looks down at her cup. He got it before she'd quite worked out how to say it."
     s "That's the bit I want to write."
     $ interest("amico", 1, "Darius understood what Sara wanted to write.")
     dr "Well, when you've written it, I'd like to read it. If you feel like showing me."
     n "When they get up, he hands her the milk and offers her one of the packets."
     s "Save them for Tuesday."
     dr "You say that now. I'm putting your name on the good ones."
-    n "She walks home smiling. By the time she gets there, she's worked out the first sentence of the room."
+    n "She walks home smiling."
+    if fatto("ep1_d7_scrive") or fatto("ep1_d11_pranzo_sola"):
+        n "Halfway home she finds the first line of that minute alone. It goes just before the man at the window."
+    else:
+        n "Halfway home she finds the first line of the room. For once she can see past the door."
+    n "She repeats it under her breath all the way up the stairs."
     $ via_cg()
+    return
+
+
+## Domenica il testo resta aperto. Sara scoprirà solo lunedì chi l'ha letto.
+label ep2_d14_manoscritto:
+    n "Sara sits down to see where page fifty ends. Forty-nine is easy. She can lose a sentence there just by taking out the weather."
+    sp "Except now she's cold and nobody knows why."
+    n "She puts the wind back in. With it comes the weight of a jacket settling on her shoulders."
+    sp "Oh. I could use that."
+    $ cg("A paragraph selected in Sara's draft", "images/cg/ep2/d15_06_revisione.webp", crop=(0.505, 0.37, 0.354, 0.354))
+    n "She moves the conversation out onto a terrace. A man lends her heroine his jacket. Through the glass she can see her fiancé laughing."
+    n "Sara types a line about how easy it would be to let the man beside her kiss her."
+    n "For a while the cursor blinks at the end of it."
+    sp "Go on. What does she do?"
+    n "She sends her back inside. Her fiancé holds out his hand."
+    n "{i}His palm was warm. It was the one thing all evening she hadn't had to think about.{/i}"
+    n "Sara reads the last line aloud three times. On the third try she gets the rhythm right."
+    sp "So why am I still out there on the terrace?"
+    if fatto("ep1_d13_magnus_pagine"):
+        sp "«I'll send you the first fifty pages tomorrow.» I said that to Magnus. Tomorrow's today."
+        n "She opens a new email, types his name and stops."
+        sp "I want to read that ending again in the morning. He can have the pages on Monday. I'll tell him why."
+        n "She closes the unsent email."
+    else:
+        sp "Fifty pages. No more, no less. I'll read them through tomorrow with a clear head."
+    n "She saves the manuscript and gets up to make tea, leaving the laptop open on the last paragraph."
     return
 
 
 label ep2_d14_sera:
     $ musica("casa")
-    $ vai("casa", "Home — Sunday evening")
+    $ vai("casa", "Home — Sunday, 6:40 p.m.")
     $ cg("Sara alone in her kitchen at dusk with her phone beside a cup, the warm light from the hall just reaching the table", "images/cg/ep2/d14_07_telefono.webp")
-    n "At home, [nome_compagno] goes to take a shower. Sara puts the kettle on and reaches for her phone."
+    n "[nome_compagno] goes to take a shower. Sara puts the kettle on and reaches for her phone."
+    $ fascia_corrente = FASCE.index("sera")
     if fatto("ep1_d13_pranzo_forse") or fatto("ep1_d13_pranzo_no"):
         call ep2_d14_maglione
-    $ fascia_corrente = FASCE.index("sera")
+    $ via_cg()
+
+    ## La sessione libera comincia alle 22: la sera in mezzo passa fuori scena.
+    $ vai("casa", "Home — Sunday, 10 p.m.")
+    $ cg("Sara checks her phone at the writing table", "images/cg/ep2/d15_05_daniel.webp")
+    n "Dinner, the washing-up, half a film on the sofa. At ten [nome_compagno] goes to bed. Sara changes into a jumper and takes her phone to the writing table."
     call telefono_minuti_sessione(22 * 60, 23 * 60, "Go to bed")
     n "Sara rubs her eyes, puts the phone down and goes to bed."
     $ via_cg()
@@ -197,6 +273,8 @@ label ep2_d14_sera:
 
 
 label ep2_d14_maglione:
+    ## La chat di trama ha un orario, prima della sessione delle 22 (revisione del 13/12/2026).
+    $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D14_ORA_MAGLIONE)
     $ suono("telefono_vibra")
     $ chat_aperta = "amica"
     show screen telefono_chat("amica")

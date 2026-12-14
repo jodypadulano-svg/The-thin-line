@@ -1,10 +1,10 @@
 # DARIUS — l'amico di sempre: battute, «Lol», ricordi con Josh. Leale a Josh fino al Flirt;
 # poi la svolta arriva piano e per scelta di Sara. Specchio del suo Interest.
 
-@ amico_t1 | ESTRANEI | The room beyond the door | giorno in (14, 15)
-> I wrote the first sentence of the room. On the way home from our coffee.
-< Did she get into the room yet?
->> I wrote the first sentence on the way home.
+@ amico_t1 | ESTRANEI | The room beyond the door | giorno in (14, 15) | giorno > 15
+> I found the first line for that minute alone. On the way home from our coffee.
+< Been thinking about that room. Any luck since coffee?
+>> I found the first line for that minute alone on the way home.
 ---
 < No way. Between the café and your door? That's eight minutes
 ? Seven. I walked fast. [caldo]
@@ -35,12 +35,12 @@
 ---
 < I was whispering. I'm a big lad, it takes effort
 ? I liked that you remembered. [caldo]
-< It stuck. I've been thinking about that coat on the bed
+< [d16_darius_ricordo()]
 ? It made my evening.
 < Yeah? That and the biscuit. Admit it
 ---
-< What was it like, sending it? I'd have hit the button and then thrown the laptop in the river
-? I opened the sent copy just to look at my name.
+< [d16_darius_pagine()]
+? I went back to the first page just to look at my name.
 < Lol. I'd have printed that bit. Just the name
 ? Like leaving a dog at the kennels. [caldo]
 < Lol. And it looks back at you the whole way down the drive
@@ -101,7 +101,7 @@
 < Are we ok?
 ? We're fine. I've kept it somewhere.
 < Where?
-? With the coat on the bed.
+? In the room behind the door.
 < Oh, man. Goodnight, Sara
 
 @ amico_c2 | COMPLICI | Flirt: confronti con Josh

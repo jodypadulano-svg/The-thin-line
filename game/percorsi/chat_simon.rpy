@@ -30,14 +30,20 @@ label chat_simon_intro:
     label tel_chat_simon_intro_1:
     if telefono_minuti_blocco("tel_chat_simon_intro_1", "invia", 1):
         return
-    $ msg("sara", "Hi, it's Sara. From the gym. You said I could text you about the exercises... is that still ok?")
+    if fatto("ep1_palestra_da_sola"):
+        $ msg("sara", "Hi, it's Sara. From the gym. You said I could text you about the exercises... is that still ok?")
+    else:
+        $ msg("sara", "Hi, it's Sara. I got your number from Gym squad. Can I ask you about the dumbbell press?")
     return
 
 label chat_simon_intro_1:
     label tel_chat_simon_intro_1_1:
     if telefono_minuti_blocco("tel_chat_simon_intro_1_1", "ricevi", 2):
         return
-    $ msg("simon", "Of course! Joanie's friend. The shoulder, right?")
+    if fatto("ep1_palestra_da_sola"):
+        $ msg("simon", "Of course! Joanie's friend. The shoulder, right?")
+    else:
+        $ msg("simon", "Of course! We slowed it down to three counts, remember?")
     $ msg("simon", "How's it feeling?")
     label tel_chat_simon_intro_1_2:
     if telefono_minuti_blocco("tel_chat_simon_intro_1_2", "scelta"):

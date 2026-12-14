@@ -336,7 +336,7 @@ init -5 python:
     def sblocca_telefono():
         if not store.telefono_libero:
             store.telefono_libero = True
-            _annuncia_testo("Sara's phone feels different tonight.")
+            _annuncia_testo("Sara's phone feels different now.")  ## si sblocca dopo pranzo, non di sera
 
     def da_numero(chiave):
         if chiave not in store.rubrica:
@@ -373,6 +373,9 @@ init -5 python:
     D13_MANI = "Is he looking? Of course he's looking. Describe the hands. ALL the details."
     D13_ROSSETTO = "Bathroom. Lipstick. Then walk past him slowly. SLOWLY. Not to do anything. Just to see his face."
     D13_ORA_NOTTE = 72
+    D14_ORA_MAGLIONE = 18 * 60 + 42   # giorno 14, la chat del maglione dopo il cartello delle 18:40
+    D15_ORA_CONFERMA = 22 * 60 + 40   # giorno 15, Sara conferma il pranzo a Daniel dopo il litigio
+    D15_ORA_RISPOSTA = 22 * 60 + 49   # giorno 15, la risposta di Daniel
 
     def d13_testo_daniel():
         if fatto("ep1_d13_cerniera"):
@@ -420,6 +423,34 @@ init -5 python:
             d13_archivia("daniel", d13_testo_daniel(), D13_ORA_NOTTE)
 
     config.after_load_callbacks.append(_aggiorna_storico_festa_d13)
+
+    def _aggiorna_storico_maglione_d14():
+        # Nei salvataggi precedenti la chat del maglione è senza ora: le si dà quella della scena.
+        log = store.chat_log.get("amica", [])
+        inizio = next((i for i, m in enumerate(log) if len(m) >= 5 and m[4] == 14
+                       and m[:2] == ("amica", "sunday check-in. is lunch with daniel still a thing?")), None)
+        if inizio is None:
+            return
+        for i in range(inizio, len(log)):
+            m = log[i]
+            if len(m) < 5 or m[4] != 14 or m[3] is not None:
+                break
+            log[i] = m[:3] + (D14_ORA_MAGLIONE, 14)
+            if m[:2] == ("amica", "I bought a sweater, Sara. you can leave it in the box"):
+                break
+
+    config.after_load_callbacks.append(_aggiorna_storico_maglione_d14)
+
+    def _aggiorna_storico_conferma_d15():
+        # Nei salvataggi precedenti la conferma del pranzo e la risposta di Daniel sono senza ora.
+        ore = {"Thursday. I can do lunch. I'd like to.": D15_ORA_CONFERMA,
+               "Thursday it is. You ought to say what you'd like more often, Sara. Give people a chance to hear it before you start worrying what they'll think.": D15_ORA_RISPOSTA}
+        log = store.chat_log.get("daniel", [])
+        for i, m in enumerate(log):
+            if len(m) >= 5 and m[4] == 15 and m[3] is None and m[1] in ore:
+                log[i] = m[:3] + (ore[m[1]], 15)
+
+    config.after_load_callbacks.append(_aggiorna_storico_conferma_d15)
 
     ## --- Messaggi a schermo ---------------------------------------------------------
 

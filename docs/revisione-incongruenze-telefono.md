@@ -94,4 +94,15 @@ T-009 è una discrepanza verificata fra commento e implementazione; le altre ric
 | T-053 | sistemata (13/12). Le notifiche di Joanie alla villa sono anche nello storico delle 20:15 e 23:20. |
 | T-054 | sistemata (13/12). «REPORT. NOW.» e le risposte hanno l'ora 01:12 e si leggono sotto la domenica, pur restando nel giorno narrativo 13. Le risposte salvate rimangono invariate. |
 | T-055 | sistemata (13/12). Il messaggio di Daniel dell'1:12 segue le quattro combinazioni tra cerniera e pranzo. Il recupero dei vecchi salvataggi richiede entrambe le scelte e non anticipa la scena. |
+| T-056 | sistemata (13/12). Giorno 14, l'avviso di sblocco del telefono arriva in cucina dopo pranzo: «Sara's phone feels different now.» invece di «tonight». |
+| T-057 | sistemata (13/12). Giorno 14, la chat del maglione con Joanie ha l'ora 18:42, prima della sessione delle 22. Al caricamento i vecchi messaggi senza ora la ricevono. |
+| T-057a | sistemata (14/12). Giorni 14 e 15, entrambe le aperture di `amico_t1` riprendono il minuto da sola discusso al caffè, anche se la stanza era già scritta. Invariati scadenza, riprese e storico. |
+| T-058 | sistemata (13/12). Giorno 15, dopo il litigio Sara conferma il pranzo a Daniel alle 22:40 e lui risponde alle 22:49. Al caricamento i vecchi messaggi senza ora la ricevono. |
+| T-058a | sistemata (14/12). In `simon_intro` l'invito a scrivere e la spalla richiedono la lezione dell'8. Altrimenti il numero arriva da Gym squad e Sara parla della panca. |
+| T-058b | sistemata (14/12). In `simon_t1` Simon ammette di essersi distratto senza citare una settima ripetizione inesistente. |
+| T-058c | sistemata (14/12). In `daniel_intro` Sara può citare la prima copia firmata o rispondere secondo ciò che sa della lettura di Josh. Se la risposta precedente non è partita, la scelta si riapre dopo la scoperta. |
+| T-058d | sistemata (14/12). La conferma a Daniel interrompe il silenzio. Un'entrata ignorata del 15 scade normalmente senza riattivarlo. La conferma non consuma il premio di una chat libera. |
+| T-058e | sistemata (14/12). Con il «forse» del 13 la chat `amica_t1` scade alla conferma o dal 18. Il controllo vale anche per le riprese (T-017). |
+| T-058f | sistemata (14/12). Dopo la cena del 16 in `amico_t2` Darius domanda dell'invio solo se Sara ne ha parlato a tavola. Col biglietto segreto domanda come si è sentita a finire le cinquanta pagine. |
+| T-058g | sistemata (14/12). In `amico_t2` il cappotto richiede il messaggio di Sara nello storico di `amico_t1`, anche se la chat è rimasta incompleta. Altrimenti Darius ricorda la pagina del minuto da sola. In `amico_c1` Sara richiama la stanza. |
 

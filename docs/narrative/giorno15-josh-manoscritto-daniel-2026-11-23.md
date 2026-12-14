@@ -55,7 +55,7 @@ Le battute di Josh usano il nome scelto dal giocatore. Le note in italiano indic
 **Scelta**
 
 - **“Keep listening.”** *Sara waits for a gap. When Barbara turns the page, she writes a question mark beside the idea. She leaves it there for later.*
-- **“Pitch a follow-up.”** **Sara:** “I'd like to go back with the paper and let the people I spoke to read it. Then ask them what they think I left out.” **Barbara:** “Suppose they tell you they loved it?” **Sara:** “Then I'll ask them separately.” *Barbara looks up. Sara had meant it seriously. After a second, Barbara smiles.* **Barbara:** “Bring me a paragraph tomorrow.” *Sara puts a box around the idea. She can already think of the first person she'd call.* **Confidence +1.**
+- **“Pitch a follow-up.”** **Sara:** “I'd like to go back with the paper and let the people I spoke to read it. Then ask them what they think I left out.” **Barbara:** “Suppose they tell you they loved it?” **Sara:** “Then I'll ask them separately.” *Barbara looks up. Sara had meant it seriously. After a second, Barbara smiles.* Barbara chiede da chi comincerebbe. Sara propone Ada per il cinema o il signor Bello per il parcheggio. **Barbara:** “Bring me a paragraph tomorrow.” **Confidence +1.** Con `ep2_d15_proposta_barbara` il 16 Barbara risponde al paragrafo.
 
 ### 2. Dopo il lavoro, in palestra
 
@@ -87,7 +87,11 @@ Le battute di Josh usano il nome scelto dal giocatore. Le note in italiano indic
 
 *Joanie rolls a dumbbell back into place with the sole of her shoe.*
 
-**Joanie:** “You know what Sara never does? Chest. You should show her a couple of exercises.”
+**Joanie:** “Simon, show Sara how to do that on the cables.”
+
+**Sara:** “You've been trying to get me over there all evening.”
+
+**Joanie:** “I want to know how to do it too. I was hoping you'd ask first.”
 
 *Simon looks at Sara. Joanie has already turned the bench towards the cable machine.*
 
@@ -131,11 +135,11 @@ Le battute di Josh usano il nome scelto dal giocatore. Le note in italiano indic
 
 *Magnus's card is propped against the lamp. Sara has the first fifty pages open on her laptop and a pencil between her teeth. At the bottom of page forty-nine, she's found a sentence she can cut in half.*
 
-*Josh stops in the doorway. She hears him set a mug down behind her.*
+*La tazza è già sul tavolo durante la sessione telefonica delle 21:30. Josh si ferma sulla porta e chiede a Sara se il tè non le sia piaciuto. Sara si toglie la matita di bocca, sente che il tè è freddo e si scusa. Josh si appoggia alla sedia.*
 
 **Josh:** “Why did you make her engaged?”
 
-*Sara takes the pencil out of her mouth.*
+*The pencil rolls off the table.*
 
 **Sara:** “Who?”
 
@@ -157,7 +161,7 @@ Le battute di Josh usano il nome scelto dal giocatore. Le note in italiano indic
 
 **Josh:** “So what am I supposed to think when I find that in there?”
 
-*Sara looks at the mug. He's turned the handle towards her, the way he always does. She wants to ask whether he read her notes in the margins, too. She doesn't want to hear the answer.*
+*Sara looks down at the tea. She wants to ask whether he read her notes in the margins, too. She doesn't want to hear the answer.*
 
 #### “Tell him he had no right to read it.”
 
@@ -239,7 +243,7 @@ Le battute di Josh usano il nome scelto dal giocatore. Le note in italiano indic
 
 *The last line fits on page fifty. Sara attaches the pages to a message for Magnus, checks the attachment, and hits send.*
 
-**Sara · accompagnamento al manoscritto:** “Dear Magnus, here are the first fifty pages, as promised. Thank you for asking to see them. Sara Collins.”
+**Sara · accompagnamento al manoscritto.** Se ha promesso le pagine per domenica riconosce il ritardo. Altrimenti scrive “as promised” solo con una promessa inviata via chat. In mancanza di entrambe scrive “Dear Magnus, here are the first fifty pages, as requested. Thank you for taking the time to read them. Sara Collins.”
 
 *She opens the sent copy. There it is, under her own name. Someone she hasn't known all her life is going to read past the first page.*
 

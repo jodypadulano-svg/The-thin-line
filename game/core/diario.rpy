@@ -8,6 +8,8 @@
 
 default diario_pagina = "sara"
 
+define D16_CONFIDENZA_JACOB = "[nome_compagno] told Darius that what Sara once said about Jacob still bothers him. Darius promised to keep it between them."
+
 init python:
     def descrizione_josh(v):
         if v >= 80: return "Head over heels."
@@ -32,6 +34,16 @@ init python:
         if v >= 70: return "She knows her worth and isn't afraid to show it."
         if v >= 40: return "She's starting to believe in herself."
         return "A dreamer who doesn't believe in herself enough."
+
+    def _aggiorna_note_diario():
+        ## Il retroscena è comune a tutti i rami. Il diario di Josh del 16
+        ## viene aggiornato alla sessione delle 22, dopo la confidenza.
+        if store.giorno > 16 or (store.giorno == 16 and 16 in getattr(store, "josh_journal_giorni", [])):
+            darius = store.percorsi.get("amico")
+            if darius is not None and D16_CONFIDENZA_JACOB not in darius.sai_tu:
+                darius.sai_tu.append(D16_CONFIDENZA_JACOB)
+
+    config.after_load_callbacks.append(_aggiorna_note_diario)
 
     def testo_tappa(p):
         lista = TAPPE.get(p.chiave, [])

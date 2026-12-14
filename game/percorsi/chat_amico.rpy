@@ -7,6 +7,21 @@
 ## le sue chat restano fra amici.
 
 init python:
+    def d16_darius_cappotto():
+        # Conta la bolla già inviata, anche nelle chat interrotte e nei vecchi salvataggi.
+        return any(m[0] == "sara" and m[1] == "She does. She sits on the bed and doesn't take her coat off."
+                   for m in store.chat_log.get("amico", []))
+
+    def d16_darius_ricordo():
+        if d16_darius_cappotto():
+            return "It stuck. I keep thinking about her sitting there with her coat still on"
+        return "It stuck. Nearly a whole page just for her. I'm glad you gave her that"
+
+    def d16_darius_pagine():
+        if fatto("ep1_d13_biglietto_segreto"):
+            return "How did it feel to leave those fifty pages alone at last? I'd still be moving commas about"
+        return "What was it like, sending it? I'd have hit the button and then thrown the laptop in the river"
+
     ## Flag mai impostati sostituiti con fatti veri (controlli_coerenza, 01/12).
     discorso("amico_intro", "amico", ESTRANEI)
     discorso("amico_a1", "amico", ESTRANEI)

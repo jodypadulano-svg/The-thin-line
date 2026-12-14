@@ -28,8 +28,22 @@ label ep2_d15_redazione:
             ba "Suppose they tell you they loved it?"
             s "Then I'll ask them separately."
             n "Barbara looks up. Sara had meant it seriously. After a second, Barbara smiles."
+            ba "Who would you start with?"
+            if fatto("ep1_d3_proposta_cinema"):
+                s "Ada. I'd like to hear her version of row F without Walter there."
+                ba "You think she'd remember the film?"
+                s "I think she'd remember who moved seats."
+                n "Sara taps the photograph of the empty seats."
+                s "Somebody had to sit down next to somebody."
+            else:
+                s "Mr Bello. I gave him a whole paragraph on the names he gave the pillars."
+                ba "I liked that paragraph."
+                s "So did I. I never asked him which one he parks beside."
+                ba "Why would that matter?"
+                s "He spends all day finding people a space. I don't even know if he drives."
             ba "Bring me a paragraph tomorrow."
-            n "Sara puts a box around the idea. She can already think of the first person she'd call."
+            $ segna("ep2_d15_proposta_barbara")
+            n "Sara puts a box around the idea. Underneath it she writes the question she should have asked the first time."
             $ confidence(1, "Sara defended her idea at the editorial meeting.")
     $ ambiente(None)
     $ via_cg()
@@ -58,7 +72,8 @@ label ep2_d15_palestra:
         "Look down, smiling.":
             n "Sara sits up and adjusts the seam of her top where it's pulled across her chest."
             s "I was hoping you hadn't noticed."
-            ch "I notice everything. Very little of it goes in the group chat."
+            ## N-205: la chat di gruppo nasce solo a fine allenamento.
+            ch "I notice everything. I only repeat about half of it."
         "Play along.":
             $ cg("Simon catches Joanie's towel", "images/cg/ep2/d15_03a_asciugamano.webp")
             s "Have you tried doing it really, spectacularly wrong?"
@@ -69,9 +84,11 @@ label ep2_d15_palestra:
             s "Can you count the next one? I want to get it right."
             n "Simon counts. On three, Joanie puts a hand under each dumbbell to help Sara rack them."
             ch "I've got them. Let go."
-    $ cg("Joanie suggests a chest exercise and Simon waits for Sara's answer", "images/cg/ep2/d15_03c_proposta_cavi.webp")
+    $ cg("Joanie suggests the cables and Simon waits for Sara's answer", "images/cg/ep2/d15_03c_proposta_cavi.webp")
     n "Joanie rolls a dumbbell back into place with the sole of her shoe."
-    ch "You know what Sara never does? Chest. You should show her a couple of exercises."
+    ch "Simon, show Sara how to do that on the cables."
+    s "You've been trying to get me over there all evening."
+    ch "I want to know how to do it too. I was hoping you'd ask first."
     n "Simon looks at Sara. Joanie has already turned the bench towards the cable machine."
     si "Do you want me to?"
     menu:
@@ -119,6 +136,7 @@ label ep2_d15_telefono:
     $ fascia_corrente = FASCE.index("sera")
     $ cg("Sara checks her phone at the writing table", "images/cg/ep2/d15_05_daniel.webp")
     n "Sara sets her gym bag down and plugs in her laptop. While it wakes, she picks up her phone."
+    n "There's a mug of tea waiting for her beside the keyboard. [nome_compagno] has turned the handle towards her, the way he always does."
     call telefono_minuti_sessione(21 * 60 + 30, 22 * 60)
     $ via_cg()
     return
@@ -128,10 +146,19 @@ label ep2_d15_casa:
     $ vai("casa", "Home — Late Monday evening")
     $ musica("casa")
     $ cg("Josh interrupts Sara while she is working on the manuscript", "images/cg/ep2/d15_04_manoscritto.webp")
-    n "Magnus's card is propped against the lamp. Sara has the first fifty pages open on her laptop and a pencil between her teeth. At the bottom of page forty-nine, she's found a sentence she can cut in half."
-    n "[nome_compagno] stops in the doorway. She hears him set a mug down behind her."
+    ## N-204: se il giorno 13 Sara ha tenuto il biglietto per sé, resta nella borsa.
+    if fatto("ep1_d13_biglietto_segreto"):
+        n "Magnus's card is still in the zip pocket of her bag. She has copied his address onto a plain index card propped against the lamp, with no name on it."
+    else:
+        n "Magnus's card is propped against the lamp."
+    n "Sara has the first fifty pages open on her laptop and a pencil between her teeth. At the bottom of page forty-nine, she's found a sentence she can cut in half."
+    n "[nome_compagno] stops in the doorway."
+    c "Didn't you like the tea?"
+    n "Sara takes the pencil out of her mouth and wraps her hand round the mug. It's gone cold."
+    s "I forgot it was there. Sorry."
+    n "He comes over and rests both hands on the back of the spare chair."
     c "Why did you make her engaged?"
-    n "Sara takes the pencil out of her mouth."
+    n "The pencil rolls off the table."
     s "Who?"
     c "The woman in your book. He takes her out onto a terrace. Gives her his jacket. And she's standing there thinking about how easy it would be to let him kiss her."
     s "You read it?"
@@ -143,7 +170,7 @@ label ep2_d15_casa:
     c "I kept thinking about the jacket. At the party, Daniel gave you his jacket."
     s "Yes."
     c "So what am I supposed to think when I find that in there?"
-    n "Sara looks at the mug. He's turned the handle towards her, the way he always does. She wants to ask whether he read her notes in the margins, too. She doesn't want to hear the answer."
+    n "Sara looks down at the tea. She wants to ask whether he read her notes in the margins, too. She doesn't want to hear the answer."
     menu:
         "Tell him he had no right to read it.":
             $ cg("Sara turns to face Josh and defends her privacy", "images/cg/ep2/d15_04a_confronto.webp")
@@ -191,8 +218,10 @@ label ep2_d15_casa:
     ## N-034: se sabato aveva promesso le pagine «tomorrow», Sara riconosce il giorno di ritardo.
     if fatto("ep1_d13_magnus_pagine"):
         n "{i}Dear Magnus, here are the first fifty pages, a day later than promised. I wanted the ending to be right. Thank you for asking to see them. Sara Collins.{/i}"
-    else:
+    elif fatto("magnus_promessa_pagine"):
         n "{i}Dear Magnus, here are the first fifty pages, as promised. Thank you for asking to see them. Sara Collins.{/i}"
+    else:
+        n "{i}Dear Magnus, here are the first fifty pages, as requested. Thank you for taking the time to read them. Sara Collins.{/i}"
     $ confidence(2, "Sara sent her manuscript to Magnus.")
     $ interest("editore", 1, "Sara sent Magnus the first fifty pages.")
     n "She opens the sent copy. There it is, under her own name. Someone she hasn't known all her life is going to read past the first page."
@@ -204,9 +233,13 @@ label ep2_d15_daniel:
     $ chat_aperta = "daniel"
     show screen telefono_chat("daniel")
     n "Sara opens Daniel's conversation. Her hands are still warm from the argument. She types before they cool."
+    ## T-058: la conferma e la risposta hanno l'ora della scena, dopo la sessione delle 21:30.
+    $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D15_ORA_CONFERMA)
     $ msg("sara", "Thursday. I can do lunch. I\'d like to.", premia_avvio=False)
+    $ daniel_tace = False
     $ segna("ep2_d18_pranzo_daniel_confermato")
     n "She sends it. A little later, while she’s reading the same sentence on page forty-nine for the fourth time, the phone lights up."
+    $ telefono_minuti_ora = giorno * 1440 + D15_ORA_RISPOSTA
     $ suono("telefono_vibra")
     $ cg("Sara smiles as she reads Daniel’s reply", "images/cg/ep2/d15_05a_daniel_risposta.webp")
     $ msg("daniel", "Thursday it is. You ought to say what you\'d like more often, Sara. Give people a chance to hear it before you start worrying what they\'ll think.")

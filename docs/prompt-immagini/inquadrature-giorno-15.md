@@ -21,11 +21,11 @@ Suffisso da copiare in ogni prompt:
 | `d15_03_manubri.webp` | Simon corregge l'ultima serie | 02 per i costumi, sala pesi |
 | `d15_03a_asciugamano.webp` | Sara sta allo scherzo | 03 |
 | `d15_03b_un_altra.webp` | Sara chiede di contare un'altra ripetizione coi manubri | 03 |
-| `d15_03c_proposta_cavi.webp` | Joanie propone i pettorali, Simon chiede a Sara | 03 |
+| `d15_03c_proposta_cavi.webp` | Joanie propone i cavi dopo la panca, Simon chiede a Sara | 03 |
 | `d15_03d_cavi.webp` | Prima ripetizione assistita, sguardi allo specchio | 03c |
 | `d15_03e_cavi_extra.webp` | Ripetizione extra scelta da Sara | 03d |
 | `d15_03f_gym_squad.webp` | Joanie crea il gruppo | 02 per volti e costumi |
-| `d15_04_manoscritto.webp` | Sara scrive, Josh entra con la tazza | Attori e soggiorno |
+| `d15_04_manoscritto.webp` | Sara scrive, Josh si appoggia alla sedia. La tazza è già sul tavolo dalle 21:30 | Attori e soggiorno |
 | `d15_04a_confronto.webp` | Sara affronta Josh | 04 |
 | `d15_04b_lascia_correre.webp` | Josh le posa una mano sulla spalla | 04 |
 | `d15_05_daniel.webp` | Sara invia la conferma del pranzo | 04, senza Josh |
@@ -81,7 +81,7 @@ La reazione timida e il rifiuto dei pettorali si leggono rispettivamente su 03 e
 
 ### 04 · Il manoscritto
 
-> Late Monday night in the supplied living room. A small writing table holds Sara's open laptop, a pencil, a shaded warm lamp and a thick cream business card propped against the lamp base. Sara wears a soft cream top and has turned partway from the keyboard. Josh in glasses and simple home clothes stands near the doorway, setting a mug down with the handle facing Sara. Medium two-shot from the far end of the table. Soft amber desk light meets the cooler, dim hallway.
+> Late Monday night in the supplied living room. A small writing table holds Sara's open laptop, a pencil, a shaded warm lamp and a plain cream card propped against the lamp base. Sara wears a soft cream top and has turned partway from the keyboard. Josh in glasses and simple home clothes rests both hands on the back of the empty chair. The mug is still beside the keyboard, handle facing Sara, as in the earlier phone scene. Medium two-shot from the far end of the table. Soft amber desk light meets the cooler, dim hallway.
 
 ### 04a · Sara difende la sua privacy
 

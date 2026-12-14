@@ -1,7 +1,7 @@
 # JOANIE — minuscole, maiuscole quando urla, niente punti finali, «;)». Tifosa e complice.
 # La sua attrazione per Sara non viene mai dichiarata prima del bacio.
 
-@ amica_t1 | CONOSCENTI | Lunch with Daniel | giorno < 18 and fatto('ep1_d13_pranzo_forse')
+@ amica_t1 | CONOSCENTI | Lunch with Daniel | giorno < 18 and fatto('ep1_d13_pranzo_forse') and not fatto('ep2_d18_pranzo_daniel_confermato') | giorno >= 18 or fatto('ep2_d18_pranzo_daniel_confermato')
 > I keep hearing myself say «maybe» to Daniel.
 < ok so
 < daniel. lunch. SPEAK

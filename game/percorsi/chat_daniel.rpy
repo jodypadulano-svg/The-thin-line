@@ -95,26 +95,38 @@ label chat_daniel_intro_2:
     if telefono_minuti_blocco("tel_chat_daniel_intro_2_2", "scelta"):
         return
     menu (screen="scelta_telefono"):
-        "«Of course. He loves them.»":
+        "«He's already claimed the first signed copy.»":
             label tel_chat_daniel_intro_2_3:
             if telefono_minuti_blocco("tel_chat_daniel_intro_2_3", "invia", 1):
                 return
-            $ msg("sara", "Of course. He loves them.")
+            $ msg("sara", "He's already claimed the first signed copy.")
             $ interest("josh", 1)
             label tel_chat_daniel_intro_2_4:
             if telefono_minuti_blocco("tel_chat_daniel_intro_2_4", "ricevi", 1):
                 return
-            $ msg("daniel", "Of course he does. He loves everything you do. That's not a review, that's a reflex.")
-        "«Not yet. He's always tired.»":
+            $ msg("daniel", "A loyal reader. I was asking about a critical one.")
+        "«Not that I know of. He's always tired.»" if not fatto("ep2_d15_josh_letto_di_nascosto"):
             label tel_chat_daniel_intro_2_5:
+            ## Se la scelta era in coda, lascia decidere a Sara cosa rivelare ora.
+            if fatto("ep2_d15_josh_letto_di_nascosto"):
+                jump tel_chat_daniel_intro_2_2
             if telefono_minuti_blocco("tel_chat_daniel_intro_2_5", "invia", 1):
                 return
-            $ msg("sara", "Not yet. He's always tired.")
+            $ msg("sara", "Not that I know of. He's always tired.")
             label tel_chat_daniel_intro_2_6:
             if telefono_minuti_blocco("tel_chat_daniel_intro_2_6", "ricevi", 1):
                 return
             $ msg("daniel", "Tired. Yes, I've noticed. Goodnight, Sara.")
             sp "Why did I tell him that?"
+        "«He read part of an earlier draft.»" if fatto("ep2_d15_josh_letto_di_nascosto"):
+            label tel_chat_daniel_intro_2_letto:
+            if telefono_minuti_blocco("tel_chat_daniel_intro_2_letto", "invia", 1):
+                return
+            $ msg("sara", "He read part of an earlier draft.")
+            label tel_chat_daniel_intro_2_bozza:
+            if telefono_minuti_blocco("tel_chat_daniel_intro_2_bozza", "ricevi", 1):
+                return
+            $ msg("daniel", "And you changed it. Now I'm curious about both versions.")
         "Back to messages." if telefono_minuti_attivo():
             $ telefono_minuti_riprese[chat_aperta] = "tel_chat_daniel_intro_2_2"
             return

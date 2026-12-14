@@ -168,13 +168,16 @@ label chat_editore_intro_attesa_1:
             label tel_chat_editore_intro_attesa_1_5:
             if telefono_minuti_blocco("tel_chat_editore_intro_attesa_1_5", "invia", 1):
                 return
-            $ msg("sara", "I sent them on Monday, as promised." if fatto("ep2_pagine_magnus") else "I'll send them this week. I promise.")
+            if fatto("ep2_pagine_magnus"):
+                $ msg("sara", "I sent them on Monday.")
+            else:
+                $ msg("sara", "I'll send them this week. I promise.")
+                $ segna("magnus_promessa_pagine")
             $ caldo()
             label tel_chat_editore_intro_attesa_1_6:
             if telefono_minuti_blocco("tel_chat_editore_intro_attesa_1_6", "ricevi", 1):
                 return
-            $ msg("editore", "I have them. Thank you for keeping your promise. M." if fatto("ep2_pagine_magnus") else "A promise to an old man is a serious thing. I will hold you to it. M.")
-            $ segna("magnus_promessa_pagine")
+            $ msg("editore", "I have them. Thank you, Sara. M." if fatto("ep2_pagine_magnus") else "A promise to an old man is a serious thing. I will hold you to it. M.")
         "Back to messages." if telefono_minuti_attivo():
             $ telefono_minuti_riprese[chat_aperta] = "tel_chat_editore_intro_attesa_1_2"
             return

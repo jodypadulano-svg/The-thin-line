@@ -806,6 +806,41 @@
       "id": "REV-161",
       "path": "game/episodio2/ep2_giorno24.rpy",
       "forbid": "if fatto(\"ep2_d24_abito_top\"):"
+    },
+    {
+      "id": "REV-162",
+      "path": "game/episodio2/ep2_giorno14.rpy",
+      "forbid": "$ vai(\"casa\", \"Sunday lunch — 12:30 p.m.\")"
+    },
+    {
+      "id": "REV-163",
+      "path": "game/episodio2/ep2_giorno14.rpy",
+      "forbid": "$ vai(\"casa\", \"The kitchen — after lunch\")"
+    },
+    {
+      "id": "REV-164",
+      "path": "game/episodio2/ep2_giorno14.rpy",
+      "forbid": "$ vai(\"casa\", \"Home — Sunday evening\")"
+    },
+    {
+      "id": "REV-165",
+      "path": "game/episodio2/ep2_giorno14.rpy",
+      "forbid": "n \"At home, [nome_compagno] goes to take a shower. Sara puts the kettle on and reaches for her phone.\""
+    },
+    {
+      "id": "REV-166",
+      "path": "game/core/telefono.rpy",
+      "forbid": "_annuncia_testo(\"Sara's phone feels different tonight.\")"
+    },
+    {
+      "id": "REV-167",
+      "path": "game/episodio2/ep2_giorno15.rpy",
+      "forbid": "n \"Magnus's card is propped against the lamp. Sara has the first fifty pages open on her laptop and a pencil between her teeth. At the bottom of page forty-nine, she's found a sentence she can cut in half.\""
+    },
+    {
+      "id": "REV-168",
+      "path": "game/episodio2/ep2_giorno15.rpy",
+      "forbid": "ch \"I notice everything. Very little of it goes in the group chat.\""
     }
   ]
 }
