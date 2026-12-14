@@ -4,6 +4,16 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 42 · Finale del terzo episodio (Jody, 14/12/2026)
+
+**Stato: decisione approvata, da applicare.** Domenica sera, cliffhanger fra episodio 3 ed episodio 4. Sostituisce l'ipotesi dell'incidente a Josh, che non va allontanato dalla storia a questo punto. Il resto della domenica è ancora da definire.
+
+- **Ponte tematico:** monologo interiore di Sara con tre varianti secondo gli eventi effettivamente vissuti: se ha già tradito [nome_compagno], si domanda come riesca a guardare in faccia i genitori; se è tentata ma non ha ancora tradito, si domanda come potrebbe guardarli in faccia se lo facesse; se è fedele e non tentata, riflette sui valori ricevuti dai genitori e sul desiderio di rispettarli. Il dubbio appartiene a Sara, non a un giudizio della voce narrante. Condizioni tecniche e battute da definire, senza imporre un tradimento o un senso di colpa a tutti i percorsi.
+- **Cliffhanger comune, anche nel percorso fedele:** cambio di punto di vista. Sally saluta Andrew dicendo che esce e che si vedranno più tardi. Una scena successiva rivela al giocatore che Sally ha un incontro intimo clandestino, ma l'identità dell'uomo resta nascosta. Stacco e fine episodio, senza tornare a Sara. Sara e Andrew non apprendono nulla in questa sequenza. L'ironia nasce dal contrasto fra i pensieri di Sara e la vita segreta della madre.
+- **Canone I7:** l'amante è Hugo, ma il giorno 42 non ne rivela l'identità né al giocatore né a Sara; evitare dettagli che lo rendano inequivocabilmente riconoscibile. La futura scoperta di Sara resta condizionale secondo I7.
+- **Prima della chiusura del 42:** risolvere per il giocatore il mistero di chi spiava Sara di notte nel cliffhanger fra episodio 2 ed episodio 3: era Howard. Momento, modalità e conoscenze di Sara ancora da definire.
+- **Giorno 56 (solo ipotesi, non approvata come evento):** eventuale proposta di matrimonio di Josh come cliffhanger fra episodi 4 e 5, da rivalutare in base agli sviluppi dei giorni 43–56. Non implementare ora.
+
 ### Giorno 38 · Preventivo (Q&A di Jody, 13/12/2026)
 
 **Stato: preventivo di massima, salvato per decidere cosa preparare il 36 e il 37. Non è un lotto da applicare: niente scheda, codice, CG o test del 38 senza un nuovo via di Jody; le scelte si potranno rivedere.** Dove contraddice la tabella delle uscite del 25/11, vale come orientamento più recente.
