@@ -4,6 +4,16 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 37 · Pranzo con Hugo, conseguenze del giorno 35 (Jody, 14/12/2026)
+
+**Stato: integrazione narrativa concordata, da sviluppare durante la scrittura del 37.** Integra la scaletta dell'11/12 senza sostituire gli altri eventi della giornata.
+
+- **Ramo ordinario:** se domenica non è stato raggiunto l'esito identificato da `ep3_d35_hugo_disponibile`, conservare l'impostazione professionale già approvata (ambizioni di Sara, consiglio di Hugo, scelte e punteggi vigenti). Verificare eventuali esiti intermedi del 35 per evitare dialoghi incoerenti.
+- **Ramo speciale:** se `ep3_d35_hugo_disponibile` è vero, il pranzo deve avere una variante narrativa sostanziale, non una semplice battuta aggiuntiva. Sara e Hugo condividono il ricordo di un episodio privato che può modificare il significato dell'intero incontro. Dare spazio al monologo interiore di Sara: imbarazzo, curiosità, incertezza sul significato dell'accaduto, maggiore attenzione alle parole e all'approvazione di Hugo. Non imporre una reazione identica in ogni scelta.
+- **Proposta di regia da concordare:** inizialmente Hugo si comporta con apparente normalità, mentre Sara si interroga su ciò che è cambiato. Decidere durante la scrittura se Hugo affronta apertamente l'accaduto o se resta un sottinteso (preferenza preliminare per il sottinteso). Prevedere una conclusione dedicata al ramo speciale, con la possibilità per Sara di considerare l'episodio isolato, riconoscere un mutamento del rapporto o prendere le distanze. La scelta precedente non costituisce consenso a nuovi contatti o a un ulteriore avvicinamento.
+- **Ancora aperti:** battute, pensieri specifici, richiesta professionale di Hugo, conclusione del ramo speciale, eventuali punteggi e asset. Nessun nuovo incremento o evento fisico approvato, nessuna implementazione in questo aggiornamento. Conservare la segretezza del percorso e la libertà delle scelte di Sara.
+
+
 ### Giorno 39 · Giovedì, esordio di Paul (Jody, 14/12/2026)
 
 **Stato: struttura narrativa della giornata approvata, da applicare; dialoghi, scelte, punteggi dettagliati, CG e codice ancora da scrivere.**
