@@ -1,6 +1,6 @@
 # Giorno 37 · martedì · «Table for Two» **[PROPOSTA di titolo]** · scheda (15/12/2026)
 
-**Stato: struttura dalla pianificazione dell'11/12 ([decisioni.md](../decisioni.md), «Giorni 36–37 · Pianificazione approvata», sezione «Martedì 37»), dall'integrazione del 14/12 sul pranzo con Hugo e dal Q&A di Jody del 15/12 (voce «Giorno 37 · Q&A sulla giornata»). Battute da approvare: sono tutte bozze, le voci [PROPOSTA] anche nel contenuto.** Nessun codice, CG, video o test prima del via di Jody.
+**Stato: struttura dalla pianificazione dell'11/12 ([decisioni.md](../decisioni.md), «Giorni 36–37 · Pianificazione approvata», sezione «Martedì 37»), dall'integrazione del 14/12 sul pranzo con Hugo e dal Q&A di Jody del 15/12 (voce «Giorno 37 · Q&A sulla giornata»). Battute approvate da Jody il 15/12, comprese le voci [PROPOSTA] e la nota sul segretario solo il lunedì.** Nessun codice, CG, video o test prima del via di Jody.
 
 **Regola 0:** nessuna deroga al vademecum proposta. Punti sorvegliati: **A6** (al pranzo, obbedendo, Sara esegue e dice esattamente «Yes, Hugo.»), **A3** (le ambizioni di Sara sono la scrittura), **A4** (nessuna descrizione nuova del seno; il video di Hugo inquadra occhi e labbra), **F1/F2** (Josh 27 anni; Darius non è un rivale ai suoi occhi), **visione §3 e §7** (il Complesso non toglie a Sara il piacere né il pensiero; il gioco del gatto col topo di Hugo resta un fenomeno narrativo, non consenso a nuovi contatti), **visione §8** (Josh escluso a cena senza sentenza). Nessuna parte intima.
 
@@ -41,7 +41,7 @@ Nessuna Suspicion in tutta la giornata. **Niente terrazzino il 37** (Jody, 15/12
 ### Con l'inchiesta: la sessione (una sola azione)
 Due voci nuove nel menu di `inchiesta_sessione`, alle stesse regole del 36: una sola sessione, la risolutiva è sempre la prima mancante, le secondarie già offerte restano finché non si consumano.
 
-**Da confermare (N-D36-3, revisione su main):** il segretario risponde solo il lunedì. Chi il 36 non l'ha chiamato (ha scelto un'altra azione, oppure non aveva ancora il registro) il 37 non ha nessuna pista utile, solo le secondarie, e il fotografo arriva dopo il segretario del lunedì 43. Proposta: lasciarlo così, coerente con la catena senza salti.
+**Confermato da Jody il 15/12 (N-D36-3, revisione su main):** il segretario risponde solo il lunedì. Chi il 36 non l'ha chiamato (ha scelto un'altra azione, oppure non aveva ancora il registro) il 37 non ha nessuna pista utile, solo le secondarie, e il fotografo arriva dopo il segretario del lunedì 43. Resta così, coerente con la catena senza salti.
 
 **Pista utile · `inchiesta_fotografo_gaston`** (dal 37, dopo `inchiesta_segretario_magnus`; flag `inchiesta_fotografo_magnus`). Voce: **«Find out who shot the Gaston dinner.»** Il fotografo è quello del banco foto della redazione (Jody, 15/12): lo stesso delle piste del 25 (`inchiesta_foto_archivio`) e del 26 (`inchiesta_fotografo_auto`).
 - n "The back of the printed photograph has a stamp on it, faded to violet. The paper's own stamp, and under it two initials in biro."

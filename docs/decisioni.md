@@ -6,7 +6,7 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ### Giorno 37 · Q&A sulla giornata (Jody, 15/12/2026)
 
-**Stato: scaletta e regole approvate da Jody nel Q&A del 15/12; battute in bozza nella [scheda del 37](narrative/giorno37-scheda-2026-12-15.md), da approvare.** Completa la pianificazione dell'11/12 («Martedì 37») e l'integrazione del 14/12 sul pranzo con Hugo; dove le contraddice, prevale. Nessun codice, CG, video o test.
+**Stato: scaletta e regole approvate da Jody nel Q&A del 15/12; battute della [scheda del 37](narrative/giorno37-scheda-2026-12-15.md) approvate da Jody il 15/12, comprese le voci [PROPOSTA] (titolo «Table for Two»). Il segretario risponde solo il lunedì (N-D36-3): chi il 36 non l'ha chiamato il 37 non ha piste utili, confermato.** Completa la pianificazione dell'11/12 («Martedì 37») e l'integrazione del 14/12 sul pranzo con Hugo; dove le contraddice, prevale. Nessun codice, CG, video o test.
 
 - **Howard, chi ha fatto lo step 8 il 34:** la visita sono **tre faccende di fila** (Sara ne fa una, poi Howard le chiede di fare altro, due volte); sostituiscono la faccenda ordinaria, tre in tutto. Howard +1 per faccenda. **Deroga alla decisione dell'11/12, approvata da Jody:** il 37 niente tetto della faccenda n. 9; la rotazione arriva fino alla n. 11 (CG da fare per le n. 9, 10 e 11, classica e sexy). Senza Complesso: un aiuto normale, poi visita tranquilla (Howard +1). Le pose restano bloccate fino al pernottamento.
 - **Howard, gli altri:** prossimo gradino mancante come al 32/34; lo step 8 per chi non l'ha fatto ha l'introduzione alternativa (Howard chiede di vedere l'abito della festa, Sara lo prende a casa) e gli effetti del 34. Dopo il gradino la faccenda ordinaria del modulo. Orario 18:00.
