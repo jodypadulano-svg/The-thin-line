@@ -367,7 +367,7 @@ label chat_amico_t3_2:
             label tel_chat_amico_t3_2_4:
             if telefono_minuti_blocco("tel_chat_amico_t3_2_4", "ricevi", 1):
                 return
-            $ msg("amico", "I know. Twenty years I've been losing biscuits to that man")
+            $ msg("amico", "I know. Fifteen years I've been losing biscuits to that man")
         "«I was saving it for you.»":
             label tel_chat_amico_t3_2_5:
             if telefono_minuti_blocco("tel_chat_amico_t3_2_5", "invia", 1):

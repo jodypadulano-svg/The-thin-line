@@ -125,6 +125,7 @@ label ep3_d30_barbara_contratto:
             $ corruption(10, "Sara signed Barbara's special internship contract.")
             $ interest("capa", 10, "Sara signed Barbara's special internship contract.")
             $ sara_stagista = True
+            $ tappa("capa", 2)
             $ segna("ep3_d30_contratto_firmato")
             $ via_cg()
             $ cg("Close view of Barbara's hand drawing the signed sheet back across the desk, Sara's hand still resting near the pen", "images/cg/ep3/d30_b5_firmato.webp")
@@ -251,7 +252,8 @@ label ep3_d30_pianerottolo:
 
 label ep3_d30_da_howard:
     if fatto("ep3_d30_crocerossina_attivata"):
-        call howard_faccende_dopo_lavoro(True, True, False, alla_porta=True) from ep3_d30_dopo_faccenda
+        ## N-240: Sara è già entrata, con la mano di Howard sul fianco.
+        call howard_faccende_dopo_lavoro(True, True, False, alla_porta="dentro") from ep3_d30_dopo_faccenda
     else:
         $ _passo = howard_visite
         $ howard_visite += 1
@@ -275,7 +277,8 @@ label ep3_d30_da_howard:
 ## Corruption +1 (Jody, 08/12). Può svolgersi con Josh a casa propria.
 
 label ep3_howard_album:
-    $ vai("casa_howard", "Howard's flat — Evening")
+    ## N-236: l'album si apre anche all'una (giorno 34): niente ora.
+    $ vai("casa_howard", "Howard's flat")
     $ ambiente("tv_howard")
     $ musica("howard")
     $ cg("Howard's living room in lamplight: Howard and Sara side by side on his sofa, a heavy old photo album open across both their laps, the new curtains behind them", "images/cg/ep3/d32_howard_album.webp" if giorno >= 32 else "images/cg/ep3/howard_album_01_divano.webp")
@@ -332,7 +335,7 @@ label ep3_d30_cena:
         n "[nome_compagno] nods and goes on drying a fork that's already dry. They don't say much else."
         if complesso_crocerossina:
             sp "Why did I stay? It was nothing. Just helping him."
-            n "Sitting at her own table, the hour next door already feels like a strange dream. She doesn't think about it for long."
+            n "Sitting at her own table, the visit next door already feels like a strange dream. She doesn't think about it for long."
     else:
         $ cg("Josh and Sara at dinner at the kitchen table, Josh with his folded character sheet by his plate, talking with his hands", "images/cg/ep3/d30_f1_cena_normale.webp")
         c "Tomorrow's the second session. Mark says there's a dragon. Mark always says there's a dragon."
@@ -436,9 +439,12 @@ label ep3_d30_invito(contatto, invito, risposta):
     $ ep2_d31_appuntamento = contatto
     $ interest(contatto, 1, "Sara invited them for Wednesday the 31st.")
     $ segna("ep3_d30_invito", contatto)
+    ## T-069: l'invito ha l'ora della scena, la risposta due minuti dopo.
+    $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D30_ORA_INVITO)
     $ chat_aperta = contatto
     show screen telefono_chat(contatto)
     $ msg("sara", invito, premia_avvio=False)
+    $ telefono_minuti_ora = giorno * 1440 + D30_ORA_INVITO + 2
     $ msg(contatto, risposta, premia_avvio=False)
     hide screen telefono_chat
     $ chat_aperta = None

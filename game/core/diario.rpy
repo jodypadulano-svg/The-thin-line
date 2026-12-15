@@ -35,13 +35,35 @@ init python:
         if v >= 40: return "She's starting to believe in herself."
         return "A dreamer who doesn't believe in herself enough."
 
+    ## N-247/N-248: note di Sara riscritte in prima persona e nota di Jacob chiarita (14/12/2026).
+    _NOTE_SARA_RISCRITTE = {
+        "A good-looking guy. She admits it without a problem.": "A good-looking guy. I can admit that.",
+        "Good-looking, but she's not interested. Or so she says.": "Good-looking. Not that I'm interested.",
+        "He was kind with Joanie, and he didn't take advantage.": "He was kind to Joanie, and he didn't take advantage.",
+        "He understood straight away that she'd rather not be touched.": "He understood straight away that I'd rather not be touched.",
+        "A lonely man. She feels enormously tender towards him.": "A lonely man. I feel enormously tender towards him.",
+        "Jacob, after four years. Out of nowhere, at The Lantern.": "Jacob. Four years since I last saw him. Out of nowhere, at The Lantern.",
+    }
+
     def _aggiorna_note_diario():
+        for p in getattr(store, "percorsi", {}).values():
+            p.sa_sara = [_NOTE_SARA_RISCRITTE.get(r, r) for r in p.sa_sara]
         ## Il retroscena è comune a tutti i rami. Il diario di Josh del 16
         ## viene aggiornato alla sessione delle 22, dopo la confidenza.
         if store.giorno > 16 or (store.giorno == 16 and 16 in getattr(store, "josh_journal_giorni", [])):
             darius = store.percorsi.get("amico")
             if darius is not None and D16_CONFIDENZA_JACOB not in darius.sai_tu:
                 darius.sai_tu.append(D16_CONFIDENZA_JACOB)
+        ## N-258: i baci di Barbara nei salvataggi fatti prima che venissero segnati.
+        if getattr(store, "sara_stagista", False) and not store.fatti.get("ep3_d30_contratto_firmato") and not store.fatti.get("ep3_d33_contratto_firmato"):
+            store.fatti["bacio_capa"] = True
+            store.fatti["ep2_d17_bacio_firma"] = True
+        if any(m in getattr(store, "barbara_missioni_completate", []) for m in (5, 18)):
+            store.fatti["bacio_capa"] = True
+        ## N-256: il segreto del pranzo con Daniel nei salvataggi fatti dopo il 18.
+        segreti = getattr(store, "segreti", {})
+        if store.fatti.get("ep2_d18_pranzo_daniel") and "maybe" in segreti.get("ep1_pranzo_daniel", ""):
+            segreti["ep1_pranzo_daniel"] = "Lunch with Daniel on Thursday the 18th, about the book. [nome_compagno] doesn't know."
 
     config.after_load_callbacks.append(_aggiorna_note_diario)
 

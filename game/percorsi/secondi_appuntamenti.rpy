@@ -6,6 +6,11 @@
 
 default ep3_d31_daniel_punti = 0      ## Interest presi da Daniel nei tre momenti (massimo 8)
 
+init python:
+    def appuntamento_flag_tardi():
+        """Il flag del rientro tardivo del giorno, come in ep2_d24_tardi (N-244, N-245)."""
+        return {24: "ep2_d24_tardi", 33: "ep3_d33_tardi"}.get(store.giorno, "ep3_d31_tardi")
+
 
 ## --- Simon · il mercatino serale (Simon: la cucina) -------------------------------------------------
 ## Lasciare che scelga lui le spezie per lei Simon +2; guardarlo trattare col venditore Simon +1.
@@ -72,10 +77,8 @@ label appuntamento2_amico:
     $ cg("A small bright gallery full of framed 1960s advertising posters in bold flat colours, Darius in streetwear in front of a poster of a smiling housewife with a toaster, Sara beside him with a paper cup of wine", "images/cg/ep3/d31_r1_mostra.webp")
     n "Old advertising posters. Toasters, soap, holidays by the sea. Everybody in them is smiling as if they've just been told a secret."
     dr "Free wine. Plastic cups. Nobody here knows anything about art. It's perfect."
-    if ep2_d24_appuntamento == "daniel":
-        sp "Last Wednesday I had a chair taken from me by a woman in pearls. Here nobody's even wearing a jacket."
-    else:
-        sp "Nobody's dressed up. Nobody's looking to see who came with who."
+    ## N-246: il secondo con Darius esiste solo se il primo (il 24) era con lui; il ramo di Daniel non scattava mai.
+    sp "Nobody's dressed up. Nobody's looking to see who came with who."
     $ via_cg()
     $ cg("Darius pointing with his plastic cup at a poster of a man in a hat lighting a woman's cigarette, leaning towards Sara to whisper, Sara trying not to laugh", "images/cg/ep3/d31_r2_storie.webp")
     dr "Him. With the hat. Do the thing."
@@ -121,7 +124,7 @@ label appuntamento2_amica:
     $ musica(None)
     $ cg("A tiny candlelit music bar with about thirty chairs, a woman with an acoustic guitar on a stool on a low stage; Joanie and Sara squeezed onto a small sofa near the front with two glasses of wine", "images/cg/ep3/d31_a1_concerto.webp")
     n "Thirty chairs, most of them odd. A singer on a stool with a guitar that's older than her."
-    ch "That's Maud. We did Year Nine French together. She failed and now she sings in it. I'm so jealous I could die."
+    ch "That's Maud. We did French together at school. She failed and now she sings in it. I'm so jealous I could die."
     s "You never told me you knew a singer."
     ch "I'm telling you now. Tonight's a night for telling things."
     $ via_cg()
@@ -249,7 +252,8 @@ label appuntamento2_howard:
                     sp "It doesn't feel strange at all. That's the strange part."
                     $ via_cg()
                     $ cg("Howard's bedroom: Sara on the edge of the bed suddenly looking at the little bedside clock, one hand over her mouth, eyes wide, realising how late it is; Howard beside her, gently surprised", "images/cg/ep3/d31_o4e_tardi.webp")
-                    n "She loses track of the time. When she looks at the little clock on the bedside table, it's long past midnight."
+                    ## N-244: Josh rientra prima delle 23:40; Sara è dal vicino, non dopo mezzanotte.
+                    n "She loses track of the time. When she looks at the little clock on the bedside table, it's nearly half past eleven."
                     s "Oh no. Howard, look at the time. I'm so sorry. I'm so, so sorry, I didn't mean to keep you up like this."
                     ho "Nothing to be sorry for. Nothing at all."
                     s "No, really. I'm so sorry. I'll go. I'm going. Thank you, thank you for tonight."
@@ -259,7 +263,11 @@ label appuntamento2_howard:
             "«That's the lot. Goodnight, Howard.»":
                 s "That's the lot. Goodnight, Howard."
                 n "He folds the tea towel in four, and puts it on the rail, and doesn't say what he was about to."
-    call ep2_d24_tardi("howard")
+    ## N-244: dopo la camera l'ora è già passata, niente «One more…»: il rientro è tardivo.
+    if fatto("howard_2_camera"):
+        $ segna(appuntamento_flag_tardi())
+    else:
+        call ep2_d24_tardi("howard")
     $ via_cg()
     $ cg("Howard at his door seeing Sara out onto the landing after dinner, the candlelight behind him, his tie loosened", "images/cg/ep3/d31_o5_porta.webp")
     ho "Thank you for coming, Sara. I mean that. Properly."
@@ -382,7 +390,8 @@ label appuntamento2_daniel:
     rs "On Monday the 22nd, between two agenda items, Daniel asked [nome_compagno] what Sara listens to. [nome_compagno] answered straight away, and even named the track nobody gets to."
     call fine_retroscena
     $ via_cg()
-    $ vai("strada", "Outside Sara's building — 11 p.m.")
+    ## N-245: con «One more…» Josh è già a casa quando lei arriva.
+    $ vai("strada", "Outside Sara's building — " + ("Nearly midnight" if fatto(appuntamento_flag_tardi()) else "11 p.m."))
     $ cg("Daniel's car stopped at night right outside the front door of Sara's building, Sara half out of the passenger door with her broken shoe in her hand, Daniel still at the wheel looking at her", "images/cg/ep3/d31_n6_sotto_casa.webp")
     $ musica(None)
     n "He doesn't stop at the corner this time. He stops at her door."
@@ -409,5 +418,7 @@ label appuntamento2_daniel_bacio:
     $ via_cg()
     $ filmato("images/video/ep3/d31_bacio_daniel.webm")
     sp "I did that. Not him. Me."
+    $ nota_sara("daniel", "Outside my door I called him back and kissed him. Me, not him.")
+    $ tappa("daniel", 3)
     n "She's smiling. She can't stop. She goes in without looking back, because if she looks back she'll do it again."
     return

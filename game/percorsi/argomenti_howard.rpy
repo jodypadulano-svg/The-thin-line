@@ -393,7 +393,7 @@ label chat_howard_t2_3:
     label tel_chat_howard_t2_3_1:
     if telefono_minuti_blocco("tel_chat_howard_t2_3_1", "ricevi", 1):
         return
-    $ msg("howard", "When would suit you? He's late on Thursdays, isn't he? Your [nome_compagno].")
+    $ msg("howard", "When would suit you? He works late, doesn't he? Your [nome_compagno].")
     sp "How does he... well, everyone knows that. He's always late."
     label tel_chat_howard_t2_3_2:
     if telefono_minuti_blocco("tel_chat_howard_t2_3_2", "scelta"):
@@ -3317,12 +3317,12 @@ label chat_howard_d2_3:
             label tel_chat_howard_d2_3_4:
             if telefono_minuti_blocco("tel_chat_howard_d2_3_4", "ricevi", 1):
                 return
-            $ msg("howard", "It's nine steps to your door. I've counted them, for no reason.")
-        "«Nine isn't many.»":
+            $ msg("howard", "It's twenty steps to your door. I've counted them, for no reason.")
+        "«Twenty isn't many.»":
             label tel_chat_howard_d2_3_5:
             if telefono_minuti_blocco("tel_chat_howard_d2_3_5", "invia", 1):
                 return
-            $ msg("sara", "Nine isn't many.")
+            $ msg("sara", "Twenty isn't many.")
             label tel_chat_howard_d2_3_6:
             if telefono_minuti_blocco("tel_chat_howard_d2_3_6", "ricevi", 2):
                 return

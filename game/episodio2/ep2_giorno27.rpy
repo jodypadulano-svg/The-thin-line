@@ -151,9 +151,13 @@ label ep2_d27_resoconto:
     return
 
 label ep2_d27_pensa_daniel:
-    if ep2_d24_appuntamento == "daniel" or valore_interest("daniel") >= 25:
+    if ep2_d24_appuntamento == "daniel" and fatto("ep2_d24_spalla"):
         $ cg("Daniel kissing Sara's hair at the jazz club", "images/cg/ep2/d24_n6_capelli.webp")
         sp "Daniel. The jazz club. His mouth in my hair, and a whole room that stopped existing."
+        sp "He could have any woman in this city. He keeps choosing me, out loud, in front of people. I like being chosen like that more than I should say."
+    elif ep2_d24_appuntamento == "daniel":
+        $ cg("Sara and Daniel at the jazz club", "images/cg/ep2/d24_n5_spettacolo.webp")
+        sp "Daniel. The jazz club. The way he waited while I chose to stay beside him, and how easily I kept wanting another song."
         sp "He could have any woman in this city. He keeps choosing me, out loud, in front of people. I like being chosen like that more than I should say."
     else:
         $ cg("Daniel raising his glass at his own table while Josh is laughed at", "images/cg/ep1/d3_11_daniel_brinda.webp")
@@ -191,7 +195,11 @@ label ep2_d27_pensa_simon:
 label ep2_d27_pensa_darius:
     if ep2_d24_appuntamento == "amico":
         $ cg("Sara and Darius walking the long way by the river", "images/cg/ep2/d24_r2_via_lunga.webp")
-        sp "Darius. The long way by the river, and that hug on the corner that went on a beat longer than either of us admitted."
+        ## N-226: l'abbraccio sull'angolo è una scelta del 24, e lui le batte la schiena «like a brother».
+        if fatto("ep2_d24_abbraccia_darius"):
+            sp "Darius. The long way by the river, and a hug on the corner. Two pats on the back, like a brother. I keep wondering why I counted them."
+        else:
+            sp "Darius. The long way by the river, and a salute on the corner, very serious, until he ruined it by laughing."
     else:
         $ cg("Darius reading at the café table", "images/cg/ep2/d24_b1_darius_libro.webp")
         sp "Darius. A book open at the café, and a game about what people don't say. He's good at that game. Too good."
@@ -215,9 +223,10 @@ label ep2_d27_pensa_barbara:
 
 ## Roberta e Jessica: sempre, indipendentemente dallo stage (piano del 28/11); nessun percorso, solo pensiero.
 label ep2_d27_pensa_redazione:
-    $ cg("Jessica's little golden heart pendant catching the light", "images/cg/ep2/d19_03_ciondolo.webp")
+    ## N-227: la CG del giorno 19 mostrava il cuore di Roberta; qui serve quello di Jessica, uguale a quello di Roberta.
+    $ cg("Jessica in her new red dress with the little gold heart pendant at her throat", "images/cg/ep1/d4_03_jessica_vestito.webp")
     sp "Roberta, with her cappuccino and her questions. And Jessica."
-    sp "Jessica, who walked into Barbara's office one girl and came out another, and seems happier than anyone I know. And that little gold heart round her neck."
+    sp "Jessica, who walked into Barbara's office one girl and came out another, and seems happier than anyone I know. And that little gold heart round her neck, the same as Roberta's."
     sp "Everybody at the paper pretends not to see it. I can't stop seeing it."
     $ via_cg()
     return
@@ -311,7 +320,12 @@ label ep2_d27_hugo:
     $ cg("Sara at her desk on the phone, laptop open, attaching a file to an email, a faint smile", "images/cg/ep2/d27_b1_hugo_telefono.webp")
     n "At eleven the phone rings. A number she knows now, even if she still hasn't saved it."
     hugo "Sara. Samantha wants the speech for the bank's newsletter. Somebody took photographs, apparently. It's to be an article."
-    hugo "I haven't got the file. You have."
+    ## N-225: se il 25 Sara gli ha mandato il discorso da casa, Hugo l'ha stampato e ha cancellato la mail.
+    if fatto("ep2_d25_hugo_discorso_inviato"):
+        hugo "I printed what you sent me, wrote on it, and deleted the email. I don't keep things I've read."
+        hugo "Send it again."
+    else:
+        hugo "I haven't got the file. You have."
     s "I can send it now."
     hugo "Send it to me. Not to [nome_compagno]. He'll lose it."
     n "He hangs up before she can say goodbye. She sends the file anyway, with a goodbye in it."

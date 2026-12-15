@@ -13,9 +13,10 @@ label ep3_inizio:
     call ep3_d33 from ep3_dopo_giorno33
     call ep3_d34 from ep3_dopo_giorno34
     call ep3_d35 from ep3_dopo_giorno35
+    call ep3_d36 from ep3_dopo_giorno36
     $ musica(None, dissolvenza=0)
     scene bg nero with fade
-    n "End of Day 35."
+    n "End of Day 36."
     return
 
 
@@ -194,8 +195,9 @@ label ep3_d29_magnus:
         sp "That might be what it's for."
         n "Sara looks over her shoulder before she writes it, as though the letters could be heard."
     n "Magnus asked which part of the book she'd write differently. She turns back a few pages of the notebook to look."
-    sp "The kiss. I made her stop before it. Nobody called [sara_pseudonimo] would have stopped to explain herself."
-    sp "And the husband. I keep giving him an excuse. Would she?"
+    ## N-230/N-231: dal giorno 15 la protagonista bacia lo sconosciuto, e a casa c'è il fidanzato.
+    sp "The kiss. I wrote it, and then I spent half a page apologising for it. Nobody called [sara_pseudonimo] would apologise."
+    sp "And the fiancé. I keep giving him an excuse. Would she?"
     $ via_cg()
     $ cg("Overhead detail of Sara's hand lifting the pen from the line she just wrote; the signature at the top edge is softly out of focus", "images/cg/ep3/d29_c3_firma.webp")
     n "She writes [sara_pseudonimo] at the top of the page and looks at it for a while."
@@ -255,7 +257,9 @@ label ep3_d29_palestra:
     $ musica("palestra")
     call palestra_tapis_occupati
 
-    $ palestra_allinea()
+    $ palestra_sessione()
+    if palestra_progressi_pronti():
+        call ep2_d25_progressi
     if palestra_coppia_pronta():
         call palestra_invito_coppia
         if _return:
@@ -268,7 +272,6 @@ label ep3_d29_palestra:
     else:
         call palestra_allenamento_generico
 
-    $ palestra_sessione()
     $ ambiente(None)
     return
 
@@ -347,7 +350,8 @@ label ep3_d29_romanzo:
     $ ambiente(None)
     $ musica("notte")
     $ cg("Monday night at home. Wide side shot of Sara in home clothes, alone at the laptop under a single lamp, a mug within reach", "images/cg/ep3/d29_h1_romanzo.webp")
-    n "At home, Sara opens {i}The Quiet Room{/i}. She rereads the last paragraph and starts typing from the line below it."
+    ## N-229: «The Quiet Room» è il libro di Darius (giorno 24), non il romanzo di Sara.
+    n "At home, Sara opens the manuscript. She rereads the last paragraph and starts typing from the line below it."
     $ via_cg()
     $ cg("Close view of Sara's fingers returning to the keys after a revision; the new paragraph is blurred and her untouched tea sits beside the laptop", "images/cg/ep3/d29_h2_revisione.webp")
     n "A few lines in, she takes a word out. The sentence is better without it. She lets the tea cool and keeps going."

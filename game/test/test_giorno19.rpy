@@ -98,6 +98,16 @@ init python:
     }
 
 testsuite giorno19:
+    ## N-260: A4 di Jacob solo se Sara non ha mai visto il club.
+    testcase jacob_a4_club:
+        $ debug_azzera_stato()
+        assert eval discorso_contesto_ok(DISCORSI["ex_a4"])
+        $ segna("ep2_d19_club_visto")
+        assert eval not discorso_contesto_ok(DISCORSI["ex_a4"])
+        $ segna("ep2_d19_club_visto", False)
+        $ segna("jacob_incontro_1")
+        assert eval not discorso_contesto_ok(DISCORSI["ex_a4"])
+
     testcase bivi:
         parameter ramo = ["razionale", "guida", "ricordo_razionale", "ripeti_soglia", "non_detto", "bad_girl", "tace_simon", "finale", "finale_salti", "porta_minima", "porta_chiusa", "due_salti", "barbara_si", "barbara_no", "barbara_soglia"]
         $ debug_azzera_stato()
@@ -110,6 +120,9 @@ testsuite giorno19:
         $ segna("ep2_d18_ballo", ramo == "bad_girl")
         $ segna("ep2_d17_ha_guardato_joanie_simon", ramo == "bad_girl")
         $ segna("sara_fuma", ramo == "guida")
+        ## N-211, N-212: Joanie informata martedì; ritratto rimandato dal 18.
+        $ segna("ep2_d16_confida_joanie", ramo == "bad_girl")
+        $ segna("ep2_d18_resta_barbara", ramo not in ("razionale", "guida"))
         $ sara_stagista = ramo.startswith("barbara")
         $ BARBARA_CONVOCAZIONI["probabilita"] = 1.0
         $ interest("capa", 19 if ramo == "barbara_soglia" else 20)
@@ -133,6 +146,8 @@ testsuite giorno19:
         assert eval fatto("jacob_tornato") and percorso("ex").incontrato
         assert eval sara_bad_girl == (ramo in ("bad_girl", "tace_simon", "finale", "finale_salti", "porta_minima", "porta_chiusa", "due_salti"))
         assert eval fatto("ep2_d19_sa_di_simon") == (ramo == "bad_girl")
+        assert eval fatto("ep2_d19_pranzo_gia_saputo") == (ramo == "bad_girl")
+        assert eval fatto("ep2_d19_ritratto_barbara") == (ramo in ("razionale", "guida"))
         assert eval ha_numero("ex") == (ramo in ("ricordo_razionale", "ripeti_soglia", "non_detto", "bad_girl", "tace_simon", "finale", "porta_minima", "porta_chiusa", "due_salti"))
         ## La porta: due seguiti per momento, mai dopo due salti di fila.
         assert eval fatto("ep2_d19_porta_chiusa") == (ramo in ("finale", "finale_salti", "porta_minima"))

@@ -217,12 +217,13 @@ label ep2_d22_josh:
     $ via_cg()
     $ cg("Sara sitting beside Josh, his coat half off, him telling the story to his own hands", "images/cg/ep2/d22_c2_racconto.webp")
     n "It takes her ten minutes to get the coat off him and the story out of him, and it comes out in the wrong order, the way bad things do."
-    c "The quarterly. I did it last night, after the convention. And I'd been doing Mark's thing as well, the character for Wednesday, he's starting a campaign. Same folder."
+    ## N-219: il 21 sera Josh non ha avuto tempo; il report lo finisce stamattina.
+    c "The quarterly. I finished it this morning on the bus and sent it from my phone. And I'd been doing Mark's thing as well, the character for Wednesday, he's starting a campaign. Same folder."
     c "I attached the wrong one. I sent Daniel a dwarf."
     s "...You sent him a dwarf."
     c "Brother Hollin Ashbeard. Cleric, level three. Two pages. With the backstory."
     n "He nearly laughs. It doesn't make it all the way out."
-    c "He didn't say anything about it in the email. He waited for the Monday meeting. Twenty people. He had it printed."
+    c "He didn't say anything about it in the email. He waited for the meeting at four. Twenty people. He had it printed."
     c "He read it out. All of it. He did a voice. He asked me «how was the dragon thing at the weekend, [nome_compagno]» and everybody laughed, and then he read out my, my vow of the forge..."
     sp "And you sat there. I know you did. You laughed with them so it would look like a joke you were in on."
     c "I laughed. What was I supposed to do? It's Daniel."
@@ -268,7 +269,10 @@ label ep2_d22_josh:
             c "What should I have said?"
             s "Anything. Nothing. You could have not laughed, [nome_compagno]. Just once. You could have looked at him."
             c "It's Daniel. You don't know what he's like."
-            n "She does, though. A little. She knows exactly what he's like at a table, ordering for two without the menu."
+            if fatto("ep2_d18_pranzo_daniel"):
+                n "She does, though. A little. She knows exactly what he's like at a table, ordering for two without the menu."
+            else:
+                n "She does, though. A little. She remembers the dinner where Daniel ordered for everyone without looking at the menu."
             s "I know you let him."
             n "He looks at her as if she'd done it too. Maybe she has, a bit. She goes into the kitchen to have something to do with her hands."
             sp "I'm angry with the wrong man. I know I am. I'm still angry."
@@ -298,7 +302,14 @@ label ep2_d22_notte:
     $ cg("The bedroom in lamplight, Josh asleep on his side; Sara sitting up against the headboard with her phone, the letter's words still in her head", "images/cg/ep2/d22_d1_letto.webp")
     n "[nome_compagno] falls asleep like someone who's been carrying furniture all day: all at once, still holding the edge of the duvet."
     if fatto("ep2_d21_joanie_parla_josh"):
-        n "Joanie's name lights up. {i}so. when do I get him on his own. this week?{/i}"
+        ## T-064: il messaggio di Joanie entra nello storico, con l'ora.
+        $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D22_ORA_JOANIE)
+        n "Joanie's name lights up."
+        $ chat_aperta = "amica"
+        show screen telefono_chat("amica")
+        $ msg("amica", "so. when do I get him on his own. this week?")
+        hide screen telefono_chat
+        $ chat_aperta = None
         sp "Not this week, Jo. Not after today. Today somebody else already had him on his own."
     if fatto("ep2_d22_targa"):
         sp "Half a number plate in biro, in the zip pocket of my bag. I moved it twice before dinner. As if somebody might look."

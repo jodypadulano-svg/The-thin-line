@@ -47,6 +47,18 @@ init python:
                 valore_interest("ex"), store.sara_corruption, store.sara_confidence, store.josh_suspicion)
 
 testsuite giorno20:
+    ## N-257: Magnus «sta ancora leggendo» solo prima del 20 e prima di intro_pagine.
+    testcase magnus_t2_prima_del_20:
+        $ debug_azzera_stato()
+        $ segna("ep2_pagine_magnus")
+        $ giorno = 17
+        assert eval discorso_contesto_ok(DISCORSI["editore_t2"])
+        $ giorno = 20
+        assert eval not discorso_contesto_ok(DISCORSI["editore_t2"])
+        $ giorno = 17
+        $ segna("chat_editore_intro_pagine")
+        assert eval not discorso_contesto_ok(DISCORSI["editore_t2"])
+
     testcase bivi:
         parameter ramo = ["verde_palestra", "palestra_zitta", "joanie_parla", "joanie_tace", "scrive_altro", "scrive_fidanzato", "scrive_sola"]
         $ debug_azzera_stato()
@@ -65,6 +77,8 @@ testsuite giorno20:
         $ segna("ep1_d13_magnus_pagine", ramo in ("verde_palestra", "scrive_sola"))
         $ segna("ep1_d7_josh_precoce", ramo == "joanie_tace")
         $ segna("ep2_d19_sa_di_simon", ramo == "verde_palestra")
+        ## N-214: biglietto segreto, Sara dice di Magnus a Josh la mattina.
+        $ segna("ep1_d13_biglietto_segreto", ramo == "scrive_sola")
         $ sara_bad_girl = ramo == "joanie_parla"
         $ interest("daniel", 25 if ramo == "scrive_altro" else 0)
         $ da_numero("daniel")
@@ -75,6 +89,10 @@ testsuite giorno20:
         $ telefono_pilota = None
         assert eval not _d20_scelte
         assert eval not in_retroscena
+        assert eval fatto("ep2_d20_magnus_detto_josh") == (ramo == "scrive_sola")
+        ## T-062: chat sui gradini e messaggio della cena con l'ora.
+        assert eval all(m[3] is not None for k in ("daniel", "amica") for m in chat_log.get(k, []) if len(m) >= 5 and m[4] == 20)
+        assert eval any(m[3] == D20_ORA_CENA and m[1] == d20_testo_cena()[1] for m in chat_log[d20_testo_cena()[0]] if len(m) >= 5)
         $ _d20_dopo = _d20_stato()
         $ print("GIORNO20", ramo, [b - a for a, b in zip(_d20_prima, _d20_dopo)])
         assert eval tuple(b - a for a, b in zip(_d20_prima, _d20_dopo)) == D20_ATTESI[ramo]

@@ -10,7 +10,7 @@ init python:
     discorso("amica_t7", "amica", CONFIDENZA, argomento="What you told me on the carpet", se="fatto('ep2_d19_fantasia_joanie')")
     discorso("amica_t8", "amica", CONOSCENTI, argomento="The text to Jacob", se="fatto('ep2_d21_messaggio_inviato')")
     discorso("amica_t9", "amica", CONOSCENTI, argomento="The text to Jacob", se="fatto('ep2_d21_messaggio_cancellato')")
-    discorso("amica_t10", "amica", CONOSCENTI, argomento="The gym office", se="giorno >= 26 and fatto('ep2_d17_ha_guardato_joanie_simon') and fatto('ep2_d25_ha_guardato_joanie_simon')")
+    discorso("amica_t10", "amica", CONOSCENTI, argomento="The gym office", se="giorno >= 26 and not fatto('ep3_d36_visto_joanie_simon') and fatto('ep2_d17_ha_guardato_joanie_simon') and fatto('ep2_d25_ha_guardato_joanie_simon')", scade="fatto('ep3_d36_visto_joanie_simon')")
     discorso("amica_c1", "amica", COMPLICI, flirt=True)
     discorso("amica_c2", "amica", COMPLICI, flirt=True)
     discorso("amica_c3", "amica", COMPLICI, flirt=True)
@@ -489,7 +489,7 @@ label chat_amica_t4_entrata:
     label tel_chat_amica_t4_entrata_1:
     if telefono_minuti_blocco("tel_chat_amica_t4_entrata_1", "ricevi", 2):
         return
-    $ msg("amica", "have you opened it")
+    $ msg("amica", "have you tried it on yet")
     $ msg("amica", "have you held it up")
     label tel_chat_amica_t4_entrata_2:
     if telefono_minuti_blocco("tel_chat_amica_t4_entrata_2", "invia", 1):
@@ -609,7 +609,7 @@ label chat_amica_t4_3:
             label tel_chat_amica_t4_3_4:
             if telefono_minuti_blocco("tel_chat_amica_t4_3_4", "ricevi", 1):
                 return
-            $ msg("amica", "best washed plates in england")
+            $ msg("amica", "best washed plates in the building")
         "«Would you wear it?»":
             label tel_chat_amica_t4_3_5:
             if telefono_minuti_blocco("tel_chat_amica_t4_3_5", "invia", 1):

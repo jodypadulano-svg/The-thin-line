@@ -142,7 +142,7 @@ label ep1_d8_simon:
             $ interest("simon", 3, "Simon respects your space.")
             $ segna("ep1_d8_solo_voce")
             si "No problem. Drop your shoulder... there. Perfect."
-            $ nota_sara("simon", "He understood straight away that she'd rather not be touched.")
+            $ nota_sara("simon", "He understood straight away that I'd rather not be touched.")
 
     $ vai("palestra", "The gym — 6:50 p.m.")
     $ cg("By the trainers' desk at the end of the session: Simon handing Sara a handwritten training plan, Sara red-faced and out of breath with her water bottle", tuta_d8("07_scheda"))

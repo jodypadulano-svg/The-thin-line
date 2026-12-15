@@ -51,6 +51,7 @@ init python:
 ## Il calendario chiama questa label al rientro dal lavoro. Indica anche
 ## incontri già avvenuti e incontri fissi previsti più tardi nello stesso giorno.
 ## alla_porta=True: Sara e Howard sono già sulla soglia (giorno 23), niente bussata.
+## alla_porta="dentro": Sara ha già varcato la soglia (giorno 30, N-240), niente porta.
 label howard_faccende_dopo_lavoro(libero, howard_in_casa, altro_incontro_howard, alla_porta=False):
     if not howard_puo_fare_faccenda(giorno, FASCE[fascia_corrente], libero, howard_in_casa, altro_incontro_howard, howard_ultima_faccenda_giorno, valore_interest("howard")):
         return False
@@ -64,7 +65,9 @@ label howard_faccende_dopo_lavoro(libero, howard_in_casa, altro_incontro_howard,
     $ _tenuta_howard = howard_tenuta_faccende(sara_corruption)
     $ _richiesta_howard, _lavoro_howard = HOWARD_FACCENDE[_faccenda_howard - 1]
     $ vai("casa_howard", "Howard's flat — After work")
-    if alla_porta:
+    if alla_porta == "dentro":
+        n "Inside, Howard takes his hand from her hip at last and looks round the flat as if it had let him down."
+    elif alla_porta:
         n "Howard steps back from the door to let her in."
     else:
         $ cg("Howard answers Sara's knock", "images/cg/ep1/d9_04_howard_porta.webp")

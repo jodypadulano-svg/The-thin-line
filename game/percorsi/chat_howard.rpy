@@ -48,7 +48,8 @@ label chat_howard_intro_1:
         return
     $ msg("howard", "Sara!")
     $ msg("howard", "Oh you don't have to thank me. I was so happy to find them.")
-    $ msg("howard", "Under the stairs, can you believe it. Right under our feet all that time.")
+    ## T-059: il giorno 11 le chiavi erano dietro le cassette della posta.
+    $ msg("howard", "Behind the post boxes, can you believe it. Right under our noses all that time.")
     $ msg("howard", "I'm glad you have my number now. For anything. Anything at all. I'm always home.")
     label tel_chat_howard_intro_1_2:
     if telefono_minuti_blocco("tel_chat_howard_intro_1_2", "scelta"):
@@ -503,7 +504,8 @@ label chat_howard_a5_1:
     label tel_chat_howard_a5_1_1:
     if telefono_minuti_blocco("tel_chat_howard_a5_1_1", "ricevi", 2):
         return
-    $ msg("howard", "Duchess. Grey Persian. She died two years ago.")
+    ## N-254: Duchess è la cagnolina di Len (inchiesta).
+    $ msg("howard", "Pearl. Grey Persian. She died two years ago.")
     $ msg("howard", "Fourteen years together. Longer than any of my relationships. Ha.")
     label tel_chat_howard_a5_1_2:
     if telefono_minuti_blocco("tel_chat_howard_a5_1_2", "scelta"):
@@ -646,11 +648,11 @@ label chat_howard_a6_2:
     if telefono_minuti_blocco("tel_chat_howard_a6_2_2", "scelta"):
         return
     menu (screen="scelta_telefono"):
-        "«I'll come after work. Five minutes.»":
+        "«I'll knock in five minutes.»":
             label tel_chat_howard_a6_2_3:
             if telefono_minuti_blocco("tel_chat_howard_a6_2_3", "invia", 1):
                 return
-            $ msg("sara", "I'll come after work. Five minutes.")
+            $ msg("sara", "I'll knock in five minutes.")
             $ caldo()
             label tel_chat_howard_a6_2_4:
             if telefono_minuti_blocco("tel_chat_howard_a6_2_4", "ricevi", 1):
@@ -662,6 +664,7 @@ label chat_howard_a6_2:
             if telefono_minuti_blocco("tel_chat_howard_a6_2_5", "invia", 1):
                 return
             $ msg("sara", "Could you leave it at my door? I'm in a rush.")
+            $ segna("howard_pacco_porta")
             label tel_chat_howard_a6_2_6:
             if telefono_minuti_blocco("tel_chat_howard_a6_2_6", "ricevi", 1):
                 return

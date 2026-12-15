@@ -94,7 +94,7 @@ init -4 python:
                    ("josh", "Are you?"), ("sara", "No.")]),
         16: (785, [("sara", "If Joanie gets there before me tonight, hide the good wine."),
                    ("josh", "Already hidden. She knows where.")]),
-        17: (785, [("sara", "They took my photo for the website. I didn't smile."),
+        17: (960, [("sara", "They took my photo for the website. I didn't smile."),
                    ("josh", "Did they get your good side?"), ("sara", "Which one's my good side?"), ("josh", "Yes.")]),
         19: (785, [("sara", "I've read Magnus's email four times. It still says ten o'clock."),
                    ("josh", "Try a fifth. It might say eleven.")]),
@@ -120,6 +120,7 @@ init -4 python:
                    ("josh", "Is there cake?"), ("sara", "There's a flatplan.")]),
         33: (785, [("sara", "There's a biscuit tin in the newsroom kitchen with no biscuits in it. Somebody put the lid back on."),
                    ("josh", "That's the saddest thing you've ever sent me.")]),
+        36: (785, [("sara", "Monday has opinions."), ("josh", "Tell Monday I'm doing risotto.")]),
     }
 
     ## Giorno 9: Sara risponde subito. Josh risponde subito o dopo venti minuti.
@@ -165,6 +166,8 @@ init -4 python:
     def _messaggi_journal_josh(g):
         if g == 9:
             return _martedi_josh(fatto("ep1_d9_risposta_josh"))
+        if g == 19 and fatto("ep1_d13_biglietto_segreto"):
+            return []
         orario, righe = JOSH_JOURNAL[g]
         messaggi = []
         for i, r in enumerate(righe):
@@ -191,6 +194,12 @@ init -4 python:
         sabato = _messaggi_journal_josh(6)
         for i, m in enumerate(log):
             if len(m) > 4:
+                if m[4] == 17 and m[0] in ("sara", "josh"):
+                    foto_d17 = _messaggi_journal_josh(17)
+                    for j, r in enumerate(foto_d17):
+                        if m[:3] == r[:3] and m[3] == 785 + j:
+                            log[i] = r
+                            break
                 if m[4] == 6:
                     if m == sabato[0][:3] + (630, 6):
                         log[i] = sabato[0]
@@ -244,6 +253,10 @@ init -4 python:
             nuovi = _messaggi_journal_josh(13)
             if log[i:i + 3] == [m[:3] + (900 + j, 13) for j, m in enumerate(nuovi)]:
                 log[i:i + 3] = nuovi
+
+        if fatto("ep1_d13_biglietto_segreto"):
+            log[:] = [m for m in log if not (len(m) >= 5 and m[4] == 19 and m[1] in
+                      ("I've read Magnus's email four times. It still says ten o'clock.", "Try a fifth. It might say eleven."))]
 
     config.after_load_callbacks.append(_aggiorna_storico_josh)
 

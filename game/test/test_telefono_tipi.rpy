@@ -61,6 +61,9 @@ init python:
         store.menu = _ttipi_menu_chat
         renpy.display_menu = _ttipi_menu_telefono
         store.telefono_pilota = _ttipi_pilota
+        ## Dall'11/12 Howard risponde in 5-30 minuti: nel test il pilota non fa passare
+        ## il tempo, quindi le risposte arrivano subito (si ripristina in _ttipi_chiudi).
+        store._telefono_arrivo_minuti = _ttipi_subito
         interest("howard", 6)
         segna("test_telefono_tipi_finito", False)
 
@@ -114,8 +117,9 @@ testsuite telefono_tipi:
         $ segna("bacio_howard")
         assert eval tipo_aperto("howard", "Sexting")
         assert eval discorsi_di_tipo("howard", "Flirt") and discorsi_di_tipo("howard", "Sexting")
-        ## Barbara ha baciato Sara quando ha firmato da stagista.
+        ## N-258: Barbara ha baciato Sara quando ha firmato da stagista il 17.
         $ sara_stagista = True
+        $ segna("bacio_capa")
         assert eval tipo_aperto("capa", "Sexting")
 
     testcase regole:
@@ -193,8 +197,9 @@ testsuite telefono_tipi:
         assert eval [d.id for d in discorsi_di_tipo("capa", "Flirt")] == ["capa_n1"]
         $ discorsi_fatti.extend(["editore_n1", "capa_n1"])
         assert eval len(discorsi_di_tipo("editore", "Flirt")) == 4 and len(discorsi_di_tipo("capa", "Flirt")) == 3
-        ## Il Sexting ha il suo primo tentativo.
+        ## Il Sexting ha il suo primo tentativo (N-258: dopo il bacio della firma del 17).
         $ sara_stagista = True
+        $ segna("bacio_capa")
         assert eval [d.id for d in discorsi_di_tipo("capa", "Sexting")] == ["capa_n2"]
         assert eval all(d.ricambiato for k in ("howard", "simon") for d in discorsi_di_tipo(k, "Flirt"))
         ## Daniel esaurite le sue reazioni non si lascia più cercare così finché non risale.

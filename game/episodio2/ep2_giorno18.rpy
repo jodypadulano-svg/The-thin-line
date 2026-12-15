@@ -2,6 +2,21 @@
 ## Lavoro, pranzo con Daniel solo se confermato il 15, mezz'ora con Barbara,
 ## sera da Howard con lo step successivo della scala delle visite.
 
+init python:
+    def d18_abito_cg(nome, top_variante=""):
+        """CG del giorno 18 per il top, il vestito grigio o gli abiti da lavoro."""
+        if fatto("ep2_d18_top_nero"):
+            variante = top_variante
+        elif fatto("ep2_d18_vestito_grigio"):
+            variante = "_grigio"
+        else:
+            variante = "_lavoro"
+        percorso = "images/cg/ep2/d18_%s%s.webp" % (nome, variante)
+        ## Variante non ancora prodotta: resta la CG originale.
+        if not renpy.loadable(percorso):
+            percorso = "images/cg/ep2/d18_%s.webp" % nome
+        return percorso
+
 label ep2_d18:
     call nuovo_giorno(18, "Lunch Hour")
     $ fascia_corrente = FASCE.index("mattina")
@@ -43,7 +58,8 @@ label ep2_d18_mattina:
     sp "It's lunch. About the book. People have lunch about books all the time."
     ## Il top nero solo se è arrivato il 17 (decisione 24/11).
     if fatto("ep2_d17_top_ricevuto"):
-        n "The black top is still over the back of the chair, where she left it last night."
+        ## N-209: con il pranzo confermato, il 17 Sara l'ha piegato lungo la piega del pacco.
+        n "The black top is still folded on the dresser, along the crease from the parcel, where she left it last night."
     menu:
         sp "What do I wear to lunch with Daniel?"
         "Joanie's black top, under the blazer." if fatto("ep2_d17_top_ricevuto"):
@@ -77,16 +93,19 @@ label ep2_d18_annulla_pranzo:
     $ cg("Sara sits on the edge of her bed to cancel lunch with Daniel", "images/cg/ep2/d18_01c_annulla_pranzo.webp")
     $ chat_aperta = "daniel"
     show screen telefono_chat("daniel")
+    ## T-061: la chat ha l'ora della mattina.
+    $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D18_ORA_ANNULLA)
     n "Sara sits on the edge of the bed with the phone in both hands. She types it three times before it sounds like nothing."
     $ msg("sara", "I'm so sorry, something's come up at work. I can't make lunch today.", premia_avvio=False)
     n "The reply comes before she's put the phone down."
+    $ telefono_minuti_ora = giorno * 1440 + D18_ORA_ANNULLA + 1
     $ suono("telefono_vibra")
     $ msg("daniel", "Of course. Another time, Sara. There will be one.")
     hide screen telefono_chat
     $ chat_aperta = None
     sp "No questions. Not one. As if he'd already written it in his diary for another day."
     if fatto("ep2_d17_top_ricevuto"):
-        n "She leaves the black top where it is, over the back of the chair, and puts on what she wears every Thursday."
+        n "She leaves the black top folded on the dresser and puts on what she wears every Thursday."
     else:
         n "She closes the wardrobe and puts on what she wears every Thursday."
     $ via_cg()
@@ -94,14 +113,20 @@ label ep2_d18_annulla_pranzo:
 
 label ep2_d18_avvisa_josh:
     $ segna("ep2_d18_josh_avvisato")
-    $ cg("Sara rereads Josh's reply beside the bus window", "images/cg/ep2/d18_autobus_avvisa_josh.webp")
+    $ cg("Sara rereads Josh's reply beside the bus window", d18_abito_cg("autobus_avvisa_josh", "_top"))
     $ aggiorna_josh(17)
     $ chat_aperta = "josh"
     show screen telefono_chat("josh")
+    ## T-061: la chat sull'autobus ha l'ora del tragitto.
+    $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D18_ORA_BUS)
     n "On the bus, she opens [nome_compagno]'s chat."
     sp "I said he'd know. So he'll know."
-    $ msg("sara", "I'm having lunch with Daniel today. He wants to talk about the book and Magnus. Just so you know.", premia_avvio=False)
+    if fatto("ep1_d13_biglietto_segreto"):
+        $ msg("sara", "I'm having lunch with Daniel today. He wants to talk about my book. Just so you know.", premia_avvio=False)
+    else:
+        $ msg("sara", "I'm having lunch with Daniel today. He wants to talk about the book and Magnus. Just so you know.", premia_avvio=False)
     n "The two ticks turn blue almost at once. Then nothing, for a whole stop."
+    $ telefono_minuti_ora = giorno * 1440 + D18_ORA_BUS + 2
     $ msg("josh", "Daniel? Ok. Sure.")
     $ msg("josh", "That's good, actually. If he's interested, that's a big deal. Don't let me get in the way.")
     $ msg("josh", "He's keeping me late tonight anyway. Back around nine.")
@@ -121,6 +146,8 @@ label ep2_d18_redazione:
     ## Variante col top nero sotto il blazer (24/11), altrimenti la camicetta da lavoro.
     if fatto("ep2_d18_top_nero"):
         $ cg("Sara at her desk in her blazer and black top, Jessica leaning over the partition", "images/cg/ep2/d18_02b_redazione_top.webp")
+    elif fatto("ep2_d18_vestito_grigio"):
+        $ cg("Sara at her desk in her grey dress, Jessica leaning over the partition", "images/cg/ep2/d18_02_redazione_grigio.webp")
     else:
         $ cg("Sara at her desk on Thursday morning, Jessica leaning over the partition", "images/cg/ep2/d18_02_redazione.webp")
     n "Jessica leans over the partition with yesterday's proofs in her hand."
@@ -163,11 +190,14 @@ label ep2_d18_pranzo_scrivania:
 
 label ep2_d18_pranzo_daniel:
     $ segna("ep2_d18_pranzo_daniel")
+    ## N-256: il «maybe» del 13 è diventato un pranzo vero; Josh non lo sa.
+    if "ep1_pranzo_daniel" in segreti:
+        $ segreti["ep1_pranzo_daniel"] = "Lunch with Daniel on Thursday the 18th, about the book. [nome_compagno] doesn't know."
     ## Sara «ragazzina» (24/11): fiducia e intimità, solo con Interest Daniel ≥ 12 all'arrivo.
     $ segna("ep2_d18_ragazzina", valore_interest("daniel") >= 12)
     $ vai("ristorante", "Ristorante Verde — a private room, 1 p.m.")
     $ musica("ristorante")
-    $ cg("A small private dining room: Daniel already seated, standing as Sara comes in", "images/cg/ep2/d18_04_saletta.webp")
+    $ cg("A small private dining room: Daniel already seated, standing as Sara comes in", d18_abito_cg("04_saletta"))
     n "The waiter doesn't take her to a table. He takes her down a corridor to a door with no number on it, and opens it for her."
     n "A small room. One table, laid for two. A window onto a courtyard with a fig tree. Daniel is already there, and stands up when she comes in."
     da "Sara. You came."
@@ -187,7 +217,7 @@ label ep2_d18_pranzo_daniel:
         call ep2_d18_ragazzina
 
     $ via_cg()
-    $ cg("Daniel and Sara at the table, a basket of bread between them, Daniel turning his glass", "images/cg/ep2/d18_05_tavolo.webp")
+    $ cg("Daniel and Sara at the table, a basket of bread between them, Daniel turning his glass", d18_abito_cg("05_tavolo"))
     da "I've ordered for both of us. If you hate it, you can tell me. Nobody ever does."
     s "Maybe I'll be the first."
     da "I hope so."
@@ -235,17 +265,17 @@ label ep2_d18_pranzo_daniel:
         call ep2_d18_dopo_conto
     if fatto("ep2_d18_ballo"):
         $ musica("ristorante")
-        $ vai("ristorante", "Ristorante Verde — 1:55 p.m.")
+        $ vai("ristorante", "Ristorante Verde — Just after 2 p.m.")
         ## N-038: il conto (se non già mostrato) e il blazer lasciato sulla sedia per il ballo.
         if not fatto("ep2_d18_ragazzina"):
             n "Daniel settles the bill on the way out, without breaking his stride."
         if fatto("ep2_d18_top_nero"):
             n "Sara takes her blazer from the back of the chair. She doesn't put it on until the door."
         if fatto("ep2_d18_sfotto_josh"):
-            $ cg("Daniel walks Sara to the restaurant door with his hand on her back", "images/cg/ep2/d18_uscita_daniel_mano_schiena.webp")
+            $ cg("Daniel walks Sara to the restaurant door with his hand on her back", d18_abito_cg("uscita_daniel_mano_schiena"))
             n "He walks her to the door of the restaurant with his hand at the small of her back, the whole way, as if the corridor belonged to him. She lets it stay there."
         else:
-            $ cg("Daniel walks beside Sara to the restaurant door without touching her", "images/cg/ep2/d18_uscita_daniel_senza_contatto.webp")
+            $ cg("Daniel walks beside Sara to the restaurant door without touching her", d18_abito_cg("uscita_daniel_senza_contatto"))
             n "He walks her to the door of the restaurant and doesn't touch her again, not even to say goodbye. That is somehow worse."
         $ nota_sara("daniel", "We danced in a little room with a fig tree in the window. His song. He stopped before I wanted him to.")
     else:
@@ -262,7 +292,7 @@ label ep2_d18_pranzo_daniel:
 
 label ep2_d18_ragazzina:
     $ via_cg()
-    $ cg("Sara at the table, blushing, confessing something with a hand half over her mouth; Daniel listening, surprised", "images/cg/ep2/d18_05b_confessione.webp")
+    $ cg("Sara at the table, blushing, confessing something with a hand half over her mouth; Daniel listening, surprised", d18_abito_cg("05b_confessione"))
     n "She means to sit the way she sits at work. Back straight, napkin on her knee. It lasts about four seconds."
     s "Can I tell you something stupid?"
     da "Please."
@@ -281,7 +311,7 @@ label ep2_d18_ragazzina:
     da "I'm not going to forget a word of it."
 
     $ via_cg()
-    $ cg("Sara with her elbows on the table and her chin in her hands, beaming, leaning toward Daniel as she talks", "images/cg/ep2/d18_05c_raggiante.webp")
+    $ cg("Sara with her elbows on the table and her chin in her hands, beaming, leaning toward Daniel as she talks", d18_abito_cg("05c_raggiante"))
     n "Then the words start and she can't stop them. Elbows on the table, chin in her hands. The website photo. The yellow slip under her monitor. Fifty pages sent at midnight, with her own name at the bottom."
     ## N-037: Sara riferisce la battuta che Jessica ha detto davvero.
     if fatto("ep2_d17_glamour"):
@@ -294,7 +324,7 @@ label ep2_d18_ragazzina:
     sp "I'm happy. I don't even care if he can see it."
 
     $ via_cg()
-    $ cg("Sara steals a piece of bread from Daniel's plate and bites it, looking straight at him; Daniel laughing openly", "images/cg/ep2/d18_05d_pane.webp")
+    $ cg("Sara steals a piece of bread from Daniel's plate and bites it, looking straight at him; Daniel laughing openly", d18_abito_cg("05d_pane"))
     n "His bread is on the side of his plate, untouched. Sara reaches across, takes it, and bites into it, looking him straight in the eye."
     s "You weren't eating it."
     n "For a second Daniel just looks at her. Then he laughs. Not the half smile she knows. A real laugh, surprised out of him, his head back."
@@ -311,7 +341,7 @@ label ep2_d18_ragazzina:
 
 label ep2_d18_dopo_conto:
     $ via_cg()
-    $ cg("Standing by the door of the private room, Sara rises on her toes to kiss Daniel's cheek; he has just put his wallet away", "images/cg/ep2/d18_06b_bacio_guancia.webp")
+    $ cg("Standing by the door of the private room, Sara rises on her toes to kiss Daniel's cheek; he has just put his wallet away", d18_abito_cg("06b_bacio_guancia"))
     if not fatto("ep2_d18_professionale"):
         n "The bill comes in a leather folder. Daniel signs it without looking."
     n "Sara is on her feet before he is, almost bouncing. At the door she rises on her toes and kisses his cheek, quickly, the way she'd thank a friend who'd given her the best afternoon of her week."
@@ -337,13 +367,13 @@ label ep2_d18_premio:
     $ corruption(3, "Sara mocked [nome_compagno] for Daniel, on purpose.")
     sp "That's what he wants. Not me laughing. Me choosing. Him over [nome_compagno]."
     sp "Just once. I can give him that."
-    if renpy.loadable("images/video/ep2/d18_06c_premio.webm"):
+    if fatto("ep2_d18_top_nero") and renpy.loadable("images/video/ep2/d18_06c_premio.webm"):
         $ filmato("images/video/ep2/d18_06c_premio.webm", stop_music=False)
         $ via_cg()
-        $ cg("Daniel holds Sara by the nape of her neck, a breath from her mouth, her eyes in his", "images/cg/ep2/d18_06c_premio.webp")
+        $ cg("Daniel holds Sara by the nape of her neck, a breath from her mouth, her eyes in his", d18_abito_cg("06c_premio"))
     else:
         $ via_cg()
-        $ cg("Daniel holds Sara by the nape of her neck, a breath from her mouth, her eyes in his", "images/cg/ep2/d18_06c_premio.webp")
+        $ cg("Daniel holds Sara by the nape of her neck, a breath from her mouth, her eyes in his", d18_abito_cg("06c_premio"))
         n "The girl who stole his bread is gone. Sara steps close, slowly, and straightens his collar with two fingers. When she speaks, her voice is low and very near his mouth."
         s "He'd have asked me if he could pay. And then said sorry for asking."
         n "Daniel's hand comes up to the back of her neck and holds her there, a breath away."
@@ -371,7 +401,7 @@ label ep2_d18_professionale:
             da "Fair enough. Not to you."
             n "He says it as if he were writing it down somewhere, to be looked at later."
     $ via_cg()
-    $ cg("Daniel signs the bill without looking at it while Sara puts on her coat", "images/cg/ep2/d18_06_conto.webp")
+    $ cg("Daniel signs the bill without looking at it while Sara puts on her coat", d18_abito_cg("06_conto"))
     n "The rest of lunch is about the book. He asks good questions, the kind that make her want to go home and write. At ten to two he signs the bill without looking at it."
     da "One more piece of advice for Saturday. Wear something you can think in."
     s "Is that advice?"
@@ -390,7 +420,7 @@ label ep2_d18_privato:
             $ interest("daniel", 2, "Sara let him go on about [nome_compagno].")
             $ corruption(2, "Sara let Daniel go on about [nome_compagno], and liked it.")
             s "Go on, then. What else did he do? I've got until two."
-            n "Daniel's eyebrows lift, just slightly. It's the first time she has seen him surprised. He hides it quickly, but she saw."
+            n "Daniel's eyebrows lift, just slightly. She has caught him by surprise. He hides it quickly, but she saw."
             da "He thanked me. After I told him. He thanked me for the chance to do it again."
             s "He does that."
             da "I know. And you know. And now we both know you like hearing it."
@@ -408,7 +438,7 @@ label ep2_d18_privato:
             n "He doesn't apologise. He just lets the silence sit there until she's the one who wants to fill it."
 
     $ via_cg()
-    $ cg("Daniel stands by a small speaker on the sideboard, phone in hand, looking back at Sara", "images/cg/ep2/d18_07_musica.webp")
+    $ cg("Daniel stands by a small speaker on the sideboard, phone in hand, looking back at Sara", d18_abito_cg("07_musica"))
     if fatto("ep1_d13_videoclip"):
         ## Il 13 hanno dondolato: Sara sogna di rifarlo e Daniel glielo concede.
         n "There's a small speaker on the sideboard, playing something quiet with strings. Sara has heard a different song in her head since Saturday. In the shower. On the bus. Over the sound of [nome_compagno] asking if she wanted tea."
@@ -454,12 +484,15 @@ label ep2_d18_privato:
         $ corruption(2, "Sara danced with Daniel for the first time.")
 
     ## La sequenza a tempo sulla canzone della terrazza, come il 13 (avviso e salto).
-    n "{i}The next scene plays to music and runs on its own, about three minutes.{/i}"
-    menu:
-        "Watch the scene.":
-            call ep2_d18_ballo(True)
-        "Skip the scene.":
-            call ep2_d18_ballo(False)
+    if fatto("ep2_d18_top_nero"):
+        n "{i}The next scene plays to music and runs on its own, about three minutes.{/i}"
+        menu:
+            "Watch the scene.":
+                call ep2_d18_ballo(True)
+            "Skip the scene.":
+                call ep2_d18_ballo(False)
+    else:
+        call ep2_d18_ballo(False)
     return
 
 
@@ -520,53 +553,56 @@ label ep2_d18_ballo(a_tempo):
     else:
         $ musica("daniel_seduzione")
     python:
+        abbraccio = d18_abito_cg("08_abbraccio")
+        pp_daniel = d18_abito_cg("08c_daniel_pp")
+        pp_sara = d18_abito_cg("08d_sara_pp")
         righe = [
-            (0, "quadro", D18_ABBRACCIO, "Daniel stands close behind Sara, his hands on her waist, both facing the fig tree window; the door shut"),
+            (0, "quadro", abbraccio, "Daniel stands close behind Sara, his hands on her waist, both facing the fig tree window; the door shut"),
             (3, "riga", "Daniel", "Closer. I won't break."),
-            (8, "quadro", D18_PP_SARA, "Close-up of Sara leaning back against Daniel's chest, eyes half closed"),
+            (8, "quadro", pp_sara, "Close-up of Sara leaning back against Daniel's chest, eyes half closed"),
             (8, "pensiero", None, "His hand on my back. Exactly where it was."
                 if fatto("ep1_d13_videoclip") else "I've never danced with anyone but [nome_compagno]. Not like this."),
             (15, "riga", "Sara", "Someone could come in."),
-            (19, "quadro", D18_PP_DANIEL, "Close-up of Daniel over Sara's shoulder, amused, looking down at her"),
+            (19, "quadro", pp_daniel, "Close-up of Daniel over Sara's shoulder, amused, looking down at her"),
             (19, "riga", "Daniel", "Nobody comes in unless I call them."),
             (26, "riga", "Daniel", "He'll be at the photocopier by now. Page four. Right way up, if he's lucky."),
-            (33, "quadro", D18_PP_SARA, "Close-up of Sara biting back a smile"),
+            (33, "quadro", pp_sara, "Close-up of Sara biting back a smile"),
             (33, "pensiero", None, "I should tell him to stop. I'm smiling."),
             (40, "riga", "Daniel", "You're smiling."),
             (44, "riga", "Sara", "I'm not."),
             ## Ritornello 1: il dondolio.
-            (49, "video", "images/video/ep2/d18_va_dondolio.webm", (D18_ABBRACCIO, "Daniel and Sara sway together, he behind her, her back against his chest")),
+            (49, "video", "images/video/ep2/d18_va_dondolio.webm", (abbraccio, "Daniel and Sara sway together, he behind her, her back against his chest")),
             (64, "riga", "Daniel", "You've been thinking about this since Saturday." if fatto("ep1_d13_videoclip") else "You've been wanting to do this since the terrace."),
             (70, "riga", "Sara", "You don't know that."),
             (74, "riga", "Daniel", "I know exactly where to put my hands. So do you."),
             ## Strofa 2: lui la gira piano, la tiene più stretta.
-            (78, "video", "images/video/ep2/d18_vb_giro.webm", (D18_ABBRACCIO, "Daniel's mouth at Sara's hair as they sway, one hand flat on the mesh over her stomach")),
-            (93, "quadro", D18_PP_DANIEL, "Close-up of Daniel, his mouth near her hair"),
+            (78, "video", "images/video/ep2/d18_vb_giro.webm", (abbraccio, "Daniel's mouth at Sara's hair as they sway, one hand flat on her stomach")),
+            (93, "quadro", pp_daniel, "Close-up of Daniel, his mouth near her hair"),
             (93, "riga", "Daniel", "Does he dance with you?"),
-            (98, "quadro", D18_PP_SARA, "Close-up of Sara, eyes closed"),
-            (98, "riga", "Sara", "He steps on my feet."),
-            (102, "riga", "Daniel", "Of course he does."),
-            (106, "pensiero", None, "That was unkind. I said it to make him say that."),
-            (112, "riga", "Daniel", "Say something else unkind. I like it on you."),
+            (98, "quadro", pp_sara, "Close-up of Sara, eyes closed"),
+            (98, "riga", "Sara", "We get the steps wrong and laugh about it."),
+            (102, "riga", "Daniel", "And yet you're still dancing."),
+            (106, "pensiero", None, "I didn't have to make [nome_compagno] small to answer him."),
+            (112, "riga", "Daniel", "You know I'm the better dancer. I like hearing you admit it."),
             ## Ritornello 2: le mani sui fianchi, più vicini.
-            (120, "video", "images/video/ep2/d18_vc_fianchi.webm", (D18_ABBRACCIO, "Daniel's hands low on Sara's hips from behind as they sway, her hands resting over his")),
+            (120, "video", "images/video/ep2/d18_vc_fianchi.webm", (abbraccio, "Daniel's hands low on Sara's hips from behind as they sway, her hands resting over his")),
             (135, "riga", "Daniel", "Don't move."),
         ]
         if fatto("ep1_d13_cerniera"):
             ## Il passo in più: dall'orecchio alla bocca, senza arrivarci.
             righe += [
-                (149, "video", "images/video/ep2/d18_vd_mandibola.webm", ("images/cg/ep2/d18_09_mandibola.webp", "From behind, Daniel's lips trace from below Sara's ear down her jaw to the corner of her mouth; she turns her face back over her shoulder toward him", "images/cg/ep2/d18_09b_si_ferma.webp")),
+                (149, "video", "images/video/ep2/d18_vd_mandibola.webm", (d18_abito_cg("09_mandibola"), "From behind, Daniel's lips trace from below Sara's ear down her jaw to the corner of her mouth; she turns her face back over her shoulder toward him", d18_abito_cg("09b_si_ferma"))),
                 ## Il percorso del bacio a immagini (Jody 06/12): mascella, angolo della bocca.
-                (156, "quadro", "images/cg/ep2/d18_09d_mascella.webp", "Daniel's lips trail down along Sara's jaw from behind; her head tilted back against his shoulder, eyes closed"),
+                (156, "quadro", d18_abito_cg("09d_mascella"), "Daniel's lips trail down along Sara's jaw from behind; her head tilted back against his shoulder, eyes closed"),
                 (156, "pensiero", None, "Below my ear. Then lower. Then my jaw."),
-                (161, "quadro", "images/cg/ep2/d18_09e_angolo_bocca.webp", "Daniel's lips at the very corner of Sara's mouth; she begins to turn her face toward him, lips parted"),
+                (161, "quadro", d18_abito_cg("09e_angolo_bocca"), "Daniel's lips at the very corner of Sara's mouth; she begins to turn her face toward him, lips parted"),
                 (161, "pensiero", None, "The corner of my mouth. Turn. Just turn your head."),
-                (166, "quadro", "images/cg/ep2/d18_09b_si_ferma.webp", "Sara has turned her face over her shoulder to meet him; Daniel has already drawn back an inch, smiling"),
+                (166, "quadro", d18_abito_cg("09b_si_ferma"), "Sara has turned her face over her shoulder to meet him; Daniel has already drawn back an inch, smiling"),
                 (167, "riga", "Daniel", "Not today."),
             ]
         else:
             righe += [
-                (149, "video", "images/video/ep2/d18_vd_orecchio.webm", ("images/cg/ep2/d18_09c_orecchio.webp", "From behind, Daniel kisses Sara just below the ear as they sway; she tilts her head, offering her neck")),
+                (149, "video", "images/video/ep2/d18_vd_orecchio.webm", (d18_abito_cg("09c_orecchio"), "From behind, Daniel kisses Sara just below the ear as they sway; she tilts her head, offering her neck")),
                 (156, "pensiero", None, "Just below my ear. And I'm tilting my head."),
                 (162, "riga", "Daniel", "There you are."),
             ]
@@ -594,7 +630,7 @@ label ep2_d18_ballo(a_tempo):
 label ep2_d18_barbara:
     $ vai("redazione", "The newsroom — 5:30 p.m.")
     $ musica("redazione")
-    $ cg("Barbara at her office door, holding a folder of prints, calling Sara over", "images/cg/ep2/d18_10_barbara.webp")
+    $ cg("Barbara at her office door, holding a folder of prints, calling Sara over", d18_abito_cg("10_barbara", "_top"))
     n "Sara has her coat half on when Barbara appears in her office doorway with a folder of prints."
     ba "Sara. Have you got half an hour? I need to pick your portrait for the website, and I'd rather not do it without you."
     if sara_stagista:
@@ -607,9 +643,9 @@ label ep2_d18_barbara:
             $ via_cg()
             $ vai("redazione", "Barbara's office")
             if fatto("ep2_d17_glamour"):
-                $ cg("Barbara spreads Sara's glamour portraits across her desk", "images/cg/ep2/d18_11_ritratti_glamour.webp")
+                $ cg("Barbara spreads Sara's glamour portraits across her desk", d18_abito_cg("11_ritratti_glamour", "_top"))
             else:
-                $ cg("Barbara spreads Sara's portraits across her desk", "images/cg/ep2/d18_11_ritratti.webp")
+                $ cg("Barbara spreads Sara's portraits across her desk", d18_abito_cg("11_ritratti", "_top"))
             n "Barbara lays six prints out on her desk in two rows. Five of them are the website portrait. Sara can see the sixth is different from across the room. Barbara turns it face down without comment."
             ba "Which one?"
             s "The first. I wasn't posing yet."
@@ -635,12 +671,14 @@ label ep2_d18_barbara:
 
 label ep2_d18_howard:
     $ vai("pianerottolo", "The landing — Thursday evening")
-    $ cg("Sara checks her phone on the landing with her keys in hand", "images/cg/ep2/d18_pianerottolo_messaggio_josh.webp")
+    $ cg("Sara checks her phone on the landing with her keys in hand", d18_abito_cg("pianerottolo_messaggio_josh", "_top"))
     $ musica("casa")
     if fatto("ep2_d18_josh_avvisato"):
         n "[nome_compagno] said nine. The flat will be dark for another three hours."
     else:
         $ aggiorna_josh(17)
+        ## T-061: il messaggio arriva mentre Sara è sul pianerottolo.
+        $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D18_ORA_JOSH_SERA)
         $ chat_aperta = "josh"
         show screen telefono_chat("josh")
         $ msg("josh", "Daniel's got me redoing Harrow. Back around nine. Sorry. Eat without me")
@@ -685,7 +723,8 @@ label ep2_d18_howard:
     return
 
 label ep2_d18_howard_tazze:
-    $ vai("casa_howard", "Howard's flat — 6:30 p.m.")
+    ## N-236: l'ora vale solo il 18; riusata nei giorni 26, 30, 32 e 34 (anche all'una) resta senza ora.
+    $ vai("casa_howard", "Howard's flat — 6:30 p.m." if giorno == 18 else "Howard's flat")
     $ ambiente("tv_howard")
     $ cg("Howard pours coffee into two new white cups; Sara on his sofa with her notebook", "images/cg/ep3/d32_howard_tazze.webp" if giorno >= 32 else "images/cg/ep1/d11_08_tazze_nuove.webp")
     n "The flat is a little tidier than she remembers. By accident, he says. The newspapers have found a corner. The two white cups are on the table, side by side."
@@ -705,7 +744,7 @@ label ep2_d18_howard_tazze:
     return
 
 label ep2_d18_howard_lampadina:
-    $ vai("casa_howard", "Howard's bathroom — 6:30 p.m.")
+    $ vai("casa_howard", "Howard's bathroom — 6:30 p.m." if giorno == 18 else "Howard's bathroom")
     $ cg("Sara standing on Howard's bathtub edge to change a bulb, Howard holding her steady from below and looking up", "images/cg/ep2/d18_12_lampadina.webp")
     n "The bathroom is dark. The new bulb is waiting on the edge of the sink, out of its box already."
     if complesso_crocerossina:
@@ -763,7 +802,8 @@ label ep2_d18_howard_ragu:
     ho "Not that one. That one wobbles. Sit there. That's the good chair."
     n "He pulls it out for her. It's the one facing the window, with a cushion on it someone has plumped recently."
     ho "So. Tell me about your day. All of it. I've got nothing on the stove but this."
-    n "He listens the way nobody listens. Fork down, eyes on her face, nodding at the right places. He never once looks at a phone. He doesn't seem to own one he cares about."
+    ## N-210: Howard al telefono risponde subito; stasera lo lascia stare.
+    n "He listens the way nobody listens. Fork down, eyes on her face, nodding at the right places. His phone stays face down by the bread. For once, Howard lets it wait."
     if fatto("ep2_d18_pranzo_daniel"):
         ho "You're different tonight. Lit up. Like someone's been telling you you're wonderful."
         s "Somebody bought me lunch, that's all."
@@ -824,7 +864,7 @@ label ep2_d18_howard_macchia:
     s "Howard!"
     ho "Old eyes, my dear. They go where they like. I gave up arguing with them years ago."
     n "She laughs, because it's Howard. She rinses the blouse in his little sink, wrings it out, and lays it over the radiator by the window, smoothing the sleeves."
-    n "Then she sits down at his table in her bra, as if that were the most natural thing in the world. Howard passes her the bread."
+    n "She leaves the blouse drying on the radiator. Howard reaches for the bread while she looks at the table he has yet to lay."
     $ segna("ep2_d18_cena_reggiseno")
     $ corruption(2, "Sara had dinner at Howard's in her bra.")
     $ interest("howard", 2, "Sara stayed for dinner in her bra.")

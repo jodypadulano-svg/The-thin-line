@@ -165,6 +165,8 @@ testsuite giorno32:
         assert eval howard_pigiama == ("sara" if ramo == "base" else "")
         assert eval 32 in josh_journal_giorni or not telefono_libero
         assert eval tuple(b - a for a, b in zip(_d32_prima, (valore_interest("ex"), valore_interest("howard"), valore_interest("amica"), sara_corruption, josh_suspicion, sara_confidence))) == {"base": (1, 2, 0, 0, 0, 0), "bugia": (0, 0, 0, 0, 2, 0), "bacio": (0, 0, 1, 0, 0, 0), "jacob": (0, 3, 0, 0, 0, 0), "inchiesta": (0, 0, 0, 0, 0, 1)}.get(ramo, (0, 0, 0, 0, 0, 0))
+        ## T-071: nel ramo base le fototessere e lo scambio hanno l'ora del pranzo.
+        assert eval ramo != "base" or [m[3] for m in chat_log["ex"] if len(m) >= 5 and m[4] == 32] == [D32_ORA_JACOB, D32_ORA_JACOB + 1, D32_ORA_JACOB + 2]
 
     ## Le uscite del pigiama: 1 a casa di Sara, 2 da Howard accettato, 3 da Howard rifiutato.
     testcase pigiama:

@@ -32,6 +32,8 @@ init python:
 
     def d35_img(nome):
         """CG con doppia variante d'abito: d35_<nome>_azzurro / d35_<nome>_nero."""
+        if nome == "r5_calice" and not d35_nero():
+            return "images/cg/ep3/d35_r5_calice_azzurro_v2.webp"
         return "images/cg/ep3/d35_%s_%s.webp" % (nome, "nero" if d35_nero() else "azzurro")
 
     def d35_sfotto():
@@ -101,7 +103,8 @@ label ep3_d35_pranzo:
     $ vai("casa_barnett", "The Barnetts' house — Sunday lunch, 12:30")
     $ musica("casa")
     $ cg("The Barnetts' dining room at Sunday lunch: a tall pendulum clock against the wall, a roast leg of lamb on the table; Hugo at the head carving, Samantha at his right, Sara in a soft jumper and jeans and Josh in his good shirt opposite", "images/cg/ep3/d35_p1_tavola.webp")
-    n "The Barnetts' dining room has a clock that's always four minutes fast. Hugo says it keeps the house honest."
+    ## N-238: l'orologio avanti di quattro minuti è quello dei genitori di Sara (giorno 28).
+    n "The Barnetts' dining room has a tall clock that Hugo winds himself every Sunday, before anyone else is up. Nobody else is allowed to touch it."
     samantha "Just the four of us today. I've done the lamb the way you like it, Sara. [nome_compagno] says you never get it at home."
     c "I do it! I do it sometimes."
     samantha "He burns it sometimes."
@@ -149,7 +152,7 @@ label ep3_d35_hugo:
     samantha "[nome_compagno], come and help me with the dishes. Your father doesn't wash, he supervises."
     c "Coming."
     $ cg("The Barnetts' dining room after lunch: Hugo alone at the head of the table with his wine glass, looking down the table; Sara in a soft jumper and jeans alone at her place, half an empty table between them; the kitchen door closed", "images/cg/ep3/d35_p2_soli.webp")
-    n "The kitchen door swings shut behind them. The water starts. The clock goes on being four minutes ahead of everyone."
+    n "The kitchen door swings shut behind them. The water starts. The clock goes on ticking, loud enough to count by."
     hugo "Not there. Come and sit by me."
     menu:
         sp "It's only a chair."
@@ -621,6 +624,11 @@ label ep3_d35_bacio:
     da "Four minutes, Sara. Then they'll come looking."
     n "He touches the corner of her mouth with one finger, as if to tidy it, and goes back up the steps at his usual pace."
     if _d35_primo:
+        $ nota_sara("daniel", "Behind a hedge in Magnus's garden, I kissed him. Two hundred people on the other side.")
+    else:
+        $ nota_sara("daniel", "Magnus's garden. The second kiss was mine as much as his.")
+    $ tappa("daniel", 3)
+    if _d35_primo:
         sp "I did that. I'd do it again. I'd have done it again just now, if nobody had called."
     else:
         sp "Twice now. This time I didn't even pretend to decide."
@@ -673,6 +681,7 @@ label ep3_d35_brindisi:
         $ segna("ep3_d35_brindisi_merito")
         da "One more thing. That wasn't my idea. My first draft was a plaque. Sara Collins told me so, on the phone, and gave me those eleven seconds. Sara. Thank you."
         $ interest("daniel", 3, "Daniel thanked Sara for the toast in front of everyone.")
+        $ nota_sara("daniel", "He thanked me for his toast, in front of everyone. Not for the dress. For me.")
         n "Two hundred people turn round to look at her. Not at the dress. At her."
         n "[nome_compagno] claps a beat too late, and then very hard."
         c "You helped him? With the toast?"
@@ -875,6 +884,8 @@ label ep3_d35_magnus:
     ed "Lily stayed."
     n "He closes the case and puts it back in his pocket. He hasn't offered it. He hasn't not offered it."
     ed "Not tonight. I only wanted you to know they exist."
+    $ nota_sara("editore", "His gold pin, a little key. «I give one to friends who stay.» Lily has one.")
+    $ tappa("editore", 3)
     $ via_cg()
     $ cg("A long corridor of the villa hung with paintings, a closed panelled door on one side; Magnus opening a small leather case in front of Sara in " + d35_abito() + "", d35_img("r14_corridoio"))
     menu:
@@ -928,7 +939,8 @@ label ep3_d35_rientro:
 label ep3_d35_letto:
     $ vai("camera", "Home — Sunday night")
     $ cg("The dark bedroom: Josh asleep on his back with his glasses still on; Sara awake beside him with her eyes open, the gala gown draped over the chair", d35_img("r18_letto"))
-    n "[nome_compagno] is asleep before she's got her earrings out. She takes his glasses off for him, folds them, and lies down in the dark with her eyes open."
+    ## N-239: gli orecchini sono già la notte del 27.
+    n "[nome_compagno] gets as far as the pillow, still in his shirt, and is gone. She takes his glasses off for him, folds them, and lies down in the dark with her eyes open."
     sp "Rain. A damp jumper. Three in the morning. I'd forgotten how sure I was."
     if fatto("ep3_d35_hugo_carezza"):
         sp "Hugo's thumb. I keep putting my own there, to see if it feels the same. It doesn't."

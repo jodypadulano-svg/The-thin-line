@@ -286,7 +286,7 @@ label ep1_d9_da_howard:
 label ep1_d9_abbraccio_finito:
     $ luogo_corrente = "Howard's flat — later that evening"
     $ cg("The television flickers across the newspapers in Howard's sitting room", "images/cg/ep1/d9_soggiorno_howard.webp")
-    $ nota_sara("howard", "A lonely man. She feels enormously tender towards him.")
+    $ nota_sara("howard", "A lonely man. I feel enormously tender towards him.")
     n "The rest of the evening passes slowly, and not unpleasantly. Howard shows her photos of his mother. He makes her a cheese sandwich that she eats out of politeness, and then out of hunger."
     sp "He's sweet, in his way. A little sad. A little strange. But sweet."
     return

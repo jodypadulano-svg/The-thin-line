@@ -26,7 +26,8 @@
 ? You sound as if you've been told that yourself.
 < Once, for eleven years, by a charming man. I have not written a line since he died. Good night, Sara. M.
 
-@ editore_t2 | ESTRANEI | The pages I sent | fatto('ep2_pagine_magnus') and giorno < 23
+# N-257: Magnus «sta ancora leggendo» solo prima del 20 e prima di intro_pagine.
+@ editore_t2 | ESTRANEI | The pages I sent | fatto('ep2_pagine_magnus') and giorno < 20 and not fatto('chat_editore_intro_pagine') | giorno >= 20
 > I promised myself I wouldn't ask if you'd started.
 < You have been admirably silent. M.
 >> I promised myself I wouldn't ask if you'd started.

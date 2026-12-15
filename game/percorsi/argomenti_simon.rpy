@@ -8,7 +8,7 @@ init python:
     discorso("simon_t5", "simon", CONOSCENTI, argomento="Gym squad", se="giorno >= 15")
     discorso("simon_c1", "simon", COMPLICI, flirt=True)
     discorso("simon_c2", "simon", COMPLICI, flirt=True)
-    discorso("simon_c3", "simon", COMPLICI, flirt=True)
+    discorso("simon_c3", "simon", COMPLICI, flirt=True, se="ep2_d24_appuntamento != 'simon' and fatto('ep3_d31_primo') != 'simon'")
     discorso("simon_d1", "simon", INTIMI, flirt=True)
     discorso("simon_d2", "simon", INTIMI, flirt=True)
 
@@ -237,7 +237,7 @@ label chat_simon_t2_2:
             label tel_chat_simon_t2_2_4:
             if telefono_minuti_blocco("tel_chat_simon_t2_2_4", "ricevi", 1):
                 return
-            $ msg("simon", "I was twenty-two and twice this size. I walked round the block nine times. Tenth time it rained.")
+            $ msg("simon", "I was twenty-two and still a coat hanger. I walked round the block nine times. Tenth time it rained.")
         "«I've never told anyone how scared I was.»":
             label tel_chat_simon_t2_2_5:
             if telefono_minuti_blocco("tel_chat_simon_t2_2_5", "invia", 1):
@@ -1045,7 +1045,7 @@ label chat_simon_c3_2:
     label tel_chat_simon_c3_2_1:
     if telefono_minuti_blocco("tel_chat_simon_c3_2_1", "ricevi", 1):
         return
-    $ msg("simon", "There's a place by the canal. Does one thing. Burgers. You sit on the wall.")
+    $ msg("simon", "There's a place by the river. Does one thing. Burgers. You sit on the wall.")
     label tel_chat_simon_c3_2_2:
     if telefono_minuti_blocco("tel_chat_simon_c3_2_2", "scelta"):
         return

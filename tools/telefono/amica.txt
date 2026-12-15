@@ -122,7 +122,7 @@
 ---
 < you don't have to wear it anywhere. wear it to do the washing up
 ? In that? To do the washing up?
-< best washed plates in england
+< best washed plates in the building
 ? Would you wear it?
 < I've got one. I bought two. I wasn't going to make you do it on your own
 * She bought two.
@@ -248,7 +248,7 @@
 
 # Dal 26 (registro 28/11, Jody 01/12 e 02/12): solo se Sara è rimasta a guardare sia il 17 sia il 25.
 # Ammettere la curiosità: Joanie +1 (lo dà [caldo]), Corruption +1. Chiudere lì: nessun effetto.
-@ amica_t10 | CONOSCENTI | The gym office | giorno >= 26 and fatto('ep2_d17_ha_guardato_joanie_simon') and fatto('ep2_d25_ha_guardato_joanie_simon')
+@ amica_t10 | CONOSCENTI | The gym office | giorno >= 26 and not fatto('ep3_d36_visto_joanie_simon') and fatto('ep2_d17_ha_guardato_joanie_simon') and fatto('ep2_d25_ha_guardato_joanie_simon') | fatto('ep3_d36_visto_joanie_simon')
 > I saw you. Twice.
 ---
 < oh

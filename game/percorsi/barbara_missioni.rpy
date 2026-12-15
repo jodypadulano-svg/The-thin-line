@@ -55,13 +55,22 @@ label barbara_missione_04:
 
 label barbara_missione_05:
     $ cg("Barbara waits as Sara reaches for her hand", "images/cg/barbara/m05_attesa.webp")
-    ba "May I kiss you, Sara? I'd like to take my time."
+    ## N-243: se la missione 18 è già fatta, non è il primo bacio.
+    if 18 in barbara_missioni_completate:
+        ba "May I kiss you again, Sara? Slowly, this time. I'd like to take my time."
+    else:
+        ba "May I kiss you, Sara? I'd like to take my time."
     n "Sara takes Barbara's hand. Barbara gives her fingers a little squeeze and waits."
     menu:
         "Lean in and kiss her.":
             $ cg("Sara leans towards Barbara and returns her kiss", "images/cg/barbara/m05_bacio.webp")
             n "They draw apart just long enough to look at each other. Sara smiles and goes back for another kiss."
-            s "I was wondering if you'd ask."
+            $ nota_sara("capa", "Barbara asked if she could kiss me. I kissed her back.")
+            if 18 in barbara_missioni_completate:
+                s "I was wondering when you'd ask again."
+            else:
+                s "I was wondering if you'd ask."
+            $ segna("bacio_capa")  ## N-258
             $ barbara_completa(5)
         "Stop at holding hands.":
             s "I like this. I'd rather stop here."
@@ -227,6 +236,7 @@ label barbara_missione_18:
         "Kiss Barbara.":
             $ cg("Barbara and Sara share a kiss", "images/cg/barbara/m18_bacio.webp")
             n "Sara leans in smiling. When she pulls back, Barbara studies her mouth with a pleased little look."
+            $ nota_sara("capa", "Barbara asked if she could kiss me. I kissed her back.")
             $ cg("Sara sees Barbara's lipstick on her lips in a hand mirror", "images/cg/barbara/m18_rossetto.webp")
             ba "Look at your lips."
             menu:
@@ -237,6 +247,7 @@ label barbara_missione_18:
                     $ barbara_tiene_rossetto = True
                     s "I think I'll keep it."
                     n "She closes the mirror and slips it back across the desk."
+            $ segna("bacio_capa")  ## N-258
             $ barbara_completa(18)
         "Decline the kiss.":
             s "Not today, Barbara."

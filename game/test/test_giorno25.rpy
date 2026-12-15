@@ -91,6 +91,9 @@ testsuite giorno25:
         $ segna("ep2_d20_palestra", _tutte)
         $ percorso("simon").interest = 30 if _tutte else 10
         $ percorso("daniel").interest = 20
+        ## T-067: nel ramo pieno Simon scrive sui gradini della banca.
+        $ segna("simon_palestra_frequente", ramo == "pieno")
+        $ rubrica.append("simon") if ramo == "pieno" and "simon" not in rubrica else None
         $ _d25_prima = _d25_stato()
         $ segna("test_giorno25_finito", False)
         run Jump("test_giorno25")
@@ -105,6 +108,9 @@ testsuite giorno25:
         assert eval bool(fatto("inchiesta_foto_archivio")) == (ramo == "poche")
         assert eval bool(fatto("ep2_d25_palestra")) == (ramo != "brava")
         assert eval bool(fatto("ep2_d25_hugo_discorso_inviato")) == (ramo in ("brava", "poche"))
+        ## T-067: i messaggi di Simon del 25 hanno l'ora.
+        assert eval all(m[3] is not None for m in chat_log.get("simon", []) if len(m) >= 5 and m[4] == 25)
+        assert eval any(m[3] == D25_ORA_SIMON for m in chat_log.get("simon", []) if len(m) >= 5 and m[4] == 25) == (ramo == "pieno")
         assert eval palestra_sessioni == {"pieno": 8, "brava": 4, "poche": 5, "rimandata": 8}[ramo]
         assert eval bool(fatto("simon_progressi_fatto")) == _tutte
         assert eval bool(fatto("simon_coppia_fatto")) == (ramo == "pieno")

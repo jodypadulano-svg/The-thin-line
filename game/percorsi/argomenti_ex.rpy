@@ -1,6 +1,5 @@
 ## GENERATO da tools/telefono/componi.py: si modifica tools/telefono/ex.txt.
 
-## «tonight» solo la notte del 19 (The Lantern); dopo «on friday» (Jody, 27/11).
 init python:
     discorso("ex_t1", "ex", ESTRANEI, argomento="Seeing you again", se="fatto('jacob_tornato')")
     discorso("ex_t2", "ex", ESTRANEI, argomento="What I said to you", se="fatto('ep2_d19_detto_tradimento')")
@@ -35,11 +34,12 @@ label chat_ex_t1_entrata:
     return
 
 label chat_ex_t1_1:
+    $ ex_quando = "tonight" if giorno == 19 else "on friday"
     label tel_chat_ex_t1_1_1:
     if telefono_minuti_blocco("tel_chat_ex_t1_1_1", "ricevi", 2):
         return
     $ msg("ex", "never left it. you did")
-    $ msg("ex", ("you looked good tonight." if giorno == 19 else "you looked good on friday.") + " I'd planned to say something clever and then you turned round")
+    $ msg("ex", "you looked good [ex_quando]. I'd planned to say something clever and then you turned round")
     label tel_chat_ex_t1_1_2:
     if telefono_minuti_blocco("tel_chat_ex_t1_1_2", "scelta"):
         return
@@ -583,10 +583,11 @@ label chat_ex_t4_2:
     return
 
 label chat_ex_t4_3:
+    $ ex_quando = "tonight" if giorno == 19 else "on friday"
     label tel_chat_ex_t4_3_1:
     if telefono_minuti_blocco("tel_chat_ex_t4_3_1", "ricevi", 1):
         return
-    $ msg("ex", ("you were loud tonight." if giorno == 19 else "you were loud on friday.") + " for a second there the whole place turned round")
+    $ msg("ex", "you were loud [ex_quando]. for a second there the whole place turned round")
     label tel_chat_ex_t4_3_2:
     if telefono_minuti_blocco("tel_chat_ex_t4_3_2", "scelta"):
         return
@@ -771,16 +772,16 @@ label chat_ex_c1_1:
     if telefono_minuti_blocco("tel_chat_ex_c1_1_1", "ricevi", 2):
         return
     $ msg("ex", "quiet. smells of lemon and last night")
-    $ msg("ex", "you'd like it. there's a jukebox with a crack down the glass. still plays the one song")  ## T-019
+    $ msg("ex", "you'd like it. there's a jukebox with a crack down the glass. still plays the one song")
     label tel_chat_ex_c1_1_2:
     if telefono_minuti_blocco("tel_chat_ex_c1_1_2", "scelta"):
         return
     menu (screen="scelta_telefono"):
-        "«What does it want?»":
+        "«Still the one song?»":
             label tel_chat_ex_c1_1_3:
             if telefono_minuti_blocco("tel_chat_ex_c1_1_3", "invia", 1):
                 return
-            $ msg("sara", "What does it want?")
+            $ msg("sara", "Still the one song?")
             $ caldo()
             label tel_chat_ex_c1_1_4:
             if telefono_minuti_blocco("tel_chat_ex_c1_1_4", "ricevi", 1):
@@ -1051,7 +1052,6 @@ label chat_ex_d1:
     label tel_chat_ex_d1_1:
     if telefono_minuti_blocco("tel_chat_ex_d1_1", "invia", 1):
         return
-    ## T-022: un ricordo, non un contatto recente.
     $ msg("sara", "I keep remembering your hand on the back of my neck.")
     return
 

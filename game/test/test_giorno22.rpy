@@ -76,3 +76,5 @@ testsuite giorno22:
         assert eval not barbara_missioni_completate
         assert eval (howard_ultima_faccenda_giorno == 22) == (ramo == "howard")
         assert eval not discorsi_fatti and not giorno_tipo
+        ## T-064: il messaggio notturno di Joanie è nello storico, con l'ora.
+        assert eval any(m[1] == "so. when do I get him on his own. this week?" and m[3] == D22_ORA_JOANIE for m in chat_log.get("amica", []) if len(m) >= 5) == (ramo == "empatica")

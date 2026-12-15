@@ -143,8 +143,9 @@ init -5 python:
         if tipo == "Flirt":
             return valore_interest(k) > 15
         if tipo == "Sexting":
-            ## Barbara bacia Sara quando firma da stagista (giorno 17).
-            return fatto("bacio_" + k) or (k == "capa" and store.sara_stagista)
+            ## N-258: anche per Barbara serve un bacio vero (firma del 17, missioni 5 e 18);
+            ## chi firma il 30 o il 33 non viene baciata.
+            return fatto("bacio_" + k)
         return True
 
     def risposta_giusta(d):
@@ -376,6 +377,46 @@ init -5 python:
     D14_ORA_MAGLIONE = 18 * 60 + 42   # giorno 14, la chat del maglione dopo il cartello delle 18:40
     D15_ORA_CONFERMA = 22 * 60 + 40   # giorno 15, Sara conferma il pranzo a Daniel dopo il litigio
     D15_ORA_RISPOSTA = 22 * 60 + 49   # giorno 15, la risposta di Daniel
+    D17_ORA_PACCO = 18 * 60 + 35   # giorno 17, la chat del pacco di Joanie dopo il lavoro
+    D18_ORA_ANNULLA = 7 * 60 + 40   # giorno 18, Sara annulla il pranzo con Daniel (risposta un minuto dopo)
+    D18_ORA_BUS = 8 * 60 + 20       # giorno 18, Sara avvisa Josh dall'autobus (risposte due minuti dopo)
+    D18_ORA_JOSH_SERA = 18 * 60 + 25   # giorno 18, «Back around nine» sul pianerottolo
+    D20_ORA_GRADINI = 11 * 60 + 50   # giorno 20, la chat sui gradini della casa editrice
+    D20_ORA_CENA = 21 * 60 + 20      # giorno 20, il messaggio che arriva a cena
+    D21_ORA_POMERIGGIO = 17 * 60 + 10   # giorno 21, Joanie scrive a Jacob dal telefono di Sara
+    D21_ORA_JACOB = 22 * 60 + 40        # giorno 21, Jacob scrive (risposta di Sara +2, invito +4)
+    D22_ORA_JOANIE = 22 * 60 + 25       # giorno 22, Joanie chiede quando può parlare con Josh
+    D23_ORA_INVITO = 22 * 60 + 30       # giorno 23, l'invito per mercoledì (risposta un minuto dopo)
+    D24_ORA_COPERTA = 19 * 60 + 28      # giorno 24, «Cover for me tonight?» (risposta +1, esclamativi +3)
+    D24_ESCLAMATIVI = ("!!!", "!!!!!", "!!!!!!!!")
+    D25_ORA_SIMON = 18 * 60 + 30        # giorno 25, Simon ricorda i tre allenamenti a settimana
+    D26_ORA_INVITO = 20 * 60 + 40       # giorno 26, l'invito per il 31 da Joanie (risposta di Sara +2)
+    D30_ORA_INVITO = 21 * 60 + 20       # giorno 30, Sara invita qualcuno per il 31 (risposta +2)
+    D31_ORA_COPERTA = 19 * 60 + 32      # giorno 31, «Cover for me tonight?» (risposta +1)
+    D31_ORA_NOTTE = 23 * 60 + 25        # giorno 31, la riga della persona dell'appuntamento
+    D32_ORA_JACOB = 13 * 60 + 10        # giorno 32, le fototessere di Jacob a pranzo (risposte +1, +2)
+    D33_ORA_JACOB = 19 * 60 + 50        # giorno 33, Jacob ha chiuso il locale (terza riga +1, risposta di Sara +3)
+    D33_ORA_JOANIE = 22 * 60 + 25       # giorno 33, «All sorted.» prima della sessione delle 22:30
+    D33_ORA_JOANIE_TARDI = 23 * 60 + 40 # giorno 33, lo stesso messaggio se Sara è uscita con Jacob
+
+    def d24_archivia_esclamativi():
+        """I tre messaggi di Joanie mentre Sara si mette le scarpe: nello storico, senza aprire la chat."""
+        log = store.chat_log.setdefault("amica", [])
+        for testo in D24_ESCLAMATIVI:
+            log.append(("amica", testo, None, D24_ORA_COPERTA + 3, 24))
+
+    def d20_testo_cena():
+        if fatto("ep2_d18_pranzo_daniel"):
+            return "daniel", "Still thinking about his question?"
+        return "amica", "how's the candle place. is he doing the eyebrows"
+
+    def d20_archivia_cena():
+        """Il messaggio arrivato a cena entra nello storico anche se Sara non lo legge."""
+        chi, testo = d20_testo_cena()
+        log = store.chat_log.setdefault(chi, [])
+        if any(len(m) >= 5 and m[4] == 20 and m[1] == testo for m in log):
+            return
+        log.append((chi, testo, None, D20_ORA_CENA, 20))
 
     def d13_testo_daniel():
         if fatto("ep1_d13_cerniera"):
@@ -451,6 +492,194 @@ init -5 python:
                 log[i] = m[:3] + (ore[m[1]], 15)
 
     config.after_load_callbacks.append(_aggiorna_storico_conferma_d15)
+
+    def _aggiorna_storico_pacco_d17():
+        # Nei salvataggi precedenti la chat del pacco è senza ora: le si dà quella del rientro.
+        log = store.chat_log.get("amica", [])
+        inizio = next((i for i, m in enumerate(log) if len(m) >= 5 and m[4] == 17
+                       and m[:2] == ("sara", "Joanie. Where are my spirals?")), None)
+        if inizio is None:
+            return
+        for i in range(inizio, len(log)):
+            m = log[i]
+            if len(m) < 5 or m[4] != 17 or m[3] is not None:
+                break
+            log[i] = m[:3] + (D17_ORA_PACCO, 17)
+            if m[:2] == ("sara", "Let me get through one parcel at a time."):
+                break
+
+    config.after_load_callbacks.append(_aggiorna_storico_pacco_d17)
+
+    def _aggiorna_storico_d18():
+        # Nei salvataggi precedenti le chat di trama del 18 sono senza ora.
+        ore = {
+            "daniel": {"I'm so sorry, something's come up at work. I can't make lunch today.": D18_ORA_ANNULLA,
+                       "Of course. Another time, Sara. There will be one.": D18_ORA_ANNULLA + 1},
+            "josh": {"I'm having lunch with Daniel today. He wants to talk about the book and Magnus. Just so you know.": D18_ORA_BUS,
+                     "I'm having lunch with Daniel today. He wants to talk about my book. Just so you know.": D18_ORA_BUS,
+                     "Daniel? Ok. Sure.": D18_ORA_BUS + 2,
+                     "That's good, actually. If he's interested, that's a big deal. Don't let me get in the way.": D18_ORA_BUS + 2,
+                     "He's keeping me late tonight anyway. Back around nine.": D18_ORA_BUS + 2,
+                     "Daniel's got me redoing Harrow. Back around nine. Sorry. Eat without me": D18_ORA_JOSH_SERA},
+        }
+        for chi, testi in ore.items():
+            log = store.chat_log.get(chi, [])
+            for i, m in enumerate(log):
+                if len(m) < 2 or m[1] not in testi or (len(m) >= 5 and m[4] != 18):
+                    continue
+                if len(m) >= 5 and m[3] is not None:
+                    continue
+                log[i] = (m[0], m[1], m[2] if len(m) > 2 else None, testi[m[1]], 18)
+
+    config.after_load_callbacks.append(_aggiorna_storico_d18)
+
+    def _aggiorna_storico_d20():
+        # Nei salvataggi precedenti la chat sui gradini del 20 è senza ora.
+        testi = {"Well?", "He asked me a question.", "He's never asked me one.", "Lunch. When you've got the answer.",
+                 "ALIVE??", "He didn't say yes.", "did he say no", "No.", "then WHY are we not screaming"}
+        for chi in ("daniel", "amica"):
+            log = store.chat_log.get(chi, [])
+            for i, m in enumerate(log):
+                if len(m) >= 5 and m[4] == 20 and m[3] is None and m[1] in testi:
+                    log[i] = m[:3] + (D20_ORA_GRADINI, 20)
+
+    config.after_load_callbacks.append(_aggiorna_storico_d20)
+
+    def _aggiorna_storico_d21():
+        # Nei salvataggi precedenti le chat con Jacob del 21 sono senza ora.
+        pomeriggio = {"do you still dance like that or was it a one off", "sunday. bored. your fault"}
+        risposte = {"It WAS a one off. I'll tell her.", "I'm NOT bored. I'll tell her.", "It was nice to see you too.",
+                    "capitals. there she is", "«too». i'll take it"}
+        invito = {"wednesday. one drink. same bar.", "One drink.", "one. i'll count", "Not this week.", "this week. noted"}
+        log = store.chat_log.get("ex", [])
+        for i, m in enumerate(log):
+            if len(m) >= 5 and m[4] == 21 and m[3] is None:
+                if m[0] == "sara" and m[1] in pomeriggio:
+                    ora = D21_ORA_POMERIGGIO
+                elif m[1] in risposte:
+                    ora = D21_ORA_JACOB + 2
+                elif m[1] in invito:
+                    ora = D21_ORA_JACOB + 4
+                else:
+                    ora = D21_ORA_JACOB
+                log[i] = m[:3] + (ora, 21)
+
+    config.after_load_callbacks.append(_aggiorna_storico_d21)
+
+    def _aggiorna_storico_d22():
+        # Nei salvataggi precedenti il messaggio di Joanie del 22 non c'è (era solo narrato):
+        # se il salvataggio è dopo quella scena, lo aggiunge con l'ora.
+        if not fatto("ep2_d21_joanie_parla_josh") or store.giorno < 23:
+            return
+        testo = "so. when do I get him on his own. this week?"
+        log = store.chat_log.setdefault("amica", [])
+        if any(len(m) >= 2 and m[1] == testo for m in log):
+            return
+        riga = ("amica", testo, None, D22_ORA_JOANIE, 22)
+        for i, m in enumerate(log):
+            if len(m) >= 5 and m[4] is not None and m[4] > 22:
+                log.insert(i, riga)
+                return
+        log.append(riga)
+
+    config.after_load_callbacks.append(_aggiorna_storico_d22)
+
+    def _aggiorna_storico_d23():
+        # Nei salvataggi precedenti l'invito del 23 è senza ora.
+        for chi in ("amica", "amico", "daniel", "howard"):
+            log = store.chat_log.get(chi, [])
+            for i, m in enumerate(log):
+                if len(m) >= 5 and m[4] == 23 and m[3] is None:
+                    log[i] = m[:3] + (D23_ORA_INVITO if m[0] == "sara" else D23_ORA_INVITO + 1, 23)
+
+    config.after_load_callbacks.append(_aggiorna_storico_d23)
+
+    def _aggiorna_storico_d24():
+        # Nei salvataggi precedenti la copertura di Joanie del 24 è senza ora.
+        log = store.chat_log.get("amica", [])
+        for i, m in enumerate(log):
+            if len(m) >= 5 and m[4] == 24 and m[3] is None:
+                if m[1] == "Cover for me tonight?":
+                    log[i] = m[:3] + (D24_ORA_COPERTA, 24)
+                elif m[1].startswith("OMG. Yes."):
+                    log[i] = m[:3] + (D24_ORA_COPERTA + 1, 24)
+
+    config.after_load_callbacks.append(_aggiorna_storico_d24)
+
+    def _aggiorna_storico_d25():
+        # Nei salvataggi precedenti il messaggio di Simon del 25 è senza ora.
+        log = store.chat_log.get("simon", [])
+        for i, m in enumerate(log):
+            if len(m) >= 5 and m[4] == 25 and m[3] is None and m[1] == "Thursday. You promised three a week.":
+                log[i] = m[:3] + (D25_ORA_SIMON, 25)
+
+    config.after_load_callbacks.append(_aggiorna_storico_d25)
+
+    def _aggiorna_storico_d26():
+        # Nei salvataggi precedenti l'invito per il 31 è senza ora.
+        for chi in ("daniel", "simon", "ex"):
+            log = store.chat_log.get(chi, [])
+            for i, m in enumerate(log):
+                if len(m) >= 5 and m[4] == 26 and m[3] is None:
+                    log[i] = m[:3] + (D26_ORA_INVITO if m[0] != "sara" else D26_ORA_INVITO + 2, 26)
+
+    config.after_load_callbacks.append(_aggiorna_storico_d26)
+
+    def _aggiorna_storico_d30():
+        # Nei salvataggi precedenti l'invito del 30 e la risposta sono senza ora.
+        for chi in ("amica", "amico", "daniel", "howard", "simon", "ex"):
+            log = store.chat_log.get(chi, [])
+            for i, m in enumerate(log):
+                if len(m) >= 5 and m[4] == 30 and m[3] is None:
+                    log[i] = m[:3] + (D30_ORA_INVITO if m[0] == "sara" else D30_ORA_INVITO + 2, 30)
+
+    config.after_load_callbacks.append(_aggiorna_storico_d30)
+
+    def _aggiorna_storico_d31():
+        # Nei salvataggi precedenti la copertura di Joanie e la riga della notte del 31 sono senza ora.
+        for chi in ("amica", "amico", "daniel", "howard", "simon", "ex"):
+            log = store.chat_log.get(chi, [])
+            for i, m in enumerate(log):
+                if len(m) >= 5 and m[4] == 31 and m[3] is None:
+                    if m[1] == "Cover for me tonight?":
+                        ora = D31_ORA_COPERTA
+                    elif chi == "amica" and (m[1].startswith("AGAIN??") or m[1].startswith("OMG. Yes.")):
+                        ora = D31_ORA_COPERTA + 1
+                    else:
+                        ora = D31_ORA_NOTTE
+                    log[i] = m[:3] + (ora, 31)
+
+    config.after_load_callbacks.append(_aggiorna_storico_d31)
+
+    def _aggiorna_storico_d32():
+        # Nei salvataggi precedenti le fototessere di Jacob del 32 e lo scambio sono senza ora.
+        ore = {"You blinked in all four.": D32_ORA_JACOB + 1, "I was dazzled.": D32_ORA_JACOB + 2}
+        log = store.chat_log.get("ex", [])
+        for i, m in enumerate(log):
+            if len(m) >= 5 and m[4] == 32 and m[3] is None:
+                log[i] = m[:3] + (ore.get(m[1], D32_ORA_JACOB), 32)
+
+    config.after_load_callbacks.append(_aggiorna_storico_d32)
+
+    def _aggiorna_storico_d33():
+        # Nei salvataggi precedenti i messaggi del 33 sono senza ora, e il segreto con Jacob ha una data impossibile.
+        ore = {"Bring a coat. I want to show you something, and it isn't here.": D33_ORA_JACOB + 1,
+               "Open it again. I'm working.": D33_ORA_JACOB + 3,
+               "Now I'm jealous of a book.": D33_ORA_JACOB + 4}
+        log = store.chat_log.get("ex", [])
+        for i, m in enumerate(log):
+            if len(m) >= 5 and m[4] == 33 and m[3] is None:
+                log[i] = m[:3] + (ore.get(m[1], D33_ORA_JACOB), 33)
+        tardi = fatto("ep3_d33_uscita_jacob")
+        log = store.chat_log.get("amica", [])
+        for i, m in enumerate(log):
+            if len(m) >= 5 and m[4] == 33 and m[3] is None and m[1] == "All sorted. I did it. Don't ask x":
+                log[i] = m[:3] + (D33_ORA_JOANIE_TARDI if tardi else D33_ORA_JOANIE, 33)
+        d = store.segreti.get("ep3_d33_uscita")
+        if isinstance(d, str) and d.startswith("Friday the ") and ": " in d:
+            store.segreti["ep3_d33_uscita"] = "Friday: " + d.split(": ", 1)[1]
+
+    config.after_load_callbacks.append(_aggiorna_storico_d33)
 
     ## --- Messaggi a schermo ---------------------------------------------------------
 

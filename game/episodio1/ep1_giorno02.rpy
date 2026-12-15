@@ -273,11 +273,11 @@ label ep1_d2_palestra:
     menu:
         ch "So? Tell me he's not hot."
         "«Okay, he's a good-looking guy.»":
-            $ nota_sara("simon", "A good-looking guy. She admits it without a problem.")
+            $ nota_sara("simon", "A good-looking guy. I can admit that.")
             s "Okay, fine. He's a good-looking guy."
             ch "See? I knew you still had eyes. Having a boyfriend doesn't make you blind."
         "«I'm here to work out, not to look.»":
-            $ nota_sara("simon", "Good-looking, but she's not interested. Or so she says.")
+            $ nota_sara("simon", "Good-looking. Not that I'm interested.")
             s "I'm here to work out, Joanie. Not to look."
             ch "Sure. And I come here for the treadmill."
             sp "I'm not saying he isn't. It's just none of my business."
@@ -337,7 +337,7 @@ label ep1_d2_palestra:
     si "If you need a hand with anything, just ask. That's what I'm here for."
     s "Thanks. For now I'm just trying to survive."
     si "Surviving is step one. Everything else comes later."
-    $ nota_sara("simon", "He was kind with Joanie, and he didn't take advantage.")
+    $ nota_sara("simon", "He was kind to Joanie, and he didn't take advantage.")
 
     $ cg("Joanie, out of Simon's earshot, whispering to Sara with a satisfied smile", tuta_d2("15_joanie_sussurra"))
     ch "He remembered your name. After one hello. Just saying."

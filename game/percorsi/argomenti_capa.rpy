@@ -145,7 +145,7 @@ label chat_capa_t1_3:
             label tel_chat_capa_t1_3_6:
             if telefono_minuti_blocco("tel_chat_capa_t1_3_6", "ricevi", 1):
                 return
-            $ msg("capa", "You'll do nothing of the kind, darling. It took me since the cheese festival.")  ## T-025
+            $ msg("capa", "You'll do nothing of the kind, darling. It took me since the cheese festival.")
         "Back to messages." if telefono_minuti_attivo():
             $ telefono_minuti_riprese[chat_aperta] = "tel_chat_capa_t1_3_2"
             return
@@ -691,10 +691,11 @@ label chat_capa_t5_3:
             if telefono_minuti_blocco("tel_chat_capa_t5_3_5", "invia", 1):
                 return
             $ msg("sara", "I like that it's only between us.")
+            $ capa_cassetto = "I've kept it in the good drawer. With the sixth photograph." if fatto('ep2_d18_resta_barbara') else "I've kept it in the good drawer."
             label tel_chat_capa_t5_3_6:
             if telefono_minuti_blocco("tel_chat_capa_t5_3_6", "ricevi", 1):
                 return
-            $ msg("capa", "So do I. I've kept it in the good drawer. With the sixth photograph.")
+            $ msg("capa", "So do I. [capa_cassetto]")
         "Back to messages." if telefono_minuti_attivo():
             $ telefono_minuti_riprese[chat_aperta] = "tel_chat_capa_t5_3_2"
             return
@@ -1145,7 +1146,6 @@ label chat_capa_d1_2:
     label tel_chat_capa_d1_2_1:
     if telefono_minuti_blocco("tel_chat_capa_d1_2_1", "ricevi", 1):
         return
-    ## T-026: le sessioni del telefono sono serali.
     $ msg("capa", "I'm still in my office. Everyone's gone home. The blind is down. I have eleven minutes. Amuse me.")
     label tel_chat_capa_d1_2_2:
     if telefono_minuti_blocco("tel_chat_capa_d1_2_2", "scelta"):
@@ -1522,10 +1522,11 @@ label chat_capa_n2_1:
     return
 
 label chat_capa_n2_2:
+    $ capa_bacio = "It was a signature, Sara. I kissed you as one blots a page." if fatto('ep2_d17_bacio_firma') else "It was a beginning, Sara. I kissed you as one blots a first page."
     label tel_chat_capa_n2_2_1:
     if telefono_minuti_blocco("tel_chat_capa_n2_2_1", "ricevi", 1):
         return
-    $ msg("capa", "It was a signature, Sara. I kissed you as one blots a page.")
+    $ msg("capa", "[capa_bacio]")
     label tel_chat_capa_n2_2_2:
     if telefono_minuti_blocco("tel_chat_capa_n2_2_2", "scelta"):
         return

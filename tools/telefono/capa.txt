@@ -1,6 +1,7 @@
 # BARBARA — teatrale, autoritaria, «darling», frasi brevi come ordini. Serena e distaccata.
 # Solo in orario di lavoro. Ironizzare e rifiutare è sempre possibile.
 
+# T-025: «since the cheese festival»; T-026: le sessioni del telefono sono serali (capa_d1).
 @ capa_t1 | ESTRANEI | The website portrait | fatto('ep2_d18_resta_barbara')
 > Is the portrait online yet? I'm afraid to look.
 < Your face is on my newspaper.
@@ -25,7 +26,7 @@
 ? Is that good?
 < It's up. Keep it there. I've told people it's always been like that.
 ? I'll lower it, then.
-< You'll do nothing of the kind, darling. It took me six weeks.
+< You'll do nothing of the kind, darling. It took me since the cheese festival.
 
 @ capa_t2 | ESTRANEI | The dark lipstick | fatto('ep2_d17_glamour')
 > What was that lipstick called? The dark one?
@@ -125,7 +126,8 @@
 ? And I can walk out of it?
 < Whenever you like. That's why it's worth having you in.
 ? I like that it's only between us.
-< So do I. I've kept it in the good drawer. With the sixth photograph.
+$ capa_cassetto = "I've kept it in the good drawer. With the sixth photograph." if fatto('ep2_d18_resta_barbara') else "I've kept it in the good drawer."
+< So do I. [capa_cassetto]
 
 @ capa_c1 | COMPLICI | Flirt: complimenti personali
 > You looked at me for a long time in the meeting today.
@@ -206,7 +208,7 @@
 ? What do I tell people?
 < That you're an untidy eater.
 ---
-< I'm in my office. The blind is down. I have eleven minutes. Amuse me.
+< I'm still in my office. Everyone's gone home. The blind is down. I have eleven minutes. Amuse me.
 ? Where are your hands? [caldo]
 < On the desk. Where you can see them. Where would you like them?
 * My heart's in my mouth. I'm the one being asked.
@@ -278,7 +280,8 @@
 ? Had you forgotten?
 < I forget nothing. I file it.
 ---
-< It was a signature, Sara. I kissed you as one blots a page.
+$ capa_bacio = "It was a signature, Sara. I kissed you as one blots a page." if fatto('ep2_d17_bacio_firma') else "It was a beginning, Sara. I kissed you as one blots a first page."
+< [capa_bacio]
 ? It didn't feel like blotting. [caldo]
 < No. ...It ran a little, at the edges.
 ? I see.

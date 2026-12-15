@@ -454,7 +454,8 @@ label ep2_d28_letto:
     $ vai("camera", "Home — Sunday night")
     $ musica("notte")
     $ cg("Sara in bed in the dark, falling asleep on her side, Josh already asleep beside her, the curtains slightly open", "images/cg/ep2/d28_h1_dorme.webp")
-    n "[nome_compagno] is asleep before she's finished taking her earrings off."
+    ## N-228: gli orecchini sono già la notte del 27; qui Josh si addormenta sul film.
+    n "[nome_compagno] falls asleep halfway through telling her the best line of the film, and finishes it in a mumble."
     n "Sara lies on her side and listens to the building settle. Somewhere a pipe knocks. Somewhere a door closes."
     sp "A nice day. One whole nice day."
     n "She closes her eyes."

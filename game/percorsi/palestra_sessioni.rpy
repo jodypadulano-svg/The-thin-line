@@ -48,6 +48,8 @@ init python:
         segna("simon_coppia_fatto")
         store.simon_rifiuti_coppia = 0
         interest("simon", 2, "Sara trained with Simon as his partner.")
+        nota_sara("simon", "I trained with him, not for him. We ended up on the mats laughing at the ceiling.")
+        tappa("simon", 4)
 
 
 label palestra_invito_coppia:
@@ -85,7 +87,12 @@ label palestra_lat_machine:
 
 ## Rotazione dei generici: tappetini, cavi, gambe (terza variante, Jody 09/12). Due ancora da progettare.
 label palestra_allenamento_generico:
-    if palestra_generici_svolti % 3 == 2:
+    ## Quarta variante dal 36 (Jody, 11/12): cardio e resistenza. La rotazione passa da 3 a 4.
+    if giorno >= 36 and palestra_generici_svolti % 4 == 3:
+        $ cg("Evening at the gym. Medium side shot of Sara in training clothes on a rowing machine mid-stroke, flushed, a row of treadmills and cross-trainers behind her", "images/cg/ep3/d36_e5_vogatore.webp")
+        n "Cardio today. Ten minutes on the treadmill, ten on the rowing machine, ten on the cross-trainer, which she has never once called by its real name."
+        n "Then stretching, until her heartbeat stops being something she can hear."
+    elif palestra_generici_svolti % 3 == 2:
         $ cg("Evening at the gym. Medium shot of Sara in training clothes at the leg press, pushing the platform away with both feet, the stationary bikes and a leg curl machine behind her", "images/cg/ep3/d31_g3_sola_gambe.webp")
         n "Legs today. Ten minutes on the bike to warm up, then the leg press, then the leg curl, where she counts every repetition out loud under her breath."
         n "She finishes stretching on the mats with her forehead nearly on her knees. Tomorrow the stairs at home are going to have opinions."
@@ -174,5 +181,66 @@ label palestra_panca:
             n "It goes up. Nobody's hands touched anything. She lies there looking at him upside down, and they both start laughing."
             $ interest("simon", 2, "Sara lifted the heavy ones with Simon there.")
     $ simon_allenamento_livello = 3
+    $ via_cg()
+    return
+
+
+## Livello 4 con Simon · stacco rumeno coi manubri (Jody, 14/12/2026). Dopo la panca, alla prima visita utile.
+## Correggersi allo specchio Simon +1; farsi sistemare i fianchi da lui Simon +2.
+label palestra_stacco:
+    $ cg("The gym in the evening: Sara in training clothes in front of the wall mirror holding two dumbbells, bending forward from the hips with her back rounded; Simon a step to the side, arms folded, amused", "images/cg/ep3/d36_e3_stacco_specchio.webp")
+    si "Level four. Romanian deadlift. Legs nearly straight, and you fold. Like you're shutting a car door with your bum."
+    s "That's the least professional thing you've ever said."
+    si "Nell got it first time."
+    n "She tries it in the mirror. Her back curls up like a question mark."
+    menu:
+        sp "It's the hips. I can see it's the hips. I just can't feel where they're meant to go."
+        "Fix it in the mirror.":
+            n "She watches herself and goes again, and again, until the question mark straightens into something like an answer."
+            si "That one. Do ten of that one."
+            $ interest("simon", 1, "Sara worked out the deadlift in the mirror.")
+        "«Show me. Put them where they go.»":
+            $ via_cg()
+            $ cg("Close side view in front of the gym mirror: Sara bent forward from the hips with two dumbbells, back flat; Simon beside her with one hand flat on the small of her back and the other on the front of her hip, guiding her hips back", "images/cg/ep3/d36_e4_stacco_mani.webp")
+            n "He stands beside her and puts one hand flat on the small of her back and the other on the front of her hip, the way he'd do it for anybody. Then he moves her hips back an inch."
+            n "Everything lines up. She feels it all down the backs of her legs, like a string being tuned."
+            si "That. Remember that."
+            s "I'll remember that."
+            n "He takes his hands away a second after he needs to. Maybe she imagined the second."
+            $ interest("simon", 2, "Sara let Simon put her hips where they go.")
+    $ simon_allenamento_livello = 4
+    $ via_cg()
+    return
+
+
+## Evento quotidiano · la nuova bilancia (Jody, 11/12 e 14/12). Nessun effetto, nessun numero del peso.
+default palestra_bilancia_volte = 0
+
+label palestra_bilancia:
+    if palestra_bilancia_volte == 0:
+        $ cg("The gym by the changing rooms: a big new white smart scale with a screen, a handwritten note stuck to it; Sara in training clothes looking at it with suspicion", "images/cg/ep3/d36_e1_bilancia.webp")
+        n "There's a new scale by the changing rooms. It's white and enormous and it has a screen, and somebody has stuck a note on it in Simon's handwriting: {i}Be nice to it. It cost more than me.{/i}"
+        $ _bilancia_domanda = "It wants my shoes off and all my secrets."
+    else:
+        $ _bilancia_domanda = "The scale. It's watching me again."
+    menu:
+        sp "[_bilancia_domanda]"
+        "Weigh yourself.":
+            if palestra_bilancia_volte == 0:
+                $ via_cg()
+                $ cg("Close-up of Sara's hand holding a small printed ticket from the gym scale, the bottom line reading «Metabolic age: 24»", "images/cg/ep3/d36_e2_scontrino.webp")
+                n "It thinks for a long time. Then it prints a ticket, like a bus."
+                n "Sara doesn't read the weight. She reads the bottom line, where it says {i}Metabolic age: 24{/i}."
+                sp "Twenty-four. I'll take that. I'll take that and run."
+            elif palestra_bilancia_volte % 2:
+                n "The scale prints its ticket. Sara folds it in half without reading it. It's become a sort of ritual."
+            else:
+                n "{i}Metabolic age: 24{/i}, again. It's the most consistent man in her life."
+        "Walk past it.":
+            if palestra_bilancia_volte == 0:
+                n "Sara walks past. It lights up as she goes by anyway, hopefully, like a dog."
+            else:
+                n "The scale lights up as she goes past. She doesn't look. It doesn't hold it against her."
+    $ palestra_bilancia_volte += 1
     $ via_cg()
     return

@@ -152,7 +152,11 @@ label ep2_d26_rientro:
     n "Howard's door is open before she reaches the top step. He's holding a cake in both hands, like something that might go off."
     if _tace:
         $ interest("howard", 2, "Howard kept Wednesday to himself.")
-        ho "Nice dress on Wednesday."
+        ## N-224: con Simon il 24 Sara aveva maglia crema e gonna, non un vestito (Jody 10/12).
+        if ep2_d24_appuntamento == "simon":
+            ho "Nice skirt on Wednesday."
+        else:
+            ho "Nice dress on Wednesday."
         n "Sara's key stops halfway to the lock."
         ho "I didn't see a thing."
         n "He smiles at the cake, not at her. The two of them have a secret now, and he's letting her know he's keeping it."
@@ -197,7 +201,8 @@ label ep2_d26_rientro:
 
 ## Step 4 della scala in forma breve (Jody, 02/12): niente cena, Sara va da Joanie col barattolo.
 label ep2_d26_howard_ragu:
-    $ vai("casa_howard", "Howard's kitchen — 5:50 p.m.")
+    ## N-232/N-236: le 5:50 valgono solo il 26; riusata negli altri giorni (anche all'una, il 34) resta senza ora.
+    $ vai("casa_howard", "Howard's kitchen — 5:50 p.m." if giorno == 26 else "Howard's kitchen")
     $ ambiente("tv_howard")
     $ cg("Howard's small kitchen: Sara at the stove with a wooden spoon, Howard behind her, his hands over hers on the spoon", "images/cg/ep2/d18_13_ragu.webp")
     n "The pot is already on. Howard's kitchen smells of onions and red wine and of a man who started cooking before he knew if she'd come."
@@ -215,7 +220,10 @@ label ep2_d26_howard_ragu:
         "Step aside and hand him the spoon.":
             s "Show me. I'll watch."
             ho "Of course. Watching is how I learned."
-    n "At half past six she's at his door with a jar wrapped in a tea towel."
+    if giorno == 26:
+        n "At half past six she's at his door with a jar wrapped in a tea towel."
+    else:
+        n "An hour later she's at his door with a jar wrapped in a tea towel."
     ho "For [nome_compagno]. Tell him the neighbour made it."
     if giorno == 26:
         $ nota_sara("howard", "His mother's ragù, on a Friday before Joanie's. A jar for [nome_compagno], wrapped in a tea towel.")
@@ -226,7 +234,7 @@ label ep2_d26_howard_ragu:
 ## Step 5 della scala (howard-scala-visite.md): le tende. Massaggio Howard +2, Corr +1 / andare Howard +1.
 ## Richiamata anche dal giorno 30 (ep3_d30_da_howard): le righe legate al venerdì dipendono da giorno.
 label ep2_d26_howard_tende:
-    $ vai("casa_howard", "Howard's flat — 5:50 p.m.")
+    $ vai("casa_howard", "Howard's flat — 5:50 p.m." if giorno == 26 else "Howard's flat")
     $ ambiente("tv_howard")
     $ cg("Sara on a chair in Howard's living room hanging new pale curtains at the window, a potted plant on the sill, Howard below holding the fabric up to her", "images/cg/ep3/d32_howard_tende.webp" if giorno >= 32 else "images/cg/ep2/d26_c2_tende.webp")
     n "The curtains are new and still creased from the packet. There's a plant on the sill that wasn't there last time, and a shelf leaning against the wall, waiting for someone to decide where it goes."
@@ -379,6 +387,8 @@ label ep2_d26_joanie_ex:
 label ep2_d26_invito(k):
     $ suono("telefono_vibra")
     n "Sara's phone buzzes on the rug between them. Joanie sees the name before she does."
+    ## T-068: l'invito per il 31 ha l'ora della scena; la risposta di Sara due minuti dopo.
+    $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D26_ORA_INVITO)
     $ chat_aperta = k
     show screen telefono_chat(k)
     if k == "daniel":
@@ -394,6 +404,7 @@ label ep2_d26_invito(k):
         n "Sara smiles at the screen before she's decided whether to. Joanie watches the smile happen and looks like she's won something."
     else:
         n "Sara reads it twice, as if it might say something different the second time. Joanie watches her face and says nothing, which for Joanie is a speech."
+    $ telefono_minuti_ora = giorno * 1440 + D26_ORA_INVITO + 2
     menu:
         sp "Wednesday. [nome_compagno]'s dice night again."
         "Say yes.":

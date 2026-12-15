@@ -7,8 +7,9 @@
 < it's me. don't panic
 >> So you're back in the world.
 ---
+$ ex_quando = "tonight" if giorno == 19 else "on friday"
 < never left it. you did
-< you looked good tonight. I'd planned to say something clever and then you turned round
+< you looked good [ex_quando]. I'd planned to say something clever and then you turned round
 ? What was the clever thing? [caldo]
 < no idea. it's still on the bar somewhere
 ? You've lost your hair.
@@ -115,7 +116,8 @@
 ? Do they laugh?
 < every time. not like you did
 ---
-< you were loud tonight. for a second there the whole place turned round
+$ ex_quando = "tonight" if giorno == 19 else "on friday"
+< you were loud [ex_quando]. for a second there the whole place turned round
 ? I know. I heard it too.
 < don't put it away again
 ? It was only a story about coffee.
@@ -156,9 +158,9 @@ $ segna("ep2_d27_detto_jacob")
 >> What's it like, when it's empty?
 ---
 < quiet. smells of lemon and last night
-< you'd like it. there's a jukebox with a crack down the glass. plays what it wants
-? What does it want? [caldo]
-< slow stuff. it's older than it looks
+< you'd like it. there's a jukebox with a crack down the glass. still plays the one song
+? Still the one song? [caldo]
+< just that one. it's older than it looks
 ? I'm not asking to come.
 < no. you're asking what it smells like
 ---
@@ -207,10 +209,11 @@ $ segna("ep2_d27_detto_jacob")
 ? No, and nor should you. [frena]
 < I'll try to be a better man by breakfast
 
+# T-022: un ricordo, non un contatto recente.
 @ ex_d1 | INTIMI | Sexting: desideri mai dimenticati
-> I can still feel your hand on the back of my neck.
+> I keep remembering your hand on the back of my neck.
 ---
-< it's still warm. I haven't washed it
+< four years and I still know where it went
 ? Idiot. [caldo]
 < yours. occasionally
 ? I keep going over it.

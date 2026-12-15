@@ -75,7 +75,11 @@ label ep2_d21_darius:
             else:
                 s "He said a third of it's me apologising. He counted."
             dr "That sounds like a yes from somebody who doesn't do yeses."
-            s "That's what Joanie said. With more screaming."
+            ## N-217: Joanie lo sa solo se il 20 Sara è andata da lei o le ha scritto dai gradini.
+            if fatto("ep2_d20_da_joanie") or not fatto("ep2_d18_pranzo_daniel"):
+                s "That's what Joanie said. With more screaming."
+            else:
+                s "That's what Joanie will say. With more screaming."
             n "He gets crumbs on the table and sweeps them into his palm without being asked, the way he did on moving day, when there was nothing in the flat but boxes and the three of them."
             dr "He's proud of you, you know. [nome_compagno]. He won't say it right, but he is."
             s "I know. He wrote topics on his hand."
@@ -117,9 +121,10 @@ label ep2_d21_joanie:
     $ via_cg()
     $ cg("Sara and Joanie on the sofa, legs tucked under them, pastries between them; Joanie holding up a long supermarket receipt with a list written on the back", "images/cg/ep2/d21_b2_divano.webp")
     n "Out of her bag comes a supermarket receipt. On the back, in eyeliner, there's a list."
-    ch "I've done an agenda. Like your boyfriend's hand."
-    s "How do you know about his hand?"
-    ch "You sent me a photo at eleven last night and said «I love him» and then «don't answer this»."
+    ## N-218: niente foto notturna mai inviata; la mano di Josh la racconta Sara.
+    ch "I've done an agenda."
+    s "[nome_compagno] did that last night. On his hand. Topics."
+    ch "Then I'm in excellent company."
     $ interest("amica", 1, "Sara let Joanie in for the afternoon.")
 
     ## 1. Jacob
@@ -131,7 +136,10 @@ label ep2_d21_joanie:
     else:
         ch "Item one. Coffee man. You've been very quiet about coffee man, which is how I know."
     ch "Has he written?"
-    s "No. Why would he?"
+    if any(m[0] == "ex" for m in chat_log.get("ex", [])):
+        s "Yes. A little. Why?"
+    else:
+        s "No. Why would he?"
     ch "Because he looked at you on Friday like a man reading his own handwriting."
     if fatto("ep2_d19_ballo_jacob"):
         n "Joanie doesn't mention the dance. She doesn't have to. It's sitting on the sofa with them, with its shoes off."
@@ -149,8 +157,10 @@ label ep2_d21_joanie:
                 s "I told him he cheated on me. To his face. And he just... said yes. Like it was the weather."
                 ch "And?"
                 s "And it was quite nice, being the one who said it."
-            else:
+            elif fatto("ep2_d19_jacob_drink"):
                 s "He remembered what I drink. Four years, and he ordered it before I'd sat down."
+            else:
+                s "He stood there as if those four years hadn't moved at all."
             n "Joanie hugs her knees. She looks like somebody being told the end of a film she's already seen and loved."
             ch "I knew it. I {i}knew{/i} it. You've gone pink."
         "«It was a drink, Jo. That's all.»":
@@ -191,8 +201,13 @@ label ep2_d21_joanie:
     ## 3. Magnus, una battuta e nessuna scelta
     if fatto("ep2_d20_da_joanie"):
         ch "Item three, Magnus, done yesterday, I'm still shaking. Has he rung?"
+    elif not fatto("ep2_d18_pranzo_daniel"):
+        ## N-217: il messaggio dei gradini del 20, com'era scritto.
+        ch "Item three. The publisher. Your text said «He didn't say yes», with a full stop, which I've decided is the most promising thing anyone's ever said."
+        ch "Has he rung?"
     else:
-        ch "Item three. The publisher. Your text said «HE DIDN'T SAY YES» in capitals, which I've decided is the most promising thing anyone's ever said."
+        ch "Item three. The publisher. You haven't told me one single thing, which is either very bad or very good."
+        s "He didn't say yes. He didn't say no. He asked me a question."
         ch "Has he rung?"
     s "Not yet. He said he'd let me know."
     ch "Men who say they'll let you know are either very rude or very sure. He's seventy-one. He's sure."
@@ -323,6 +338,8 @@ label ep2_d21_messaggio:
             $ corruption(1, "Sara let Joanie press send, and didn't stop her.")
             $ chat_aperta = "ex"
             show screen telefono_chat("ex")
+            ## T-063: il messaggio del pomeriggio ha l'ora della scena.
+            $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D21_ORA_POMERIGGIO)
             $ msg("sara", d21_testo_jacob, premia_avvio=False)
             hide screen telefono_chat
             $ chat_aperta = None
@@ -410,6 +427,8 @@ label ep2_d21_jacob:
     n "The phone goes on the cushion between them. [nome_compagno] has his head on her shoulder and the remote on his chest, and the film's watching itself."
     if not ha_numero("ex"):
         $ da_numero("ex")
+    ## T-063: le chat della sera con Jacob hanno l'ora della scena.
+    $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D21_ORA_JACOB)
     $ chat_aperta = "ex"
     show screen telefono_chat("ex")
     if fatto("ep2_d21_messaggio_inviato"):
@@ -444,6 +463,7 @@ label ep2_d21_jacob:
             $ suspicion(2)
             $ via_cg()
             $ cg("Sara typing with the screen tilted away, Josh's eyes open now, looking at the light on her face", "images/cg/ep2/d21_c5_risponde.webp")
+            $ telefono_minuti_ora = giorno * 1440 + D21_ORA_JACOB + 2
             $ chat_aperta = "ex"
             show screen telefono_chat("ex")
             if fatto("ep2_d21_messaggio_inviato"):
@@ -483,6 +503,7 @@ label ep2_d21_jacob_invito:
     $ suono("telefono_vibra")
     $ via_cg()
     $ cg("Sara on the sofa looking down at her lit phone, Josh half asleep against her shoulder, the TV on low", "images/cg/ep2/d21_c6_invito.webp")
+    $ telefono_minuti_ora = giorno * 1440 + D21_ORA_JACOB + 4
     $ chat_aperta = "ex"
     show screen telefono_chat("ex")
     $ msg("ex", "wednesday. one drink. same bar.")
@@ -519,7 +540,7 @@ label ep2_d21_notte:
     $ vai("casa", "Home — Sunday night")
     $ cg("Sara sitting on the edge of the bath in Josh's T-shirt, the phone in both hands, Jacob's chat open", "images/cg/ep2/d21_d1_bagno.webp")
     n "[nome_compagno] goes to bed with the rosette still on. She says she'll be one minute, and sits on the edge of the bath with the door locked, which she never does."
-    n "Jacob's name sits at the top of the list, above [nome_compagno]'s, above Joanie's."
+    n "Jacob's chat is open on the screen. Sara keeps staring at his name instead of opening [nome_compagno]'s thread."
     menu:
         sp "If he picked it up. If he just picked it up to check the time."
         "Leave the chat where it is.":

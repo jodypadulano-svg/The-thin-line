@@ -47,7 +47,17 @@ label ep2_d20_vestito:
     else:
         n "«Wear something you can forget you're wearing.» She's had four things on. The one she's kept is the blue, from the back of the wardrobe, that she'd been saving for something without knowing what."
     n "[nome_compagno] comes out of the kitchen with a paintbrush in one hand and a cardboard shield in the other, and stops."
-    c "Wow. Okay. Is it bad luck to say you look like an author?"
+    ## N-214: col biglietto segreto Josh non sa niente di Magnus; Sara glielo dice adesso.
+    if fatto("ep1_d13_biglietto_segreto"):
+        $ segna("ep2_d20_magnus_detto_josh")
+        $ segreti.pop("ep1_editore", None)
+        c "You're dressed for something. On a Saturday."
+        s "A publisher's read my first fifty pages. Magnus Larssen. He's asked me in at ten."
+        n "[nome_compagno] puts the shield down on the hall table, carefully, paint side up."
+        c "A publisher. Since when?"
+        s "Since the party. I wanted there to be something real before I told you."
+        c "...Okay. Okay."
+    c "Wow. Is it bad luck to say you look like an author?"
     s "It's only a chat. He might have hated it."
     c "He asked you in on a Saturday. People don't come in on a Saturday to hate something."
     if fatto("ep2_d15_litigio_josh"):
@@ -186,6 +196,8 @@ label ep2_d20_messaggio:
     if fatto("ep2_d18_pranzo_daniel"):
         $ chat_aperta = "daniel"
         show screen telefono_chat("daniel")
+        ## T-062: la chat sui gradini ha l'ora della scena.
+        $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D20_ORA_GRADINI)
         $ msg("daniel", "Well?")
         $ msg("sara", "He asked me a question.", premia_avvio=False)
         $ msg("daniel", "He's never asked me one.")
@@ -197,6 +209,7 @@ label ep2_d20_messaggio:
     else:
         $ chat_aperta = "amica"
         show screen telefono_chat("amica")
+        $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D20_ORA_GRADINI)
         $ msg("amica", "ALIVE??")
         $ msg("sara", "He didn't say yes.", premia_avvio=False)
         $ msg("amica", "did he say no")
@@ -386,9 +399,9 @@ label ep2_d20_cena:
         sp "He's looking at me as if I were the last page of something."
         "Be here, all the way." (josh=30):
             $ segna("ep2_d20_serata_romantica")
-            $ interest("josh", 4, "Sara was with him, and nowhere else.")
+            $ interest("josh", 4, "Sara chose to focus on him at dinner.")
             $ cg("Sara's hand over Josh's on the tablecloth, candles, both of them laughing", "images/cg/ep2/d20_e3_romantica.webp")
-            n "She puts her hand over the list on his. For two hours she doesn't think of a single person who isn't at the table. It isn't even difficult. That's what surprises her."
+            n "She puts her hand over the list on his. For a while, she doesn't think of a single person who isn't at the table. It isn't even difficult. That's what surprises her."
             c "You're looking at me."
             s "I know. I'd forgotten what you do with your eyebrows."
         "Somewhere else.":
@@ -400,11 +413,13 @@ label ep2_d20_cena:
             c "Sara?"
             s "Tea. Yes. Go on."
         "Listen to him, smiling.":
-            $ cg("Josh on his feet in a badly ironed shirt, holding out a chair for Sara at the corner table", "images/cg/ep2/d20_e1_sedia.webp")
+            ## N-215: niente CG della sedia a metà cena; resta lo sfondo del locale.
             n "She asks about the tea and the cardboard. She even remembers the answer. He tells the waiter it's a special occasion, and when the waiter asks which one he says «Saturday»."
 
     ## Il telefono a tavola: la Suspicion la dà il gesto, mai il messaggio (Jody, 25/11).
     $ suono("telefono_vibra")
+    ## T-062: il messaggio che Sara può leggere a tavola resta nello storico.
+    $ d20_archivia_cena()
     menu:
         n "In her bag, under the table, the phone goes. It goes three times."
         "Leave it in the bag.":
@@ -488,7 +503,11 @@ label ep2_d20_notte:
         n "She ought to sleep. She's got the phone in her hand instead, at the window, in his T-shirt."
     else:
         n "She isn't tired. She stands at the window in the dark with her phone, and somebody else's headlights go round the ceiling."
-    call telefono_minuti_sessione(23 * 60, 23 * 60 + 30, "Go to bed")
+    ## N-216: col ramo romantico la camera comincia alle 23, la sessione dopo.
+    if fatto("ep2_d20_serata_romantica"):
+        call telefono_minuti_sessione(23 * 60 + 50, 24 * 60 + 20, "Go to bed")
+    else:
+        call telefono_minuti_sessione(23 * 60, 23 * 60 + 30, "Go to bed")
     sp "Which of them is it about?"
     n "She puts the light out. She leaves the lamp in the hall on. She doesn't know why."
     $ via_cg()
