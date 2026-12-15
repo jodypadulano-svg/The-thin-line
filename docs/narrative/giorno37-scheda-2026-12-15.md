@@ -39,7 +39,9 @@ Nessuna Suspicion in tutta la giornata. **Niente terrazzino il 37** (Jody, 15/12
 ## 2. Redazione · 9:00
 
 ### Con l'inchiesta: la sessione (una sola azione)
-Due voci nuove nel menu di `inchiesta_sessione`, alle stesse regole del 36: una sola sessione, la risolutiva è sempre la prima mancante (chi non ha il segretario trova quello), le secondarie già offerte restano finché non si consumano.
+Due voci nuove nel menu di `inchiesta_sessione`, alle stesse regole del 36: una sola sessione, la risolutiva è sempre la prima mancante, le secondarie già offerte restano finché non si consumano.
+
+**Da confermare (N-D36-3, revisione su main):** il segretario risponde solo il lunedì. Chi il 36 non l'ha chiamato (ha scelto un'altra azione, oppure non aveva ancora il registro) il 37 non ha nessuna pista utile, solo le secondarie, e il fotografo arriva dopo il segretario del lunedì 43. Proposta: lasciarlo così, coerente con la catena senza salti.
 
 **Pista utile · `inchiesta_fotografo_gaston`** (dal 37, dopo `inchiesta_segretario_magnus`; flag `inchiesta_fotografo_magnus`). Voce: **«Find out who shot the Gaston dinner.»** Il fotografo è quello del banco foto della redazione (Jody, 15/12): lo stesso delle piste del 25 (`inchiesta_foto_archivio`) e del 26 (`inchiesta_fotografo_auto`).
 - n "The back of the printed photograph has a stamp on it, faded to violet. The paper's own stamp, and under it two initials in biro."
@@ -172,7 +174,7 @@ Hugo si comporta con normalità; nessuno nomina domenica. Sara è troppo sulle s
 
 ## 5. Howard · 18:00, al rientro
 
-**Chi:** percorso di Howard incontrato e non chiuso. Gradino letto da `howard_visite`. **Cancello del modulo:** il 37 la faccenda e la visita convivono (pianificazione 11/12): chiamare `howard_faccende_dopo_lavoro` con `altro_incontro_howard=False` e `alla_porta=True` dentro la visita.
+**Chi:** percorso di Howard incontrato e non chiuso. Gradino letto da `howard_visite`. **Cancello del modulo:** il 37 la faccenda e la visita convivono (pianificazione 11/12): chiamare `howard_faccende_dopo_lavoro` con `altro_incontro_howard=False` e `alla_porta="dentro"` (variante aggiunta su main con N-240: Sara è già in casa, niente bussata).
 
 - n "Twenty steps. Howard's door is open before she reaches the top. He must listen for the street door now."
 - *(CG `d32_howard_porta` in riuso)*
@@ -190,7 +192,7 @@ Stesso schema del 34: scusa di Howard per il prossimo gradino non fatto, menu «
 - n "Sara goes home for it. The dress is still in its tissue. [nome_compagno] isn't back yet; the flat is quiet, and the dress feels heavier than it did on Sunday."
 - *(poi `howard_abito_prova`; effetti del 34)*
 
-**Dopo il gradino, la faccenda ordinaria:** se il modulo lo consente (Interest > 50 o Complesso), Sara chiede se può fare qualcosa prima di andare e parte la faccenda della rotazione (`alla_porta=True`). Se ha rifiutato l'invito, niente faccenda.
+**Dopo il gradino, la faccenda ordinaria:** se il modulo lo consente (Interest > 50 o Complesso), Sara chiede se può fare qualcosa prima di andare e parte la faccenda della rotazione (`alla_porta="dentro"`). Se ha rifiutato l'invito, niente faccenda.
 
 ### B. Step 8 già fatto (`howard_visite` ≥ 8): la visita sono tre faccende (Jody, 15/12)
 Le pose restano bloccate fino al pernottamento (dal 38). La visita sostituisce la faccenda ordinaria: tre in tutto, non quattro.
