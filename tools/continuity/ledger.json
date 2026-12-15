@@ -3172,6 +3172,93 @@
         }
       ],
       "review": "mapped 14/12/2026; revisione di coerenza di fine giornata (§11) fatta il 14/12 da una sessione nuova (Claude): N-D36-1…6 e T-D36-1…2 sistemate con l'approvazione di Jody; dubbi aperti in revisione-narrativa.md"
+    },
+    {
+      "id": "day-37",
+      "files": [
+        "game/episodio3/ep3_giorno37.rpy",
+        "game/episodio3/ep3_giorno29.rpy",
+        "game/percorsi/inchiesta_caselle.rpy",
+        "game/percorsi/howard_faccende.rpy",
+        "game/percorsi/howard_abito.rpy",
+        "game/percorsi/barbara_convocazioni.rpy",
+        "game/core/telefono_casa.rpy",
+        "game/core/debug.rpy",
+        "game/test/test_giorno37.rpy",
+        "docs/narrative/giorno37-scheda-2026-12-15.md"
+      ],
+      "depends_on": [
+        "day-24",
+        "day-25",
+        "day-31",
+        "day-34",
+        "day-35",
+        "day-36",
+        "inquiry-grid",
+        "howard-housework"
+      ],
+      "facts": [
+        {
+          "fact": "Il fotografo del banco foto della redazione (piste del 25 e del 26) conserva gli scarti del Gaston in una scatola sua; nello scatto inedito Magnus, riconoscibile, tiene il polso della ragazza dal vestito prestato. Indizio vero, lettura sbagliata. Il nome di Rachel non si dice mai. «Sunday night» solo se la scena avviene il 37.",
+          "condition": "inchiesta attiva, dal 37, dopo inchiesta_segretario_magnus (il segretario solo di lunedì); flag inchiesta_fotografo_magnus; riga sulla spilla con ep3_d35_spilla_domanda; fotografo già noto con inchiesta_foto_archivio o inchiesta_fotografo_auto",
+          "producer": "day-37",
+          "consumers": [
+            "day-38",
+            "inchiesta The Circle"
+          ],
+          "source": "game/percorsi/inchiesta_caselle.rpy (inchiesta_fotografo_gaston)"
+        },
+        {
+          "fact": "Infruttuosa: Dawn racconta della busta di contanti di Nadia; era Lou del salone che le restituiva il prestito per un deposito.",
+          "condition": "inchiesta attiva, dal 37, a qualunque casella, dopo inchiesta_dawn_cliente; flag inchiesta_prestito_nadia",
+          "producer": "day-37",
+          "consumers": [
+            "inchiesta The Circle"
+          ],
+          "source": "game/percorsi/inchiesta_caselle.rpy (inchiesta_prestito)"
+        },
+        {
+          "fact": "Pranzo con Hugo vicino alla banca, per tutti: grazie per il discorso del 25. Ordina lui: «Yes, Hugo.» (A6) interest_hugo +2 e ep3_d37_hugo_ordina, oppure Confidence +1. Ramo speciale: video degli sguardi, nessuno nomina domenica, tre pensieri senza punti (ep3_d37_hugo_pensiero). Esiti intermedi: un pensiero.",
+          "condition": "ep2_d25_hugo_obbedito / ep2_d25_hugo_scrive_a_casa; ep3_d35_hugo_greene; ep3_d35_hugo_ordini >= 2; ep3_d35_hugo_disponibile; ep3_d35_hugo_aperto; ep3_d35_hugo_carezza >= 1",
+          "producer": "day-37",
+          "consumers": [
+            "day-38",
+            "percorso Hugo"
+          ],
+          "source": "game/episodio3/ep3_giorno37.rpy (ep3_d37_hugo, ep3_d37_hugo_speciale)"
+        },
+        {
+          "fact": "Howard alle 18:00: gradino mancante 2–7 e poi la faccenda ordinaria (alla_porta=\"visita\"); step 8 con l'abito dal guardaroba (howard_abito_prova(dal_guardaroba=True)); dopo lo step 8 col Complesso tre faccende di fila (Howard +1 ciascuna, rotazione +3, niente tetto della n. 9, ep3_d37_tre_faccende), senza Complesso aiuto normale e tè (Howard +1). Retroscena: «Wednesday?» sul calendario.",
+          "condition": "howard_visite; complesso_crocerossina; howard_abito_senza_esitare; rifiuto con rifiuto_howard",
+          "producer": "day-37",
+          "consumers": [
+            "day-38",
+            "howard-housework"
+          ],
+          "source": "game/episodio3/ep3_giorno37.rpy (ep3_d37_howard*), game/percorsi/howard_faccende.rpy (howard_tre_faccende, howard_faccenda_seguente), game/percorsi/howard_abito.rpy"
+        },
+        {
+          "fact": "Darius a cena con Interest Darius > 20 letto la mattina (ep3_d37_darius_viene, chat di Josh delle 17:30): coinvolgere Josh (Josh +2, Darius +1) o concentrarsi su Darius (Darius +2, Josh −1), nessuna Suspicion. Con darius_appuntamento_2 invito a voce davanti a Josh per mercoledì in una libreria, senza punti (ep3_d37_darius_invito accettato/aperto). Sotto soglia: Darius riporta il trapano, serata a due.",
+          "condition": "valore_interest(\"amico\") > 20; darius_appuntamento_2; ep2_d24_darius_pagine, ep3_d31_darius_*, ep3_d34_darius_aperta",
+          "producer": "day-37",
+          "consumers": [
+            "day-38",
+            "phone-engine"
+          ],
+          "source": "game/episodio3/ep3_giorno37.rpy (ep3_d37_darius_*), game/core/telefono_casa.rpy (37)"
+        },
+        {
+          "fact": "Niente terrazzino il 37: pause_terrazzino e bimbo invariati. Missioni 17/19 escluse (pranzo fuori). Telefono 22:30–23:30.",
+          "condition": "BARBARA_GIORNI_FUORI contiene 37",
+          "producer": "day-37",
+          "consumers": [
+            "day-38",
+            "ramo Bimbo"
+          ],
+          "source": "game/percorsi/barbara_convocazioni.rpy, game/episodio3/ep3_giorno37.rpy (ep3_d37_notte)"
+        }
+      ],
+      "review": "mapped 15/12/2026; codice scritto il 15/12, solo lint concordato (da eseguire in locale da Jody: l'SDK di Ren'Py non c'è nella sessione cloud); test giorno37 scritto ma non eseguito; revisione di coerenza di fine giornata (§11) non ancora fatta"
     }
   ]
 }

@@ -34,6 +34,9 @@ init python:
         ## («He's only in on Mondays», «It's Monday.»); gli altri giorni nessuna risolutiva.
         if store.giorno >= 36 and (store.giorno - 1) % 7 == 0 and not fatto("inchiesta_segretario_magnus"):
             return "inchiesta_segretario"
+        ## Giorno 37 (Jody, 11/12 e 15/12): il fotografo della redazione e lo scatto inedito.
+        if store.giorno >= 37 and fatto("inchiesta_segretario_magnus") and not fatto("inchiesta_fotografo_magnus"):
+            return "inchiesta_fotografo_gaston"
         return None
 
     def inchiesta_attiva():
@@ -77,6 +80,9 @@ init python:
         ## N-D36-2: «A woman moving out…» presuppone il trasloco scoperto con l'appartamento.
         if store.giorno >= 36 and fatto("inchiesta_appartamento") and not fatto("inchiesta_viaggio_nadia"):
             infruttuose.append("inchiesta_viaggio")
+        ## Giorno 37 (Jody, 11/12 e 15/12): la somma di Nadia, raccontata da Dawn; era un prestito restituito.
+        if store.giorno >= 37 and fatto("inchiesta_dawn_cliente") and not fatto("inchiesta_prestito_nadia"):
+            infruttuose.append("inchiesta_prestito")
         return parziali, infruttuose
 
     def inchiesta_secondarie(durante_sessione=False):
@@ -154,6 +160,10 @@ label inchiesta_sessione:
             call inchiesta_segretario
         "Ring the coach companies about Nadia." if "inchiesta_viaggio" in _inchiesta_azioni:
             call inchiesta_viaggio
+        "Find out who shot the Gaston dinner." if "inchiesta_fotografo_gaston" in _inchiesta_azioni:
+            call inchiesta_fotografo_gaston
+        "Ask Dawn about Nadia and money." if "inchiesta_prestito" in _inchiesta_azioni:
+            call inchiesta_prestito
     $ confidence(1, "Sara followed a lead on her own.")
     return
 
@@ -684,5 +694,73 @@ label inchiesta_viaggio:
     sp "She wasn't running away. She was going to see her sister, and she was worried about a cake."
     n "She draws the line through it more slowly than the others."
     $ segna("inchiesta_viaggio_nadia")
+    $ via_cg()
+    return
+
+
+## --- Il fotografo del Gaston (risolutiva, dal 37, dopo il segretario) · scheda del giorno 37 ------------------
+## Il fotografo del banco foto (piste del 25 e del 26). Indizio vero, lettura sbagliata: Magnus c'era e la
+## conosceva. Il nome di Rachel non si dice mai: per Sara è ancora «the girl».
+label inchiesta_fotografo_gaston:
+    $ vai("redazione", "The newsroom — Photo desk")
+    $ ambiente("redazione")
+    $ musica("inchiesta")
+    $ barbara_cg_turno("The newspaper's photo desk: the weary photographer holding an old shoebox labelled «GASTON / ROWING / SPRING» in biro, contact sheets spread on the glowing light box; Sara bent over them with a loupe to her eye", "images/cg/ep3/d37_b1_provini.webp")
+    n "The back of the printed photograph has a stamp on it, faded to violet. The paper's own stamp, and under it two initials in biro."
+    sp "Our paper. Our photographer. Seven years ago he was standing in that ballroom, and I never thought to ask."
+    if fatto("inchiesta_foto_archivio") or fatto("inchiesta_fotografo_auto"):
+        n "The photo desk is where it always is. So is he, at the light box, as if he'd never left it."
+        "Photographer" "You again. You've got the face of somebody who wants a drawer opening."
+    else:
+        n "The photo desk is a light box, a kettle and a man who looks as if he's been developing the same afternoon since the nineties."
+        "Photographer" "If it's a picture byline you want, they've misspelt me since the day I started."
+    s "The rowing club dinner. Hotel Gaston, seven years ago. You took it."
+    n "He looks at the violet stamp for a long time. Then he laughs, once, through his nose."
+    "Photographer" "Dinner jackets and a band. They printed one. They always print one."
+    s "There were eleven more in the folder."
+    "Photographer" "There were forty more in my bag. The paper keeps what it pays for. I keep the rest. Nobody's ever asked."
+    n "He goes into the cupboard behind him and comes out with a shoebox. On the lid, in the same biro: {i}GASTON / ROWING / SPRING{/i}."
+    n "Contact sheets. Rows of little rooms, each one the size of a stamp. He hands her the loupe without being asked."
+    n "Toasts. Hands. A waiter's back. And then, three frames from the end of a roll, a corridor by the service door."
+    $ via_cg()
+    $ cg("A black-and-white photograph, enlarged: a hotel service corridor seven years ago, a young woman with dark hair in a borrowed-looking evening dress up on her toes, talking close to a tall man of about sixty-four with silver hair in a dinner jacket, who holds her by the wrist, not roughly", "images/cg/ep3/d37_b2_fotogramma.webp")
+    n "The girl in the borrowed dress. She's talking, close, up on her toes, to a man with silver hair. He has hold of her wrist. Not hard. The way you'd hold something you'd paid for."
+    if giorno == 37:
+        n "Seven years younger, he's still unmistakable. Sara stood in his hall on Sunday night."
+    else:
+        n "Seven years younger, he's still unmistakable. Sara has stood in his hall."
+    sp "Magnus."
+    if fatto("ep3_d35_spilla_domanda"):
+        sp "«I give one to friends who stay.» And here's one of his friends, in a corridor, with his hand round her wrist."
+    "Photographer" "Somebody you know?"
+    s "Somebody everyone knows."
+    "Photographer" "Then you didn't get it from me."
+    n "He lets her take the frame away in an envelope. She carries it back to her desk flat on both hands, like something that might spill."
+    sp "He signed her in. He never wrote down who she was. And here he is, holding on to her."
+    sp "It doesn't prove anything. It's just that everything keeps pointing the same way, and I keep letting it."
+    $ segna("inchiesta_fotografo_magnus")
+    $ via_cg()
+    return
+
+
+## --- Il denaro di Nadia (infruttuosa, dal 37, dopo Dawn) · scheda del giorno 37 ------------------------------
+## L'amica che restituisce il prestito è una collega del salone, senza cognome (Jody, 15/12).
+label inchiesta_prestito:
+    $ vai("redazione", "The newsroom — At Sara's desk")
+    $ ambiente("redazione")
+    $ musica("inchiesta")
+    $ barbara_cg_turno("Sara at her newsroom desk with the phone pressed to her ear, the hum of a public phone box almost audible, her notebook open on a single underlined word: «paid»", "images/cg/ep3/d37_b3_dawn.webp")
+    n "Sara writes {i}for the third bench{/i} on an envelope again. This time Dawn rings her instead, from a phone box, which is somehow worse."
+    s "In the last few weeks. Did Nadia have money? More than usual?"
+    dawn "...How do you know that?"
+    s "I don't. I'm asking."
+    dawn "An envelope. Fat one. She showed me in the loo at the café, like a kid with a frog. She wouldn't say where from."
+    sp "A fat envelope, and nobody's allowed to know where from."
+    n "Sara has the word {i}paid{/i} written down before she's thought it."
+    dawn "I asked around, after. You want to know what it was?"
+    dawn "Lou. From the salon. Nadia lent her the deposit for a flat last year, and Lou paid her back, all at once, in cash, crying."
+    dawn "That's all it was. A girl paying back a friend."
+    n "Sara crosses it out. She keeps the frog."
+    $ segna("inchiesta_prestito_nadia")
     $ via_cg()
     return

@@ -46,7 +46,8 @@ init python:
     ## Nei giorni in cui Sara esce prima della fine del turno (fiume, casa editrice, caffè)
     ## quelle due missioni non si estraggono. N-D36-1: anche il 36 (pranzo al caffè con Joanie).
     BARBARA_ABITI = (17, 19)
-    BARBARA_GIORNI_FUORI = (22, 23, 24, 25, 31, 32, 36)
+    ## Il 37 Sara pranza con Hugo vicino alla banca (scheda del giorno 37).
+    BARBARA_GIORNI_FUORI = (22, 23, 24, 25, 31, 32, 36, 37)
 
     def barbara_missioni_disponibili():
         fatte = store.barbara_missioni_completate

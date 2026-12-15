@@ -121,6 +121,9 @@ init -4 python:
         33: (785, [("sara", "There's a biscuit tin in the newsroom kitchen with no biscuits in it. Somebody put the lid back on."),
                    ("josh", "That's the saddest thing you've ever sent me.")]),
         36: (785, [("sara", "Monday has opinions."), ("josh", "Tell Monday I'm doing risotto.")]),
+        ## Solo se Darius viene a cena (ep3_d37_darius_viene, scheda del giorno 37).
+        37: (1050, [("josh", "Darius is coming for dinner. I said yes before I asked you. Sorry x"),
+                    ("sara", "Make the sauce.")]),
     }
 
     ## Giorno 9: Sara risponde subito. Josh risponde subito o dopo venti minuti.
@@ -167,6 +170,8 @@ init -4 python:
         if g == 9:
             return _martedi_josh(fatto("ep1_d9_risposta_josh"))
         if g == 19 and fatto("ep1_d13_biglietto_segreto"):
+            return []
+        if g == 37 and not fatto("ep3_d37_darius_viene"):
             return []
         orario, righe = JOSH_JOURNAL[g]
         messaggi = []

@@ -52,6 +52,7 @@ init python:
 ## incontri già avvenuti e incontri fissi previsti più tardi nello stesso giorno.
 ## alla_porta=True: Sara e Howard sono già sulla soglia (giorno 23), niente bussata.
 ## alla_porta="dentro": Sara ha già varcato la soglia (giorno 30, N-240), niente porta.
+## alla_porta="visita": Sara è già da Howard per un gradino della scala (giorno 37), nessuna riga d'ingresso.
 label howard_faccende_dopo_lavoro(libero, howard_in_casa, altro_incontro_howard, alla_porta=False):
     if not howard_puo_fare_faccenda(giorno, FASCE[fascia_corrente], libero, howard_in_casa, altro_incontro_howard, howard_ultima_faccenda_giorno, valore_interest("howard")):
         return False
@@ -67,6 +68,8 @@ label howard_faccende_dopo_lavoro(libero, howard_in_casa, altro_incontro_howard,
     $ vai("casa_howard", "Howard's flat — After work")
     if alla_porta == "dentro":
         n "Inside, Howard takes his hand from her hip at last and looks round the flat as if it had let him down."
+    elif alla_porta == "visita":
+        n "Before she goes, Sara looks round the flat for something that needs doing. There's always something."
     elif alla_porta:
         n "Howard steps back from the door to let her in."
     else:
@@ -123,6 +126,60 @@ label howard_faccende_dopo_lavoro(libero, howard_in_casa, altro_incontro_howard,
     $ howard_ultima_faccenda_giorno = giorno
     $ howard_prossima_faccenda = _faccenda_howard % len(HOWARD_FACCENDE) + 1
     $ via_cg()
+    return True
+
+
+## --- La faccenda successiva, già in divisa (giorno 37) -----------------------------------------
+## Nessuna porta, nessun cambio, nessun regalo: Sara è già al lavoro. Avanza la rotazione.
+label howard_faccenda_seguente:
+    $ _faccenda_howard = howard_prossima_faccenda
+    $ _tenuta_howard = howard_tenuta_faccende(sara_corruption)
+    $ _richiesta_howard, _lavoro_howard = HOWARD_FACCENDE[_faccenda_howard - 1]
+    ho "[_richiesta_howard]"
+    $ _cg_faccenda_howard = "images/cg/ep2/howard_faccenda_%02d_%s.webp" % (_faccenda_howard, _tenuta_howard)
+    if renpy.loadable(_cg_faccenda_howard):
+        $ cg("Sara does the housework while Howard watches", _cg_faccenda_howard)
+    else:
+        $ cg("Inside Howard's flat", "images/cg/ep1/d9_05_casa_howard.webp")
+    n "[_lavoro_howard]"
+    n "Howard doesn't sit down this time. He watches from the doorway, the way you'd watch a kettle you didn't trust."
+    $ howard_prossima_faccenda = _faccenda_howard % len(HOWARD_FACCENDE) + 1
+    $ via_cg()
+    return
+
+
+## --- Tre faccende di fila (Jody, 15/12/2026): dopo lo step 8, col Complesso -------------------------
+## La visita del 37 sono tre faccende in tutto, Howard +1 ciascuna, senza tetto della n. 9.
+## Il cambio, la serratura e l'eventuale regalo della divisa solo alla prima (modulo ordinario).
+## Restituisce False se il modulo non concede la prima faccenda.
+label howard_tre_faccende:
+    call howard_faccende_dopo_lavoro(True, True, False, alla_porta=True) from howard_tre_faccende_prima
+    if not _return:
+        return False
+    $ interest("howard", 1, "Sara did a job for Howard after work.")
+    n "Sara puts everything back where it lives and turns to go."
+    ho "While you're dressed for it."
+    n "He says it to the window, not to her. As if he were asking the weather."
+    ho "Could you do one more thing? Since you're here."
+    sp "I was going to say I've got people coming. The words are there. They just don't come out."
+    s "Of course."
+    call howard_faccenda_seguente from howard_tre_faccende_seconda
+    $ interest("howard", 1, "Sara did a second job for Howard without being asked twice.")
+    n "When she straightens up, he's already standing, as if he'd been waiting for the exact moment."
+    ho "There's one more. Then I'll let you go. I promise."
+    call howard_faccenda_seguente from howard_tre_faccende_terza
+    $ interest("howard", 1, "Sara did a third job for Howard.")
+    sp "Three. I've done three, and I didn't decide to do any of them. I just kept saying yes."
+    sp "And the strange part is that I liked the last one best."
+    ho "You're a kind girl, Sara. I don't know what I did to deserve you on my landing."
+    $ cg("Howard's front door on the landing: Howard in his cardigan holding the door wide with a small old-fashioned bow, as if it were a car door; Sara stepping out still in her maid uniform, laughing at herself", "images/cg/ep3/d37_h5_tre_uscita.webp")
+    n "He holds the door for her as if it were a car. She's halfway across the landing before she remembers what she's wearing."
+    $ via_cg()
+    call inizio_retroscena
+    $ cg("Howard's small kitchen in the evening: a paper wall calendar pinned by the fridge, three short lines freshly written under today's date and, underneath, in smaller handwriting, «Wednesday?»; Howard's hand still holding the pencil", "images/cg/ep3/d37_h6_calendario.webp")
+    rs "Howard writes three things on the calendar in his kitchen. Under them, in smaller writing, he puts {i}Wednesday?{/i}"
+    $ via_cg()
+    call fine_retroscena
     return True
 
 
