@@ -697,6 +697,13 @@
           "source": "game/episodio2/ep2_giorno16.rpy (ep2_d16_redazione, N-205b)"
         },
         {
+          "fact": "Darius e Josh sono amici da quindici anni, dalla scuola; Josh ha 27 anni, quindi il ballo di fine anno è di una decina d'anni fa.",
+          "condition": "sempre",
+          "producer": "day-16",
+          "consumers": ["phone-amico"],
+          "source": "tools/telefono/amico.txt, game/percorsi/chat_amico.rpy (N-264, N-265)"
+        },
+        {
           "fact": "Hugo riprende la teglia dell'arrosto del pranzo di domenica dai Barnett. A cena Sara parla dell'invio delle pagine a un editore solo se Josh sa del biglietto di Magnus; altrimenti dice di averle finite.",
           "condition": "ep1_d13_biglietto_segreto per la variante senza invio; ep2_d15_litigio_josh per il dialogo con Hugo e con Josh",
           "producer": "day-16",
@@ -709,84 +716,236 @@
     {
       "id": "day-17",
       "files": [
-        "game/episodio2/ep2_giorno17.rpy"
+        "game/episodio2/ep2_giorno17.rpy",
+        "game/episodio2/ep2_giorno17_barbara.rpy",
+        "game/test/test_giorno17.rpy"
       ],
       "depends_on": [
+        "day-14",
+        "day-15",
         "day-16"
       ],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "facts": [
+        {
+          "fact": "Barbara bacia Sara alla firma solo il 17 (bacio_capa, ep2_d17_bacio_firma); chi firma il 30 o il 33 non viene baciata. Le chat intime di Barbara richiedono un bacio vero (17, missione 5 o 18). La sesta foto la conosce solo chi è restata il 18.",
+          "condition": "bacio_capa",
+          "producer": "day-17",
+          "consumers": ["chat-capa", "barbara-intern-missions"],
+          "source": "game/episodio2/ep2_giorno17_barbara.rpy, game/core/telefono.rpy (tipo_aperto), tools/telefono/capa.txt (N-258, N-259)"
+        },
+        {
+          "fact": "Foto per il sito alle 14; nel ramo glamour Sara si strucca a casa. Lo shooting privato si chiude senza presumere che abbia tolto vestiti o che il fotografo rialzi la macchina; nella firma a tempo il foglio arriva a 0:17, la penna a 0:38 e la firma a 0:45. Dopo il lavoro arriva l'email di Magnus per sabato alle 10. Con l'ordine del 14 il top in mesh arriva alla porta o da Howard. Se il corriere lo lascia a Howard, Sara può usare il telefono dalle 18:05 alle 18:30 prima di ritirarlo: la chat A6 è raggiungibile; se chiede che venga lasciato alla porta, lo trova lì. Alle 18:35 Sara parla del top con Joanie, che può poi chiederle se lo ha provato. In palestra può sorprendere Joanie e Simon. Alle 22 usa il telefono a casa, alla scrivania.",
+          "condition": "ep2_d17_glamour; ep2_d14_maglione_ordinato per il pacco (ep2_pacco_joanie_da_howard a caso); ep2_d17_ha_guardato_joanie_simon; sara_stagista se firma il contratto di Barbara",
+          "producer": "day-17",
+          "consumers": ["day-18", "day-19", "day-20", "day-25", "phone-amica", "phone-howard", "phone-capa"],
+          "source": "game/episodio2/ep2_giorno17.rpy (N-207), game/episodio2/ep2_giorno17_barbara.rpy (N-208), game/core/telefono.rpy (D17_ORA_PACCO, _aggiorna_storico_pacco_d17, T-060)"
+        }
+      ],
+      "review": "Revisione della sezione 11 del 13/12 (sessione nuova). Mappatura parziale: faccende di Howard e chat dinamiche delle 22 non rilette."
     },
     {
       "id": "day-18",
       "files": [
-        "game/episodio2/ep2_giorno18.rpy"
+        "game/episodio2/ep2_giorno18.rpy",
+        "game/test/test_giorno18.rpy"
       ],
       "depends_on": [
         "day-13",
         "day-15",
         "day-17"
       ],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "facts": [
+        {
+          "fact": "Se Sara ha detto «maybe» a Daniel il 13 e il pranzo del 18 avviene, il segreto diventa il pranzo stesso: Josh non lo sa.",
+          "condition": "ep1_pranzo_daniel in segreti and ep2_d18_pranzo_daniel",
+          "producer": "day-18",
+          "consumers": ["diario"],
+          "source": "game/episodio2/ep2_giorno18.rpy (ep2_d18_pranzo_daniel, N-256)"
+        },
+        {
+          "fact": "Con il pranzo confermato Sara sceglie l'abito (il top nero è piegato sul cassettone dal 17) o annulla alle 7:40. Se il 13 aveva promesso che Josh avrebbe saputo, lo avvisa dall'autobus alle 8:20, ma tace Magnus quando il biglietto resta segreto; in quel ramo non compare nemmeno lo scambio del 19 sulla mail di Magnus. Pranzo alle 13 al Ristorante Verde; il ballo finisce dopo le 14 e non implica che Sara abbia partecipato allo sfottò di Josh. Josh resta in ufficio fino alle nove per rifare Harrow.",
+          "condition": "ep2_d18_pranzo_daniel_confermato; ep2_d17_top_ricevuto per il top; ep1_d13_pranzo_no per l'avviso a Josh; ep1_d13_biglietto_segreto per tacere Magnus; ep1_d13_videoclip o top nero con Corruption >= 20 per il privato",
+          "producer": "day-18",
+          "consumers": ["day-19", "day-20", "phone-daniel", "phone-engine"],
+          "source": "game/episodio2/ep2_giorno18.rpy (ep2_d18_mattina, ep2_d18_avvisa_josh, ep2_d18_pranzo_daniel, ep2_d18_ballo), game/core/telefono.rpy (_aggiorna_storico_d18), game/core/telefono_casa.rpy (_messaggi_journal_josh, _aggiorna_storico_josh)"
+        },
+        {
+          "fact": "Alle 17:30 Barbara chiede mezz'ora per scegliere il ritratto e, se Sara resta, le dà il numero. Alle 18:25 sul pianerottolo Howard la invita (scala delle visite); se la camicetta si macchia, Sara resta in piedi finché Howard apparecchia e le offre la sedia. A cena il telefono di Howard resta a faccia in giù.",
+          "condition": "ep2_d18_resta_barbara per il numero; howard_visite per tazze, lampadina o ragù; Interest Howard >= 15 o complesso_crocerossina per la macchia",
+          "producer": "day-18",
+          "consumers": ["day-19", "phone-capa", "phone-howard", "howard-housework"],
+          "source": "game/episodio2/ep2_giorno18.rpy (ep2_d18_barbara, ep2_d18_howard, N-210)"
+        }
+      ],
+      "review": "Revisione della sezione 11 del 13/12 (sessione nuova). Mappatura parziale: chat dinamiche delle 22 non rilette."
     },
     {
       "id": "day-19",
       "files": [
         "game/episodio2/ep2_giorno19.rpy",
-        "game/nsfw/d19_the_wink.rpy"
+        "game/episodio2/ep2_giorno19_occhiolini.rpy",
+        "game/nsfw/d19_the_wink.rpy",
+        "game/test/test_giorno19.rpy"
       ],
       "depends_on": [
+        "day-14",
+        "day-16",
         "day-17",
         "day-18"
       ],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "facts": [
+        {
+          "fact": "Nel finale del 19 Sara vede lo strip club di Jacob e il jukebox (ep2_d19_club_visto); da lì, e dopo il primo incontro, nessuna chat fa finta che non sappia che locale gestisce. Il jukebox suona una sola canzone.",
+          "condition": "ep2_d19_club_visto or jacob_incontro_1",
+          "producer": "day-19",
+          "consumers": ["chat-ex", "jacob-incontri"],
+          "source": "game/episodio2/ep2_giorno19_occhiolini.rpy, game/percorsi/chat_ex.rpy, tools/telefono/ex.txt (N-260, N-261, N-262)"
+        },
+        {
+          "fact": "Venerdì: alle 9:05 Barbara sceglie con Sara il ritratto se il 18 Sara non era rimasta; alle 9:20 Jessica le dà Middlemarch, che non hanno ancora discusso insieme; alle 17:15 Samantha (boutique se accettato il 14, altrimenti caffè) e l'abito per Magnus.",
+          "condition": "ep2_d18_resta_barbara assente per il ritratto; ep2_d14_shopping_samantha per la boutique",
+          "producer": "day-19",
+          "consumers": ["day-20", "phone-capa"],
+          "source": "game/episodio2/ep2_giorno19.rpy (ep2_d19_ritratto N-212, ep2_d19_jessica N-213, ep2_d19_shopping, ep2_d19_caffe)"
+        },
+        {
+          "fact": "Alle 20:15 da Joanie, alle 22:20 The Lantern: Joanie ha avvisato Jacob. Se il 16 Sara le aveva detto del manoscritto, Joanie sa già che Josh le aveva chiesto di una scena. Se Sara dà il suo numero a Jacob, salva anche il suo nella propria rubrica. Rientro all'una meno dieci, Josh addormentato sul divano con lo scudo; Sara non presume che non ci sia nulla da raccontargli.",
+          "condition": "ep2_d16_confida_joanie e ep2_d15_litigio_josh per il pranzo già saputo; ep2_d19_numero_dato per il contatto reciproco; sara_bad_girl per gli occhiolini",
+          "producer": "day-19",
+          "consumers": ["day-20", "day-21", "phone-ex", "phone-amica"],
+          "source": "game/episodio2/ep2_giorno19.rpy (ep2_d19_joanie, ep2_d19_lantern N-211, ep2_d19_notte)"
+        }
+      ],
+      "review": "Revisione della sezione 11 del 13/12 (sessione nuova). Mappatura parziale: chat dinamiche della notte non rilette."
     },
     {
       "id": "day-20",
       "files": [
         "game/episodio2/ep2_giorno20.rpy",
         "game/nsfw/d20_josh.rpy",
-        "docs/nsfw/brief/d20_josh.md"
+        "docs/nsfw/brief/d20_josh.md",
+        "game/test/test_giorno20.rpy"
       ],
       "depends_on": [
+        "day-13",
         "day-15",
-        "day-16"
+        "day-16",
+        "day-18",
+        "day-19"
       ],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "facts": [
+        {
+          "fact": "Dal 20 Magnus ha letto le pagine e ha ricevuto Sara: nessuna chat lo fa ancora «in lettura» (T2 solo prima del 20 e prima di intro_pagine).",
+          "condition": "sempre",
+          "producer": "day-20",
+          "consumers": ["chat-editore"],
+          "source": "tools/telefono/editore.txt (editore_t2, N-257)"
+        },
+        {
+          "fact": "Sabato mattina Sara va da Magnus alle 10. Col biglietto segreto del 13 Josh non sapeva nulla: Sara glielo dice nell'ingresso alle 8:40. Alle 11:50 sui gradini scrive Daniel (se c'è stato il pranzo del 18) o Joanie.",
+          "condition": "ep1_d13_biglietto_segreto per la rivelazione (ep2_d20_magnus_detto_josh); ep2_d18_pranzo_daniel per Daniel",
+          "producer": "day-20",
+          "consumers": ["day-21", "day-23", "phone-daniel", "phone-amica"],
+          "source": "game/episodio2/ep2_giorno20.rpy (ep2_d20_vestito N-214, ep2_d20_messaggio T-062)"
+        },
+        {
+          "fact": "Cena con Josh alle 20:15; a tavola arriva un messaggio (Daniel o Joanie, ore 21:20) che resta nello storico. Rientro alle 22:30; col ramo romantico camera alle 23 e sessione 23:50-00:20, altrimenti sessione 23:00-23:30. Josh domani giudica gli scudi e si alza alle sei.",
+          "condition": "ep2_d20_serata_romantica per la camera",
+          "producer": "day-20",
+          "consumers": ["day-21", "phone-engine"],
+          "source": "game/episodio2/ep2_giorno20.rpy (ep2_d20_cena N-215, ep2_d20_notte N-216), game/core/telefono.rpy (d20_archivia_cena)"
+        }
+      ],
+      "review": "Revisione della sezione 11 del 13/12 (sessione nuova). Mappatura parziale: chat dinamiche della notte non rilette."
     },
     {
       "id": "day-21",
       "files": [
-        "game/episodio2/ep2_giorno21.rpy"
+        "game/episodio2/ep2_giorno21.rpy",
+        "game/test/test_giorno21.rpy"
       ],
       "depends_on": [
-        "day-19"
+        "day-16",
+        "day-18",
+        "day-19",
+        "day-20"
       ],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "facts": [
+        {
+          "fact": "Domenica Josh è alla convention dalle 10 e torna alle 20:20. Alle 10:30 passa Darius; alle 15 arriva Joanie, che sa di Magnus solo se il 20 Sara è andata da lei o le ha scritto dai gradini (senza pranzo con Daniel). Nessuna foto notturna della mano di Josh: gliela racconta Sara. Joanie chiede se Jacob ha scritto: la risposta legge le vere chat; Sara attribuisce a lui il drink solo se l'ha accettato il 19. Di notte la descrizione della rubrica non presume un ordinamento che l'interfaccia non ha.",
+          "condition": "ep2_d20_da_joanie o assenza di ep2_d18_pranzo_daniel per quello che Joanie sa di Magnus; chat_log['ex'] per la risposta; ep2_d19_jacob_drink per il ricordo del drink",
+          "producer": "day-21",
+          "consumers": ["day-22", "day-23", "phone-amica"],
+          "source": "game/episodio2/ep2_giorno21.rpy (ep2_d21_darius, ep2_d21_joanie N-217, N-218)"
+        },
+        {
+          "fact": "Alle 17:10 Joanie scrive a Jacob dal telefono di Sara (se Sara la lascia fare); alle 22:40 Jacob risponde o scrive per primo, la risposta di Sara alle 22:42 e l'invito per mercoledì alle 22:44.",
+          "condition": "ep2_d21_messaggio_inviato; ep2_d21_risposto_jacob per l'invito; ep2_d21_jacob_mercoledi o ep2_d21_jacob_rifiutato",
+          "producer": "day-21",
+          "consumers": ["day-22", "day-24", "phone-ex"],
+          "source": "game/episodio2/ep2_giorno21.rpy (ep2_d21_messaggio, ep2_d21_jacob, ep2_d21_jacob_invito), game/core/telefono.rpy (D21_ORA_*, _aggiorna_storico_d21, T-063)"
+        }
+      ],
+      "review": "Revisione della sezione 11 del 13/12 (sessione nuova). Mappatura parziale: chat dinamiche della notte non rilette."
     },
     {
       "id": "day-22",
       "files": [
-        "game/episodio2/ep2_giorno22.rpy"
+        "game/episodio2/ep2_giorno22.rpy",
+        "game/test/test_giorno22.rpy"
       ],
       "depends_on": [
-        "day-17"
+        "day-17",
+        "day-18",
+        "day-20",
+        "day-21"
       ],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "facts": [
+        {
+          "fact": "Lunedì alle 10:30 Barbara offre a Sara la lettera anonima su Nadia Reyes, arrivata sabato a mano; se Sara accetta, alle 13:15 Dawn al terzo banco dopo la rimessa le dà la mezza targa su uno scontrino.",
+          "condition": "ep2_d22_inchiesta_accettata; ep2_d22_dawn_fiducia o ep2_d22_dawn_fatti; ep2_d22_targa",
+          "producer": "day-22",
+          "consumers": ["day-23", "day-24", "inchiesta"],
+          "source": "game/episodio2/ep2_giorno22.rpy (ep2_d22_lettera, ep2_d22_dawn)"
+        },
+        {
+          "fact": "Josh ha finito il report stamattina sull'autobus e ha mandato a Daniel la scheda del nano; Daniel la legge alla riunione delle quattro. Alle 19:40 Josh lo racconta; decide di andare il mercoledì da Mark (19:30-23:30). Con ep2_d21_joanie_parla_josh alle 22:25 Joanie scrive per vederlo da solo.",
+          "condition": "ep2_d22_consola_josh o ep2_d22_irritata_josh; ep2_d22_josh_dnd sempre",
+          "producer": "day-22",
+          "consumers": ["day-23", "day-24", "phone-amica"],
+          "source": "game/episodio2/ep2_giorno22.rpy (ep2_d22_josh N-219, ep2_d22_notte T-064)"
+        }
+      ],
+      "review": "Revisione della sezione 11 del 14/12 (sessione nuova). Mappatura parziale: chat dinamiche della notte non rilette."
     },
     {
       "id": "day-23",
       "files": [
-        "game/episodio2/ep2_giorno23.rpy"
+        "game/episodio2/ep2_giorno23.rpy",
+        "game/test/test_giorno23.rpy"
       ],
-      "depends_on": [],
-      "facts": [],
-      "review": "pending semantic mapping"
+      "depends_on": [
+        "day-20",
+        "day-21",
+        "day-22"
+      ],
+      "facts": [
+        {
+          "fact": "Martedì a pranzo Magnus dice a Sara che vuole leggere il resto del libro; le restituisce quarantanove pagine. Se il 20 Sara ha scritto, racconta di aver fatto scegliere l'eroina sulla pagina cinquantuno; altrimenti dei due nomi in cima al foglio.",
+          "condition": "ep2_d23_magnus_responso sempre; ep2_d20_scrive per la variante",
+          "producer": "day-23",
+          "consumers": ["day-24", "day-26"],
+          "source": "game/episodio2/ep2_giorno23.rpy (ep2_d23_magnus, N-220)"
+        },
+        {
+          "fact": "L'appuntamento del mercoledì: Jacob se accettato il 21, Simon se invitato in palestra, altrimenti alle 22:30 un invito al telefono (Joanie, Darius, Daniel o Howard) con risposta alle 22:31.",
+          "condition": "ep2_d24_appuntamento",
+          "producer": "day-23",
+          "consumers": ["day-24", "phone-engine"],
+          "source": "game/episodio2/ep2_giorno23.rpy (ep2_d23_palestra, ep2_d23_telefono, ep2_d23_invito T-065)"
+        }
+      ],
+      "review": "Revisione della sezione 11 del 14/12 (sessione nuova)."
     },
     {
       "id": "day-24",
@@ -800,6 +959,34 @@
         "day-22"
       ],
       "facts": [
+        {
+          "fact": "Dalla porta di Howard a quella di Sara ci sono venti passi, anche nelle chat. Il gatto morto di Howard si chiamava Pearl; Duchess è la cagnolina di Len.",
+          "condition": "sempre",
+          "producer": "day-24",
+          "consumers": ["chat-howard", "inchiesta"],
+          "source": "tools/telefono/howard.txt, game/percorsi/chat_howard.rpy (N-253, N-254, N-255)"
+        },
+        {
+          "fact": "Simon da ragazzo era magro («a coat hanger»), anche a ventidue anni. La chat C3 (il posto degli hamburger sul fiume) non esce dopo la prima uscita con lui, del 24 o del 31.",
+          "condition": "chat di Simon",
+          "producer": "day-24",
+          "consumers": ["chat-simon"],
+          "source": "tools/telefono/simon.txt, game/percorsi/chat_simon.rpy (N-250, N-251, N-252)"
+        },
+        {
+          "fact": "A pranzo Sara può dare a Darius le pagine che Magnus le ha restituito (quarantanove: la cinquanta è nel cassetto di Magnus, Sara non lo sa). Il 19 a The Lantern Sara non nomina il ballo: Joanie lo scopre solo il 24.",
+          "condition": "ep2_d24_darius_pagine; ep2_d18_ballo per il racconto a Joanie",
+          "producer": "day-24",
+          "consumers": ["day-31", "phone-amica"],
+          "source": "game/episodio2/ep2_giorno24.rpy (ep2_d24_darius N-221, ep2_d24_joanie_menu), game/episodio2/ep2_giorno19.rpy (ep2_d19_lantern N-222)"
+        },
+        {
+          "fact": "Alle 19:28 Sara chiede a Joanie di coprirla; risposta alle 19:29 e tre messaggi di soli punti esclamativi alle 19:31.",
+          "condition": "ep2_d24_joanie_copre",
+          "producer": "day-24",
+          "consumers": ["phone-amica", "phone-engine"],
+          "source": "game/episodio2/ep2_giorno24.rpy (ep2_d24_uscita T-066), game/core/telefono.rpy (D24_ORA_COPERTA, d24_archivia_esclamativi)"
+        },
         {
           "fact": "ep2_d24_abito_verde; abito verde scuro fisso del primo appuntamento Daniel",
           "condition": "ep2_d24_appuntamento == daniel; preparazione alle 19:25, prima dello specchio e del controllo Howard; nessun menu o Corruption extra",
@@ -864,6 +1051,20 @@
         "inquiry-grid"
       ],
       "facts": [
+        {
+          "fact": "Se Sara rifiuta l'allenamento in coppia al 25, Simon dice che lo riproporrà; l'invito torna nelle visite utili fino al terzo rifiuto.",
+          "condition": "rifiuto dell'invito al 25",
+          "producer": "day-25",
+          "consumers": ["day-29", "day-31", "day-33"],
+          "source": "game/episodio2/ep2_giorno25.rpy (ep2_d25_coppia, N-241)"
+        },
+        {
+          "fact": "Giovedì mattina: nel ramo del romanzo del 24 Josh ha già sentito la prima pagina e chiede la seconda. Alle 18:30, sui gradini della banca, Simon ricorda a Sara i tre allenamenti a settimana (se ha promesso il 24).",
+          "condition": "ep2_d24_romanzo; simon_palestra_frequente per il messaggio",
+          "producer": "day-25",
+          "consumers": ["day-26", "phone-simon"],
+          "source": "game/episodio2/ep2_giorno25.rpy (ep2_d25_colazione N-223, ep2_d25_dopo_hugo T-067)"
+        },
         {
           "fact": "palestra_sessioni",
           "condition": "ricostruito dai flag ep1_palestra_da_sola, ep1_d13_palestra, ep2_d20_palestra + 4 sessioni obbligatorie (2, 15, 17, 23); +1 se Sara va in palestra il 25",
@@ -940,6 +1141,13 @@
       ],
       "facts": [
         {
+          "fact": "Venerdì alle 17:40 Howard, se il 24 ha taciuto, ricorda a Sara come era vestita (gonna con Simon, vestito negli altri rami). Alle 20:40 da Joanie arriva l'invito per mercoledì 31 (Daniel, Simon o Jacob, se l'uscita del 24 è andata bene); la risposta di Sara alle 20:42.",
+          "condition": "ep2_d24_howard_tace; ep2_d24_appuntamento; ep2_d26_uscita_bene",
+          "producer": "day-26",
+          "consumers": ["day-31", "phone-daniel", "phone-simon", "phone-ex"],
+          "source": "game/episodio2/ep2_giorno26.rpy (ep2_d26_rientro N-224, ep2_d26_invito T-068)"
+        },
+        {
           "fact": "inchiesta_abbandonata / ep2_d26_busta_detta_barbara",
           "condition": "busta minatoria solo con ep2_d22_inchiesta_accettata; Barbara +1 se Sara gliela mostra; abbandonare chiude le sessioni (inchiesta_attiva())",
           "producer": "day-26",
@@ -1013,6 +1221,13 @@
         "phone-ex"
       ],
       "facts": [
+        {
+          "fact": "Sabato: se il 25 Sara gli ha mandato il discorso, Hugo l'ha stampato e ha cancellato la mail, e se lo fa rimandare. Nel bilancio Sara ricorda l'angolo con Darius come abbraccio fraterno o saluto, secondo la scelta del 24; il cuore d'oro di Jessica è uguale a quello di Roberta.",
+          "condition": "ep2_d25_hugo_discorso_inviato; ep2_d24_appuntamento == 'amico' e ep2_d24_abbraccia_darius",
+          "producer": "day-27",
+          "consumers": ["day-31"],
+          "source": "game/episodio2/ep2_giorno27.rpy (ep2_d27_hugo N-225, ep2_d27_pensa_darius N-226, ep2_d27_pensa_redazione N-227)"
+        },
         {
           "fact": "ep2_d27_troppo_vicina_<chiave> (Interest -10) / ep2_d27_lascia_<chiave> (+1)",
           "condition": "percorso aperto e (Interest >= 20 o ep2_d24_appuntamento / ep2_d31_appuntamento == chiave); Barbara solo con sara_stagista; Howard col Complesso: -10 grigio",
@@ -1249,6 +1464,13 @@
       ],
       "facts": [
         {
+          "fact": "Il romanzo di Sara non ha un titolo: «The Quiet Room» è il libro di Darius. Nel manoscritto la protagonista ha un fidanzato e bacia lo sconosciuto (finale del 15); il 29 Sara pensa di essersene scusata per mezza pagina.",
+          "condition": "sempre",
+          "producer": "day-29",
+          "consumers": ["day-31"],
+          "source": "game/episodio3/ep3_giorno29.rpy (ep3_d29_magnus N-230/N-231, ep3_d29_romanzo N-229)"
+        },
+        {
           "fact": "sorteggio della convocazione di Barbara al 20%, una volta nel giorno lavorativo e prima di pranzo",
           "condition": "sara_stagista; una convocazione richiede almeno una missione disponibile e non completata",
           "producer": "day-29",
@@ -1345,6 +1567,13 @@
         "day-17"
       ],
       "facts": [
+        {
+          "fact": "Le missioni 17 e 19 (abiti da portare in redazione fino a fine turno) non si estraggono nei giorni 22, 23, 24, 25, 31 e 32, quando Sara esce prima della fine del turno. Se la 18 è già fatta, la 5 non è più il primo bacio.",
+          "condition": "sara_stagista",
+          "producer": "barbara-intern-missions",
+          "consumers": ["day-22", "day-23", "day-24", "day-25", "day-31", "day-32"],
+          "source": "game/percorsi/barbara_convocazioni.rpy (N-242), game/percorsi/barbara_missioni.rpy (N-243)"
+        },
         {
           "fact": "sara_stagista abilita un sorteggio al 20% per giorno lavorativo dal 19; CG comune del saluto in divisa bordeaux dopo il messaggio",
           "condition": "contratto firmato; soglie e prerequisiti del catalogo; missione non completata",
@@ -1982,6 +2211,20 @@
       ],
       "facts": [
         {
+          "fact": "Se il 30 Sara entra da Howard e la Crocerossina si è appena attivata, la prima faccenda parte con Sara già dentro: nessuna seconda soglia.",
+          "condition": "ep3_d30_crocerossina_attivata",
+          "producer": "day-30",
+          "consumers": ["howard-faccende"],
+          "source": "game/episodio3/ep3_giorno30.rpy (ep3_d30_da_howard), game/percorsi/howard_faccende.rpy (N-240)"
+        },
+        {
+          "fact": "Martedì alle 21:20 Sara può invitare qualcuno per il 31; la risposta arriva alle 21:22. Se entra da Howard dopo il pianerottolo delle 18, le scene riusate del ragù e delle tende non dicono più «5:50 p.m.».",
+          "condition": "ep3_d30_invitabili non vuoto; ep3_d30_esito == 'howard'",
+          "producer": "day-30",
+          "consumers": ["day-31", "phone-amica", "phone-amico", "phone-daniel", "phone-howard", "phone-simon", "phone-ex"],
+          "source": "game/episodio3/ep3_giorno30.rpy (ep3_d30_invito T-069); game/episodio2/ep2_giorno26.rpy (N-232)"
+        },
+        {
           "fact": "inchiesta_albergo_dettaglio: all'Hotel Gaston il portiere ricorda la donna salita da un ospite senza registrazione, la stessa annata ordinata per nome e le mance piegate in quattro; inchiesta_altro_quotidiano: solo il comunicato della polizia",
           "condition": "inchiesta attiva; albergo dopo inchiesta_hotel_gaston dal giorno 30; altro quotidiano dal 30 a qualunque casella, in un posto libero",
           "producer": "inquiry-grid",
@@ -2069,6 +2312,20 @@
         "phone-engine"
       ],
       "facts": [
+        {
+          "fact": "Se Sara siede sul letto di Howard dopo la cena del 31, rientra verso le undici e mezza, dopo Josh (rientro tardivo, nessun «One more…»). Con «One more…» Daniel la lascia sotto casa verso mezzanotte.",
+          "condition": "howard_2_camera; daniel_appuntamento_2 con ep3_d31_tardi",
+          "producer": "day-31",
+          "consumers": ["day-31"],
+          "source": "game/percorsi/secondi_appuntamenti.rpy (N-244, N-245, N-246)"
+        },
+        {
+          "fact": "Mercoledì: le ripetizioni rispetto al 24 (rientro tardi, Mark, Howard, scusa delle piastrelle o della passeggiata) valgono solo se il 24 è successo lo stesso. La copertura di Joanie è alle 19:32-19:33, la riga dell'appuntamento alle 23:25.",
+          "condition": "ep2_d31_appuntamento; ep2_d24_tardi, ep2_d24_mark_parla, ep2_d24_howard_tace/dice, ep2_d24_scusa_joanie/passeggiata",
+          "producer": "day-31",
+          "consumers": ["day-32", "phone-amica", "phone-amico", "phone-daniel", "phone-howard", "phone-simon", "phone-ex"],
+          "source": "game/episodio3/ep3_giorno31.rpy (ep3_d31_uscita, ep3_d31_notte N-234, ep3_d31_darius N-233, ep3_d31_telefono T-070)"
+        },
         {
           "fact": "inchiesta_enoteca_fermata: l'annata dell'albergo la portava un'enoteca, che la consegna ogni mese al circolo di canottaggio (il boathouse sul fiume del 22); inchiesta_biglietto_anonimo: il litigio di Nadia era un debito con un ex cliente, nessun avanzamento",
           "condition": "inchiesta attiva; enoteca dal 31 dopo inchiesta_albergo_dettaglio; biglietto dal 31 a qualunque casella, in un posto libero",
@@ -2194,6 +2451,13 @@
       ],
       "facts": [
         {
+          "fact": "Giovedì alle 13:10, se Jacob è in rubrica e non è uscita con lui il 31, arrivano le fototessere; la risposta di Sara e «I was dazzled.» alle 13:11 e 13:12.",
+          "condition": "'ex' in contatti() e ep2_d31_appuntamento != 'ex', pranzo con Jessica",
+          "producer": "day-32",
+          "consumers": ["phone-ex"],
+          "source": "game/episodio3/ep3_giorno32.rpy (ep3_d32_jacob_messaggio T-071)"
+        },
+        {
           "fact": "ep3_d32_darius_confronto: Darius ha raccontato a Josh le uscite; Suspicion +2 per bugia; ep3_d32_darius_risposta = minimizza / scusa / difesa, nessun altro effetto",
           "condition": "darius_bugie() non vuota",
           "producer": "day-32",
@@ -2313,6 +2577,20 @@
       ],
       "facts": [
         {
+          "fact": "Il gioco non nomina Paesi, continenti né sistemi scolastici riconoscibili (decisione 16/11): niente «england», «Europe», «Year Nine».",
+          "condition": "sempre",
+          "producer": "day-33",
+          "consumers": ["chat-amica", "secondi-appuntamenti"],
+          "source": "tools/telefono/amica.txt, game/percorsi/secondi_appuntamenti.rpy, game/episodio3/ep3_giorno33.rpy (N-263)"
+        },
+        {
+          "fact": "Venerdì alle 19:50 Jacob scrive di aver chiuso il locale; il messaggio di Joanie «All sorted» arriva alle 22:25 (23:40 dopo l'uscita con Jacob). Il segreto dell'uscita si chiama «Friday», senza data.",
+          "condition": "ep3_d32_joanie_parla; 'ex' in contatti() e jacob_incontri < 3; ep3_d33_uscita_jacob",
+          "producer": "day-33",
+          "consumers": ["phone-ex", "phone-amica"],
+          "source": "game/episodio3/ep3_giorno33.rpy (ep3_d33_josh_esce, ep3_d33_notte T-072, ep3_d33_jacob N-235)"
+        },
+        {
           "fact": "ep3_d33_joanie_josh: Joanie e Josh escono insieme; messaggio «All sorted» e paul_abilitato nascosto; Sara non sa di che cosa hanno parlato",
           "condition": "ep3_d32_joanie_parla",
           "producer": "day-33",
@@ -2409,6 +2687,13 @@
       ],
       "facts": [
         {
+          "fact": "Le visite da Howard riusate (tazze, lampadina, ragù, tende, album) mostrano l'ora solo nel loro giorno d'origine: il 34 si svolgono all'una. Josh fischietta il sabato mattina; il collegamento con la sera prima c'è solo se è uscito con Joanie il 33.",
+          "condition": "ep3_d34_howard; ep3_d33_joanie_josh",
+          "producer": "day-34",
+          "consumers": ["day-35"],
+          "source": "game/episodio2/ep2_giorno18.rpy, ep2_giorno26.rpy, game/episodio3/ep3_giorno30.rpy (N-236); game/episodio3/ep3_giorno34.rpy (N-237)"
+        },
+        {
           "fact": "abito_gala = \"azzurro\" (sobrio) o \"nero\" (audace, Corruption +1): l'abito del ricevimento",
           "condition": "sempre, alla boutique",
           "producer": "day-34",
@@ -2468,6 +2753,20 @@
         "day-34"
       ],
       "facts": [
+        {
+          "fact": "Il diario ha tappe per tutti i percorsi; Daniel arriva alla tappa 3 col primo bacio (31 o 35), Magnus alla 3 con la spilla del 35, Simon alla 4 col primo allenamento in coppia, Barbara alla 2 col contratto. Le note di «What Sara knows» sono in prima persona.",
+          "condition": "sempre",
+          "producer": "day-35",
+          "consumers": ["diario"],
+          "source": "game/core/stato.rpy (TAPPE), game/core/diario.rpy (N-247, N-248, N-249)"
+        },
+        {
+          "fact": "Ai Barnett c'è un orologio alto che Hugo carica da sé ogni domenica; quello avanti di quattro minuti è dei genitori di Sara.",
+          "condition": "sempre",
+          "producer": "day-35",
+          "consumers": ["day-28"],
+          "source": "game/episodio3/ep3_giorno35.rpy (ep3_d35_pranzo N-238, ep3_d35_letto N-239)"
+        },
         {
           "fact": "ep3_d35_stato_daniel A/B/C: A nessuna uscita serale con Daniel (ep2_d24_appuntamento/ep3_d31_primo/secondo), B uscita senza bacio, C bacio_daniel",
           "condition": "letto all'inizio del giorno",
@@ -2562,6 +2861,317 @@
         }
       ],
       "review": "mapped 12/12/2026"
+    },
+    {
+      "id": "review-17-35-2026-12-14",
+      "files": [
+        "game/episodio2/ep2_giorno20.rpy",
+        "game/episodio2/ep2_giorno22.rpy",
+        "game/episodio2/ep2_giorno23.rpy",
+        "game/episodio2/ep2_giorno24.rpy",
+        "game/episodio2/ep2_giorno25.rpy",
+        "game/episodio2/ep2_giorno27.rpy",
+        "game/episodio3/ep3_giorno29.rpy",
+        "game/episodio3/ep3_giorno30.rpy",
+        "game/episodio3/ep3_giorno31.rpy",
+        "game/episodio3/ep3_giorno32.rpy",
+        "game/episodio3/ep3_giorno33.rpy",
+        "game/episodio3/ep3_giorno34.rpy",
+        "game/episodio3/ep3_giorno35.rpy",
+        "game/percorsi/barbara_convocazioni.rpy",
+        "game/percorsi/jacob_incontri.rpy",
+        "docs/progresso-cg-giorno18.md",
+        "game/images/cg/ep2/d18_02_redazione_grigio.webp",
+        "game/images/cg/ep2/d18_04_saletta_grigio.webp",
+        "game/images/cg/ep2/d18_04_saletta_lavoro.webp",
+        "game/images/cg/ep2/d18_05_tavolo_grigio.webp",
+        "game/images/cg/ep2/d18_05_tavolo_lavoro.webp",
+        "game/images/cg/ep2/d18_05b_confessione_grigio.webp",
+        "game/images/cg/ep2/d18_05b_confessione_lavoro.webp",
+        "game/images/cg/ep2/d18_05c_raggiante_grigio.webp",
+        "game/images/cg/ep2/d18_05c_raggiante_lavoro.webp",
+        "game/images/cg/ep2/d18_05d_pane_grigio.webp",
+        "game/images/cg/ep2/d18_05d_pane_lavoro.webp",
+        "game/images/cg/ep2/d18_06b_bacio_guancia_grigio.webp",
+        "game/images/cg/ep2/d18_06b_bacio_guancia_lavoro.webp",
+        "game/images/cg/ep2/d18_06c_premio_grigio.webp",
+        "game/images/cg/ep2/d18_06c_premio_lavoro.webp",
+        "game/images/cg/ep2/d18_06_conto_grigio.webp",
+        "game/images/cg/ep2/d18_06_conto_lavoro.webp",
+        "game/images/cg/ep2/d18_07_musica_grigio.webp",
+        "game/images/cg/ep2/d18_07_musica_lavoro.webp",
+        "game/images/cg/ep2/d18_08_abbraccio_grigio.webp",
+        "game/images/cg/ep2/d18_08_abbraccio_lavoro.webp",
+        "game/images/cg/ep2/d18_08c_daniel_pp_grigio.webp",
+        "game/images/cg/ep2/d18_08c_daniel_pp_lavoro.webp",
+        "game/images/cg/ep2/d18_08d_sara_pp_grigio.webp",
+        "game/images/cg/ep2/d18_08d_sara_pp_lavoro.webp",
+        "game/images/cg/ep2/d18_09_mandibola_grigio.webp",
+        "game/images/cg/ep2/d18_09_mandibola_lavoro.webp",
+        "game/images/cg/ep2/d18_09b_si_ferma_grigio.webp",
+        "game/images/cg/ep2/d18_09b_si_ferma_lavoro.webp",
+        "game/images/cg/ep2/d18_09c_orecchio_grigio.webp",
+        "game/images/cg/ep2/d18_09c_orecchio_lavoro.webp",
+        "game/images/cg/ep2/d18_09d_mascella_grigio.webp",
+        "game/images/cg/ep2/d18_09d_mascella_lavoro.webp",
+        "game/images/cg/ep2/d18_09e_angolo_bocca_grigio.webp",
+        "game/images/cg/ep2/d18_09e_angolo_bocca_lavoro.webp",
+        "game/images/cg/ep2/d18_uscita_daniel_mano_schiena_grigio.webp",
+        "game/images/cg/ep2/d18_uscita_daniel_senza_contatto_grigio.webp",
+        "game/images/cg/ep2/d18_autobus_avvisa_josh_top.webp",
+        "game/images/cg/ep2/d18_autobus_avvisa_josh_grigio.webp",
+        "game/images/cg/ep2/d18_autobus_avvisa_josh_lavoro.webp",
+        "game/images/cg/ep2/d18_10_barbara_top.webp",
+        "game/images/cg/ep2/d18_10_barbara_grigio.webp",
+        "game/images/cg/ep2/d18_11_ritratti_top.webp",
+        "game/images/cg/ep2/d18_11_ritratti_grigio.webp",
+        "game/images/cg/ep2/d18_11_ritratti_glamour_top.webp",
+        "game/images/cg/ep2/d18_11_ritratti_glamour_grigio.webp",
+        "game/images/cg/ep2/d18_pianerottolo_messaggio_josh_top.webp",
+        "game/images/cg/ep2/d18_pianerottolo_messaggio_josh_grigio.webp",
+        "game/images/cg/ep2/d18_pianerottolo_messaggio_josh_lavoro.webp",
+        "game/images/cg/ep3/d33_j4_chiuso_cappotto.webp",
+        "game/images/cg/ep3/d34_e0_biglietti_maglionegonna.webp",
+        "game/images/cg/ep3/d35_r5_calice_azzurro_v2.webp"
+      ],
+      "depends_on": ["day-17", "day-18", "day-19", "day-20", "day-21", "day-22", "day-23", "day-24", "day-25", "day-26", "day-27", "day-29", "day-30", "day-31", "day-32", "day-33", "day-34", "day-35"],
+      "facts": [
+        {
+          "fact": "Le 49 varianti CG necessarie del giorno 18 seguono l'abito scelto: top nero, vestito grigio o camicetta crema con pantaloni. Le stampe del servizio fotografico del 17 mantengono gli abiti di quello shooting. I rami con pantaloni condividono le CG originali dell'uscita dal ristorante; il vestito grigio usa le due varianti con gonna.",
+          "condition": "giorno 18, secondo ep2_d18_top_nero ed ep2_d18_vestito_grigio",
+          "producer": "day-18",
+          "consumers": ["ep2_d18_avvisa_josh", "ep2_d18_redazione", "ep2_d18_pranzo_daniel", "ep2_d18_ragazzina", "ep2_d18_dopo_conto", "ep2_d18_ballo", "ep2_d18_barbara", "ep2_d18_howard"],
+          "source": "game/episodio2/ep2_giorno18.rpy; docs/progresso-cg-giorno18.md; game/images/cg/ep2/d18_*.webp (REV-18.3, CG approvate da Jody il 14/12/2026)"
+        },
+        {
+          "fact": "I video del premio e del ballo del giorno 18 sono bonus del top nero; con vestito grigio o abiti da lavoro il ballo procede a immagini.",
+          "condition": "giorno 18, secondo ep2_d18_top_nero",
+          "producer": "day-18",
+          "consumers": ["ep2_d18_ballo"],
+          "source": "game/episodio2/ep2_giorno18.rpy (REV-18.3, chiarimento di Jody del 14/12/2026)"
+        },
+        {
+          "fact": "La cena con Josh non dichiara due ore senza pensare ad altri dopo che Sara ha potuto leggere un messaggio.",
+          "condition": "giorno 20, cena romantica",
+          "producer": "day-20",
+          "consumers": [],
+          "source": "game/episodio2/ep2_giorno20.rpy (REV-20.1)"
+        },
+        {
+          "fact": "Il pensiero sul pranzo con Daniel compare solo se quel pranzo è avvenuto.",
+          "condition": "giorno 22, flag del pranzo con Daniel",
+          "producer": "day-22",
+          "consumers": [],
+          "source": "game/episodio2/ep2_giorno22.rpy (REV-22.1)"
+        },
+        {
+          "fact": "Sara ricorda di essere arrivata a otto ripetizioni, senza implicare una serie completa non eseguita.",
+          "condition": "giorno 23, ricordo della palestra",
+          "producer": "day-23",
+          "consumers": [],
+          "source": "game/episodio2/ep2_giorno23.rpy (REV-23.1)"
+        },
+        {
+          "fact": "L'oroscopo riusato non presuppone martedì mattina e Joanie non chiama ultimo un racconto mentre il menu resta aperto.",
+          "condition": "giorno 24 e riusi successivi",
+          "producer": "day-24",
+          "consumers": ["day-31"],
+          "source": "game/episodio2/ep2_giorno24.rpy (REV-24.1-24.2)"
+        },
+        {
+          "fact": "Il telefono da scrivania squilla senza il suono di vibrazione di uno smartphone.",
+          "condition": "giorno 25, chiamata al lavoro",
+          "producer": "day-25",
+          "consumers": [],
+          "source": "game/episodio2/ep2_giorno25.rpy (REV-25.1)"
+        },
+        {
+          "fact": "Le missioni 2 e 8 di Barbara non fissano un orario di pranzo quando vengono riusate in giorni diversi dal 19.",
+          "condition": "missione riusata dopo giorno 19",
+          "producer": "day-26",
+          "consumers": ["day-27", "day-29", "day-33"],
+          "source": "game/percorsi/barbara_convocazioni.rpy (REV-26.1)"
+        },
+        {
+          "fact": "Il bilancio di Daniel distingue la spalla appoggiata al jazz club dalla semplice presenza allo spettacolo.",
+          "condition": "giorno 27, secondo il flag ep2_d24_spalla",
+          "producer": "day-27",
+          "consumers": [],
+          "source": "game/episodio2/ep2_giorno27.rpy (REV-27.1)"
+        },
+        {
+          "fact": "La sessione in palestra viene contata prima del controllo della soglia e i progressi sono narrati nel giorno della sessione effettiva.",
+          "condition": "giorni 29, 31 e 33, quando la palestra è scelta",
+          "producer": "day-29",
+          "consumers": ["day-31", "day-33"],
+          "source": "game/episodio3/ep3_giorno29.rpy e ep3_giorno31.rpy e ep3_giorno33.rpy (REV-29.1-29.2)"
+        },
+        {
+          "fact": "Sara parla della visita a Howard senza attribuirle una durata fissa.",
+          "condition": "giorno 30, ricordo della visita",
+          "producer": "day-30",
+          "consumers": [],
+          "source": "game/episodio3/ep3_giorno30.rpy (REV-30.1)"
+        },
+        {
+          "fact": "Jacob non pronuncia la frase che il narratore dichiara taciuta; i messaggi serali di Darius e Jacob seguono la scommessa, la partita e la data delle scelte.",
+          "condition": "giorno 31, rami Jacob e Darius",
+          "producer": "day-31",
+          "consumers": ["phone-engine"],
+          "source": "game/episodio3/ep3_giorno31.rpy (REV-31.1-31.3)"
+        },
+        {
+          "fact": "La chiamata di Magnus avviene prima dell'eventuale convocazione di Barbara.",
+          "condition": "giorno 32, rami con convocazione",
+          "producer": "day-32",
+          "consumers": [],
+          "source": "game/episodio3/ep3_giorno32.rpy (REV-32.1)"
+        },
+        {
+          "fact": "Prima di uscire con Jacob Sara si cambia dall'abito da lavoro: vestito oliva per il primo incontro, maglione bordeaux e jeans per il secondo. Fuori dal locale il cappotto chiuso copre entrambi.",
+          "condition": "giorno 33, se jacob_incontri è 0 o 1",
+          "producer": "day-33",
+          "consumers": ["jacob_incontro_1", "jacob_incontro_2"],
+          "source": "game/episodio3/ep3_giorno33.rpy e game/percorsi/jacob_incontri.rpy (REV-33.1)"
+        },
+        {
+          "fact": "Al reading Sara indossa l'abito blu solo se lo ha acquistato il 31; altrimenti maglione crema e gonna scura. La sessione telefonica precede il sonno.",
+          "condition": "giorno 34, secondo ep3_d31_abito_blu",
+          "producer": "day-34",
+          "consumers": [],
+          "source": "game/episodio3/ep3_giorno34.rpy (REV-34.2-34.3)"
+        },
+        {
+          "fact": "Il tatuaggio a cerchio nero sul polso di Greene appare anche nella CG del calice con abito azzurro.",
+          "condition": "giorno 35, abito_gala azzurro",
+          "producer": "day-35",
+          "consumers": ["inchiesta The Circle"],
+          "source": "game/episodio3/ep3_giorno35.rpy e game/images/cg/ep3/d35_r5_calice_azzurro_v2.webp (REV-35.1)"
+        }
+      ],
+      "review": "Revisione incrementale 17-35 del 14/12/2026; modifiche applicate ma controlli finali ancora da concordare. La continuità visiva degli abiti del 18 resta aperta."
+    },
+    {
+      "id": "day-36",
+      "files": [
+        "game/episodio3/ep3_giorno36.rpy",
+        "game/episodio3/ep3_giorno29.rpy",
+        "game/percorsi/inchiesta_caselle.rpy",
+        "game/percorsi/palestra_sessioni.rpy",
+        "game/core/telefono_casa.rpy",
+        "game/core/debug.rpy",
+        "game/test/test_giorno36.rpy",
+        "docs/narrative/giorno36-scheda-2026-12-14.md",
+        "docs/nsfw/brief/d36_spinning.md",
+        "game/percorsi/barbara_convocazioni.rpy",
+        "game/core/telefono_temporizzato.rpy",
+        "game/percorsi/argomenti_amica.rpy",
+        "tools/telefono/amica.txt"
+      ],
+      "depends_on": [
+        "day-2",
+        "day-17",
+        "day-19",
+        "day-25",
+        "day-32",
+        "day-33",
+        "day-34",
+        "day-35",
+        "inquiry-grid",
+        "howard-housework"
+      ],
+      "facts": [
+        {
+          "fact": "Il segretario del circolo legge il registro degli ospiti: Larssen firmava a ogni cena primaverile all'Hotel Gaston, sempre «and guest» senza nome. Nessun nome della ragazza, nessuna accusa. «last night» (il ricevimento nella villa) solo se la scena avviene il 36.",
+          "condition": "inchiesta attiva, dal 36, dopo inchiesta_registro_ospiti; flag inchiesta_segretario_magnus; riga sulla spilla solo con ep3_d35_spilla_domanda",
+          "producer": "day-36",
+          "consumers": [
+            "day-37",
+            "inchiesta The Circle"
+          ],
+          "source": "game/percorsi/inchiesta_caselle.rpy (inchiesta_segretario)"
+        },
+        {
+          "fact": "Infruttuosa: Nadia aveva un biglietto di andata e ritorno in corriera per il venerdì dopo, pagato in contanti; era una visita alla sorella (la torta, il posto col tavolino).",
+          "condition": "inchiesta attiva, dal 36, a qualunque casella; flag inchiesta_viaggio_nadia",
+          "producer": "day-36",
+          "consumers": [
+            "inchiesta The Circle"
+          ],
+          "source": "game/percorsi/inchiesta_caselle.rpy (inchiesta_viaggio)"
+        },
+        {
+          "fact": "Fumo in faccia, un solo step al giorno letto all'arrivo sul terrazzino: recupero dello step 1 di Roberta (bimbo 0, Corruption > 50, senza finestra per firmare) oppure step 2 di Jessica (bimbo 1, Corruption > 55). ep3_d36_fumo vale 1 o 2. Contatore delle pause +1 solo uscendo.",
+          "condition": "uscire sul terrazzino; soglie sulla Corruption prima della sigaretta segreta",
+          "producer": "day-36",
+          "consumers": [
+            "day-37",
+            "day-38",
+            "ramo Bimbo"
+          ],
+          "source": "game/episodio3/ep3_giorno36.rpy (ep3_d36_terrazzino, ep3_d36_fumo_roberta, ep3_d36_fumo_jessica)"
+        },
+        {
+          "fact": "Il pranzo è con Joanie al caffè di fronte alla redazione se al 35 Sara ha ballato con Daniel o l'ha baciato; altrimenti con Jessica in cucina. Joanie sa del primo bacio solo con ep3_d32_joanie_bacio; dice che stasera va in palestra. Nessun punto.",
+          "condition": "ep3_d35_ballo == daniel o ep3_d35_bacio_daniel; varianti su ep3_d35_stato_daniel, ep3_d32_joanie_ancora, abito_gala, ep3_d35_sfotto",
+          "producer": "day-36",
+          "consumers": [
+            "day-38"
+          ],
+          "source": "game/episodio3/ep3_giorno36.rpy (ep3_d36_joanie, ep3_d36_jessica)"
+        },
+        {
+          "fact": "Palestra: nuova bilancia con scontrino «Metabolic age: 24», mai il peso (palestra_bilancia_volte). Livello 4 con Simon = stacco rumeno (simon_allenamento_livello 4). Quarto generico: cardio, dal 36.",
+          "condition": "sempre la bilancia; livello 4 dopo la panca; cardio quando palestra_generici_svolti % 4 == 3",
+          "producer": "day-36",
+          "consumers": [
+            "day-38"
+          ],
+          "source": "game/percorsi/palestra_sessioni.rpy (palestra_bilancia, palestra_stacco, palestra_allenamento_generico)"
+        },
+        {
+          "fact": "Terzo episodio Joanie–Simon nello studio di spinning alle 19:15; nessuno vede Sara. Scelta speciale (guardati il 17 e il 25, Corruption > 70): Simon +2, Joanie +2, Corruption +5, segnaposto NSFW d36_spinning.",
+          "condition": "per tutte; ep3_d36_ha_guardato_joanie_simon restando; ep3_d36_joanie_simon_speciale",
+          "producer": "day-36",
+          "consumers": [
+            "phone-amica",
+            "phone-simon"
+          ],
+          "source": "game/episodio3/ep3_giorno36.rpy (ep3_d36_spinning, ep3_d36_speciale)"
+        },
+        {
+          "fact": "Josh cucina il risotto (chat delle 13:05 uguale per tutti); se Sara ha guardato tardi, è pronto da venti minuti. Dopo il 3° sfottò Josh è gentile e silenzioso, nessuna Suspicion. Romanzo: Confidence +1, ep3_d36_romanzo.",
+          "condition": "ep3_d36_sera josh o romanzo; d36_sfotto == 3",
+          "producer": "day-36",
+          "consumers": [
+            "phone-engine"
+          ],
+          "source": "game/episodio3/ep3_giorno36.rpy (ep3_d36_colazione, ep3_d36_cena), game/core/telefono_casa.rpy (36)"
+        },
+        {
+          "fact": "Howard: faccenda dopo il lavoro col modulo ordinario, prima della palestra; il 37 avanza alla successiva. Daniel non scrive il 36.",
+          "condition": "howard_faccende_dopo_lavoro(True, True, False)",
+          "producer": "day-36",
+          "consumers": [
+            "day-37",
+            "howard-housework"
+          ],
+          "source": "game/episodio3/ep3_giorno36.rpy (ep3_d36)"
+        },
+        {
+          "fact": "Revisione del 36: niente missioni 17/19 il 36 (pranzo al caffè); il viaggio di Nadia solo dopo l'appartamento; il segretario solo di lunedì; le piste del 32 il 33 e il 36 con camicetta chiara e pantaloni grigi (_grigio); Daniel non scrive il 36 (ENTRATE {36: 0.0}); amica_t10 («Twice») chiude dopo lo spinning.",
+          "condition": "BARBARA_GIORNI_FUORI, inchiesta_appartamento, (giorno - 1) % 7 == 0, giorno in (33, 36), ep3_d36_visto_joanie_simon",
+          "producer": "day-36",
+          "consumers": [
+            "day-37",
+            "inquiry-grid",
+            "phone-amica",
+            "phone-daniel"
+          ],
+          "source": "game/percorsi/barbara_convocazioni.rpy, game/percorsi/inchiesta_caselle.rpy, game/core/telefono_temporizzato.rpy, tools/telefono/amica.txt, game/test/test_giorno36.rpy (revisione)"
+        }
+      ],
+      "review": "mapped 14/12/2026; revisione di coerenza di fine giornata (§11) fatta il 14/12 da una sessione nuova (Claude): N-D36-1…6 e T-D36-1…2 sistemate con l'approvazione di Jody; dubbi aperti in revisione-narrativa.md"
     }
   ]
 }

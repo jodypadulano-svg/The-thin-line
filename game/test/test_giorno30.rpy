@@ -109,6 +109,8 @@ testsuite giorno30:
         assert eval howard_ultima_faccenda_giorno == (30 if ramo == "nuova_crocerossina" else 0)
         assert eval sara_cameriera == (ramo == "nuova_crocerossina")
         assert eval ep2_d31_appuntamento == ("amica" if ramo in ("rifiuto", "invito") else None)
+        ## T-069: l'invito e la risposta hanno l'ora della scena.
+        assert eval ramo not in ("rifiuto", "invito") or [m[3] for m in chat_log["amica"] if len(m) >= 5 and m[4] == 30] == [D30_ORA_INVITO, D30_ORA_INVITO + 2]
         assert eval sara_corruption - _d30_corr == {"contratto": 10, "albergo_album": 1}.get(ramo, 0)
         assert eval fascia_corrente == FASCE.index("notte")
 

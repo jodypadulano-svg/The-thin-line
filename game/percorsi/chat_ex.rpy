@@ -11,7 +11,8 @@ init python:
     discorso("ex_a1", "ex", CONOSCENTI)
     discorso("ex_a2", "ex", CONOSCENTI)
     discorso("ex_a3", "ex", CONOSCENTI)
-    discorso("ex_a4", "ex", CONOSCENTI)
+    ## N-260: A4 («You never said», «come see it») solo se Sara non è mai stata nel club.
+    discorso("ex_a4", "ex", CONOSCENTI, se="not fatto('ep2_d19_club_visto') and not fatto('jacob_incontro_1')")
     discorso("ex_a5", "ex", CONOSCENTI)
     discorso("ex_a6", "ex", CONOSCENTI)
     discorso("ex_a7", "ex", CONOSCENTI)
@@ -207,7 +208,8 @@ label chat_ex_a2_entrata:
     label tel_chat_ex_a2_entrata_1:
     if telefono_minuti_blocco("tel_chat_ex_a2_entrata_1", "ricevi", 1):
         return
-    $ msg("ex", "remember the time we got locked out of the hostel in the rain")
+    ## N-261: l'apertura porta al viaggio verso la costa, di cui parla la prima parte.
+    $ msg("ex", "remember the coast. seven hours for a two hour drive")
     label tel_chat_ex_a2_entrata_2:
     if telefono_minuti_blocco("tel_chat_ex_a2_entrata_2", "invia", 1):
         return

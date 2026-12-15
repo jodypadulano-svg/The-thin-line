@@ -202,7 +202,8 @@ label chat_amico_a2_1:
             label tel_chat_amico_a2_1_6:
             if telefono_minuti_blocco("tel_chat_amico_a2_1_6", "ricevi", 1):
                 return
-            $ msg("amico", "Please do. I've been doing it alone for fifteen years")
+            ## N-264: Josh ha 27 anni, il ballo è di una decina d'anni fa.
+            $ msg("amico", "Please do. I've been doing it alone for ten years")
         "Back to messages." if telefono_minuti_attivo():
             $ telefono_minuti_riprese[chat_aperta] = "tel_chat_amico_a2_1_2"
             return

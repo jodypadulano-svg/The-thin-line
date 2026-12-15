@@ -143,7 +143,7 @@ init python:
                 ## Giorno 22
                 "A little more neckline tomorrow.", "«I'll look into it.»", "Stick to the facts.", "Comfort him.",
                 ## Giorno 24
-                "Give him the fifty pages.", "Offer to help Howard.", "Text Joanie: «Cover for me tonight?»",
+                "Give him the pages.", "Offer to help Howard.", "Text Joanie: «Cover for me tonight?»",
                 "Let herself remember them.", "Don't. Don't make it a thing.", "«One more…»", "«I was at Joanie's.»",
                 "«Deal. I'll come more often.»", "Sit on his knee.",
                 "Rest her head on his shoulder.", "Stay in the spell and play along.", "Admit it.",
@@ -216,7 +216,7 @@ init python:
                 ## Giorno 22
                 "Dress as usual tomorrow.", "«I don't think I'm the right person.»", "Get annoyed at how weak he is.",
                 ## Giorno 24
-                "Give him the fifty pages.", "Leave Joanie out of it.", "Let herself remember them.",
+                "Give him the pages.", "Leave Joanie out of it.", "Let herself remember them.",
                 "Give him the point, and laugh it off.", "«I should get back.»", "«I was at Joanie's.»",
                 "«Deal. I'll come more often.»", "Sit on his knee.",
                 "Rest her head on his shoulder.", "Stay in the spell and play along.", "Admit it.",
@@ -641,6 +641,85 @@ label debug_d35:
             $ interest_hugo = 0
     call expression "ep3_d35"
     $ renpy.notify("DEBUG: fine del giorno 35")
+    return
+
+
+## Dalla console: jump debug_d36
+## Giorno 36 da solo: inchiesta, fumo in faccia, fatti del 35 con Daniel, livello di Simon, terzo episodio.
+label debug_d36:
+    $ debug_azzera_stato()
+    python:
+        episodio = 3
+        giorno = 35
+        for _k, _v in (("amica", 25), ("daniel", 45), ("howard", 55), ("simon", 35), ("editore", 30)):
+            percorso(_k).incontrato = True
+            percorso(_k).interest = _v
+            if _k not in rubrica:
+                rubrica.append(_k)
+        palestra_sessioni = 13
+        palestra_ultimo_giorno = 33
+        segna("simon_coppia_fatto")
+        abito_gala = "nero"
+    menu:
+        "Day 36 — The investigation?"
+        "Active, ready for the club secretary":
+            python:
+                for _f in ("ep2_d22_inchiesta_accettata", "ep2_d22_targa", "ep2_d23_nadia_luogo_ritrovamento",
+                           "inchiesta_altra_vittima", "inchiesta_vecchio_caso", "inchiesta_dawn_cliente",
+                           "inchiesta_hotel_gaston", "inchiesta_albergo_dettaglio", "inchiesta_enoteca_fermata",
+                           "inchiesta_ricevimento_foto", "inchiesta_registro_ospiti"):
+                    segna(_f)
+        "Not active":
+            pass
+    menu:
+        "Day 36 — The terrace?"
+        "Corruption 52, no smoke yet (Roberta catches up)":
+            $ sara_corruption = 52
+        "Corruption 60, Roberta on the 33rd (Jessica, step 2)":
+            python:
+                sara_corruption = 60
+                bimbo = 1
+                segna("ep3_d33_fumo")
+        "Corruption 20 (no smoke)":
+            $ sara_corruption = 20
+    menu:
+        "Day 36 — The 35th with Daniel?"
+        "Nothing (lunch with Jessica)":
+            pass
+        "Danced with Daniel, no kiss":
+            $ segna("ep3_d35_ballo", "daniel")
+        "First kiss in the garden, two digs at [nome_compagno]":
+            python:
+                segna("ep3_d35_stato_daniel", "B")
+                segna("ep3_d35_bacio_daniel")
+                segna("bacio_daniel")
+                segna("ep3_d35_sfotto", 2)
+        "Second kiss (told Joanie on the 32nd), three digs":
+            python:
+                segna("ep3_d35_stato_daniel", "C")
+                segna("ep3_d31_bacio_daniel")
+                segna("ep3_d32_joanie_bacio")
+                segna("ep3_d32_joanie_ancora", "si")
+                segna("ep3_d35_bacio_daniel")
+                segna("bacio_daniel")
+                segna("ep3_d35_sfotto", 3)
+    menu:
+        "Day 36 — Simon?"
+        "Bench done on the 33rd (level 4)":
+            $ simon_allenamento_livello = 3
+        "Squat done (level 3, the bench)":
+            $ simon_allenamento_livello = 2
+    menu:
+        "Day 36 — Joanie and Simon?"
+        "Watched on the 17th and 25th, Corruption 75 (special choice)":
+            python:
+                segna("ep2_d17_ha_guardato_joanie_simon")
+                segna("ep2_d25_ha_guardato_joanie_simon")
+                sara_corruption = max(sara_corruption, 75)
+        "Walked away both times":
+            pass
+    call expression "ep3_d36"
+    $ renpy.notify("DEBUG: fine del giorno 36")
     return
 
 

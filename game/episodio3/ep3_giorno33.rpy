@@ -208,6 +208,7 @@ label ep3_d33_barbara:
             $ corruption(10, "Sara signed Barbara's special internship contract.")
             $ interest("capa", 10, "Sara signed Barbara's special internship contract.")
             $ sara_stagista = True
+            $ tappa("capa", 2)
             $ segna("ep3_d33_contratto_firmato")
             ba "There. And nobody pushed."
         "«I only wanted to know it was still there.»":
@@ -229,7 +230,7 @@ label ep3_d33_joanie:
     n "Joanie's at a table outside, with two lemonades and the face she has when she's been saving something up."
     ch "I've got an admirer. Second floor, seventy if he's a day. He's started being on the stairs."
     s "Being on them?"
-    ch "I come home, he's polishing the banister. I go out, he's polishing the banister. It's the shiniest banister in Europe."
+    ch "I come home, he's polishing the banister. I go out, he's polishing the banister. It's the shiniest banister in the world."
     ch "Yesterday he told me I had the ankles of a dancer. I had wellies on."
     n "Sara laughs. Then she stops, because she's thought of a green door."
     menu:
@@ -272,7 +273,9 @@ label ep3_d33_palestra:
     $ musica("palestra")
     call palestra_nuova_iscritta
 
-    $ palestra_allinea()
+    $ palestra_sessione()
+    if palestra_progressi_pronti():
+        call ep2_d25_progressi
     $ _coppia_attiva = fatto("simon_coppia_fatto") and not percorso("simon").chiuso
     if palestra_coppia_pronta():
         call palestra_invito_coppia
@@ -289,7 +292,6 @@ label ep3_d33_palestra:
         call palestra_panca
     else:
         call palestra_allenamento_generico
-    $ palestra_sessione()
     $ ambiente(None)
     return
 
@@ -320,11 +322,14 @@ label ep3_d33_josh_esce:
     $ segna("ep3_d33_joanie_josh")
     if "ex" in contatti() and jacob_incontri < 3:
         $ suono("telefono_vibra")
+        ## T-072: i messaggi di Jacob hanno l'ora della scena; la risposta di Sara qualche minuto dopo.
+        $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D33_ORA_JACOB)
         $ chat_aperta = "ex"
         show screen telefono_chat("ex")
         $ msg("ex", "Friday's my best night of the week.", premia_avvio=False)
         $ msg("ex", "I've just shut it. Come and see what that looks like.", premia_avvio=False)
         if jacob_incontri == 2:
+            $ telefono_minuti_ora = giorno * 1440 + D33_ORA_JACOB + 1
             $ msg("ex", "Bring a coat. I want to show you something, and it isn't here.", premia_avvio=False)
         hide screen telefono_chat
         $ chat_aperta = None
@@ -336,7 +341,9 @@ label ep3_d33_josh_esce:
             "Write.":
                 $ chat_aperta = "ex"
                 show screen telefono_chat("ex")
+                $ telefono_minuti_ora = giorno * 1440 + D33_ORA_JACOB + 3
                 $ msg("sara", "Open it again. I'm working.", premia_avvio=False)
+                $ telefono_minuti_ora = giorno * 1440 + D33_ORA_JACOB + 4
                 $ msg("ex", "Now I'm jealous of a book.", premia_avvio=False)
                 hide screen telefono_chat
                 $ chat_aperta = None
@@ -361,7 +368,11 @@ label ep3_d33_romanzo:
 label ep3_d33_jacob:
     $ segna("ep3_d33_uscita_jacob")
     $ corruption(1, "Sara went out on Friday and kept it to herself.")
-    $ segreto("ep3_d33_uscita", "Friday the 33rd: out with Jacob while {} was with Joanie.".format(nome_compagno), sospetto=0)
+    $ segreto("ep3_d33_uscita", "Friday: out with Jacob while {} was with Joanie.".format(nome_compagno), sospetto=0)
+    if jacob_incontri == 0:
+        n "Sara changes out of her work clothes and puts on the olive wrap dress before she goes. She takes her coat from the hook by the door."
+    elif jacob_incontri == 1:
+        n "Sara changes out of her work clothes and into a burgundy jumper and dark jeans. She takes her coat from the hook by the door."
     if jacob_incontri == 0:
         call jacob_incontro_1 from ep3_d33_jacob_1
         if _return:
@@ -409,6 +420,8 @@ label ep3_d33_notte:
         n "Her phone lights up on the bedside table."
         $ segna("paul_abilitato")
         $ suono("telefono_vibra")
+        ## T-072: il messaggio di Joanie arriva poco prima della sessione.
+        $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + (D33_ORA_JOANIE_TARDI if fatto("ep3_d33_uscita_jacob") else D33_ORA_JOANIE))
         $ chat_aperta = "amica"
         show screen telefono_chat("amica")
         $ msg("amica", "All sorted. I did it. Don't ask x", premia_avvio=False)

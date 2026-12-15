@@ -61,7 +61,8 @@ label ep2_d25_colazione:
         n "[nome_compagno] is quieter than usual. He still makes her coffee. He still puts the mug by her hand, handle turned her way."
         c "Mark says the dwarf can come back next week. If I bring better biscuits."
     elif fatto("ep2_d24_romanzo"):
-        c "Will you read me the first page tonight? The one you liked?"
+        ## N-223: la prima pagina Josh l'ha già sentita il 24 sera; ora chiede la seconda.
+        c "Will you read me the second one tonight? I've been thinking about the first all the way to the kettle."
         s "If you're very quiet."
         c "I'm always very quiet."
     else:
@@ -134,7 +135,6 @@ label ep2_d25_telefonata_hugo:
     $ vai("redazione", "The newsroom — Thursday, 3 p.m.")
     $ musica("redazione")
     $ ambiente("redazione")
-    $ suono("telefono_vibra")
     $ barbara_cg_turno("Sara at her desk with the newsroom phone to her ear, surprised, pencil stopped over the proofs", "images/cg/ep2/d25_d1_telefonata.webp")
     n "The desk phone rings. Nobody rings the desk phone except people who want to complain about the crossword."
     s "Newsroom, Sara Collins."
@@ -217,6 +217,8 @@ label ep2_d25_dopo_hugo:
     if fatto("simon_palestra_frequente") and "simon" in contatti():
         $ chat_aperta = "simon"
         show screen telefono_chat("simon")
+        ## T-067: il messaggio sui gradini della banca ha l'ora della scena.
+        $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D25_ORA_SIMON)
         $ msg("simon", "Thursday. You promised three a week.", premia_avvio=False)
         hide screen telefono_chat
         $ chat_aperta = None
@@ -301,7 +303,8 @@ label ep2_d25_coppia:
         "Another time.":
             $ simon_rifiuti_coppia += 1
             s "Another time. Tonight I just want to go home in one piece."
-            si "Offer stands. I don't make it twice a year."
+            ## N-241: Simon rinnova l'invito alle visite seguenti (modulo ricorrente).
+            si "Offer stands. I'll ask again."
             $ via_cg()
     return
 

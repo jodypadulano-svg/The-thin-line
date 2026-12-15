@@ -841,6 +841,111 @@
       "id": "REV-168",
       "path": "game/episodio2/ep2_giorno15.rpy",
       "forbid": "ch \"I notice everything. Very little of it goes in the group chat.\""
+    },
+    {
+      "id": "REV-169",
+      "path": "game/percorsi/chat_howard.rpy",
+      "forbid": "$ msg(\"howard\", \"Under the stairs, can you believe it. Right under our feet all that time.\")"
+    },
+    {
+      "id": "REV-170",
+      "path": "game/episodio2/ep2_giorno17.rpy",
+      "forbid": "$ cg(\"Sara checks her phone outside the gym\", \"images/cg/ep2/d17_palestra_telefono_libero.webp\")"
+    },
+    {
+      "id": "REV-171",
+      "path": "game/episodio2/ep2_giorno17_barbara.rpy",
+      "forbid": "\"I don't know I may have to think about it\" (acceleratore=True):"
+    },
+    {
+      "id": "REV-172",
+      "path": "game/episodio2/ep2_giorno17_barbara.rpy",
+      "forbid": "s \"I don't know I may have to think about it\""
+    },
+    {
+      "id": "REV-173",
+      "path": "game/episodio2/ep2_giorno18.rpy",
+      "forbid": "n \"The black top is still over the back of the chair, where she left it last night.\""
+    },
+    {
+      "id": "REV-174",
+      "path": "game/episodio2/ep2_giorno18.rpy",
+      "forbid": "n \"She leaves the black top where it is, over the back of the chair, and puts on what she wears every Thursday.\""
+    },
+    {
+      "id": "REV-175",
+      "path": "game/episodio2/ep2_giorno18.rpy",
+      "forbid": "n \"He listens the way nobody listens. Fork down, eyes on her face, nodding at the right places. He never once looks at a phone. He doesn't seem to own one he cares about.\""
+    },
+    {
+      "id": "REV-176",
+      "path": "game/episodio2/ep2_giorno19.rpy",
+      "forbid": "s \"That's what I said. You told me I'd missed the point.\""
+    },
+    {
+      "id": "REV-177",
+      "path": "game/episodio2/ep2_giorno20.rpy",
+      "forbid": "c \"Wow. Okay. Is it bad luck to say you look like an author?\""
+    },
+    {
+      "id": "REV-178",
+      "path": "game/episodio2/ep2_giorno20.rpy",
+      "forbid": "\"Listen to him, smiling.\":\n            $ cg(\"Josh on his feet in a badly ironed shirt"
+    },
+    {
+      "id": "REV-179",
+      "path": "game/episodio2/ep2_giorno21.rpy",
+      "forbid": "Your text said «HE DIDN'T SAY YES» in capitals"
+    },
+    {
+      "id": "REV-180",
+      "path": "game/episodio2/ep2_giorno21.rpy",
+      "forbid": "ch \"You sent me a photo at eleven last night and said «I love him» and then «don't answer this».\""
+    },
+    {
+      "id": "REV-181",
+      "path": "game/episodio2/ep2_giorno22.rpy",
+      "forbid": "The quarterly. I did it last night, after the convention."
+    },
+    {
+      "id": "REV-182",
+      "path": "game/episodio2/ep2_giorno24.rpy",
+      "forbid": "With his fingerprints on the last one."
+    },
+    {
+      "id": "REV-183",
+      "path": "game/episodio2/ep2_giorno19.rpy",
+      "forbid": "s \"He asked me to dance, Jo. In the middle of lunch. And I—\""
+    },
+    {
+      "id": "REV-184",
+      "path": "game/percorsi/argomenti_amica.rpy",
+      "forbid": "$ msg(\"amica\", \"have you opened it\")"
+    },
+    {
+      "id": "REV-185",
+      "path": "game/episodio2/ep2_giorno17_barbara.rpy",
+      "forbid": "The photographer lowers the camera. Sara gathers her clothes."
+    },
+    {
+      "id": "REV-186",
+      "path": "game/episodio2/ep2_giorno17_barbara.rpy",
+      "forbid": "$ vc_a(17); vc_video(\"images/video/ep2/d17_barbara_firma_01_penna.webm\""
+    },
+    {
+      "id": "REV-187",
+      "path": "game/episodio2/ep2_giorno18.rpy",
+      "forbid": "$ cg(\"Sara steals a piece of bread from Daniel's plate and bites it, looking straight at him; Daniel laughing openly\", \"images/cg/ep2/d18_05d_pane.webp\")"
+    },
+    {
+      "id": "REV-188",
+      "path": "game/episodio2/ep2_giorno18.rpy",
+      "forbid": "$ cg(\"Standing by the door of the private room, Sara rises on her toes to kiss Daniel's cheek; he has just put his wallet away\", \"images/cg/ep2/d18_06b_bacio_guancia.webp\")"
+    },
+    {
+      "id": "REV-189",
+      "path": "game/episodio2/ep2_giorno18.rpy",
+      "forbid": "$ cg(\"Daniel holds Sara by the nape of her neck, a breath from her mouth, her eyes in his\", \"images/cg/ep2/d18_06c_premio.webp\")"
     }
   ]
 }

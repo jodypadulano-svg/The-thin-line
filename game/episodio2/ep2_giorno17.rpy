@@ -9,7 +9,10 @@ label ep2_d17:
     $ fascia_corrente = FASCE.index("sera")
     call ep2_d17_rientro
     call ep2_d17_palestra
-    $ cg("Sara checks her phone outside the gym", "images/cg/ep2/d17_palestra_telefono_libero.webp")
+    ## N-207: la sessione delle 22 è a casa, dopo il rientro dalla palestra.
+    $ vai("casa", "Home — Wednesday, 10 p.m.")
+    $ cg("Sara checks her phone at the writing table", "images/cg/ep2/d15_05_daniel.webp")
+    n "At home Sara showers, eats something standing at the counter and takes her phone to the writing table."
     call telefono_minuti_sessione(22 * 60, 23 * 60)
     $ via_cg()
     $ musica(None)
@@ -187,6 +190,8 @@ label ep2_d17_rientro:
 
     if fatto("ep2_d14_maglione_ordinato"):
         if fatto("ep2_pacco_joanie_da_howard"):
+            n "The delivery notice says the courier left Joanie's parcel with Howard. Sara takes out her phone before going next door."
+            call telefono_minuti_sessione(18 * 60 + 5, 18 * 60 + 30, "Go and get the parcel")
             call ep2_d17_ritiro_howard
         call ep2_d17_pacco
 
@@ -199,11 +204,18 @@ label ep2_d17_rientro:
     return
 
 label ep2_d17_ritiro_howard:
-    $ cg("Sara checks the delivery notice and knocks at Howard's door", "images/cg/ep2/d17_ritiro_pacco_porta_howard.webp")
-    n "The delivery notice says the courier left the parcel with Howard. Sara knocks at his door."
-    $ cg("Howard answers Sara's knock", "images/cg/ep1/d9_04_howard_porta.webp")
-    ho "Ah. I put it on the table. Hang on."
-    n "He comes back holding the parcel flat on both palms."
+    if fatto("howard_pacco_porta"):
+        n "Howard has left the parcel by Sara's door, as she asked. She picks it up and knocks to thank him."
+        $ cg("Howard answers Sara's knock", "images/cg/ep1/d9_04_howard_porta.webp")
+        ho "There you are. Safe and sound."
+    else:
+        $ cg("Sara checks the delivery notice and knocks at Howard's door", "images/cg/ep2/d17_ritiro_pacco_porta_howard.webp")
+        n "Sara knocks at Howard's door."
+        $ cg("Howard answers Sara's knock", "images/cg/ep1/d9_04_howard_porta.webp")
+        ho "Ah. I put it on the table. Hang on."
+        n "He comes back holding the parcel flat on both palms."
+        if fatto("howard_pacco_tea"):
+            n "A kettle whistles behind him. Sara has just enough time to thank him before she has to leave."
     ho "It weighed so little I thought they'd given me the envelope by mistake."
     s "I think that might be the idea."
     n "Howard looks down at the parcel again. Sara takes it before she has to think of what to say next."
@@ -218,6 +230,8 @@ label ep2_d17_pacco:
     n "Sara opens the parcel on the kitchen table, expecting white knit and two ridiculous spirals. The first thing she pulls out is a sheer black sleeve."
     n "She frees the mesh from a rough edge of cardboard and lifts the top by its wavy collar. Two large, opaque black circles are joined by a thin strip of fabric."
     $ segna("ep2_d17_top_ricevuto")
+    ## T-060: la chat del pacco ha l'ora del rientro.
+    $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D17_ORA_PACCO)
     $ chat_aperta = "amica"
     show screen telefono_chat("amica")
     $ msg("sara", "Joanie. Where are my spirals?", premia_avvio=False)

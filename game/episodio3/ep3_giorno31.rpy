@@ -136,7 +136,8 @@ label ep3_d31_darius:
         $ barbara_cg_turno("Darius leaning across the café table with his elbows on the pages, serious for once, tapping one paragraph with his pencil; Sara listening with her sandwich forgotten", "images/cg/ep3/d31_b2_lettura.webp")
         dr "Can I tell you what I think she's doing? Your woman behind the door."
         s "Go on."
-        dr "Everyone's going to read it as the husband against the other man. Loyalty against wanting. That's the obvious bit."
+        ## N-233: nel romanzo c'è il fidanzato (giorno 15, N-231).
+        dr "Everyone's going to read it as the fiancé against the other man. Loyalty against wanting. That's the obvious bit."
         dr "I don't think it's that. She's not choosing between two men."
         dr "She's choosing between two women. And one of them is her."
         n "Sara puts the pages down. Somebody at the counter drops a spoon, and it sounds very far away."
@@ -182,7 +183,9 @@ label ep3_d31_palestra:
     $ musica("palestra")
     call palestra_borraccia
 
-    $ palestra_allinea()
+    $ palestra_sessione()
+    if palestra_progressi_pronti():
+        call ep2_d25_progressi
     $ _coppia_attiva = fatto("simon_coppia_fatto") and not percorso("simon").chiuso
     if palestra_coppia_pronta():
         call palestra_invito_coppia
@@ -198,7 +201,6 @@ label ep3_d31_palestra:
     else:
         call palestra_allenamento_generico
 
-    $ palestra_sessione()
     $ ambiente(None)
     return
 
@@ -304,9 +306,12 @@ label ep3_d31_uscita:
             "Text Joanie: «Cover for me tonight?»":
                 $ ep3_d31_coperta = True
                 $ segna("ep3_d31_joanie_copre")
+                ## T-070: la copertura ha l'ora della scena, la risposta un minuto dopo.
+                $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D31_ORA_COPERTA)
                 $ chat_aperta = "amica"
                 show screen telefono_chat("amica")
                 $ msg("sara", "Cover for me tonight?", premia_avvio=False)
+                $ telefono_minuti_ora = giorno * 1440 + D31_ORA_COPERTA + 1
                 if fatto("ep2_d24_joanie_copre"):
                     $ msg("amica", "AGAIN?? Yes. Obviously. You're here. We're eating crisps. TELL ME EVERYTHING", premia_avvio=False)
                 else:
@@ -365,11 +370,18 @@ label ep3_d31_howard_vede:
     n "Howard's door is open a hand's width. Then two."
     if valore_interest("howard") >= 5:
         $ segna("ep3_d31_howard_tace")
-        ho "Another lovely Wednesday."
+        ## N-234: «Another» e «again» solo se Howard l'ha vista uscire anche il 24.
+        if fatto("ep2_d24_howard_tace") or fatto("ep2_d24_howard_dice"):
+            ho "Another lovely Wednesday."
+        else:
+            ho "A lovely Wednesday for it."
         n "He says it to her shoes. Then he closes the door very softly, as if they had a little secret between them now and he'd decided to keep it."
     else:
         $ segna("ep3_d31_howard_dice")
-        ho "Out again? On a Wednesday?"
+        if fatto("ep2_d24_howard_tace") or fatto("ep2_d24_howard_dice"):
+            ho "Out again? On a Wednesday?"
+        else:
+            ho "Out? On a Wednesday?"
         s "Just out."
         n "He nods for a long time after she's gone down the stairs."
     $ via_cg()
@@ -396,7 +408,10 @@ label ep3_d31_notte:
     if fatto("ep3_d31_tardi"):
         $ cg("Josh alone on the sofa in the dark, turning towards the front door", "images/cg/ep3/d31_tardi_josh.webp")
         n "The light's on. [nome_compagno] is on the sofa with the television muted, and he turns before she's closed the door."
-        c "Hey. Again I got back and you weren't here."
+        if fatto("ep2_d24_tardi"):
+            c "Hey. Again I got back and you weren't here."
+        else:
+            c "Hey. I got back and you weren't here."
         $ suspicion(2, "Sara came home after him.")
     else:
         $ cg("Sara on the sofa in comfortable clothes, hair down, as Josh comes in with the backpack; her shoes hidden under the sofa", "images/cg/ep2/d24_h3_in_tempo.webp")
@@ -408,10 +423,16 @@ label ep3_d31_notte:
 
     if fatto("ep3_d31_mark_parla"):
         $ suspicion(2, "Mark mentioned seeing Sara out.")
-        c "Mark went out for more beer and said he saw you. In town. Again."
+        if fatto("ep2_d24_mark_parla"):
+            c "Mark went out for more beer and said he saw you. In town. Again."
+        else:
+            c "Mark went out for more beer and said he saw you. In town."
     if fatto("ep3_d31_howard_dice"):
         $ suspicion(3, "Howard mentioned that Sara went out.")
-        c "And Howard was on the landing. Said you went out on Wednesday again. All dressed up."
+        if fatto("ep2_d24_howard_dice"):
+            c "And Howard was on the landing. Said you went out on Wednesday again. All dressed up."
+        else:
+            c "And Howard was on the landing. Said you went out. All dressed up."
 
     if ep2_d31_appuntamento == "amico":
         call ep3_d31_darius_alibi
@@ -420,15 +441,25 @@ label ep3_d31_notte:
             sp "Say something. Something boring."
             "«I was at Joanie's.»":
                 $ segna("ep3_d31_scusa_joanie")
-                s "I was at Joanie's. The tile crisis has spread to the kitchen."
+                if fatto("ep2_d24_scusa_joanie"):
+                    s "I was at Joanie's. The tile crisis has spread to the kitchen."
+                else:
+                    s "I was at Joanie's. She's having a crisis about a bathroom tile."
                 if ep3_d31_coperta:
                     n "Somewhere across town, Joanie's phone is ready to confirm it. With exclamation marks."
-                c "The tiles. Right."
+                if fatto("ep2_d24_scusa_joanie"):
+                    c "The tiles. Right."
+                else:
+                    c "A tile crisis. Right."
             "«Just a walk. I couldn't settle.»":
                 $ segna("ep3_d31_scusa_passeggiata")
                 s "Just a walk. I couldn't settle."
-                c "Two Wednesdays you couldn't settle."
-                s "Maybe it's Wednesdays."
+                if fatto("ep2_d24_scusa_passeggiata"):
+                    c "Two Wednesdays you couldn't settle."
+                    s "Maybe it's Wednesdays."
+                else:
+                    c "On your own? At this time?"
+                    s "It's not that late. The flat was too quiet."
         n "He nods. He takes a little longer to start talking about the game than last week."
     $ via_cg()
     return
@@ -491,19 +522,30 @@ label ep3_d31_telefono:
         elif _k == "simon":
             $ _riga = "Paprika goes in at the start, not the end. Night." if _secondo else "Burgers were the right call. Night."
         elif _k == "amico":
-            $ _riga = "The woman with the vacuum cleaner left on Thursday. I checked." if _secondo else "Biscuits: success. Corner: respected. Night."
+            if _secondo and fatto("darius_2_gioca"):
+                $ _riga = "The woman with the vacuum cleaner is still planning her Thursday escape. Night."
+            elif _secondo:
+                $ _riga = "The man in the hat is still waiting for that bus. Night."
+            else:
+                $ _riga = "Biscuits: success. Corner: respected. Night."
         elif _k == "amica":
             $ _riga = "Maud says you have a kind face. I said I know. Night x" if _secondo else "Home? Love you. Tell me more next week x"
         elif _k == "howard":
             $ _riga = "Thank you for the company. The candles are still going." if _secondo else "Thank you for watching it with me. Sleep well."
         else:
-            if _secondo and fatto("jacob_2_imbucata"):
+            if _secondo and fatto("jacob_2_scommessa") and fatto("jacob_2_imbucata"):
                 $ _riga = "Grenadine. Never again."
-            elif _secondo:
+            elif _secondo and fatto("jacob_2_scommessa"):
                 $ _riga = "One song. I counted."
+            elif _secondo and fatto("jacob_2_imbucata"):
+                $ _riga = "You still make winning look too easy. Night."
+            elif _secondo:
+                $ _riga = "I still think you were aiming for the lamp. Night."
             else:
                 $ _riga = "Same time next week. I'm counting."
         $ suono("telefono_vibra")
+        ## T-070: la riga della notte arriva alle 23:25, prima della sessione.
+        $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D31_ORA_NOTTE)
         $ chat_aperta = _k
         show screen telefono_chat(_k)
         $ msg(_k, _riga, premia_avvio=False)

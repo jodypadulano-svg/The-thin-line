@@ -36,7 +36,11 @@ label ep3_d34_telefonata:
     $ _d34_chiama_sara = sara_corruption > 50
     $ segna("ep3_d34_chiama_sara" if _d34_chiama_sara else "ep3_d34_chiama_joanie")
     $ cg("The kitchen on Saturday morning: Sara in a soft jumper and jeans by the window with her phone to her ear; behind her Josh in his grey sweatshirt at the hob, whistling", "images/cg/ep3/d34_a1_telefono.webp")
-    n "Saturday. [nome_compagno] is in the kitchen whistling something he doesn't know the end of. It's the second morning running."
+    ## N-237: il 33 mattina Josh non fischiettava; canticchiava la sera, solo dopo Joanie.
+    if fatto("ep3_d33_joanie_josh"):
+        n "Saturday. [nome_compagno] is in the kitchen whistling something he doesn't know the end of. He was humming it last night, too."
+    else:
+        n "Saturday. [nome_compagno] is in the kitchen whistling something he doesn't know the end of."
     if _d34_chiama_sara:
         n "Sara has the phone in her hand before she's decided to call. She decides on the second ring."
         s "I need a dress. For tomorrow. And I need somebody who'll tell me the truth about it."
@@ -65,8 +69,8 @@ label ep3_d34_boutique:
     if fatto("paul_abilitato"):
         s "Last night. «I did it.» Did what?"
         ch "I said don't ask."
-        s "You put a kiss at the end. You never put a kiss."
-        ch "I'm a changed woman. Hold this."
+        s "You put a kiss after «don't ask». What am I supposed to do with that?"
+        ch "You're supposed to stop asking. Hold this."
         n "She hands Sara a bag, a scarf and a coffee, and disappears into a changing room to try on something she has no intention of buying."
         sp "She's never changed the subject that fast. Not even when she's lying."
     $ via_cg()
@@ -277,7 +281,10 @@ label ep3_d34_darius:
 label ep3_d34_reading:
     $ vai("casa", "Home — Saturday, 6:30 p.m.")
     $ musica("casa")
-    $ cg("The flat entrance on Saturday evening: Josh in a light shirt and dark jumper holding up two tickets, proud and nervous; Sara in a navy dress slipping on flat black shoes", "images/cg/ep3/d34_e0_biglietti.webp")
+    if fatto("ep3_d31_abito_blu"):
+        $ cg("The flat entrance on Saturday evening: Josh in a light shirt and dark jumper holding up two tickets, proud and nervous; Sara in a navy dress slipping on flat black shoes", "images/cg/ep3/d34_e0_biglietti.webp")
+    else:
+        $ cg("The flat entrance on Saturday evening: Josh in a light shirt and dark jumper holding up two tickets, proud and nervous; Sara in a cream jumper and dark skirt slipping on flat black shoes", "images/cg/ep3/d34_e0_biglietti_maglionegonna.webp")
     c "Put something nice on. Not tomorrow's. Something for tonight."
     n "He's holding two tickets as though they're both his first."
     $ via_cg()
@@ -309,7 +316,9 @@ label ep3_d34_reading:
             $ musica("notte")
             $ cg("The bedroom under the bedside lamp: Sara and Josh lying in each other's arms on top of the covers, still half dressed, Sara's head on his shoulder; the signed battered paperback on the bedside table", "images/cg/ep3/d34_e3_abbracciati.webp")
             n "They don't do anything but lie there. He talks about the reading as if he'd liked it, which he didn't, and she lets him."
-            n "She falls asleep first, with her head on his shoulder. It's an old habit. She'd forgotten it was one."
+            n "Before she falls asleep, Sara checks her phone once without moving her head from his shoulder."
+            call telefono_minuti_sessione(23 * 60 + 15, 23 * 60 + 45, "Go to sleep") from ep3_d34_telefono_casa
+            n "She puts the phone away and falls asleep first, with her head on his shoulder. It's an old habit. She'd forgotten it was one."
         "Walk for a bit.":
             $ segna("ep3_d34_sera", "passeggiata")
             $ interest("josh", 1, "[nome_compagno] took Sara to a reading.")
@@ -328,9 +337,7 @@ label ep3_d34_reading:
 label ep3_d34_notte:
     $ ambiente(None)
     $ musica("notte")
-    if fatto("ep3_d34_sera") == "casa":
-        call telefono_minuti_sessione(23 * 60 + 15, 23 * 60 + 45, "Go to sleep") from ep3_d34_telefono_casa
-    else:
+    if fatto("ep3_d34_sera") != "casa":
         $ vai("camera", "Home — Saturday night")
         call telefono_minuti_sessione(22 * 60 + 45, 23 * 60 + 30, "Go to sleep") from ep3_d34_telefono_passeggiata
     return

@@ -1125,7 +1125,8 @@ label chat_simon_b3_1:
     if telefono_minuti_blocco("tel_chat_simon_b3_1_1", "ricevi", 2):
         return
     $ msg("simon", "Honest? You're one of the most improved people I train.")
-    $ msg("simon", "Four weeks ago you couldn't hold a plank for twenty seconds. Now it's a minute.")
+    ## N-252: B3 può uscire dal 14; Sara ha cominciato al 2.
+    $ msg("simon", "When you started you couldn't hold a plank for twenty seconds. Now it's a minute.")
     label tel_chat_simon_b3_1_2:
     if telefono_minuti_blocco("tel_chat_simon_b3_1_2", "scelta"):
         return

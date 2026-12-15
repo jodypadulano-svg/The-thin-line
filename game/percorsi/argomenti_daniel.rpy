@@ -942,7 +942,6 @@ label chat_daniel_c2:
     label tel_chat_daniel_c2_1:
     if telefono_minuti_blocco("tel_chat_daniel_c2_1", "invia", 1):
         return
-    ## T-030: Daniel non ne aveva mai parlato.
     $ msg("sara", "Where do you go when you don't want to be found?")
     return
 
@@ -1327,7 +1326,7 @@ label chat_daniel_d2_3:
             label tel_chat_daniel_d2_3_4:
             if telefono_minuti_blocco("tel_chat_daniel_d2_3_4", "ricevi", 1):
                 return
-            $ msg("daniel", "So am I. I'm at a dinner. They think I like the figures.")  ## T-031
+            $ msg("daniel", "So am I. I'm at a dinner. They think I like the figures.")
         "«Come and see.»":
             label tel_chat_daniel_d2_3_5:
             if telefono_minuti_blocco("tel_chat_daniel_d2_3_5", "invia", 1):

@@ -70,6 +70,19 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 - **Prima della chiusura del 42:** risolvere per il giocatore il mistero di chi spiava Sara di notte nel cliffhanger fra episodio 2 ed episodio 3: era Howard. Momento, modalità e conoscenze di Sara ancora da definire.
 - **Giorno 56 (solo ipotesi, non approvata come evento):** eventuale proposta di matrimonio di Josh come cliffhanger fra episodi 4 e 5, da rivalutare in base agli sviluppi dei giorni 43–56. Non implementare ora.
 
+### Giorno 36 · Q&A sulla scheda (Jody, 14/12/2026)
+
+**Stato: struttura e battute della [scheda](narrative/giorno36-scheda-2026-12-14.md) approvate il 14/12; codice scritto il 14/12 (`ep3_giorno36.rpy`, test `giorno36` passato, ledger `day-36`), 142 battute. CG fatte (23/23) e video dello spinning in gioco il 15/12 (tenuto com'è, scelta di Jody). Video del fumo di Jessica in gioco (15/12). Manca solo il testo NSFW `d36_spinning`. Revisione di fine giornata (§11) fatta il 14/12: N-D36-1…6 e T-D36-1…2 applicate con l'approvazione di Jody; restano i dubbi in `revisione-narrativa.md`.** Titolo «After the Party». Completa la pianificazione dell'11/12 sul 36.
+
+- **Fumo in faccia, step 2 (Jessica):** `bimbo == 1` da un giorno precedente e Corruption strettamente > 55, letta all'arrivo sul terrazzino; uno step al giorno; video dedicato. Il recupero dello step 1 (Roberta, Corruption > 50) non riapre la finestra di Barbara.
+- **Simon, livello 4:** stacco rumeno coi manubri; correggersi allo specchio Simon +1, «Show me. Put them where they go.» (lui le sistema i fianchi) Simon +2.
+- **Terzo episodio Simon–Joanie:** studio di spinning dopo l'ultima lezione, con video. **Video (Jody, 15/12): Joanie e Simon fanno sesso, Sara guarda dall'oblò e nessuno la vede; prompt esplicito scritto da Jody.** **Nessuno vede Sara**, nemmeno nella scelta speciale (Simon +2, Joanie +2, Corruption +5 restano).
+- **Pranzo con Joanie:** senza punti né scelte.
+- **Sera:** il romanzo dà Confidence +1.
+- **Bilancia (evento quotidiano):** nessun numero del peso, solo «Metabolic age: 24».
+- **Approvati:** colazione nelle due versioni; «and guest» senza nome accanto a Larssen nel registro; il pezzo di «colore» sul ricevimento per chi non ha l'inchiesta.
+- **Daniel:** nessun messaggio il 36. **Howard:** faccenda dopo il lavoro con il modulo ordinario (prima della palestra); il 37 avanzerà alla successiva.
+
 ### Giorno 38 · Preventivo (Q&A di Jody, 13/12/2026)
 
 **Stato: preventivo di massima, salvato per decidere cosa preparare il 36 e il 37. Non è un lotto da applicare: niente scheda, codice, CG o test del 38 senza un nuovo via di Jody; le scelte si potranno rivedere.** Dove contraddice la tabella delle uscite del 25/11, vale come orientamento più recente.

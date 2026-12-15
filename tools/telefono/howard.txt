@@ -84,7 +84,7 @@
 ? Just bin the lot, Howard.
 < You're right. You're right. I'll do it as soon as there's somebody here to make me.
 ---
-< When would suit you? He's late on Thursdays, isn't he? Your [nome_compagno].
+< When would suit you? He works late, doesn't he? Your [nome_compagno].
 * How does he... well, everyone knows that. He's always late.
 ? One evening after work, maybe.
 < An evening. I'm in all of them. You just choose which one.
@@ -301,7 +301,7 @@
 ? Let's leave it there, Howard. [frena] [rifiuto]
 < Of course. Of course. Not another word. I'm very good at not another word.
 
-@ howard_t8 | CONOSCENTI | The mother in my book | giorno in (18, 19) and fatto('ep2_d18_visita_howard') and howard_visite == 2
+@ howard_t8 | CONOSCENTI | The mother in my book | giorno in (18, 19) and fatto('ep2_d18_visita_howard') and howard_visite == 2 | giorno > 19
 > What you said about my heroine's mother. Did you mean it?
 < I've been thinking about your lady.
 < The mother, I mean.
@@ -340,7 +340,7 @@
 < Then I'll bring a chair.
 < Goodnight, Sara. If she gets off the next one, I'll give her your love.
 
-@ howard_t9 | CONOSCENTI | The bathroom bulb | giorno in (18, 19) and fatto('ep2_d18_visita_howard') and howard_visite == 3
+@ howard_t9 | CONOSCENTI | The bathroom bulb | giorno in (18, 19) and fatto('ep2_d18_visita_howard') and howard_visite == 3 | giorno > 19
 > I hope you're enjoying your bathroom, now you can see it.
 < Let there be light, eh?
 >> Enjoying your bathroom, Howard?
@@ -658,7 +658,7 @@
 ---
 < I've let my tea go cold again. I seem to do it whenever it matters.
 ? You could come and have mine.
-< It's nine steps to your door. I've counted them, for no reason.
-? Nine isn't many.
+< It's twenty steps to your door. I've counted them, for no reason.
+? Twenty isn't many.
 < It's the longest walk in the building. I'll start now, and you can tell me to stop.
 < I'll listen for you not saying it.

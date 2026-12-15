@@ -95,10 +95,13 @@ for suite in "$@"; do
         parcheggio="$(mktemp -d)"
         mv game/test "$parcheggio/" && trap 'mv "$parcheggio/test" game/ 2>/dev/null' EXIT
         "$RENPY" . lint > "$log" 2>&1
+        uscita=$?
         mv "$parcheggio/test" game/ && trap - EXIT
         rmdir "$parcheggio" 2>/dev/null
-        if grep -q -E "^game/.*:[0-9]+ " "$log"; then
-            grep -E "^game/.*:[0-9]+ " "$log"
+        ## Gli errori di sintassi arrivano come «File "game/…", line N:» e Ren'Py esce con 1:
+        ## prima non venivano visti e il lint diceva «pulito» (14/12/2026).
+        if grep -q -E '^game/.*:[0-9]+ |^File "game/' "$log" || [ "$uscita" -ne 0 ]; then
+            grep -E -A2 '^game/.*:[0-9]+ |^File "game/' "$log" || tail -20 "$log"
             esito=1
         else
             echo "pulito"
@@ -128,6 +131,11 @@ for suite in "$@"; do
     fi
     wait "$pid" 2>/dev/null
     grep -E "\[rpytest\] (Test cases|Status)|FAILED|Error|Traceback" "$log" | head -20
+    ## Script che non si carica: niente «Status:», si mostra l'errore invece di tacere.
+    if ! grep -q "Status:" "$log"; then
+        grep -E -A2 '^File "game/' "$log" | head -12
+        echo "NESSUN ESITO: Ren'Py non ha eseguito la suite"
+    fi
     grep -q "Status: PASSED" "$log" || esito=1
     echo "($((SECONDS - inizio)) s)"
 done

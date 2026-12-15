@@ -382,6 +382,8 @@ label ep2_d19_finale:
 
     $ via_cg()
     $ vai("strip_club", "Jacob's place — 2:30 a.m.")
+    ## N-260: Sara ha visto il club e il jukebox (la chat A4 non si apre più).
+    $ segna("ep2_d19_club_visto")
     $ cg("The empty strip club after closing: Sara leaning over the cracked, glowing jukebox, Jacob beside her, Joanie already in an armchair", "images/cg/ep2/d19_w14_jukebox.webp")
     n "A stage the size of a table. A pole. Forty chairs with their legs in the air."
     s "...You own a {i}strip club{/i}."

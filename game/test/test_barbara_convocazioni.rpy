@@ -32,6 +32,15 @@ label test_barbara_sorteggio_reale:
     return
 
 testsuite barbara_convocazioni:
+    ## N-258: firmare senza bacio (30 o 33) non apre le chat intime di Barbara.
+    testcase intime_dopo_un_bacio:
+        $ debug_azzera_stato()
+        $ sara_stagista = True
+        $ segna("ep3_d30_contratto_firmato")
+        assert eval not tipo_aperto("capa", "Sexting")
+        $ segna("bacio_capa")
+        assert eval tipo_aperto("capa", "Sexting")
+
     testcase catalogo:
         $ debug_azzera_stato()
         $ percorso("capa").interest = 50
@@ -44,6 +53,12 @@ testsuite barbara_convocazioni:
         assert eval 10 in barbara_missioni_disponibili() and 11 in barbara_missioni_disponibili()
         $ percorso("capa").interest = 49
         assert eval 11 not in barbara_missioni_disponibili() and 19 not in barbara_missioni_disponibili()
+        ## N-242: niente abiti nei giorni in cui Sara esce prima della fine del turno.
+        $ percorso("capa").interest = 50
+        $ giorno = 24
+        assert eval 17 not in barbara_missioni_disponibili() and 19 not in barbara_missioni_disponibili()
+        $ giorno = 30
+        assert eval 17 in barbara_missioni_disponibili() and 19 in barbara_missioni_disponibili()
 
     testcase convocazione_giornaliera:
         $ debug_azzera_stato()

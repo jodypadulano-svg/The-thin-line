@@ -9,6 +9,9 @@ default sara_bad_girl = False
 label ep2_d19:
     call nuovo_giorno(19, "Same Bar, Friday")
     $ fascia_corrente = FASCE.index("lavoro")
+    ## N-212: il 18 Sara ha rimandato il ritratto a «tomorrow morning, first thing».
+    if not fatto("ep2_d18_resta_barbara"):
+        call ep2_d19_ritratto
     call ep2_d19_jessica
     call ep2_d19_roberta
     call barbara_convocazione
@@ -28,6 +31,27 @@ label ep2_d19:
     $ musica(None)
     $ luogo_corrente = ""
     scene bg nero with fade
+    return
+
+
+## --- Mattina: il ritratto rimandato dal 18 (N-212) -------------------------------------------
+
+label ep2_d19_ritratto:
+    $ segna("ep2_d19_ritratto_barbara")
+    $ vai("redazione", "The newsroom — Friday, 9:05 a.m.")
+    $ musica("redazione")
+    if fatto("ep2_d17_glamour"):
+        $ cg("Barbara spreads Sara's glamour portraits across her desk", "images/cg/ep2/d18_11_ritratti_glamour.webp")
+    else:
+        $ cg("Barbara spreads Sara's portraits across her desk", "images/cg/ep2/d18_11_ritratti.webp")
+    n "Barbara is at her office door at five past nine, the folder of prints under her arm, as if she had been standing there since yesterday."
+    ba "First thing. You said."
+    n "She lays five prints out on the nearest desk. The sixth stays in the folder."
+    ba "Which one?"
+    s "The first. I wasn't posing yet."
+    ba "Good. You know your own face."
+    n "She takes the folder back into her office. The whole thing has taken less than two minutes, and Sara has the feeling she has passed something."
+    $ via_cg()
     return
 
 
@@ -63,8 +87,9 @@ label ep2_d19_jessica:
             s "Keep it, Jess. You'll want to finish it."
             n "Jessica opens it where the notes stop and reads half a line. Her lips move. She frowns, the way she used to frown at people who were wrong."
             je "...She should have just asked him."
-            s "That's what I said. You told me I'd missed the point."
-            n "For a moment Jessica looks as if she's about to tell her again. Then someone laughs across the room, and she closes the book."
+            ## N-213: Middlemarch non l'hanno ancora discusso insieme.
+            s "That's what I thought, the first time I read it. I was waiting for you to tell me I'd missed the point."
+            n "For a moment Jessica looks as if she's about to. Then someone laughs across the room, and she closes the book."
             je "Okay. I'll keep it. For a bit."
     $ via_cg()
     return
@@ -207,7 +232,7 @@ label ep2_d19_joanie:
     n "Sara takes the glass. The last time she was close to Joanie there was a mirror between them. She hasn't said anything about Wednesday. She doesn't know how to start."
     ## N-039: se Sara si è confidata martedì, Joanie riprende quella conversazione.
     if fatto("ep2_d16_confida_joanie") and fatto("ep2_d15_litigio_josh"):
-        ch "On Tuesday you told me he'd read it. You didn't tell me what he asked."
+        ch "On Tuesday you said he asked about a scene. What did he ask about it?"
         s "Why she was engaged. My heroine. As if I owed him an answer."
         ch "And you told him he had no right."
         s "And then I sent him to bed."
@@ -504,15 +529,23 @@ label ep2_d19_lantern:
     $ cg("Sara and Joanie at the end of the bar at The Lantern, under the last lamp, the crowd behind them", "images/cg/ep2/d19_21_bancone.webp")
     n "The Lantern on a Friday is the Lantern on a Saturday with its tie off. They find the end of the bar, under the last lamp, where it's nearly possible to hear."
     if fatto("ep2_d18_pranzo_daniel"):
-        s "I didn't tell you about yesterday. I had lunch with Daniel."
-        ch "Daniel {i}Daniel{/i}?"
+        ## N-211: se martedì Sara gliel'ha detto, Joanie sa già del pranzo.
+        if fatto("ep2_d16_confida_joanie") and fatto("ep2_d15_litigio_josh"):
+            $ segna("ep2_d19_pranzo_gia_saputo")
+            ch "You haven't said a word about yesterday. Lunch. With Daniel."
+            s "I was waiting for you to ask."
+            ch "I'm asking."
+        else:
+            s "I didn't tell you about yesterday. I had lunch with Daniel."
+            ch "Daniel {i}Daniel{/i}?"
         s "We talked about the book. He's... he's not what I thought."
         ch "What did you think?"
         s "That he was an arrogant—"
         n "She starts again. There's a better place to start."
         if fatto("ep2_d18_ballo"):
             $ segna("ep2_d19_ballo_accennato")
-            s "He asked me to dance, Jo. In the middle of lunch. And I—"
+            ## N-222: il ballo Joanie lo scopre solo mercoledì (N-101): qui Sara non lo nomina.
+            s "There was this little room, Jo. Just the two of us. And in the middle of lunch he—"
         ## N-040: il racconto parte dal momento che c'è stato davvero.
         elif fatto("ep2_d18_ragazzina"):
             s "So the bill comes, and I get up, and I—"
@@ -536,7 +569,7 @@ label ep2_d19_lantern:
     $ incontra("ex")
     $ tappa("ex", 1)
     $ segna("jacob_tornato")
-    $ nota_sara("ex", "Jacob, after four years. Out of nowhere, at The Lantern.")
+    $ nota_sara("ex", "Jacob. Four years since I last saw him. Out of nowhere, at The Lantern.")
     call ep2_d19_saluto
     if sara_bad_girl:
         call ep2_d19_occhiolini
@@ -699,8 +732,8 @@ label ep2_d19_numero:
         "Give him the number.":
             $ segna("ep2_d19_numero_dato")
             $ interest("ex", 2, "Sara gave Jacob her number.")
+            n "Her thumbs know where to go. She enters her number without a surname. Then Jacob turns the screen so she can save his number in her own phone."
             $ da_numero("ex")
-            n "Her thumbs know where to go. She doesn't put a surname."
         "Push the phone back.":
             $ segna("ep2_d19_numero_negato")
             s "Not tonight, Jacob."
@@ -724,7 +757,7 @@ label ep2_d19_notte:
     n "[nome_compagno] has fallen asleep on the sofa with the shield on his chest. It says something in an alphabet he made up himself."
     n "She takes the paintbrush out of his hand, and puts a blanket over him, and the shield somewhere safe."
     sp "I do love you. I do."
-    sp "I'll tell him about Jacob. There's nothing to tell."
+    sp "I'll tell him I saw Jacob. I don't yet know how much I'll say."
     if fatto("ep2_d19_jacob_risata"):
         n "In the bathroom she thinks of eleven coffees, and has to put her hand over her mouth."
     elif fatto("ep2_d19_jacob_drink"):

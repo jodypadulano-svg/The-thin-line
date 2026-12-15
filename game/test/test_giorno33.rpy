@@ -85,6 +85,9 @@ testsuite giorno33:
         assert eval ("All sorted" in repr(chat_log.get("amica", []))) == _sera_fuori
         assert eval bool(fatto("ep3_d33_romanzo")) == (not _sera_fuori or ramo == "jacob_no")
         assert eval ("ep3_d33_uscita" in segreti) == (_sera_fuori and ramo != "jacob_no")
+        ## T-072 e N-235: i messaggi del 33 hanno un orario, il segreto non ha la data del giorno di gioco.
+        assert eval all(m[3] is not None for k in ("ex", "amica") for m in chat_log.get(k, []) if len(m) >= 5 and m[4] == 33)
+        assert eval "33rd" not in segreti.get("ep3_d33_uscita", "")
         assert eval simon_allenamento_livello == 3 and palestra_sessioni == 13
         assert eval tuple(b - a for a, b in zip(_p33, (valore_interest("ex"), valore_interest("simon"), valore_interest("amica"), sara_corruption, josh_suspicion, sara_confidence))) == {"firma": (0, 1, 0, 10, 0, 1), "inchiesta": (0, 1, 0, 0, 0, 2), "jacob1": (3, 1, 0, 1, 0, 0), "jacob2": (2, 1, 0, 1, 2, 0), "jacob3": (1, 1, 0, 1, 0, 1), "jacob3_tardi": (3, 1, 0, 1, 2, 0), "crocerossina": (0, 2, 1, 0, 0, 2)}.get(ramo, (0, 1, 0, 0, 0, 1))
 

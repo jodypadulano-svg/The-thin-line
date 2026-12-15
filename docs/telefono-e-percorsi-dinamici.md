@@ -91,7 +91,7 @@ Usare e preservare le variabili già previste nel gioco:
 Approvate da Jody in conversazione; il riepilogo sta anche nel [registro](decisioni.md). Dove contraddicono le sezioni 1-9, **prevale questa sezione**.
 
 ### 10.1 Sblocco
-- **Telefono libero al giorno 14**, pranzo delle due famiglie: Sally e Sara sole in cucina, Sally le dice di farsi una vita sua fuori casa e di conoscere gente (doppia lettura col segreto di Sally e Hugo, I7). Flag `telefono_libero` e notifica del tipo *«Sara's phone feels different tonight.»*
+- **Telefono libero al giorno 14**, pranzo delle due famiglie: Sally e Sara sole in cucina, Sally le dice di farsi una vita sua fuori casa e di conoscere gente (doppia lettura col segreto di Sally e Hugo, I7). Flag `telefono_libero` e notifica del tipo *«Sara's phone feels different now.»* (il 13/12/2026 «tonight» è diventato «now»: lo sblocco avviene dopo pranzo)
 - Prima del 14 il telefono serve solo ai messaggi di trama (giorni 4, 9, 12...). Rubrica: solo chi ha dato il numero.
 
 ### 10.2 I numeri

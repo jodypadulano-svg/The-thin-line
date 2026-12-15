@@ -42,7 +42,7 @@
 ---
 < First time through the door on your own is the heaviest thing in the building.
 ? What was yours like?
-< I was twenty-two and twice this size. I walked round the block nine times. Tenth time it rained.
+< I was twenty-two and still a coat hanger. I walked round the block nine times. Tenth time it rained.
 ? I've never told anyone how scared I was. [caldo]
 < I won't put it on the board.
 ? Joanie did it on purpose, I think.
@@ -178,7 +178,7 @@
 ? I know. That's why I asked.
 < Then it's whenever you say. I'll be the one pretending to mop.
 
-@ simon_c3 | COMPLICI | Flirt: fuori dalla palestra
+@ simon_c3 | COMPLICI | Flirt: fuori dalla palestra | ep2_d24_appuntamento != 'simon' and fatto('ep3_d31_primo') != 'simon'
 > I've never seen you in a shirt with buttons.
 ---
 < I own two. One's for funerals.
@@ -187,7 +187,7 @@
 ? I'd pay to see that.
 < Careful. I'm cheap.
 ---
-< There's a place by the canal. Does one thing. Burgers. You sit on the wall.
+< There's a place by the river. Does one thing. Burgers. You sit on the wall.
 ? Sounds like cheating, for a trainer.
 < It's on the programme. «Week nine: burger, wall, conversation.»
 ? And who would I be there with? My trainer? [caldo]

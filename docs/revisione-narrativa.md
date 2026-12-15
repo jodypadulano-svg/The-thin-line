@@ -1,5 +1,7 @@
 # The Thin Line — Registro delle possibili correzioni narrative
 
+[Revisione incrementale dei giorni 17–35 · segnalazioni aperte dal 14 dicembre](revisione-incrementale-17-35.md)
+
 **Ambito:** giorni 1–24 inclusi, episodi 1 e 2; revisione giorno per giorno, dei bivi interni e della continuità con le giornate precedenti. Incluse le anomalie visive segnalate dall’autore.
 **Data di apertura:** 30 novembre 2026. **Sorgente:** ramo `main` del repository GitHub.
 **Stato:** revisione in corso. Le correzioni applicate sono indicate nelle rispettive voci. Le proposte devono essere riesaminate dall'autore prima dell'applicazione.
@@ -1013,3 +1015,359 @@ Revisione di Claude e seconda lettura di Codex il 14/12, con le CG e le chat per
 
 ### N-206h — La confidenza su Jacob
 - **Sistemata (14/12).** La pagina di Darius registra il retroscena sotto «What you know». Il recupero nei vecchi salvataggi avviene dal journal delle 22 del 16 o dal giorno 17, senza duplicare la nota.
+
+## Giorno 17 (13/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Restano aperti, come dubbi segnalati a Jody: la finestra «dark» alle 14 nel ramo glamour; il luogo delle foto extra (Barbara dice «downstairs», il cartello è la redazione); il pensiero «in the afternoon» sul top ricevuto dopo il lavoro.
+
+### N-207 — La sessione delle 22 davanti alla palestra
+- **Sistemata.** Dopo «starts home» la sessione si svolge a casa (cartello delle 22, CG `d15_05_daniel` come ai giorni 14–16). La CG `d17_palestra_telefono_libero` non è più usata.
+
+### N-208 — La frase della firma
+- **Sistemata.** Scelta e battuta della versione a clic dicono «I don't know... I may have to think about it.», come la versione a tempo.
+
+## Giorno 18 (13/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Restano aperti, come dubbi segnalati a Jody: la sesta stampa «diversa» sulla scrivania di Barbara anche quando il 17 non ci sono state foto extra; «alone on the sofa» nel ramo del ballo quando Josh rientra verso le nove.
+
+### N-209 — Il top nero piegato
+- **Sistemata.** Con il pranzo confermato, il 17 Sara piega il top lungo la piega del pacco: il 18 lo ritrova piegato sul cassettone, anche se annulla il pranzo.
+
+### N-210 — Howard e il telefono
+- **Sistemata.** A cena il telefono di Howard resta a faccia in giù accanto al pane: «For once, Howard lets it wait». Prima diceva che non sembrava averne uno a cui tenesse, contro le sue chat sempre pronte.
+
+## Giorno 19 (13/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Restano aperti, come dubbi segnalati a Jody: Jacob «twenty-six» (oggi ha 31 anni, la rottura è di quattro anni fa); «It's the same boutique» senza legame con il giorno 13; nel ramo del biglietto segreto Sara parla di Magnus a Samantha; «You didn't tell me what he asked» quando il 16 Sara aveva accennato alla scena.
+
+### N-211 — Joanie sa già del pranzo
+- **Sistemata.** Se il 16 Sara si è confidata con Joanie dopo la lite (e il pranzo era confermato), a The Lantern Joanie non si stupisce: è lei a chiedere del pranzo.
+
+### N-212 — Il ritratto rimandato
+- **Sistemata.** Se il 18 Sara non resta la mezz'ora, il 19 alle 9:05 Barbara la aspetta col ritratto, come promesso («Tomorrow morning, first thing»). Niente numero: quello resta legato alla mezz'ora in più.
+
+### N-213 — Middlemarch
+- **Sistemata.** Sara e Jessica non l'avevano ancora discusso insieme: Sara dice che aspettava che Jessica le dicesse che non aveva capito, invece di ricordare una discussione mai avvenuta.
+
+## Giorno 20 (13/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Restano aperti, come dubbi segnalati a Jody: «Coffee man» detto da Joanie anche quando a The Lantern la storia degli undici caffè non è uscita; il reggiseno nella borsa di Joanie (ramo degli occhiolini) mai ripreso il 20.
+
+### N-214 — Josh e Magnus nel ramo del biglietto segreto
+- **Sistemata.** Col biglietto di Magnus tenuto segreto il 13, Josh non sapeva né delle pagine né dell'appuntamento. La mattina del 20 Sara glielo dice nell'ingresso («I wanted there to be something real before I told you»); il segreto `ep1_editore` si chiude.
+
+### N-215 — La CG della sedia a metà cena
+- **Sistemata.** «Listen to him, smiling» non riusa più `d20_e1_sedia` (Josh in piedi che scosta la sedia): resta lo sfondo del locale. Se serve, una CG nuova da proporre.
+
+### N-216 — La sessione dopo la camera
+- **Sistemata.** Col ramo romantico la camera comincia alle 23: la sessione del telefono va dalle 23:50 a mezzanotte e venti. Negli altri rami resta 23:00–23:30.
+
+## Giorno 21 (13/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Resta aperto, come dubbio segnalato a Jody: con il pranzo annullato Joanie cancella dalla lista la voce su Daniel «as if she'd smelt it» anche nei rami in cui non sapeva del pranzo.
+
+### N-217 — Joanie e i messaggi del 20
+- **Sistemata.** Se il 18 c'è stato il pranzo e il 20 Sara non è andata da Joanie, Joanie non ha saputo niente di Magnus: con Darius Sara dice «That's what Joanie will say», e Joanie chiede lei com'è andata. Nel ramo con la chat dei gradini Joanie cita il messaggio com'era («He didn't say yes», con il punto), non in maiuscolo.
+
+### N-218 — La foto delle undici
+- **Sistemata.** Tolta la foto della mano di Josh mandata a Joanie «at eleven last night», che non era nello storico e cadeva mentre Sara era in camera nel ramo romantico: la mano la racconta Sara.
+
+## Giorno 22 (14/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Resta aperto, come dubbio segnalato a Jody: Josh ha già preparato il personaggio per il mercoledì di Mark anche se dice di sì solo stasera (il 20 aveva detto «probably not»).
+
+### N-219 — Il report di Josh
+- **Sistemata.** Il 21 sera Josh torna alle 20:20, cena e si addormenta sul divano: il report non può essere «last night, after the convention». Ora l'ha finito stamattina sull'autobus e l'ha mandato dal telefono; Daniel lo legge alla riunione delle quattro.
+
+## Giorno 23 (14/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Restano aperti, come dubbi segnalati a Jody: «Read the last page aloud» ripetuto dopo la lettura del 20 (e ripreso il 24); «You said eight on Saturday and did nine» quando il 20 Sara non dice un numero; Josh che chiede «How was the book?» senza sapere del pranzo con Magnus; nessuna sessione libera del telefono il 23.
+
+### N-220 — La risposta a Magnus nel ramo della scrittura
+- **Sistemata.** Se il 20 Sara è rimasta a scrivere, la sua eroina ha già scelto sulla pagina cinquantuno: Sara dice di averla fatta scegliere e di essersene pentita («I'd chosen for her»), e Magnus risponde «That's a better answer than the page». Negli altri rami restano i due nomi in cima al foglio.
+
+## Giorno 24 (14/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Resta aperto, come dubbio segnalato a Jody: con l'appuntamento da Joanie l'uscita dà comunque Corruption +1 e un segreto nel Diario, e al rientro (se Howard ha parlato) Sara sceglie fra scuse inventate anche se da Joanie c'è stata davvero (Darius ne è stato esentato il 09/12, Joanie no). Da valutare anche il 31: Darius ha davanti «her fifty pages», ma la cinquanta è nel cassetto di Magnus.
+
+### N-221 — Le pagine nella borsa
+- **Sistemata.** La pagina cinquanta è rimasta a Magnus (N-048) e Sara non l'ha contata: niente più «fifty pages… his fingerprints on the last one». Sara pensa «Magnus's pages are in my bag. They've been in his hands, and they look it»; la scelta è «Give him the pages.» (aggiornati anche debug e test).
+
+### N-222 — Il ballo accennato al Lantern
+- **Sistemata.** Il 19 a The Lantern, nel ramo del ballo, Sara diceva «He asked me to dance, Jo», e il 24 Joanie si stupiva di non averlo saputo (N-101). Ora al Lantern Sara accenna solo alla saletta («There was this little room, Jo. Just the two of us. And in the middle of lunch he—»).
+
+## Giorno 25 (14/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Restano aperti, come dubbi segnalati a Jody: la telefonata di Hugo al fisso della redazione usa il suono `telefono_vibra`; nel ramo del discorso da casa la serata (banca 18:30, palestra, Simon e Joanie dopo la chiusura, cena, invio alle 21:48) regge solo se la palestra chiude presto.
+
+### N-223 — La prima pagina di Josh
+- **Sistemata.** Il 24 sera, nel ramo del romanzo, Josh ha già sentito Sara leggere la prima pagina: la mattina del 25 chiede la seconda («I've been thinking about the first all the way to the kettle»).
+
+## Giorno 26 (14/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Restano aperti, come dubbi segnalati a Jody: sul pianerottolo sono le 17:40, ma le scene riusate del giorno 18 (tazze, lampadina) dicono «6:30 p.m.»; il messaggio di Hugo (numero non salvato, per scelta) e il «I'm glad.» di Sara restano dialogo e non entrano nello storico.
+
+### N-224 — Howard e l'abito del 24
+- **Sistemata.** Con Simon, il 24 Sara aveva maglia crema e gonna (Jody, 10/12): Howard ora dice «Nice skirt on Wednesday.». Negli altri rami resta «Nice dress on Wednesday.».
+
+## Giorno 27 (14/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Resta aperto, come dubbio segnalato a Jody: nel bagno del bowling Joanie dice «I'll get it out of you on Wednesday», ma il 31 non ha scene con Joanie.
+
+### N-225 — Hugo e il file del discorso
+- **Sistemata.** Se il 25 Sara ha mandato il discorso da casa (`ep2_d25_hugo_discorso_inviato`), Hugo non dice più «I haven't got the file»: l'ha stampato, ci ha scritto sopra e ha cancellato la mail. Negli altri rami resta com'era.
+
+### N-226 — L'angolo con Darius
+- **Sistemata.** Il ricordo non parla più di un abbraccio «a beat longer»: con l'abbraccio (nuovo flag `ep2_d24_abbraccia_darius`, segnato il 24) sono le due pacche «like a brother», senza il saluto militare e la risata. Nei salvataggi fatti dopo il 24 il flag manca e il ricordo è quello del saluto.
+
+### N-227 — Il ciondolo di Jessica
+- **Sistemata.** Il pensiero sulla redazione usava la CG del giorno 19 con il cuore di Roberta: ora usa `d4_03_jessica_vestito`, e Sara ricorda che il cuore è uguale a quello di Roberta.
+
+## Giorno 28 (14/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Restano aperti, come dubbi segnalati a Jody: il «Again?» di Josh davanti agli scatoloni di Howard, senza scatoloni nei giorni prima; il «typing like the house is on fire» anche nel ramo «brava ragazza», dove Sara scrive due pagine prudenti.
+
+### N-228 — Gli orecchini due notti di fila
+- **Sistemata.** La notte del 27 Josh si addormenta mentre Sara si toglie gli orecchini; la notte del 28 ora si addormenta raccontandole la battuta migliore del film del primo appuntamento.
+
+## Giorno 29 (14/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Nessun dubbio aperto.
+
+### N-229 — Il titolo del romanzo
+- **Sistemata.** La sera Sara apriva «The Quiet Room», che è il tascabile di Darius (giorni 24, 28, 31). Ora apre «the manuscript»: il romanzo di Sara resta senza titolo.
+
+### N-230 — Il bacio del romanzo
+- **Sistemata.** «I made her stop before it» contraddiceva il finale riscritto il 15, che c'è in tutti i rami: la protagonista bacia lo sconosciuto. Ora Sara pensa di averlo scritto e poi di essersene scusata per mezza pagina.
+
+### N-231 — Il fidanzato, non il marito
+- **Sistemata.** Nel romanzo l'uomo della protagonista è il fidanzato (giorno 15): «the husband» diventa «the fiancé».
+
+## Giorno 30 (14/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Resta aperto, come dubbio segnalato a Jody: a cena, se è entrata da Howard, Sara dice «I just helped him for a bit» con gli scatoloni, ma nel ramo dell'album restano sul pianerottolo e nella faccenda in divisa non li tocca (può essere una mezza bugia).
+
+### N-232 — L'ora del ragù e delle tende riusati
+- **Sistemata.** Le scene del 26 aprivano con «5:50 p.m.» anche quando le richiamano i giorni 30, 32 e 34, dopo il pianerottolo delle 18: fuori dal 26 l'intestazione dice «Evening». Resta da verificare, nei giorni 32 e 34, il «At half past six» del ragù.
+
+## Giorno 31 (14/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Gli appuntamenti richiamati (`appuntamento2_*`, incontri con Jacob) non sono stati riletti in questa revisione.
+
+### N-233 — Il fidanzato nella lettura di Darius
+- **Sistemata.** Darius diceva «the husband against the other man»: ora «the fiancé», come nel romanzo dal giorno 15 (N-231).
+
+### N-234 — Il 31 non presume il 24
+- **Sistemata.** Le battute con «again» e le scuse ripetute ora dipendono da quello che è successo davvero il 24: Josh («Again I got back», `ep2_d24_tardi`), Mark («Again», `ep2_d24_mark_parla`), Howard sul pianerottolo («Another lovely Wednesday», «Out again?», se l'ha vista il 24) e nel racconto di Josh (`ep2_d24_howard_dice`), le piastrelle «spread to the kitchen» (`ep2_d24_scusa_joanie`) e «Two Wednesdays» (`ep2_d24_scusa_passeggiata`). Negli altri casi le battute sono senza ripetizione.
+
+## Giorno 32 (14/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Nessuna correzione narrativa. Restano aperti, come dubbi segnalati a Jody: con la sola bugia del 24 Josh dice «last Wednesday», che il giovedì 32 si capisce come il 31; sul pianerottolo sono le 17:45, ma le scene riusate del 18 (tazze, lampadina) dicono «6:30 p.m.» (come al 26). Non riletto: `howard_pigiama_regalo`.
+
+## Giorno 33 (14/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Resta aperto, come dubbio segnalato a Jody: il 29 i ceci sono «the one thing he's sure of», il 33 c'è «the thing from October» andata male; e il gioco non ha mai detto in che mese siamo (l'unico riferimento è il compleanno di Sara, 11 novembre). Non riletti: gli incontri con Jacob richiamati, `palestra_nuova_iscritta`.
+
+### N-235 — Il segreto del venerdì
+- **Sistemata.** Il segreto dell'uscita con Jacob diceva «Friday the 33rd», cioè il numero del giorno di gioco: ora «Friday: out with Jacob…». Al caricamento i salvataggi vecchi ricevono il testo nuovo.
+
+## Giorno 34 (14/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Resta aperto, come dubbio segnalato a Jody: al reading Sara avrebbe prestato a Josh il primo Imogen Vale «when they were children»; che si conoscessero da bambini non è mai stato stabilito. Non riletti: `howard_abito_prova`, `howard_pigiama_regalo`.
+
+### N-236 — Le visite da Howard riusate all'una
+- **Sistemata.** Sul pianerottolo del 34 è l'una, ma le scene riusate avevano ore serali: tazze e lampadina «6:30 p.m.», ragù e tende «Evening» (introdotto con N-232), l'album «Evening», e nel ragù «At half past six». Ora l'ora resta solo nel giorno d'origine (18 per tazze e lampadina, 26 per ragù e tende); altrove l'intestazione non ha ora, l'album non ce l'ha mai, e nel ragù fuori dal 26 c'è «An hour later». Questo chiude anche il dubbio delle «6:30 p.m.» al 26 e al 32.
+
+### N-237 — Josh che fischietta
+- **Sistemata.** «It's the second morning running» presumeva che Josh avesse fischiettato il 33 mattina, dove era preoccupato o parlava dei ceci. Ora, se la sera prima è uscito con Joanie, «He was humming it last night, too.»; altrimenti la riga si ferma al fischio.
+
+## Giorno 35 (14/12/2026)
+
+Revisione secondo la sezione 11, fatta da una sessione nuova (Claude). Il dubbio del 34 su Sara e Josh «when they were children» è chiuso: amici d'infanzia è canone (flashback, Jody 12/12). Restano aperti, come dubbi segnalati a Jody: «He's let me do his tie twice» con una sola cravatta in scena; Josh le pesta il piede «twice» nel ballo e «four times» nello sfottò; «Lily has one» senza che la spilla di Lily si sia mai vista.
+
+### N-238 — L'orologio dei Barnett
+- **Sistemata.** L'orologio avanti di quattro minuti è quello dei genitori di Sara (28, con la storia di Andrew). Ai Barnett ora c'è un orologio alto che Hugo carica da sé ogni domenica e che nessun altro può toccare; dopo pranzo «goes on ticking, loud enough to count by».
+
+### N-239 — Gli orecchini, terza volta
+- **Sistemata.** «Asleep before she's got her earrings out» ripeteva la notte del 27 (già tolta al 28, N-228). Ora Josh «gets as far as the pillow, still in his shirt, and is gone».
+
+## Faccende di Howard (14/12/2026)
+
+Revisione del modulo `game/percorsi/howard_faccende.rpy` e dei suoi punti di chiamata (giorni 17, 22, 23, 24, 29, 30), fatta da una sessione nuova (Claude). Restano aperti, come dubbi segnalati a Jody: il 30 Sara, entrata per gli scatoloni, chiede di nuovo «Is there anything I can do to help?» e Howard, che non si raddrizzava, le fa fare la prima faccenda mentre gli scatoloni restano fuori; l'aiuto normale apre ogni volta con Howard «just back from the shops».
+
+### N-240 — L'ingresso doppio del giorno 30
+- **Sistemata.** Il 30 Howard ha già guidato Sara oltre la soglia; la prima faccenda diceva poi «Howard steps back from the door to let her in». Ora il giorno 30 passa `alla_porta="dentro"` e la faccenda apre con «Inside, Howard takes his hand from her hip at last and looks round the flat as if it had let him down.».
+
+## Allenamenti in palestra (14/12/2026)
+
+Revisione di `game/percorsi/palestra_sessioni.rpy` e dei giorni 25, 29, 31, 33 contro `docs/game-design/palestra-modulo-ricorrente.md`, fatta da una sessione nuova (Claude). Restano aperti, come dubbi segnalati a Jody: al 25 la sessione si conta prima della soglia delle 8, al 29/31/33 dopo (il percorso minimo resta a 7 all'inizio del 33); la scena dei progressi esiste solo al 25; dal 29 il sì all'invito non ha una battuta di Sara; «You've been listening to me and Nell» al 33 con Simon presente.
+
+### N-241 — «I don't make it twice a year»
+- **Sistemata.** Al rifiuto del 25 Simon diceva «I don't make it twice a year» e poi rinnovava l'invito al 29, 31 e 33. Ora: «Offer stands. I'll ask again.».
+
+## Missioni di Barbara (14/12/2026)
+
+Revisione di `game/percorsi/barbara_convocazioni.rpy` e `barbara_missioni.rpy` e dei giorni 19, 22–26, 29–33, fatta da una sessione nuova (Claude). Restano aperti, come dubbi segnalati a Jody: il messaggio «My office, please.» non resta nella chat di Barbara; nessun testo riporta Sara dalla divisa bordeaux ai suoi vestiti; la missione 17 rifiutata ripete «I got you a dress like mine» con la CG del regalo.
+
+### N-242 — Gli abiti di Barbara fuori dalla redazione
+- **Sistemata.** Con le missioni 17 e 19 Sara portava l'abito «in the newsroom until the end of the shift», ma nei giorni 22, 23, 24, 25, 31 e 32 usciva prima della fine del turno (fiume, casa editrice, caffè) e le CG la mostravano vestita normale. Ora in quei giorni le due missioni non si estraggono (`BARBARA_GIORNI_FUORI`), né dalla convocazione né dalla Gattina.
+
+### N-243 — Il bacio della missione 5 dopo la 18
+- **Sistemata.** La 18 (30/20) può precedere la 5 (40/30). Con la 18 già fatta Barbara chiede «May I kiss you again, Sara? Slowly, this time.» e Sara risponde «I was wondering when you'd ask again.».
+
+## Secondi appuntamenti del mercoledì (14/12/2026)
+
+Revisione di `game/percorsi/secondi_appuntamenti.rpy` contro la routine del 31 e i primi appuntamenti del 24, fatta da una sessione nuova (Claude). Resta aperto, come dubbio segnalato a Jody: il rubinetto della doccia che Josh avrebbe allagato «On Saturday» (il 27) non compare al 27 né al 28.
+
+### N-244 — Da Howard «long past midnight»
+- **Sistemata.** Nel ramo della camera Sara vedeva «long past midnight», poi «One more…» diceva «It's nearly eleven» e la notte ripartiva alle 23:40. Ora l'orologio segna «nearly half past eleven», il ramo della camera salta «One more…» e segna il rientro tardivo: Josh la trova fuori.
+
+### N-245 — Daniel sotto casa alle 11 con «One more…»
+- **Sistemata.** Con «One more…» l'etichetta diventa «Outside Sara's building — Nearly midnight», coerente con Josh già a casa alle 23:40.
+
+### N-246 — Il ramo di Darius che non scattava mai
+- **Sistemata.** La battuta sulla «woman in pearls» richiedeva il primo appuntamento con Daniel, impossibile nel secondo con Darius. Tolta la condizione; resta la riga che si vedeva sempre.
+
+## Diario del menu di pausa (14/12/2026)
+
+Revisione di `game/core/diario.rpy`, di `TAPPE` in `game/core/stato.rpy` e di tutte le chiamate a `nota_sara`, `retroscena`, `segreto` e `tappa`, fatta da una sessione nuova (Claude). Jody ha chiesto di sistemare anche i tre dubbi.
+
+### N-247 — Tappe vuote e diario fermo al giorno 20
+- **Sistemata.** `TAPPE` aveva testi solo per Simon, Daniel, Howard e Magnus (Magnus fino alla tappa 1): Magnus dal 20, Barbara, Jacob, Joanie e Darius mostravano una riga vuota. Ora ci sono i testi per tutti, più le tappe nuove: Simon 4 (primo allenamento in coppia), Daniel 3 (primo bacio, 31 o 35), Magnus 3 (la spilla del 35), Barbara 2 (il contratto da stagista, 17/30/33).
+- Note nuove in prima persona in «What Sara knows»: Simon (allenamento in coppia), Daniel (bacio del 31, bacio del 35, brindisi del 35), Magnus (la spilla), Jacob (incontri 1, 2, 3), Barbara (il bacio delle missioni 5 o 18).
+
+### N-248 — La voce di Sara nel diario
+- **Sistemata.** «What Sara knows» è come la scriverebbe lei, ma le note dei giorni 2, 8 e 9 erano in terza persona («She admits it without a problem», «Or so she says», «she'd rather not be touched», «She feels enormously tender»). Riscritte in prima persona; un callback after_load aggiorna i salvataggi.
+
+### N-249 — Jacob, «after four years»
+- **Sistemata.** La nota del 19 diceva «Jacob, after four years», ambigua tra la durata della storia (quattro anni, A5) e il tempo da quando si sono lasciati (quattro anni, battute del 19 e del 33). Ora: «Jacob. Four years since I last saw him.».
+
+### Dubbio sul pranzo con Daniel
+- Chiuso per errore come «il pranzo non avviene mai»: avviene al 18 se confermato il 15. Vedi N-256.
+
+## Chat del cellulare · Simon (14/12/2026)
+
+Revisione di `game/percorsi/chat_simon.rpy` e `tools/telefono/simon.txt` (introduzione, A1–A8, B1–B5, T1–T5, C1–C3, D1–D2), fatta da una sessione nuova (Claude). Resta aperto, come dubbio segnalato a Jody: in T5 Simon la aspetta «Mondays and Wednesdays», mentre le visite cadono anche di martedì, giovedì e venerdì.
+
+### N-250 — Simon a ventidue anni
+- **Sistemata.** In T2 Simon diceva «I was twenty-two and twice this size», contro il 24 («I was the skinny one… Arms like a coat hanger»). Ora: «I was twenty-two and still a coat hanger.».
+
+### N-251 — Gli hamburger proposti dopo l'uscita
+- **Sistemata.** C3 (camicia «Never found the occasion», il posto degli hamburger col muretto) non aveva condizioni e poteva uscire dopo l'uscita con Simon del 24 o del 31. Ora richiede `ep2_d24_appuntamento != 'simon'` e `fatto('ep3_d31_primo') != 'simon'`; il posto è «by the river», come il muretto del 24.
+
+### N-252 — «Four weeks ago»
+- **Sistemata.** B3 può uscire dal 14, quando quattro settimane prima Sara non andava ancora in palestra. Ora: «When you started you couldn't hold a plank for twenty seconds.».
+
+## Chat del cellulare · Howard (14/12/2026)
+
+Revisione di `game/percorsi/chat_howard.rpy` e `tools/telefono/howard.txt` (introduzione, A1–A8, B1–B5, T1–T13, C1–C3, D1–D2), fatta da una sessione nuova (Claude). Restano aperti, come dubbi segnalati a Jody: i peli grigi sul pianerottolo due anni dopo la morte del gatto (reggono col gatto dei Kowalski); «Last Train Home» (A4) e *September Rain* (24), due film con la stessa idea della stazione.
+
+### N-253 — Nove passi o venti
+- **Sistemata.** In D2 «It's nine steps to your door», contro i venti passi del 24, del 31, del 34 e del pigiama. Ora «twenty steps» e «Twenty isn't many».
+
+### N-254 — Due Duchess
+- **Sistemata.** Il gatto di Howard (A5) e la cagnolina di Len nell'inchiesta si chiamavano entrambi Duchess. Il gatto ora è Pearl.
+
+### N-255 — «Late on Thursdays»
+- **Sistemata.** In T2 Howard diceva che Josh fa tardi il giovedì, che nel gioco non ha nessun riscontro. Ora: «He works late, doesn't he? Your [nome_compagno].», coerente con B1 («I hear him leave early and come back late»).
+
+## Chat del cellulare · Daniel (14/12/2026)
+
+Revisione di `game/percorsi/chat_daniel.rpy` e `tools/telefono/daniel.txt` (introduzione, A1–A8, B1–B5, T1–T5, C1–C2, D1–D2, N1–N3), fatta da una sessione nuova (Claude). `daniel.txt` allineato al file generato (T-030, T-031). Resta aperto, come dubbio segnalato a Jody: in A5 Daniel «never in the office on Monday mornings», mentre lunedì 22 è in riunione con Josh (regge se la riunione è di pomeriggio).
+
+### N-256 — Il segreto del pranzo con Daniel
+- **Sistemata.** Il segreto del 13 («Daniel invited her to lunch, «one day». She said maybe, and didn't tell…») restava uguale anche dopo il pranzo del 18. Ora, se il pranzo avviene, diventa «Lunch with Daniel on Thursday the 18th, about the book. [nome_compagno] doesn't know.».
+
+## Chat del cellulare · Magnus (14/12/2026)
+
+Revisione di `game/percorsi/chat_editore.rpy` e `tools/telefono/editore.txt` (due introduzioni, A1–A8, B1–B5, T1–T3, C1–C2, D1–D2, N1–N2), fatta da una sessione nuova (Claude). `editore.txt` allineato al file generato (scadenza di T2). Restano aperti, come dubbi segnalati a Jody: il mezzo giudizio di `intro_pagine` («in one sitting», «Too careful», «Write more of her») prima del responso del 23; in T1 Magnus «non ha più scritto una riga» da quando è morto un uomo, mentre nel gioco non risulta scrittore.
+
+### N-257 — T2 «The pages I sent» dopo la casa editrice
+- **Sistemata.** T2 («While you wait», «You have been admirably silent») era aperto dal 15 al 22, anche dopo la visita del 20 e dopo che Magnus aveva scritto di aver letto le pagine. Ora vale solo prima del 20 e se `intro_pagine` non è ancora stata fatta; scade dal 20.
+
+## Chat del cellulare · Barbara (14/12/2026)
+
+Revisione di `game/percorsi/chat_capa.rpy` e `tools/telefono/capa.txt` (introduzione, A1–A8, B1–B5, T1–T5, C1–C3, D1–D2, N1–N2), fatta da una sessione nuova (Claude). `capa.txt` allineato al file generato (T-025, T-026). Restano aperti, come dubbi segnalati a Jody: in A3 Sara chiede del «dress code» della riunione del mercoledì dopo tre riunioni; T1 «up since nine» regge perché Barbara risponde solo in orario di lavoro.
+
+### N-258 — Il bacio della firma che può non esserci
+- **Sistemata.** Le chat intime di Barbara si aprivano con `sara_stagista`, anche se Sara firmava il 30 o il 33 senza nessun bacio; N2 diceva «I kissed you as one blots a page». Il segno `bacio_capa` non veniva mai impostato. Ora si segna al bacio del 17 (anche `ep2_d17_bacio_firma`) e ai baci delle missioni 5 e 18; le intime di Barbara richiedono `bacio_capa`. In N2, senza il bacio della firma: «It was a beginning, Sara. I kissed you as one blots a first page.» (bozza; «blots» resta perché Sara risponde «It didn't feel like blotting»). I salvataggi vecchi si aggiornano al caricamento.
+
+### N-259 — La sesta foto che Sara non ha visto
+- **Sistemata.** In T5 Barbara citava «the sixth photograph», che Sara vede solo se il 18 resta con lei. Ora, senza quella sera, dice solo «I've kept it in the good drawer.».
+
+## Chat del cellulare · Jacob (14/12/2026)
+
+Revisione di `game/percorsi/chat_ex.rpy` e `tools/telefono/ex.txt` (introduzione, A1–A8, B1–B5, T1–T5, C1–C2, D1–D2), fatta da una sessione nuova (Claude). `ex.txt` allineato al file generato (T-019, T-022, «tonight»/«on friday»). Restano aperti, come dubbi segnalati a Jody: in A1 gli amici passano al club «every friday», mentre al 19 Jacob si prende il venerdì libero; la mappa della costa (in A2 Sara non la guarda, al 19 Jacob la tiene capovolta); al primo incontro Sara dice di nuovo «You kept it.» anche se ha già visto il jukebox nel finale del 19.
+
+### N-260 — A4 dopo aver visto il club
+- **Sistemata.** A4 («You never said», «come see it») si apriva anche dopo il finale del 19 o il primo incontro, quando Sara il club e il jukebox li ha già visti. Il finale del 19 segna `ep2_d19_club_visto`; A4 richiede che manchino quel segno e `jacob_incontro_1`.
+
+### N-261 — L'apertura di A2
+- **Sistemata.** Quando scriveva per primo Jacob ricordava l'ostello sotto la pioggia, ma la prima parte parla del viaggio verso la costa. Ora: «remember the coast. seven hours for a two hour drive».
+
+### N-262 — La domanda sul jukebox in C1
+- **Sistemata.** Dopo T-019 il jukebox «still plays the one song», ma Sara chiedeva ancora «What does it want?». Ora «Still the one song?».
+
+## Chat del cellulare · Joanie (14/12/2026)
+
+Revisione di `game/percorsi/chat_amica.rpy` e `tools/telefono/amica.txt` (introduzione, A1–A8, B1–B5, T1–T10, C1–C3, D1–D2), fatta da una sessione nuova (Claude). Sorgente già allineato. Resta aperto, come dubbio segnalato a Jody: A2 («everything I own is beige», «FINALLY») non ha limiti di giorno e può arrivare dopo lo shopping del 13 e del 14.
+
+### N-263 — Riferimenti geografici
+- **Sistemata.** Contro la decisione del 16/11 (ambientazione universale): in T4 di Joanie «best washed plates in england» → «in the building»; in `secondi_appuntamenti` «We did Year Nine French together» → «We did French together at school»; al 33 «the shiniest banister in Europe» → «in the world». Le lingue («holiday Spanish», canzoni francesi) restano.
+
+## Chat del cellulare · Darius (14/12/2026)
+
+Revisione di `game/percorsi/chat_amico.rpy` e `tools/telefono/amico.txt` (introduzione, A1–A8, B1–B5, T1–T3, C1–C3, D1–D2), fatta da una sessione nuova (Claude). `amico.txt` allineato al file generato (scadenza di T1). Restano aperti, come dubbi segnalati a Jody, alla luce del canone «Sara e Josh amici d'infanzia, Josh 27 anni»: A5 («What was [nome_compagno] like at sixteen?»), B4 («before I came along»), A1 e A3 («never told me» su Big Phil e la band); in B5 «twenty bucks» per l'ambientazione universale.
+
+### N-264 — Il ballo di fine anno
+- **Sistemata.** In A2 Darius prendeva in giro Josh per il ballo «for fifteen years»; con Josh di 27 anni il ballo è di una decina d'anni fa. Ora «for ten years».
+
+### N-265 — Venti o quindici anni
+- **Sistemata.** In T3 «Twenty years I've been losing biscuits», contro «Fifteen years. He's my brother» (B1) e «since school» (diario). Ora «Fifteen years».
+
+## Revisione di fine giornata · giorno 36 (14/12/2026)
+
+Rilettura §11 di `ep3_giorno36.rpy`, `inchiesta_segretario` e `inchiesta_viaggio`, `palestra_bilancia`, `palestra_stacco` e il cardio, la voce 36 di `JOSH_JOURNAL`, la scheda del 14/12 e il ledger `day-36`. L'ha fatta una sessione nuova (Claude), diversa da quella che ha scritto la giornata. Le sei correzioni sono state approvate da Jody e applicate il 14/12; i dubbi restano aperti. CG, i due video e il testo NSFW mancano per scelta e non sono contati come errori. Non sono stati eseguiti né `check.py` né i test Ren'Py. Gli identificativi `N-D36-*` evitano di sovrapporsi alla revisione dei giorni 17–35 ancora in corso.
+
+### N-D36-1 — Gli abiti di Barbara al caffè con Joanie
+- **Sistemata (14/12, approvata da Jody).** `game/percorsi/barbara_convocazioni.rpy:47`: `BARBARA_GIORNI_FUORI` comprende il 32 per il pranzo al caffè con Joanie, ma non il 36. **Ramo:** Sara è stagista, la convocazione o la Gattina estrae la missione 17 o 19 (abito di Barbara «in the newsroom until the end of the shift») e il pranzo è con Joanie (`ep3_d35_ballo == "daniel"` o `ep3_d35_bacio_daniel`). In questo caso Sara esce dalla redazione con l'abito della missione, mentre la CG del caffè (`ep3_giorno36.rpy:258`) la mostra «in a pale blouse» (stesso problema di N-242).
+- **Proposta:** aggiungere 36 a `BARBARA_GIORNI_FUORI`. Più preciso, ma più lungo da scrivere: escludere le due missioni solo quando `d36_pranzo_joanie()` è vero.
+- **Applicata:** 36 aggiunto a `BARBARA_GIORNI_FUORI`.
+
+### N-D36-2 — Il viaggio di Nadia senza il trasloco
+- **Sistemata (14/12, approvata da Jody).** `game/percorsi/inchiesta_caselle.rpy:75-77` e `:669`: `inchiesta_viaggio` si apre «a qualunque casella», ma la prima battuta («A woman moving out might have been moving away.») presuppone il trasloco di Nadia, che Sara scopre solo con `inchiesta_appartamento` (infruttuosa del 32, flag `inchiesta_appartamento`). **Ramo:** inchiesta attiva, il cambio di appartamento non è ancora stato fatto. Le due piste possono essere offerte insieme il 36, e Sara può scegliere prima il viaggio.
+- **Proposta:** aggiungere `and fatto("inchiesta_appartamento")` alla condizione del 36, così le battute approvate restano invariate. In alternativa serve una prima battuta diversa per chi non conosce il trasloco, da approvare.
+- **Applicata:** il viaggio richiede `inchiesta_appartamento`.
+
+### N-D36-3 — «It's Monday» negli altri giorni
+- **Sistemata (14/12, approvata da Jody).** `game/percorsi/inchiesta_caselle.rpy:34-35` offre il segretario «dal 36 in poi» in ogni giorno, ma la vedova del 33 dice «He's only in on Mondays» (`:620`) e la voce del menu è «Ring the rowing club. It's Monday.» (`:151`). **Ramo:** inchiesta attiva, quando il 36 Sara sceglie una pista secondaria oppure fa il registro in ritardo (il 36 o dopo). Il segretario arriva allora di martedì o più tardi: la voce del menu è falsa e lui non dovrebbe essere al circolo. Lo stesso vale per «last night», che `:647-650` gestisce già, ma solo per la battuta di Sara.
+- **Proposta:** in `inchiesta_risolutiva()` restituire `inchiesta_segretario` solo di lunedì (`(giorno - 1) % 7 == 0`). Negli altri giorni la casella resta senza pista risolutiva e si offrono le secondarie. In alternativa si toglie «It's Monday.» e si cambia la battuta della vedova, ma questo tocca il 33.
+- **Applicata:** il segretario si offre solo di lunedì; gli altri giorni nessuna risolutiva.
+
+### N-D36-4 — «I've only ever danced with people who say sorry»
+- **Sistemata (14/12, approvata da Jody).** `game/episodio3/ep3_giorno36.rpy:269`, pranzo con Joanie, ramo B1 (il ballo con Daniel al 35 senza bacio). Sara ha già ballato con Daniel se c'è stato il videoclip del 13 (`ep1_d13_videoclip`) o il ballo nella saletta del 18 (`ep2_d18_ballo`). In quei rami la frase è falsa.
+- **Proposta:** mostrare l'ultima frase solo se mancano sia `ep1_d13_videoclip` sia `ep2_d18_ballo`. Negli altri casi la battuta si ferma a «…before I did.». Nessun testo nuovo.
+- **Applicata:** con `ep1_d13_videoclip` o `ep2_d18_ballo` la battuta si ferma a «…before I did.».
+
+### N-D36-5 — «With her mouth full»
+- **Sistemata (14/12, approvata da Jody).** `game/episodio3/ep3_giorno36.rpy:372`. Nel ramo spinning, dopo il pranzo con Joanie, Sara ricorda «She said it with her mouth full». Ma al caffè Joanie ha davanti solo due caffè (CG `d36_d1`, `:258`), e nel ramo B1 la scena dice «She isn't eating, and she's forgotten to pretend she is» (`:272`).
+- **Proposta:** «She said it over her coffee, with her eyes shining. I thought it was for me.» Va approvata da Jody perché cambia una battuta già approvata.
+- **Applicata:** «She said it over her coffee, with her eyes shining.»; sentinella in `canone_vietato.txt`.
+
+### N-D36-6 — Camicetta crema e jeans nelle piste del 32
+- **Sistemata (14/12, approvata da Jody).** Il problema c'era già il 33. `game/percorsi/inchiesta_caselle.rpy:567` (`inchiesta_ricevimento_foto`) e `:589` (`inchiesta_appartamento`) descrivono Sara «in a cream blouse and jeans», l'abito del 32. Il 36 indossa camicetta chiara e pantaloni grigi (scheda, abito [PROPOSTA]; CG `d36_b3`, `d36_d1`, `d36_v2`). **Ramo:** inchiesta in ritardo (foto non ancora vista), oppure il cambio di appartamento scelto il 36 come secondaria. Le CG sono già nel gioco.
+- **Proposta:** dal 33 in poi usare `via_cg()` al posto di quelle due CG, oppure produrre una variante con i pantaloni grigi. Jody può anche decidere che la differenza è tollerabile: in quel caso basta annotarlo qui.
+- **Applicata:** il 33 e il 36 le due piste usano le varianti `d32_c1_archivio_foto_grigio` e `d32_c3_annunci_grigio` (camicetta chiara e pantaloni grigi), segnaposto finché non si generano.
+
+### Dubbi del giorno 36 da chiarire con Jody
+- **«He said it to the waiter as well.»** (`ep3_giorno36.rpy:78`): al 35 Greene non dice «God bless» a nessun cameriere. Al buffet parla con Tomasz e a Sara dice solo «That's between me and God» (`ep3_giorno35.rpy:722-731`). Si può tenere come fatto fuori scena oppure cambiare la battuta.
+- **«…asked him about his pension.»** (`:132`): al 35 non compare. È Greene a chiedere a Josh che lavoro fa. Fuori scena è plausibile.
+- **«The last class has gone home»** alle 19:15 di lunedì (`:364`): per una palestra è presto. Accettabile se lo studio di spinning chiude prima del resto.
+- **Il 33 promette lunedì:** al rifiuto del 33 Sara pensa «It'll still be one flight on Monday», ma il 36 la finestra di Barbara non si riapre (decisione dell'11/12). Si può tenere com'è (lei non sale) o ritoccare la battuta del 33.
+- **Howard e palestra:** la scheda mette la faccenda alle 17:15 e la palestra alle 18:00. Il cartello del modulo dice solo «After work». Cambiarsi, fare la faccenda e rientrare in 45 minuti è stretto, ma non contraddice nulla di scritto.
+- **Rifiniture:** nel ramo «già fumatrice» «Sara takes one without looking either» (`:138`) ha un «either» senza riferimento, perché la riga sul pacchetto offerto senza guardare compare solo nell'altro ramo. «Three girls on a fire escape» (`:201`) chiama scala antincendio il terrazzino.
+- **Prompt delle CG:** `d36_b1`, `d36_b2`, `d36_c1`, `d36_c2`, `d36_f3`, `d36_g1` e `d36_g2` non dicono cosa indossa Sara. Nei prompt vanno specificati camicetta chiara e pantaloni grigi, e dopo la doccia gli abiti del giorno con i capelli bagnati.
+- **Fuori dal 36:** al ballo del 35, nello stato A, Daniel dice «You dance the way you write, I expect» come se non avessero mai ballato, anche con `ep1_d13_videoclip` o `ep2_d18_ballo`. Va girato alla revisione del 35.
+
+### Controllato senza errori
+Orari (7:30, 9:00, 10:45, 13:00 e la chat delle 13:05, sera, 18:00, 19:15, 20:00, telefono 22:30–23:30) e giorni della settimana nei cartelli. Joanie e il primo bacio (`ep3_d32_joanie_bacio`, `ep3_d32_joanie_ancora`, stati B e C, bacio lungo con l'abito nero). Jessica e il brindisi, solo con `ep3_d35_brindisi_merito`. La vedova e il segretario. «Last night» solo il 36. La spilla con `ep3_d35_spilla_domanda`. Gli sfottò in colazione, terrazzino, pranzo e cena. Il fumo in faccia: soglia letta all'arrivo, uno step al giorno, step 2 solo con `bimbo == 1` da prima, nessuna finestra per firmare. Il contatore delle pause. I livelli di Simon (3 e 4) e il cardio. I richiami del 17 e del 25 nello spinning (stretching room, ufficio, Mark). La chat di Josh delle 13:05, uguale per tutti. Le CG riusate del terrazzino.

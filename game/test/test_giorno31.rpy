@@ -10,6 +10,17 @@ label test_giorno31_fermo:
     jump test_giorno31_fermo
 
 testsuite giorno31:
+    ## N-251: C3 di Simon (il posto degli hamburger) non esce dopo la prima uscita con lui.
+    testcase simon_c3_dopo_uscita:
+        $ debug_azzera_stato()
+        $ ep2_d24_appuntamento = None
+        assert eval discorso_contesto_ok(DISCORSI["simon_c3"])
+        $ ep2_d24_appuntamento = "simon"
+        assert eval not discorso_contesto_ok(DISCORSI["simon_c3"])
+        $ ep2_d24_appuntamento = "daniel"
+        $ segna("ep3_d31_primo", "simon")
+        assert eval not discorso_contesto_ok(DISCORSI["simon_c3"])
+
     testcase primo_o_secondo:
         $ debug_azzera_stato()
         assert eval ep3_d31_primo_appuntamento("ex")
@@ -111,6 +122,9 @@ testsuite giorno31:
         assert eval valore_interest("daniel") - _d31_daniel == (9 if ramo == "daniel" else 0)
         assert eval ep3_d31_daniel_punti == (8 if ramo == "daniel" else 0)
         assert eval bool(fatto("bacio_daniel")) == (ramo == "daniel")
+        ## N-247: tappe per tutti i percorsi; dopo il bacio la tappa 3 di Daniel ha un testo.
+        assert eval all(k in TAPPE for k in percorsi)
+        assert eval ramo != "daniel" or (percorso("daniel").tappa == 3 and testo_tappa(percorso("daniel")) != "")
         assert eval jacob_incontri == (2 if ramo == "jacob" else 0)
         assert eval valore_interest("ex") - _d31_ex == (3 if ramo == "jacob" else 0)
         assert eval valore_interest("amico") - _d31_amico == {"romanzo": 1, "jacob": 1, "joanie": 1, "darius_primo": 1, "darius_bugia": 1}.get(ramo, 0)
@@ -120,6 +134,9 @@ testsuite giorno31:
         assert eval ("ep3_d31_uscita" in segreti) == (ramo not in ("romanzo", "darius_primo"))
         assert eval fatto("ep3_d31_secondo") == {"daniel": "daniel", "jacob": "ex", "joanie": "amica"}.get(ramo, False)
         assert eval josh_suspicion - _d31_susp == (2 if ramo == "daniel" else 0)
+        ## T-070: i messaggi del 31 hanno tutti un orario; la riga della notte alle 23:25.
+        assert eval all(m[3] is not None for k in ("amica", "amico", "daniel", "howard", "simon", "ex") for m in chat_log.get(k, []) if len(m) >= 5 and m[4] == 31)
+        assert eval ramo == "romanzo" or any(m[3] == D31_ORA_NOTTE for m in chat_log.get(ep2_d31_appuntamento, []) if len(m) >= 5 and m[4] == 31)
 
 label test_cena_howard:
     call appuntamento2_howard
@@ -150,7 +167,7 @@ testsuite cena_howard:
             "sotto_soglia": ["«To company.»", "«I should get back.»"],
             "corruption_bassa": ["«To company.»", "«I should get back.»"],
             "senza_complesso": ["«To company.»", "«Is there anything else I can do for you?»", "«I should get back.»"],
-            "con_complesso": ["«To company.»", "«Is there anything else I can do for you?»", "«I should get back.»"],
+            "con_complesso": ["«To company.»", "«Is there anything else I can do for you?»"],
             "rifiuta": ["«To company.»", "«That's the lot. Goodnight, Howard.»", "«I should get back.»"],
             }[caso]
         $ _test_menu_giorno15(_ch_scelte)
@@ -164,6 +181,8 @@ testsuite cena_howard:
         assert eval bool(fatto("howard_2_piu_spesso")) == (caso == "senza_complesso")
         assert eval bool(fatto("howard_crocerossina_cena")) == (caso == "senza_complesso")
         assert eval bool(fatto("howard_2_camera")) == (caso == "con_complesso")
+        ## N-244: dopo la camera niente «One more…», il rientro è tardivo.
+        assert eval bool(fatto("ep3_d31_tardi")) == (caso == "con_complesso")
         assert eval complesso_crocerossina == (caso in ("senza_complesso", "con_complesso"))
         assert eval sara_corruption - _ch_corr == {"senza_complesso": 1, "con_complesso": 2}.get(caso, 0)
         assert eval valore_interest("howard") - _ch_howard >= {"senza_complesso": 2, "con_complesso": 2}.get(caso, 0)

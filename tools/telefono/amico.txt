@@ -66,7 +66,7 @@
 ---
 < [nome_compagno] ate the last one, you know. I had my eye on it. He saw me looking and ate it in two goes
 ? He does that when he's happy.
-< I know. Twenty years I've been losing biscuits to that man
+< I know. Fifteen years I've been losing biscuits to that man
 ? I was saving it for you. [caldo]
 < Don't tell me that now! It's gone, Sara. I'm grieving
 ? You should've been quicker.

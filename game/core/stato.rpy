@@ -66,13 +66,23 @@ init -10 python:
             return SOGLIA_CORRUPTION.get(self.chiave, 0)
 
     # Testi delle tappe mostrati nel Diario.
+    ## N-247: tappe per tutti i percorsi e per i giorni dopo il 20 (14/12/2026).
     TAPPE = {
         "simon":  ["Still a stranger.", "The personal trainer at the gym.", "A kind trainer who remembers her name.",
-                   "He made her a plan. Going to the gym on her own feels a little easier now."],
-        "daniel": ["Still a stranger.", "Her partner's arrogant boss.", "Maybe it's not just arrogance."],
+                   "He made her a plan. Going to the gym on her own feels a little easier now.",
+                   "She trains with him now, not just for him."],
+        "daniel": ["Still a stranger.", "Her partner's arrogant boss.", "Maybe it's not just arrogance.",
+                   "She's kissed him. There's no taking that back."],
         "howard": ["Still a stranger.", "The slightly odd neighbour.", "A lonely man she feels sorry for.",
                    "He made her coffee and a cheese sandwich when she was locked out. She keeps picturing him eating alone."],
-        "editore": ["Still a stranger.", "A publisher who listened to her dream."],
+        "editore": ["Still a stranger.", "A publisher who listened to her dream.",
+                    "He's read her fifty pages twice, and he wants the rest.",
+                    "He showed her his gold pin. «I give one to friends who stay.»"],
+        "capa":   ["Still a stranger.", "The paper's owner. She notices everything and says almost nothing.",
+                   "Barbara's special intern. When Barbara calls, Sara goes."],
+        "ex":     ["Still a stranger.", "Her first love, back after four years apart. He still makes her laugh."],
+        "amica":  ["Her best friend. Loud, loyal, impossible to lie to."],
+        "amico":  ["[nome_compagno]'s best friend since school. Almost family."],
     }
 
     NOMI_VARIABILI = {

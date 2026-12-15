@@ -100,11 +100,12 @@ label ep2_d24_darius:
     n "They go on for the whole sandwich. People, and why they do what they do. Nobody has played this game with her since university."
     $ interest("amico", 1, "Darius and Sara found something they both love.")
     $ via_cg()
-    $ cg("Close-up of Sara's hand resting on the folded stack of fifty pages in her open bag, Darius's paperback on the table beside it", "images/cg/ep2/d24_b3_pagine.webp")
-    sp "Magnus's fifty pages are in my bag. With his fingerprints on the last one."
+    $ cg("Close-up of Sara's hand resting on the folded stack of pages in her open bag, Darius's paperback on the table beside it", "images/cg/ep2/d24_b3_pagine.webp")
+    ## N-221: la pagina cinquanta è nel cassetto di Magnus (N-048); Sara non l'ha contata.
+    sp "Magnus's pages are in my bag. They've been in his hands, and they look it."
     menu:
         sp "He'd read them like that. With a pencil."
-        "Give him the fifty pages.":
+        "Give him the pages.":
             $ segna("ep2_d24_darius_pagine")
             $ interest("amico", 2, "Sara trusted Darius with her pages.")
             s "You can tell me what she isn't saying. If you like."
@@ -239,10 +240,14 @@ label ep2_d24_uscita:
                 $ segna("ep2_d24_joanie_copre")
                 $ chat_aperta = "amica"
                 show screen telefono_chat("amica")
+                ## T-066: la copertura ha l'ora della scena; i punti esclamativi restano nello storico.
+                $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D24_ORA_COPERTA)
                 $ msg("sara", "Cover for me tonight?", premia_avvio=False)
+                $ telefono_minuti_ora = giorno * 1440 + D24_ORA_COPERTA + 1
                 $ msg("amica", "OMG. Yes. You're here, we're watching something terrible. Tell me EVERYTHING after", premia_avvio=False)
                 hide screen telefono_chat
                 $ chat_aperta = None
+                $ d24_archivia_esclamativi()
                 n "Three more messages arrive while she's doing her shoes. All of them are just exclamation marks."
             "Leave Joanie out of it.":
                 pass
@@ -588,7 +593,7 @@ label ep2_d24_joanie_menu:
             if len(ep2_d24_raccontati) == 1:
                 ch "SARA. That's huge. And you led with it. Good girl."
             else:
-                ch "SARA. That's huge. That's the biggest thing you've said all night and you said it last."
+                ch "SARA. That's huge. That's the biggest thing you've said so far, and you made me wait for it."
             jump ep2_d24_joanie_menu
         "Lunch with Darius." if "darius" not in ep2_d24_raccontati:
             $ ep2_d24_raccontati.append("darius")
@@ -669,6 +674,7 @@ label ep2_d24_uscita_amico:
         sp "It's been a nice evening. Just nice."
         "Hug him goodbye.":
             $ interest("amico", 1, "Sara hugged Darius goodbye.")
+            $ segna("ep2_d24_abbraccia_darius")
             n "She hugs him. He smells of jam biscuits and cold air, and he pats her back twice, like a brother."
         "Wave and go.":
             n "She waves the biscuit bag at him. He salutes. Very seriously. Then he ruins it by laughing."

@@ -68,6 +68,8 @@ testsuite giorno27:
         $ josh_suspicion = 5 if ramo == "pieno" else 0
         $ ep2_d24_appuntamento = "daniel" if ramo == "pieno" else None
         $ ep2_d31_appuntamento = "daniel" if ramo == "pieno" else None
+        ## N-225: nel ramo pieno Hugo ha già ricevuto il discorso il 25.
+        $ segna("ep2_d25_hugo_discorso_inviato", ramo == "pieno")
         $ sara_stagista = ramo == "croce"
         $ complesso_crocerossina = ramo == "croce"
         $ segna("ep2_d24_mark_parla", ramo == "pieno")

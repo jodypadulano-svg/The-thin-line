@@ -15,7 +15,7 @@ init python:
     def _d24_pilota():
         return ("chiudi", None)
 
-    _D24_TIENI, _D24_DAI = "Keep them for now.", "Give him the fifty pages."
+    _D24_TIENI, _D24_DAI = "Keep them for now.", "Give him the pages."
     _D24_RESTA, _D24_TORNA = "«One more…»", "«I should get back.»"
     _D24_SCUSA_J, _D24_SCUSA_P = "«I was at Joanie's.»", "«Just a walk. I couldn't settle.»"
     D24_SCELTE = {
@@ -139,3 +139,6 @@ testsuite giorno24:
         assert eval bool(fatto("ep2_d24_howard_dorme")) == (ramo == "howard")
         assert eval howard_visite == 0
         assert eval not barbara_missioni_completate
+        ## T-066: la copertura di Joanie ha l'ora; i tre esclamativi sono nello storico.
+        assert eval all(m[3] is not None for m in chat_log.get("amica", []) if len(m) >= 5 and m[4] == 24)
+        assert eval (sum(1 for m in chat_log.get("amica", []) if len(m) >= 5 and m[4] == 24 and m[1] in D24_ESCLAMATIVI) == 3) == bool(fatto("ep2_d24_joanie_copre"))

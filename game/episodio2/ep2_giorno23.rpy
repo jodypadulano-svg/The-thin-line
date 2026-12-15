@@ -86,12 +86,12 @@ label redazione_evento_ordinario:
     return
 
 label redazione_evento_oroscopo:
-    $ vai("redazione", "The newsroom — Morning proofs")
+    $ vai("redazione", "The newsroom — At the proofs")
     $ musica("redazione")
     $ cg("Overhead close-up of a horoscope proof, two identical lines circled in Sara's pencil, and Roberta's hand holding the edge flat", "images/cg/ep2/d23_a2_oroscopo.webp")
     $ suono("d23_pagina_bozze")
     n "Scorpio and Libra have been advised to leave a difficult conversation until after lunch. Word for word. Even the comma is in the same place."
-    s "Can two signs have the same Tuesday?"
+    s "Can two signs have the same prediction?"
     ro "Only if one of them's prepared to pay for it."
     $ via_cg()
     $ cg("Roberta looking up from the proofs as she realises why Sara wants to keep the prediction, Sara's clothes out of frame", "images/cg/ep2/d23_a4_roberta.webp")
@@ -102,8 +102,8 @@ label redazione_evento_oroscopo:
     menu:
         "Leave it with Scorpio.":
             $ confidence(1, "Sara kept the good horoscope for herself.")
-            s "I'm keeping it. I have a difficult conversation at lunch."
-            ro "Then you'd better eat first. It's there in black and white."
+            s "I'm keeping it. I might need a good prediction today."
+            ro "Then keep it where you can see it. It's there in black and white."
         "Give it to Libra.":
             s "Libra can have it. I'll take my chances."
             ro "That's the spirit. What are you giving Scorpio?"
@@ -199,12 +199,21 @@ label ep2_d23_magnus:
         ed "You came here on Saturday wanting to know what to change. There'll be plenty. I thought I'd tell you this first."
     elif fatto("ep2_d20_magnus_ascolta"):
         ed "On Saturday you let me talk for far too long. I should have said that before I let you go."
-    s "When you asked which of them it was about, I went home and tried to answer. I got as far as putting both names at the top of a page."
-    ed "And then?"
-    s "I was annoyed. She'd done all the work and I'd put their names on it."
+    ## N-220: se il 20 Sara ha scritto, la sua eroina ha già scelto sulla pagina cinquantuno.
+    if fatto("ep2_d20_scrive"):
+        s "When you asked which of them it was about, I went home and made her choose. Page fifty-one."
+        ed "And then?"
+        s "I was annoyed. She'd done all the work and I'd chosen for her."
+    else:
+        s "When you asked which of them it was about, I went home and tried to answer. I got as far as putting both names at the top of a page."
+        ed "And then?"
+        s "I was annoyed. She'd done all the work and I'd put their names on it."
     $ via_cg()
     $ cg("Close reverse angle on Magnus listening, one hand turning the stack back towards Sara", "images/cg/ep2/d23_c2_magnus_controcampo.webp")
-    ed "That's a better answer than either name."
+    if fatto("ep2_d20_scrive"):
+        ed "That's a better answer than the page."
+    else:
+        ed "That's a better answer than either name."
     s "You could have told me that on Saturday."
     ed "I could have told you what I thought. You've just told me what you think."
     s "So what would you change?"
@@ -243,7 +252,7 @@ label ep2_d23_palestra:
     si "How many?"
     s "Eight."
     if fatto("ep2_d20_palestra"):
-        si "You said eight on Saturday and did nine."
+        si "You got to eight on Saturday and did nine."
         s "I know. It took me two days to be able to take my coat off."
     else:
         si "Eight. You sound very sure."
@@ -321,6 +330,8 @@ label ep2_d23_telefono:
     $ vai("camera", "Home — Tuesday night")
     $ musica("notte")
     $ cg("Sara on the edge of the bed with her phone in both hands, the bedside lamp picking out the screen", "images/cg/ep2/d23_h1_telefono.webp")
+    ## T-065: l'invito per mercoledì ha l'ora della scena.
+    $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D23_ORA_INVITO)
     menu:
         sp "If I want to ask someone about tomorrow, this is a good moment."
         "Text Joanie." if "amica" in contatti() and valore_interest("amica") >= 12:
@@ -344,6 +355,7 @@ label ep2_d23_invito(contatto, invito, risposta):
     $ msg("sara", invito, premia_avvio=False)
     $ via_cg()
     $ cg("Close-up of the light from the phone on Sara's fingers at the moment the reply arrives, the chat overlay supplying the text", "images/cg/ep2/d23_h2_risposta.webp")
+    $ telefono_minuti_ora = giorno * 1440 + D23_ORA_INVITO + 1
     $ msg(contatto, risposta, premia_avvio=False)
     hide screen telefono_chat
     $ chat_aperta = None

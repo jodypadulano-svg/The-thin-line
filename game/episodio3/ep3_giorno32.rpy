@@ -149,11 +149,11 @@ label ep3_d32:
         call ep3_d32_fascicolo
 
     $ fascia_corrente = FASCE.index("lavoro")
+    call ep3_d32_magnus
     if sara_stagista:
         $ vai("redazione", "The newsroom — Before lunch")
         $ ambiente("redazione")
         call barbara_convocazione from ep3_d32_dopo_convocazione
-    call ep3_d32_magnus
 
     ## Pranzo: Joanie dopo il bacio a Daniel; Daniel al telefono dopo l'uscita con Jacob; sennò Jessica.
     $ fascia_corrente = FASCE.index("pranzo")
@@ -362,6 +362,8 @@ label ep3_d32_jessica:
 label ep3_d32_jacob_messaggio:
     $ suono("telefono_vibra")
     n "Sara's phone buzzes against her plate. Jacob."
+    ## T-071: le fototessere arrivano a pranzo, lo scambio nei due minuti dopo.
+    $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + D32_ORA_JACOB)
     $ chat_aperta = "ex"
     show screen telefono_chat("ex")
     $ msg("ex", "Found this in an old jacket. Third one along, you're telling me I blinked.", immagine="images/cg/ep3/d32_g2_fototessere.webp", premia_avvio=False)
@@ -377,7 +379,9 @@ label ep3_d32_jacob_messaggio:
             $ interest("ex", 1, "Sara answered Jacob's old photo.")
             $ chat_aperta = "ex"
             show screen telefono_chat("ex")
+            $ telefono_minuti_ora = giorno * 1440 + D32_ORA_JACOB + 1
             $ msg("sara", "You blinked in all four.", premia_avvio=False)
+            $ telefono_minuti_ora = giorno * 1440 + D32_ORA_JACOB + 2
             $ msg("ex", "I was dazzled.", premia_avvio=False)
             hide screen telefono_chat
             $ chat_aperta = None

@@ -72,6 +72,8 @@ testsuite giorno23:
         $ segna("ep2_d22_dawn_fatti", ramo == "polizia_joanie")
         $ segna("ep2_d22_consola_josh", ramo != "rifiuto_nessuno")
         $ segna("ep2_d22_josh_dnd")
+        ## N-220: nel ramo con Daniel il 20 Sara è rimasta a scrivere.
+        $ segna("ep2_d20_scrive", ramo == "rifiuto_daniel")
         $ segna("ep2_d21_jacob_mercoledi", ramo == "supermercato_jacob")
         $ percorso("simon").interest = 0 if ramo in ("rifiuto_daniel", "rifiuto_nessuno") else 20
         $ percorso("howard").interest = 60 if ramo in ("polizia_joanie", "rifiuto_daniel") else 0
@@ -95,3 +97,5 @@ testsuite giorno23:
         assert eval bool(fatto("ep2_d23_nadia_supermercato")) == (ramo == "supermercato_jacob")
         assert eval (howard_ultima_faccenda_giorno == 23) == (ramo == "polizia_joanie")
         assert eval not barbara_missioni_completate
+        ## T-065: l'invito per mercoledì ha l'ora della scena.
+        assert eval all(m[3] is not None for k in ("amica", "amico", "daniel", "howard") for m in chat_log.get(k, []) if len(m) >= 5 and m[4] == 23)

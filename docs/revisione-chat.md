@@ -429,7 +429,7 @@ Scelte di Sara:
 **Pezzo 1**
 
 > **Simon:** Honest? You're one of the most improved people I train.  
-> **Simon:** Four weeks ago you couldn't hold a plank for twenty seconds. Now it's a minute.  
+> **Simon:** When you started you couldn't hold a plank for twenty seconds. Now it's a minute.  
 
 Scelte di Sara:
 - «You're just being nice.»
@@ -530,7 +530,7 @@ Scelte di Sara:
 
 > **Howard:** Sara!  
 > **Howard:** Oh you don't have to thank me. I was so happy to find them.  
-> **Howard:** Under the stairs, can you believe it. Right under our feet all that time.  
+> **Howard:** Behind the post boxes, can you believe it. Right under our noses all that time.  
 > **Howard:** I'm glad you have my number now. For anything. Anything at all. I'm always home.  
 
 Scelte di Sara:
@@ -708,7 +708,7 @@ Scelte di Sara:
 
 **Pezzo 1**
 
-> **Howard:** Duchess. Grey Persian. She died two years ago.  
+> **Howard:** Pearl. Grey Persian. She died two years ago.  
 > **Howard:** Fourteen years together. Longer than any of my relationships. Ha.  
 
 Scelte di Sara:
@@ -2417,7 +2417,7 @@ Scelte di Sara:
 
 *Se scrive lui/lei:*
 
-> **Jacob:** remember the time we got locked out of the hostel in the rain  
+> **Jacob:** remember the coast. seven hours for a two hour drive  
 > **Sara:** Oh no. Don't remind me.  
 
 **Pezzo 1**
@@ -3214,7 +3214,7 @@ Scelte di Sara:
 - «Oh no. Poor thing :)» — *Josh +1*
   - → **Darius:** Poor thing danced all night anyway. That's your man
 - «I'm going to tease him forever.» — *calda*
-  - → **Darius:** Please do. I've been doing it alone for fifteen years
+  - → **Darius:** Please do. I've been doing it alone for ten years
 
 
 `— punto di interruzione —`

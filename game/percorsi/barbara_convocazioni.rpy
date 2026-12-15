@@ -42,10 +42,17 @@ init python:
         19: ("barbara_missione_19", 50, 40, ()),
     }
 
+    ## N-242: gli abiti delle missioni 17 e 19 vanno portati in redazione fino a fine turno.
+    ## Nei giorni in cui Sara esce prima della fine del turno (fiume, casa editrice, caffè)
+    ## quelle due missioni non si estraggono. N-D36-1: anche il 36 (pranzo al caffè con Joanie).
+    BARBARA_ABITI = (17, 19)
+    BARBARA_GIORNI_FUORI = (22, 23, 24, 25, 31, 32, 36)
+
     def barbara_missioni_disponibili():
         fatte = store.barbara_missioni_completate
         return [m for m, (_label, _int, _corr, _pre) in sorted(MISSIONI_BARBARA.items())
                 if m not in fatte
+                and not (m in BARBARA_ABITI and store.giorno in BARBARA_GIORNI_FUORI)
                 and valore_interest("capa") >= _int
                 and store.sara_corruption >= _corr
                 and all(p in fatte for p in _pre)]
@@ -110,7 +117,10 @@ label barbara_missione_02:
         $ cg("Sara reads Barbara's summons at her newsroom desk", "images/cg/ep2/barbara_m02_00_convocazione.webp")
         n "The message on her screen is four words long. {i}My office, please. Now.{/i}"
         sp "I signed it. When she calls, I go. That's what I signed."
-    call barbara_ingresso("Barbara's office — 12:10 p.m.")
+    if giorno == 19:
+        call barbara_ingresso("Barbara's office — 12:10 p.m.")
+    else:
+        call barbara_ingresso("Barbara's office — During the workday")
     $ cg("Barbara in her office armchair and Sara in the intern uniform", "images/cg/barbara/m02_poltrona.webp")
     n "Barbara is in the armchair instead of behind the desk. She has taken off her necklace and is holding it in her lap as if it weighed something."
     ba "Close the door. I've been on the telephone to idiots since eight."
@@ -131,7 +141,10 @@ label barbara_missione_02:
             $ via_cg()
             $ cg("Barbara, without turning, holds Sara's hand on her shoulder", "images/cg/barbara/m02_mano.webp")
             n "When the ten minutes are up, Barbara reaches back without turning and takes Sara's hand where it is. She keeps it there. Five seconds. Ten."
-            ba "Good girl. Go and have your lunch."
+            if giorno == 19:
+                ba "Good girl. Go and have your lunch."
+            else:
+                ba "Good girl. Back to work."
             sp "She said it like a full stop. Why am I still smiling in the corridor?"
         "«I'd rather not, today.»":
             $ segna("barbara_missione_02_rifiutata")
@@ -148,9 +161,9 @@ label barbara_missione_08:
     ## Nella visita spontanea (Gattina) Barbara non ha scritto nessun messaggio.
     if not barbara_visita_spontanea:
         $ suono("telefono_vibra")
-        $ cg("The summons lighting up Sara's phone among the morning proofs", "images/cg/ep2/barbara_m08_00_convocazione.webp")
-        n "Barbara's message arrives without a greeting. {i}My office. Before lunch, please.{/i}"
-    call barbara_ingresso("Barbara's office — Before lunch")
+        $ cg("The summons lighting up Sara's phone among the proofs", "images/cg/ep2/barbara_m08_00_convocazione.webp")
+        n "Barbara's message arrives without a greeting. {i}My office, please.{/i}"
+    call barbara_ingresso("Barbara's office — During the workday")
     $ cg("Barbara in the armchair with galley proofs; Sara in the intern uniform", "images/cg/barbara/m08_bozze.webp")
     ba "I need to get through these before they send a second pile."
     s "Do you want me to read them to you?"

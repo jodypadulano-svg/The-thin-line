@@ -174,10 +174,11 @@
 ? You won't win, you know.
 < I never mind how it ends. I like watching you decide.
 
+# T-030: Daniel non aveva mai parlato del posto; T-031: «at a dinner» (sessioni serali).
 @ daniel_c2 | COMPLICI | Flirt: un invito riservato
-> You said there was a place you'd never taken anyone.
+> Where do you go when you don't want to be found?
 < I've been thinking of going away for a day or two.
->> To the place you've never taken anyone?
+>> Where?
 ---
 < There's a house on the coast. No signal. Very bad paintings.
 ? Why no one? [caldo]
@@ -247,7 +248,7 @@
 ---
 < Are you smiling?
 ? Yes.
-< So am I. I'm in a meeting. They think I like the figures.
+< So am I. I'm at a dinner. They think I like the figures.
 ? Come and see.
 < Friday. Bring nothing you'd mind losing.
 

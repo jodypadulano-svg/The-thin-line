@@ -48,7 +48,7 @@ label jacob_incontro_1:
         $ vai("strip_club", "Jacob's place — 8:30 p.m.")
         $ ambiente(None)
         $ musica("jacob_ricordi")
-        $ cg("Night outside Jacob's club with its sign switched off: a puzzled customer reading a notice on the door (not readable), Jacob holding the door ajar for Sara to slip past in her coat, chairs upside down on the tables inside", "images/cg/ep3/d33_j4_chiuso.webp")
+        $ cg("Night outside Jacob's club with its sign switched off: a puzzled customer reading a notice on the door (not readable), Jacob holding the door ajar for Sara to slip past in her closed coat, chairs upside down on the tables inside", "images/cg/ep3/d33_j4_chiuso_cappotto.webp")
         n "The chairs are upside down on the tables, at half past eight, on a Friday. There's a man outside reading the sign for the second time."
         s "You're losing a fortune."
         jacob "I'm spending it. It's different."
@@ -161,6 +161,7 @@ label jacob_incontro_1_saluto:
     $ suono("serranda")
     jacob "Same time next week?"
     s "Count to one first."
+    $ nota_sara("ex", "A drink in his closed club, after hours. «Same time next week?»")
     $ via_cg()
     return
 
@@ -243,7 +244,6 @@ label jacob_incontro_2:
                 $ filmato("images/video/ep3/d31_lento_jacob.webm")
                 n "The jukebox plays the only song it knows. He holds her the way you'd hold something you'd already dropped once."
                 n "She doesn't stand on his shoes. She doesn't need to any more."
-                jacob "You missed that on purpose."
                 n "He doesn't say it. She can see him not saying it, all the way through the song."
             else:
                 jacob "That was the worst shot I've ever seen. In my life. In anyone's life."
@@ -264,6 +264,7 @@ label jacob_incontro_2_saluto:
     $ suono("serranda")
     jacob "Same time next week? I'll practise."
     s "Practise losing."
+    $ nota_sara("ex", "Pool in the back of his club, after closing. «I'll practise.»")
     $ via_cg()
     $ vai("strada", "On the way home — 11 p.m.")
     $ cg("Sara walking home alone under the street lamps with her hands in her coat pockets, a small private smile", "images/cg/ep3/d31_j8_ritorno.webp")
@@ -319,6 +320,7 @@ label jacob_incontro_3:
     $ via_cg()
     $ cg("Sara and Jacob sitting side by side on a low wall across the street from the old building, their shoulders an inch apart, looking up at one lit window", "images/cg/ep3/d33_j3_muretto.webp")
     jacob "I'd like to be somebody you see. That's all. A friend who's met you."
+    $ nota_sara("ex", "He apologised outside the door I walked out of. For the lies.")
     n "They sit on the wall opposite with their shoulders an inch apart until the kitchen light goes out."
     call inizio_retroscena from jacob_3_retroscena
     rs "He'd driven past in the afternoon to see whether the door still looked sad enough. It didn't. He'd come anyway, at night."

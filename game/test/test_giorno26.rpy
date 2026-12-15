@@ -99,3 +99,6 @@ testsuite giorno26:
         assert eval bool(fatto("inchiesta_abbandonata")) == (ramo == "cassetto")
         assert eval ep2_d31_appuntamento == ("daniel" if ramo == "pieno" else None)
         assert eval howard_visite == {"pieno": 5, "cassetto": 4, "brava": 1}[ramo]
+        ## T-068: l'invito per il 31 e la risposta hanno l'ora della scena.
+        assert eval all(m[3] is not None for k in ("daniel", "simon", "ex") for m in chat_log.get(k, []) if len(m) >= 5 and m[4] == 26)
+        assert eval ramo != "pieno" or [m[3] for m in chat_log["daniel"] if len(m) >= 5 and m[4] == 26] == [D26_ORA_INVITO, D26_ORA_INVITO + 2]

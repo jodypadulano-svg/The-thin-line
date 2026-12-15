@@ -95,3 +95,6 @@ testsuite giorno21:
         ## La chat di Jacob resta solo se Sara non la cancella; nessun discorso libero consumato.
         assert eval (chat_log.get("ex", []) != []) == (_D21_TIENE in D21_SCELTE[ramo])
         assert eval not discorsi_fatti and not giorno_tipo
+        ## T-063: le chat del 21 con Jacob hanno l'ora della scena.
+        assert eval all(m[3] is not None for m in chat_log.get("ex", []) if len(m) >= 5 and m[4] == 21)
+        assert eval not fatto("ep2_d21_messaggio_inviato") or not chat_log.get("ex") or chat_log["ex"][0][3] == D21_ORA_POMERIGGIO

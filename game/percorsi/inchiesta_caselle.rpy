@@ -30,6 +30,10 @@ init python:
         ## Ponte del 33 (Jody, 11/12) verso il segretario del circolo del 36.
         if store.giorno >= 33 and not fatto("inchiesta_registro_ospiti"):
             return "inchiesta_registro"
+        ## Giorno 36 (Jody, 11/12 e 14/12): il segretario del circolo. N-D36-3: c'è solo il lunedì
+        ## («He's only in on Mondays», «It's Monday.»); gli altri giorni nessuna risolutiva.
+        if store.giorno >= 36 and (store.giorno - 1) % 7 == 0 and not fatto("inchiesta_segretario_magnus"):
+            return "inchiesta_segretario"
         return None
 
     def inchiesta_attiva():
@@ -69,6 +73,10 @@ init python:
         ## Giorno 32 (Jody, 10/12): il cambio di appartamento di Nadia.
         if store.giorno >= 32 and not fatto("inchiesta_appartamento"):
             infruttuose.append("inchiesta_appartamento")
+        ## Giorno 36 (Jody, 11/12): il viaggio di Nadia, era una visita alla sorella.
+        ## N-D36-2: «A woman moving out…» presuppone il trasloco scoperto con l'appartamento.
+        if store.giorno >= 36 and fatto("inchiesta_appartamento") and not fatto("inchiesta_viaggio_nadia"):
+            infruttuose.append("inchiesta_viaggio")
         return parziali, infruttuose
 
     def inchiesta_secondarie(durante_sessione=False):
@@ -142,6 +150,10 @@ label inchiesta_sessione:
             call inchiesta_registro
         "Ask the classifieds desk about Nadia." if "inchiesta_appartamento" in _inchiesta_azioni:
             call inchiesta_appartamento
+        "Ring the rowing club. It's Monday." if "inchiesta_segretario" in _inchiesta_azioni:
+            call inchiesta_segretario
+        "Ring the coach companies about Nadia." if "inchiesta_viaggio" in _inchiesta_azioni:
+            call inchiesta_viaggio
     $ confidence(1, "Sara followed a lead on her own.")
     return
 
@@ -554,7 +566,11 @@ label inchiesta_ricevimento_foto:
     $ vai("redazione", "The newspaper's photo archive")
     $ ambiente(None)
     $ musica("inchiesta")
-    $ barbara_cg_turno("Sara in a cream blouse and jeans at the archive table under a desk lamp, a dozen glossy prints of a formal dinner spread out in front of her, an older portrait of a young woman beside them", "images/cg/ep3/d32_c1_archivio_foto.webp")
+    ## N-D36-6: il 33 e il 36 Sara è in camicetta chiara e pantaloni grigi (variante da generare).
+    if giorno in (33, 36):
+        $ barbara_cg_turno("Sara in a pale blouse and grey trousers at the archive table under a desk lamp, a dozen glossy prints of a formal dinner spread out in front of her, an older portrait of a young woman beside them", "images/cg/ep3/d32_c1_archivio_foto_grigio.webp")
+    else:
+        $ barbara_cg_turno("Sara in a cream blouse and jeans at the archive table under a desk lamp, a dozen glossy prints of a formal dinner spread out in front of her, an older portrait of a young woman beside them", "images/cg/ep3/d32_c1_archivio_foto.webp")
     n "The rowing club has a page about its own history. Regattas, cups, a flood. And every spring, for years, a members' dinner."
     n "The dinner was never at the boathouse. It was at the Hotel Gaston."
     sp "There you are. The river and the hotel. Somebody belonged to both."
@@ -576,7 +592,11 @@ label inchiesta_appartamento:
     $ vai("redazione", "The newspaper — Classifieds desk")
     $ ambiente("redazione")
     $ musica("inchiesta")
-    $ barbara_cg_turno("The classifieds counter on the ground floor of the newspaper: a clerk turning a ledger of old ads towards Sara, who is in a cream blouse and jeans with her notebook open", "images/cg/ep3/d32_c3_annunci.webp")
+    ## N-D36-6: il 33 e il 36 Sara è in camicetta chiara e pantaloni grigi (variante da generare).
+    if giorno in (33, 36):
+        $ barbara_cg_turno("The classifieds counter on the ground floor of the newspaper: a clerk turning a ledger of old ads towards Sara, who is in a pale blouse and grey trousers with her notebook open", "images/cg/ep3/d32_c3_annunci_grigio.webp")
+    else:
+        $ barbara_cg_turno("The classifieds counter on the ground floor of the newspaper: a clerk turning a ledger of old ads towards Sara, who is in a cream blouse and jeans with her notebook open", "images/cg/ep3/d32_c3_annunci.webp")
     "Classifieds clerk" "Your Nadia? She had an ad with us. Two weeks running. «Room wanted, good light.»"
     sp "She was leaving. Who was she running from? Or who was paying?"
     n "The letting agent remembers her. He remembers all six of them."
@@ -610,5 +630,59 @@ label inchiesta_registro:
     "Widow" "Oh, somebody does. Guests signed the book, and so did whoever brought them. The club secretary keeps it. He's only in on Mondays. He was born forty, that man, and he's stuck to it."
     sp "I copied out forty-one names. I've been reading the wrong list."
     $ segna("inchiesta_registro_ospiti")
+    $ via_cg()
+    return
+
+
+## --- Il segretario del circolo (risolutiva, dal 36, dopo il registro) · scheda del giorno 36 ------------------
+## Indizio vero, lettura aperta: Magnus andava a ogni cena e firmava sempre per un ospite senza nome.
+## Nessun nome della ragazza, nessuna accusa (Jody, 14/12: «and guest» approvato).
+label inchiesta_segretario:
+    $ vai("redazione", "The newsroom — At Sara's desk")
+    $ ambiente("redazione")
+    $ musica("inchiesta")
+    $ barbara_cg_turno("Sara at her newsroom desk with the phone to her ear and her notebook open, a column of names each followed by «and guest» in her handwriting, her pen stopped on the page", "images/cg/ep3/d36_b1_segretario.webp")
+    n "The rowing club answers on the ninth ring. The voice is exactly as old as the widow promised."
+    "Club secretary" "The guest book. Yes. We don't lend it out."
+    s "I don't need to borrow it. I only need you to read me one dinner."
+    "Club secretary" "Which year?"
+    n "She tells him. There's a long pause with pages in it. She can hear him licking his thumb."
+    "Club secretary" "Spring dinner, Hotel Gaston. Who are you after?"
+    s "A young woman. Dark hair. Somebody would have brought her."
+    "Club secretary" "They were all brought by somebody, Miss Collins. That was rather the point of them."
+    n "He reads her a column of signatures. Most of them are a member's name and then, in the same hand, {i}and guest{/i}."
+    "Club secretary" "Larssen. And guest. Larssen again, the year before. Mr Larssen never missed one. Always signed somebody in. Never wrote down who."
+    n "Sara's pen stops where it is."
+    ## La scena non ha data: «last night» solo il giorno dopo il ricevimento.
+    if giorno == 36:
+        sp "Magnus. I was standing in his hall last night with a glass of his champagne."
+    else:
+        sp "Magnus. I've stood in his hall with a glass of his champagne in my hand."
+    s "Magnus Larssen?"
+    "Club secretary" "Is there another one? He's a life member. He paid for the roof."
+    n "She thanks him. She puts the phone down very gently, as though it might go off."
+    if fatto("ep3_d35_spilla_domanda"):
+        sp "«I give one to friends who stay.» And here he is, signing in a guest nobody's allowed to name."
+    sp "He went to every dinner. That's all it says. Lots of men went to every dinner."
+    sp "It's just that he's the first name on any list that I've actually met."
+    $ segna("inchiesta_segretario_magnus")
+    $ via_cg()
+    return
+
+
+## --- Il viaggio di Nadia (infruttuosa, dal 36, a qualunque casella) · scheda del giorno 36 --------------------
+label inchiesta_viaggio:
+    $ vai("redazione", "The newsroom — At Sara's desk")
+    $ ambiente("redazione")
+    $ musica("inchiesta")
+    $ barbara_cg_turno("Sara at her newsroom desk with the phone to her ear, reading a booking note aloud from her notebook with a small, rueful smile, a coach timetable open on the screen", "images/cg/ep3/d36_b2_corriera.webp")
+    n "A woman moving out might have been moving away. Sara rings round the coach companies with Nadia's name, and on the third call a girl in a booking office finds it."
+    "Booking clerk" "Here. A return. The Friday after. Paid cash, the week before."
+    sp "The Friday after. She was getting out. Somebody had frightened her, and she was getting out."
+    "Booking clerk" "There's a note on it. «Sister meeting her off the coach. Bringing a cake, so a seat with a table, please.»"
+    n "Sara reads it back to herself twice. A cake. A table."
+    sp "She wasn't running away. She was going to see her sister, and she was worried about a cake."
+    n "She draws the line through it more slowly than the others."
+    $ segna("inchiesta_viaggio_nadia")
     $ via_cg()
     return
