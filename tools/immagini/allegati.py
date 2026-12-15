@@ -109,7 +109,7 @@ def componi(s, testo, rif):
     """Frase della scheda + prompt con le frasi fisse dei personaggi alla prima menzione + riferimenti."""
     for chiave, p in s["personaggi"].items():
         if p["frase"]:
-            testo = re.sub(r"\b%s\b(?!['’]s\b)" % re.escape(p["nome"]), lambda m, f=p["frase"].rstrip(". "): f + ",", testo, count=1)
+            testo = re.sub(r"\b%s\b(?!['’]s\b),?" % re.escape(p["nome"]), lambda m, f=p["frase"].rstrip(". "): f + ",", testo, count=1)
     righe = [s["frase"] or "", testo, ""]
     trovati = [p for _, p in rif if p]
     if trovati:
