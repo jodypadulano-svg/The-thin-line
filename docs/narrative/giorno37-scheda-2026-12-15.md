@@ -174,7 +174,7 @@ Hugo si comporta con normalità; nessuno nomina domenica. Sara è troppo sulle s
 
 ## 5. Howard · 18:00, al rientro
 
-**Chi:** percorso di Howard incontrato e non chiuso. Gradino letto da `howard_visite`. **Cancello del modulo:** il 37 la faccenda e la visita convivono (pianificazione 11/12): chiamare `howard_faccende_dopo_lavoro` con `altro_incontro_howard=False` e `alla_porta="dentro"` (variante aggiunta su main con N-240: Sara è già in casa, niente bussata).
+**Chi:** percorso di Howard incontrato e non chiuso. Gradino letto da `howard_visite`. **Cancello del modulo:** il 37 la faccenda e la visita convivono (pianificazione 11/12): chiamare `howard_faccende_dopo_lavoro` con `altro_incontro_howard=False` e `alla_porta="visita"` (variante nuova del 15/12: Sara è già in casa, niente bussata; la variante `"dentro"` di N-240 ha un testo legato al giorno 30 e non si riusa).
 
 - n "Twenty steps. Howard's door is open before she reaches the top. He must listen for the street door now."
 - *(CG `d32_howard_porta` in riuso)*
@@ -192,7 +192,7 @@ Stesso schema del 34: scusa di Howard per il prossimo gradino non fatto, menu «
 - n "Sara goes home for it. The dress is still in its tissue. [nome_compagno] isn't back yet; the flat is quiet, and the dress feels heavier than it did on Sunday."
 - *(poi `howard_abito_prova`; effetti del 34)*
 
-**Dopo il gradino, la faccenda ordinaria:** se il modulo lo consente (Interest > 50 o Complesso), Sara chiede se può fare qualcosa prima di andare e parte la faccenda della rotazione (`alla_porta="dentro"`). Se ha rifiutato l'invito, niente faccenda.
+**Dopo il gradino, la faccenda ordinaria:** se il modulo lo consente (Interest > 50 o Complesso), Sara chiede se può fare qualcosa prima di andare e parte la faccenda della rotazione (`alla_porta="visita"`). Se ha rifiutato l'invito, niente faccenda.
 
 ### B. Step 8 già fatto (`howard_visite` ≥ 8): la visita sono tre faccende (Jody, 15/12)
 Le pose restano bloccate fino al pernottamento (dal 38). La visita sostituisce la faccenda ordinaria: tre in tutto, non quattro.
@@ -338,3 +338,8 @@ Nota: le tenute **seminuda** e **nuda** del modulo faccende (Corruption ≥ 200 
 5. **Darius:** invito per il 38 **a voce, davanti a [nome_compagno]**, **senza punti**; cosa succede agli altri inviti **si decide al 38**. Sotto soglia: **Darius di passaggio**.
 6. **Orari:** Howard 18:00, Darius 20:00.
 7. **Terrazzino:** il 37 **salta**.
+
+## Stato del codice (15/12/2026)
+
+Scritto il 15/12 dopo il via di Jody: `game/episodio3/ep3_giorno37.rpy`; modifiche a `inchiesta_caselle.rpy`, `howard_faccende.rpy` (`alla_porta="visita"`, `howard_faccenda_seguente`, `howard_tre_faccende`), `howard_abito.rpy` (`dal_guardaroba`), `barbara_convocazioni.rpy` (37 in `BARBARA_GIORNI_FUORI`), `telefono_casa.rpy` (journal di Josh), `ep3_giorno29.rpy` (aggancio), `debug.rpy` (`debug_d37`); test `game/test/test_giorno37.rpy`; ledger `day-37`. Circa 131 battute. Prompt delle immagini: [inquadrature-giorno-37.md](../prompt-immagini/inquadrature-giorno-37.md).
+**Controlli:** Continuity Engine 0 errori, unittest OK. **Lint da eseguire in locale** (nessun SDK nel cloud). Test `giorno37` scritto e non eseguito. Revisione §11 di fine giornata non svolta.

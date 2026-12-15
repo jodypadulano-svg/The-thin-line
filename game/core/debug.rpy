@@ -723,6 +723,81 @@ label debug_d36:
     return
 
 
+## Dalla console: jump debug_d37
+## Giorno 37 da solo: inchiesta (fotografo), Hugo dopo il 35, gradino di Howard e Complesso, Darius.
+label debug_d37:
+    $ debug_azzera_stato()
+    python:
+        episodio = 3
+        giorno = 36
+        for _k, _v in (("amica", 25), ("daniel", 45), ("howard", 55), ("simon", 35), ("editore", 30)):
+            percorso(_k).incontrato = True
+            percorso(_k).interest = _v
+            if _k not in rubrica:
+                rubrica.append(_k)
+        abito_gala = "nero"
+        segna("ep2_d25_hugo_obbedito")
+        sara_corruption = 60
+    menu:
+        "Day 37 — The investigation?"
+        "Active, the club secretary done on the 36th":
+            python:
+                for _f in ("ep2_d22_inchiesta_accettata", "ep2_d22_targa", "ep2_d23_nadia_luogo_ritrovamento",
+                           "inchiesta_altra_vittima", "inchiesta_vecchio_caso", "inchiesta_dawn_cliente",
+                           "inchiesta_hotel_gaston", "inchiesta_albergo_dettaglio", "inchiesta_enoteca_fermata",
+                           "inchiesta_ricevimento_foto", "inchiesta_registro_ospiti", "inchiesta_segretario_magnus"):
+                    segna(_f)
+        "Not active":
+            pass
+    menu:
+        "Day 37 — Hugo on the 35th?"
+        "Nothing past the orders":
+            $ segna("ep3_d35_hugo_ordini", 3)
+        "The caress and «Open.»":
+            python:
+                segna("ep3_d35_hugo_ordini", 3)
+                segna("ep3_d35_hugo_carezza", 3)
+                segna("ep3_d35_hugo_aperto")
+        "All the way («Good girl.»)":
+            python:
+                segna("ep3_d35_hugo_ordini", 3)
+                segna("ep3_d35_hugo_carezza", 3)
+                segna("ep3_d35_hugo_aperto")
+                segna("ep3_d35_hugo_disponibile")
+    menu:
+        "Day 37 — Howard?"
+        "Step 8 done on the 34th, Savior Complex (three jobs)":
+            python:
+                percorso("howard").incontrato = True
+                howard_visite = 8
+                complesso_crocerossina = True
+                howard_prossima_faccenda = 8
+                segna("howard_abito_fatto")
+        "Pyjamas done, dress not yet (step 8 today)":
+            python:
+                howard_visite = 7
+        "Step 8 done, no Complex (tea)":
+            python:
+                howard_visite = 8
+                segna("howard_abito_fatto")
+    menu:
+        "Day 37 — Darius?"
+        "Interest 30, second date lived (dinner and invitation)":
+            python:
+                percorso("amico").incontrato = True
+                percorso("amico").interest = 30
+                segna("darius_appuntamento_2")
+                segna("ep2_d24_darius_pagine")
+                segna("ep3_d31_darius_ha_ragione")
+        "Interest 10 (just passing)":
+            python:
+                percorso("amico").incontrato = True
+                percorso("amico").interest = 10
+    call expression "ep3_d37"
+    $ renpy.notify("DEBUG: fine del giorno 37")
+    return
+
+
 ## Dalla console: jump debug_d32
 ## Giorno 32 da solo: che cosa è successo mercoledì, l'inchiesta e il gradino di Howard.
 label debug_d32:
