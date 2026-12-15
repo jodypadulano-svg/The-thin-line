@@ -4,6 +4,19 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 37 · Q&A sulla giornata (Jody, 15/12/2026)
+
+**Stato: scaletta e regole approvate da Jody nel Q&A del 15/12; battute in bozza nella [scheda del 37](narrative/giorno37-scheda-2026-12-15.md), da approvare.** Completa la pianificazione dell'11/12 («Martedì 37») e l'integrazione del 14/12 sul pranzo con Hugo; dove le contraddice, prevale. Nessun codice, CG, video o test.
+
+- **Howard, chi ha fatto lo step 8 il 34:** la visita sono **tre faccende di fila** (Sara ne fa una, poi Howard le chiede di fare altro, due volte); sostituiscono la faccenda ordinaria, tre in tutto. Howard +1 per faccenda. **Deroga alla decisione dell'11/12, approvata da Jody:** il 37 niente tetto della faccenda n. 9; la rotazione arriva fino alla n. 11 (CG da fare per le n. 9, 10 e 11, classica e sexy). Senza Complesso: un aiuto normale, poi visita tranquilla (Howard +1). Le pose restano bloccate fino al pernottamento.
+- **Howard, gli altri:** prossimo gradino mancante come al 32/34; lo step 8 per chi non l'ha fatto ha l'introduzione alternativa (Howard chiede di vedere l'abito della festa, Sara lo prende a casa) e gli effetti del 34. Dopo il gradino la faccenda ordinaria del modulo. Orario 18:00.
+- **Inchiesta:** il fotografo del ricevimento del Gaston è quello del banco foto della redazione (piste del 25 e del 26); tiene gli scarti in scatole sue; nello scatto inedito Magnus, riconoscibile, tiene il polso della ragazza. Il nome di Rachel non si dice. Infruttuosa del prestito raccontata da **Dawn** (dopo `inchiesta_dawn_cliente`).
+- **Pranzo con Hugo:** la richiesta concreta è **ordinare per lei** («Yes, Hugo.», Interest Hugo +2 nascosto; ordinare da sé, Confidence +1). Ramo speciale (`ep3_d35_hugo_disponibile`): **video** (occhi di lui, occhi di lei, labbra di lui, labbra di lei, battito), poi normalità; nessuno nomina domenica; Sara sulle sue, Hugo gioca al gatto col topo; alla fine tre pensieri (episodio isolato / qualcosa è cambiato / distanza), solo flag, nessun punto. Esiti intermedi (carezza, «Open.»): ramo ordinario più un pensiero.
+- **Darius:** a cena alle 20:00 con Interest Darius > 20; con `darius_appuntamento_2` invita Sara per mercoledì 38 **a voce, davanti a Josh**, senza punti (accettare / pensarci). Cosa succede agli altri inviti del 38: da decidere con la scheda del 38. Sotto soglia: Darius **solo di passaggio** (riporta il trapano), poi serata a due senza scelte.
+- **Terrazzino:** il 37 **non c'è**: nessuna pausa, nessuno step del fumo.
+
+**Da verificare in implementazione:** battute e voci [PROPOSTA] della scheda (titolo «Table for Two», didascalie senza inchiesta, chat di Josh delle 17:30, retroscena del calendario di Howard); CG elencate nella scheda; parametrizzare `howard_abito_prova` (intestazione del sabato e CG con la busta del negozio); conteggio delle 120 battute e revisione §11 a codice scritto.
+
 ### Evoluzione delle relazioni e finali · Brainstorming (Jody, 14/12/2026)
 
 **Stato: direzioni narrative concordate; sviluppo delle scene, condizioni, soglie, calendario e codice da definire.** Non accelerare automaticamente verso il finale dopo il primo bacio o l'inizio di una relazione fisica stabile. La seconda fase di ogni percorso deve avere una propria identità e un numero adeguato di eventi, non limitarsi agli esempi qui elencati.
