@@ -12,14 +12,14 @@ Verso la fine della chat Paul dice a Sara che sabato non potranno sentirsi molto
 
 ## Giorno 41 — Sabato: possibilità di uscita dal percorso Paul
 
-Il sabato resta relativamente libero da interazioni con Paul. Se Sara ha un buon rapporto con Darius, può confidarsi con lui e raccontargli di Paul. Darius le chiede una fotografia; Sara gliela mostra tramite un social network. Darius riconosce Paul come un seduttore esperto, capace di studiare le persone, e mostra a Sara elementi concreti che smentiscono il racconto di Paul.
+Il sabato resta relativamente libero da interazioni con Paul. Darius può intervenire anche come semplice amico: non è necessario un interesse romantico, purché il rapporto con Sara sia sufficientemente buono. Sara può confidarsi con lui e raccontargli di Paul. Darius le chiede una fotografia; Sara gliela mostra tramite un social network. Darius riconosce Paul come un seduttore esperto, capace di studiare le persone. Sara inizialmente non è convinta dall'avvertimento: Darius deve mostrarle prove concrete e sufficientemente forti da smentire il racconto di Paul. La natura precisa delle prove resta da definire.
 
 Il giocatore sceglie se credere a Darius.
 
 - **Crede a Darius:** Sara prende coscienza dell'inganno e abbandona il percorso Paul.
 - **Non crede a Darius:** Sara difende Paul con forza, litiga con Darius e l'interesse di Darius cala drasticamente. Il percorso Paul resta attivo. Questa scelta richiede un **avvertimento ambra**: il giocatore è avvisato del rischio di entrare in una diramazione che porta alla chiusura degli altri percorsi durante l'episodio 4.
 
-Sabato sera Sara parla con Josh delle proprie preoccupazioni, inclusi gli avvertimenti di Darius, quando il percorso Paul viene abbandonato. Josh tende a difendere Paul perché lo considera un amico e ipotizza che Darius si sbagli. La conversazione e le sue eventuali ulteriori scelte devono essere sviluppate senza contraddire la biforcazione definitiva della domenica.
+Sabato sera Sara parla con Josh delle proprie preoccupazioni, inclusi gli avvertimenti di Darius, quando il percorso Paul viene abbandonato. Josh tende a difendere Paul perché lo considera un amico e ipotizza che Darius si sbagli. La conversazione **offre al giocatore un'ultima opportunità di cambiare idea** sul percorso Paul, anche dopo il confronto con Darius. Le opzioni e le condizioni precise restano da scrivere. Lo stato finale del percorso al termine del sabato determina quale uscita alle terme si attiva domenica.
 
 ## Giorno 42 — Domenica: terme, alternative esclusive
 
