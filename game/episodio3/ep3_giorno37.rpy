@@ -122,8 +122,10 @@ label ep3_d37_hugo:
         hugo "Nine forty-eight. Twelve minutes to spare. I gave them the second after the humming, the way you said."
         s "Did they laugh?"
         hugo "They laughed. The chairman laughed. He doesn't."
+    $ cg("Hugo seated at the white tablecloth lifting his wine glass a few centimetres, almost a toast; Sara surprised, her fork stopped halfway to her plate", "images/cg/ep3/d37_c5_grazie.webp")
     hugo "So. Thank you for the speech. I don't say it often, so you'll have to take my word that I mean it."
 
+    $ cg("Hugo leaning back with his arms folded, looking straight at Sara across the tablecloth; Sara answering with her chin lifted, one hand beside her plate", "images/cg/ep3/d37_c6_cinque_anni.webp")
     hugo "Where do you see yourself in five years?"
     s "Is this a job interview?"
     hugo "Everything is. Answer the question."
@@ -264,6 +266,7 @@ label ep3_d37_howard_abito:
             n "She changes back into her own clothes. He waits until she's buttoning her blouse to start talking."
     else:
         n "Howard doesn't let go of the door. He's got something to say, and he's been saving it."
+    $ cg("Howard at his half-open door on the landing in the evening, one hand on the door, the other sweeping a long gown through the air as he talks; Sara in a cream sweater and jeans listening with her head tilted", "images/cg/ep3/d37_h8_abito_richiesta.webp")
     ho "There was a programme on last night. All the old dances. The women in long gowns, coming down the stairs."
     ho "My mother had one good dress. I used to do the zip up for her, for weddings."
     if fatto("ep3_d34_rifiuta_howard"):

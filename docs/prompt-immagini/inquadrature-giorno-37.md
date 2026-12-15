@@ -1,7 +1,7 @@
 # Inquadrature del giorno 37 — «Table for Two»
 
 Scheda: [giorno37-scheda-2026-12-15.md](../narrative/giorno37-scheda-2026-12-15.md). Codice: `game/episodio3/ep3_giorno37.rpy`, `game/percorsi/inchiesta_caselle.rpy` (`inchiesta_fotografo_gaston`, `inchiesta_prestito`), `game/percorsi/howard_abito.rpy` (`dal_guardaroba`), `game/percorsi/howard_faccende.rpy` (`howard_tre_faccende`).
-**24 immagini (di cui 6 per le faccende 9–11) e 1 video.** Le genera Jody con Mage o Imagen, una alla volta. Le approvate vanno in `game/images/cg/ep3/`, le faccende in `game/images/cg/ep2/` come le altre e il video in `game/images/video/ep3/` (senza audio: il battito lo mette il gioco).
+**29 immagini (di cui 6 per le faccende 9–11) e 1 video.** Le ultime tre (C5, C6, H8) sono state aggiunte il 15/12 per coprire due tratti di dialogo senza CG; non sono ancora collegate nel codice. Le genera Jody con Mage o Imagen, una alla volta. Le approvate vanno in `game/images/cg/ep3/`, le faccende in `game/images/cg/ep2/` come le altre e il video in `game/images/video/ep3/` (senza audio: il battito lo mette il gioco).
 
 **Ordine di lavoro:** prima C3 e il video V1, che reggono il ramo speciale di Hugo. Poi le immagini che vedono tutti (A1, C1, C2, C4, G1). Poi i rami: Howard (H0, H3, H5, H6, H7 e le faccende), Darius (E1–E5) e l'inchiesta (B1–B4).
 
@@ -42,33 +42,36 @@ In B1, B3 e H6 togli «No readable text» e scrivi la parola tra virgolette nel 
 
 | Fatto | File | Cosa mostra | Allega, in quest'ordine |
 |---|---|---|---|
-| ⬜ | `d37_c3_caffe.webp` | Due caffè sulla tovaglia: Hugo gira il cucchiaino e la guarda, Sara dritta con le mani in grembo. Primo fotogramma del video | `ep3/d37_c1_hugo_tavolo.webp` (se già fatta) o `ristorante.webp`, Hugo, Sara |
-| ⬜ | `d37_v1_hugo_sguardi.webm` | **Video:** occhi di lui, occhi di lei, labbra di lui, labbra di lei. Quattro primi piani tagliati netti, nessuno parla | primo fotogramma C3 |
-| ⬜ | `d37_a1_toast.webp` | Colazione: Josh in camicia e cravatta mangia un toast in piedi; Sara al tavolo in vestaglia con la tazza | `ep3/d33_n1_colazione.webp`, `casa_cucina.webp`, Josh, Sara |
-| ⬜ | `d37_c1_hugo_tavolo.webp` | Ristorante antiquato a pranzo, tovaglie bianche: Hugo in piedi al tavolo d'angolo, Sara arriva sfilandosi il cappotto | `ristorante.webp`, Hugo, Sara |
-| ⬜ | `d37_c2_menu.webp` | Hugo tende la mano verso il menu di Sara; lei a metà lettura | `ep3/d37_c1_hugo_tavolo.webp`, Hugo, Sara |
-| ⬜ | `d37_c4_saluto.webp` | Marciapiede davanti alla banca: Hugo in cappotto le stringe la mano come a un cliente, un attimo di troppo | `ep3/d37_c1_hugo_tavolo.webp`, Hugo, Sara |
-| ⬜ | `d37_g1_notte.webp` | Camera al buio: Josh dorme supino con le mani giunte sul petto, Sara sveglia col telefono acceso | `ep3/d36_h1_notte.webp`, Josh, Sara |
-| ⬜ | `d37_b1_provini.webp` | Ufficio foto: il fotografo regge una scatola da scarpe con l'etichetta, provini sul tavolo luminoso, Sara con la lente | `redazione.webp`, `ep3/d32_c1_archivio_foto.webp`, Sara |
-| ⬜ | `d37_b2_fotogramma.webp` | Foto in bianco e nero ingrandita: corridoio di servizio, Magnus sui 64 tiene per il polso una ragazza in abito prestato | Magnus |
-| ⬜ | `d37_b3_dawn.webp` | Sara alla scrivania col telefono all'orecchio, il blocco aperto su una parola sottolineata: «paid» | `ep3/d36_b1_segretario.webp`, Sara |
-| ⬜ | `d37_b4_didascalie.webp` | Scrivania: trenta foto lucide di Greene a ventaglio attorno alla tastiera, una didascalia a metà sullo schermo | `ep3/d36_b3_aggettivi.webp`, Sara |
-| ⬜ | `d37_h0_bagno.webp` | Il bagnetto di Howard: lampadina nuda, l'abito lungo appeso alla porta, Sara allo specchio si sistema i capelli | `casa_howard.webp`, Sara |
-| ⬜ | `d37_h3_uscita.webp` | Porta di Howard: lui tiene la porta con un piccolo inchino, Sara esce in camicetta e jeans con l'abito piegato sul braccio | `pianerottolo.webp`, `ep3/d32_howard_porta.webp`, Howard, Sara |
-| ⬜ | `d37_h5_tre_uscita.webp` | Stessa porta e stesso inchino; Sara esce ancora in divisa e ride di sé | `ep3/d37_h3_uscita.webp`, `ep2/howard_faccenda_08_classica.webp`, Howard, Sara |
-| ⬜ | `d37_h6_calendario.webp` | Calendario di carta vicino al frigo: tre righe sotto la data di oggi e, più piccolo, «Wednesday?»; la mano di Howard con la matita | `casa_howard.webp`, Howard |
-| ⬜ | `d37_h7_te.webp` | Cucinino di Howard la sera: due tazze nuove, Howard racconta gesticolando, Sara col mento sul palmo | `casa_howard.webp`, Howard, Sara |
-| ⬜ | `howard_faccenda_09_classica.webp` | Asciugamani lavati a mano: Sara strizza un asciugamano pesante sopra il lavandino | `ep2/howard_faccenda_07_classica.webp`, Sara |
-| ⬜ | `howard_faccenda_09_sexy.webp` | Come sopra, divisa corta | `ep2/howard_faccenda_07_sexy.webp`, Sara |
-| ⬜ | `howard_faccenda_10_classica.webp` | Letto rifatto: Sara solleva l'angolo del materasso e infila il lenzuolo pulito | `ep2/howard_faccenda_08_classica.webp`, `casa_howard.webp`, Sara |
-| ⬜ | `howard_faccenda_10_sexy.webp` | Come sopra, divisa corta | `ep2/howard_faccenda_08_sexy.webp`, `casa_howard.webp`, Sara |
-| ⬜ | `howard_faccenda_11_classica.webp` | Frigo: i cassetti nel lavello, Sara chinata dentro il frigo a strofinare i ripiani | `ep2/howard_faccenda_02_classica.webp`, Sara |
-| ⬜ | `howard_faccenda_11_sexy.webp` | Come sopra, divisa corta | `ep2/howard_faccenda_02_sexy.webp`, Sara |
-| ⬜ | `d37_e1_cena.webp` | Tavola per tre: pasta cremosa con una sola foglia di basilico, vino dall'etichetta vistosa; Darius in calzini, Josh serve fiero, Sara in maglione ride | `casa_cucina.webp`, Darius, Josh, Sara |
-| ⬜ | `d37_e2_finestra.webp` | Finestra della cucina di notte: Sara e Darius guardano la finestra accesa di fronte (una coppia che lava i piatti); Josh sulla porta col canovaccio | `ep3/d37_e1_cena.webp`, Darius, Josh, Sara |
-| ⬜ | `d37_e3_invito.webp` | Ingresso: Darius alla porta con una scarpa infilata e l'altra in mano, si volta verso Josh e Sara; Josh appoggiato al muro sorride | `casa_soggiorno_sera.webp`, Darius, Josh, Sara |
-| ⬜ | `d37_e4_trapano.webp` | Porta di casa di notte: Darius sullo zerbino porge un trapano in un sacchetto; Josh col grembiule lo prende, Sara dietro saluta | `casa_soggiorno_sera.webp`, Darius, Josh, Sara |
-| ⬜ | `d37_e5_divano.webp` | Divano: Josh col piatto sulle ginocchia racconta gesticolando, Sara accanto ascolta e sorride; il trapano sul tavolo in fondo | `casa_soggiorno_sera.webp`, Josh, Sara |
+| ✅ | `d37_c3_caffe.webp` | Due caffè sulla tovaglia: Hugo gira il cucchiaino e la guarda, Sara dritta con le mani in grembo. Primo fotogramma del video | `ep3/d37_c1_hugo_tavolo.webp` (se già fatta) o `ristorante.webp`, Hugo, Sara |
+| ✅ | `d37_v1_hugo_sguardi.webm` | **Video:** occhi di lui, occhi di lei, labbra di lui, labbra di lei. Quattro primi piani tagliati netti, nessuno parla | primo fotogramma C3 |
+| ✅ | `d37_a1_toast.webp` | Colazione: Josh in camicia e cravatta mangia un toast in piedi; Sara al tavolo in vestaglia con la tazza | `ep3/d33_n1_colazione.webp`, `casa_cucina.webp`, Josh, Sara |
+| ✅ | `d37_c1_hugo_tavolo.webp` | Ristorante antiquato a pranzo, tovaglie bianche: Hugo in piedi al tavolo d'angolo, Sara arriva sfilandosi il cappotto | `ristorante.webp`, Hugo, Sara |
+| ✅ | `d37_c2_menu.webp` | Hugo tende la mano verso il menu di Sara; lei a metà lettura | `ep3/d37_c1_hugo_tavolo.webp`, Hugo, Sara |
+| ✅ | `d37_c4_saluto.webp` | Marciapiede davanti alla banca: Hugo in cappotto le stringe la mano come a un cliente, un attimo di troppo | `ep3/d37_c1_hugo_tavolo.webp`, Hugo, Sara |
+| ✅ | `d37_c5_grazie.webp` | Pranzo, Hugo ringrazia per il discorso: alza appena il calice, quasi un brindisi; Sara sorpresa, la forchetta ferma | `ep3/d37_c2_menu.webp`, Hugo, Sara |
+| ✅ | `d37_c6_cinque_anni.webp` | Hugo appoggiato allo schienale la guarda dritta: «dove ti vedi fra cinque anni»; Sara risponde a testa alta, il mento appena sollevato | `ep3/d37_c2_menu.webp`, Hugo, Sara |
+| ✅ | `d37_g1_notte.webp` | Camera al buio: Josh dorme supino con le mani giunte sul petto, Sara sveglia col telefono acceso | `ep3/d36_h1_notte.webp`, Josh, Sara |
+| ✅ | `d37_b1_provini.webp` | Ufficio foto: il fotografo regge una scatola da scarpe con l'etichetta, provini sul tavolo luminoso, Sara con la lente | `redazione.webp`, `ep3/d32_c1_archivio_foto.webp`, Sara |
+| ✅ | `d37_b2_fotogramma.webp` | Foto in bianco e nero ingrandita: corridoio di servizio, Magnus sui 64 tiene per il polso una ragazza in abito prestato | Magnus |
+| ✅ | `d37_b3_dawn.webp` | Sara alla scrivania col telefono all'orecchio, il blocco aperto su una parola sottolineata: «paid» | `ep3/d36_b1_segretario.webp`, Sara |
+| ✅ | `d37_b4_didascalie.webp` | Scrivania: trenta foto lucide di Greene a ventaglio attorno alla tastiera, una didascalia a metà sullo schermo | `ep3/d36_b3_aggettivi.webp`, Sara |
+| ✅ | `d37_h0_bagno.webp` | Il bagnetto di Howard: lampadina nuda, l'abito lungo appeso alla porta, Sara allo specchio si sistema i capelli | `casa_howard.webp`, Sara |
+| ✅ | `d37_h3_uscita.webp` | Porta di Howard: lui tiene la porta con un piccolo inchino, Sara esce in camicetta e jeans con l'abito piegato sul braccio | `pianerottolo.webp`, `ep3/d32_howard_porta.webp`, Howard, Sara |
+| ✅ | `d37_h5_tre_uscita.webp` | Stessa porta e stesso inchino; Sara esce ancora in divisa e ride di sé | `ep3/d37_h3_uscita.webp`, `ep2/howard_faccenda_08_classica.webp`, Howard, Sara |
+| ✅ | `d37_h6_calendario.webp` | Calendario di carta vicino al frigo: tre righe sotto la data di oggi e, più piccolo, «Wednesday?»; la mano di Howard con la matita | `casa_howard.webp`, Howard |
+| ✅ | `d37_h7_te.webp` | Cucinino di Howard la sera: due tazze nuove, Howard racconta gesticolando, Sara col mento sul palmo | `casa_howard.webp`, Howard, Sara |
+| ✅ | `d37_h8_abito_richiesta.webp` | Pianerottolo, Howard non lascia la porta e racconta con le mani il programma sui balli di una volta, le donne in lungo che scendono le scale; Sara in camicetta e jeans lo ascolta | `ep3/d37_h3_uscita.webp`, `ep3/d32_howard_porta.webp`, Howard, Sara |
+| ✅ | `howard_faccenda_09_classica.webp` | Asciugamani lavati a mano: Sara strizza un asciugamano pesante sopra il lavandino | `ep2/howard_faccenda_07_classica.webp`, Sara |
+| ✅ | `howard_faccenda_09_sexy.webp` | Come sopra, divisa corta | `ep2/howard_faccenda_07_sexy.webp`, Sara |
+| ✅ | `howard_faccenda_10_classica.webp` | Letto rifatto: Sara solleva l'angolo del materasso e infila il lenzuolo pulito | `ep2/howard_faccenda_08_classica.webp`, `casa_howard.webp`, Sara |
+| ✅ | `howard_faccenda_10_sexy.webp` | Come sopra, divisa corta | `ep2/howard_faccenda_08_sexy.webp`, `casa_howard.webp`, Sara |
+| ✅ | `howard_faccenda_11_classica.webp` | Frigo: i cassetti nel lavello, Sara chinata dentro il frigo a strofinare i ripiani | `ep2/howard_faccenda_02_classica.webp`, Sara |
+| ✅ | `howard_faccenda_11_sexy.webp` | Come sopra, divisa corta | `ep2/howard_faccenda_02_sexy.webp`, Sara |
+| ✅ | `d37_e1_cena.webp` | Tavola per tre: pasta cremosa con una sola foglia di basilico, vino dall'etichetta vistosa; Darius in calzini, Josh serve fiero, Sara in maglione ride | `casa_cucina.webp`, Darius, Josh, Sara |
+| ✅ | `d37_e2_finestra.webp` | Finestra della cucina di notte: Sara e Darius guardano la finestra accesa di fronte (una coppia che lava i piatti); Josh sulla porta col canovaccio | `ep3/d37_e1_cena.webp`, Darius, Josh, Sara |
+| ✅ | `d37_e3_invito.webp` | Ingresso: Darius alla porta con una scarpa infilata e l'altra in mano, si volta verso Josh e Sara; Josh appoggiato al muro sorride | `casa_soggiorno_sera.webp`, Darius, Josh, Sara |
+| ✅ | `d37_e4_trapano.webp` | Porta di casa di notte: Darius sullo zerbino porge un trapano in un sacchetto; Josh col grembiule lo prende, Sara dietro saluta | `casa_soggiorno_sera.webp`, Darius, Josh, Sara |
+| ✅ | `d37_e5_divano.webp` | Divano: Josh col piatto sulle ginocchia racconta gesticolando, Sara accanto ascolta e sorride; il trapano sul tavolo in fondo | `casa_soggiorno_sera.webp`, Josh, Sara |
 
 ## Prompt
 
@@ -89,6 +92,12 @@ In B1, B3 e H6 togli «No readable text» e scrivi la parola tra virgolette nel 
 
 ### C4 · `d37_c4_saluto.webp`
 > A city pavement at early afternoon outside a bank's tall stone doors. Hugo, in a dark overcoat over his suit, shakes Sara's hand formally as if she were a client, holding it a moment too long. Sara, in a cream blouse and jeans with her coat on, looks up at him, unreadable. Sara is the sharpest figure. Exactly two people in focus.
+
+### C5 · `d37_c5_grazie.webp`
+> The same corner table and light as the first image. Hugo, seated, lifts his wine glass a few centimetres off the white tablecloth, almost a toast, his face calm and amused. Sara, in a cream blouse, is surprised, her fork stopped halfway to her plate, a half-smile starting. Sara is the sharpest and brightest figure. Exactly two people in focus.
+
+### C6 · `d37_c6_cinque_anni.webp`
+> The same corner table and light as the first image. Hugo leans back in his chair, arms loosely folded, looking straight at Sara across the tablecloth with a faint, assessing smile. Sara, in a cream blouse, answers with her chin lifted and one hand resting beside her plate, steady and a little defiant. Sara is the sharpest and brightest figure. Exactly two people in focus.
 
 ### G1 · `d37_g1_notte.webp`
 > The dark bedroom of the first image at night. Josh, in a T-shirt, without his glasses, sleeps on his back with his hands folded on his chest, peaceful. Beside him Sara lies awake in a sage green top, on her side, her phone glowing softly on her face, eyes open and thoughtful. Exactly two people.
@@ -120,6 +129,9 @@ In B1, B3 e H6 togli «No readable text» e scrivi la parola tra virgolette nel 
 ### H7 · `d37_h7_te.webp`
 > Howard's small kitchen table in the evening, the flat of the first image, under a warm lamp. Two matching new cups of tea. Howard, in his cardigan, talks with his hands, lit up by his own story. Sara, in a cream blouse, listens with her chin on her palm and a soft smile. Exactly two people.
 
+### H8 · `d37_h8_abito_richiesta.webp`
+> The landing and front door of the first and second images in the evening. Howard, in his cardigan, keeps one hand on his half-open door and tells his story with the other, tracing a long gown sweeping down a staircase in the air, eyes bright with memory. Sara, in a cream blouse and jeans, listens with her head tilted, gentle and a little moved. Exactly two people.
+
 ### Faccenda 9 · `howard_faccenda_09_classica.webp` e `_sexy`
 > The bathroom of the first image in the evening, the same framing, light and maid uniform as the first image. Sara stands at the basin and wrings out a heavy wet towel with both hands, water running back into the basin, a pile of washed towels beside her. Concentrated, a strand of hair across her face. Exactly one person.
 
@@ -145,3 +157,14 @@ Per le versioni `_sexy` usa lo stesso prompt e allega l'omologa `_sexy` del gior
 
 ### E5 · `d37_e5_divano.webp`
 > The living room of the first image in the evening. Josh, on the sofa with a plate on his knees, gestures enthusiastically while he talks. Sara sits beside him with her own plate, in a soft jumper, smiling and listening. In the background, on the kitchen table, a power drill in a carrier bag. Exactly two people.
+
+## Controllo
+
+- **C3** accettata con difetti (Jody, 15/12/2026): Sara ha gli occhi chiusi invece di guardare la tazza, è un po' staccata dal tavolo e non spicca più di Hugo come figura più nitida. Hugo in tweed marrone come nel riferimento.
+- **A1** accettata con difetti (Jody, 15/12/2026): la vestaglia di Sara è aperta con scollatura profonda e pigiama slacciato (in d33 era chiuso); Josh ha una borsa a tracolla non prevista e capelli più ricci del character sheet.
+- **H0** accettata con difetti (Jody, 15/12/2026): una piccola firma/filigrana illeggibile in basso a destra, sullo sgabello (circa x 1570–1640, y 910), non ritoccata; seno di Sara molto grande nel riflesso.
+- **H6** accettata con difetti (Jody, 15/12/2026): piccola firma/filigrana chiara in basso a destra, sulla manica del cardigan (circa x 1580–1650, y 915), non ritoccata; solo due righe a matita invece di tre.
+- **H7** accettata con difetti (Jody, 15/12/2026): piccola firma/filigrana chiara in basso a destra (circa x 1570–1640, y 915), non ritoccata.
+- **Faccenda 9 sexy** accettata con differenze dalla 07 sexy (Jody, 15/12/2026): scollo molto più profondo, bretelle del reggicalze visibili, gonna sollevata dietro.
+- **Faccenda 10 sexy** accettata con differenze dalla 08 sexy (Jody, 15/12/2026): scollo molto profondo, una bretella del reggicalze visibile. Generata come classica per errore e riusata come sexy; la classica va rifatta.
+- **V1** accettato con differenze (Jody, 15/12/2026): dura 14,4 s invece di circa 4 s (ogni scatto 3–4 s); volto di Hugo con rughe e sorriso un po' caricaturali. Audio tolto, convertito in webm.
