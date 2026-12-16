@@ -70,7 +70,8 @@ init -10 python:
     TAPPE = {
         "simon":  ["Still a stranger.", "The personal trainer at the gym.", "A kind trainer who remembers her name.",
                    "He made her a plan. Going to the gym on her own feels a little easier now.",
-                   "She trains with him now, not just for him."],
+                   "She trains with him now, not just for him.",
+                   "He kissed her on his living-room rug. When she said stop, he'd already stopped."],
         "daniel": ["Still a stranger.", "Her partner's arrogant boss.", "Maybe it's not just arrogance.",
                    "She's kissed him. There's no taking that back."],
         "howard": ["Still a stranger.", "The slightly odd neighbour.", "A lonely man she feels sorry for.",
@@ -80,7 +81,8 @@ init -10 python:
                     "He showed her his gold pin. «I give one to friends who stay.»"],
         "capa":   ["Still a stranger.", "The paper's owner. She notices everything and says almost nothing.",
                    "Barbara's special intern. When Barbara calls, Sara goes."],
-        "ex":     ["Still a stranger.", "Her first love, back after four years apart. He still makes her laugh."],
+        "ex":     ["Still a stranger.", "Her first love, back after four years apart. He still makes her laugh.",
+                   "She kissed him in the room upstairs. She was the one who stopped."],
         "amica":  ["Her best friend. Loud, loyal, impossible to lie to."],
         "amico":  ["[nome_compagno]'s best friend since school. Almost family."],
     }

@@ -9,7 +9,7 @@ default ep3_d31_daniel_punti = 0      ## Interest presi da Daniel nei tre moment
 init python:
     def appuntamento_flag_tardi():
         """Il flag del rientro tardivo del giorno, come in ep2_d24_tardi (N-244, N-245)."""
-        return {24: "ep2_d24_tardi", 33: "ep3_d33_tardi"}.get(store.giorno, "ep3_d31_tardi")
+        return {24: "ep2_d24_tardi", 33: "ep3_d33_tardi", 38: "ep3_d38_tardi"}.get(store.giorno, "ep3_d31_tardi")
 
 
 ## --- Simon · il mercatino serale (Simon: la cucina) -------------------------------------------------

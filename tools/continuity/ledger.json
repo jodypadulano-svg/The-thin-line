@@ -3259,6 +3259,170 @@
         }
       ],
       "review": "mapped 15/12/2026; codice scritto il 15/12, solo lint concordato (da eseguire in locale da Jody: l'SDK di Ren'Py non c'è nella sessione cloud); test giorno37 scritto ma non eseguito; revisione di coerenza di fine giornata (§11) non ancora fatta"
+    },
+    {
+      "id": "day-38",
+      "files": [
+        "game/episodio3/ep3_giorno38.rpy",
+        "game/percorsi/terzi_appuntamenti.rpy",
+        "game/percorsi/howard_prima_notte.rpy",
+        "game/percorsi/jacob_incontri.rpy",
+        "game/percorsi/inchiesta_caselle.rpy",
+        "game/percorsi/palestra_sessioni.rpy",
+        "game/percorsi/secondi_appuntamenti.rpy",
+        "game/episodio2/ep2_giorno24.rpy",
+        "game/episodio3/ep3_giorno29.rpy",
+        "game/core/telefono.rpy",
+        "game/core/presentazione.rpy",
+        "game/core/stato.rpy",
+        "game/core/debug.rpy",
+        "game/test/test_giorno38.rpy",
+        "docs/narrative/giorno38-scheda-2026-12-15.md",
+        "docs/narrative/giorno38-parti-comuni-2026-12-16.md",
+        "docs/narrative/giorno38-howard-prima-notte-2026-12-16.md",
+        "docs/narrative/giorno38-daniel-a-different-life-2026-12-16.md",
+        "docs/narrative/giorno38-darius-a-paragraph-2026-12-16.md",
+        "docs/narrative/giorno38-joanie-not-sorry-2026-12-16.md",
+        "docs/narrative/giorno38-simon-the-brave-one-2026-12-16.md",
+        "docs/narrative/giorno38-jacob-the-room-upstairs-2026-12-16.md",
+        "docs/nsfw/brief/d38_daniel_tocco.md",
+        "docs/nsfw/brief/d38_joanie_racconto.md"
+      ],
+      "depends_on": [
+        "day-17",
+        "day-19",
+        "day-24",
+        "day-25",
+        "day-30",
+        "day-31",
+        "day-33",
+        "day-34",
+        "day-35",
+        "day-36",
+        "day-37",
+        "inquiry-grid",
+        "howard-housework",
+        "phone-engine"
+      ],
+      "facts": [
+        {
+          "fact": "Inviti del mattino in chat, nessun punto: scrive chi ha vissuto il secondo appuntamento (Jacob il terzo incontro); Howard e Magnus mai. Un solo sì (ep2_d38_appuntamento, ep3_d38_numero), gli altri ricevono «Not tonight.»; i «ci penso» tornano alle 17. Sara può invitare con le soglie del 30.",
+          "condition": "nessun invito se Darius è già accettato il 37; Jacob invitabile solo con jacob_incontri == 0",
+          "producer": "day-38",
+          "consumers": [
+            "day-39",
+            "phone-engine"
+          ],
+          "source": "game/episodio3/ep3_giorno38.rpy (ep3_d38_inviti, ep3_d38_risponde, ep3_d38_cinque)"
+        },
+        {
+          "fact": "Howard chiede per ultimo sul pianerottolo alle 18:45, solo con la sera libera; col Complesso «Not tonight, Howard.» resta coperto da rifiuto_howard. Josh sa della cena: niente Corruption né segreto.",
+          "condition": "percorso howard incontrato e aperto",
+          "producer": "day-38",
+          "consumers": [
+            "howard-housework",
+            "day-39"
+          ],
+          "source": "game/episodio3/ep3_giorno38.rpy (ep3_d38_pianerottolo, ep3_d38_josh_esce)"
+        },
+        {
+          "fact": "Prima notte da Howard: Sara si addormenta vestita col pigiama di seta, Howard non la tocca. ep3_d38_notte_howard: il 39 deve aprire con howard_prima_notte_risveglio al posto della colazione.",
+          "condition": "howard_visite > 7 e pigiama accettato (o rifiutato con Interest Howard e Corruption > 50), tre scelte a favore; sotto, il gradino mancante o la cena tranquilla",
+          "producer": "day-38",
+          "consumers": [
+            "day-39"
+          ],
+          "source": "game/percorsi/howard_prima_notte.rpy"
+        },
+        {
+          "fact": "Daniel «A Different Life»: cena da Eleanor e Victor, villa. Primo bacio con Interest e Corruption > 50; con un bacio precedente, Interest >= 55 e Corruption >= 48, tappa 6b una volta sola (daniel_tocco, Corruption +5, Confidence +2, segreto, NSFW d38_daniel_tocco). Il bacio alla villa fa rientrare tardi.",
+          "condition": "ep3_d38_numero == 3",
+          "producer": "day-38",
+          "consumers": [
+            "day-39",
+            "phone-daniel"
+          ],
+          "source": "game/percorsi/terzi_appuntamenti.rpy (appuntamento3_daniel*)"
+        },
+        {
+          "fact": "Darius «A Paragraph»: lettura in libreria (ep3_d38_darius_lettura leggere/lui/rifiuta). Josh lo sa, niente segreto; a casa Sara gli racconta tutto. Indizio leggero: «The people I meet aren't really bookshop people.»",
+          "condition": "ep3_d38_numero == 3; al primo o secondo appuntamento vale ancora l'alibi del 31",
+          "producer": "day-38",
+          "consumers": [
+            "day-41",
+            "phone-amico"
+          ],
+          "source": "game/percorsi/terzi_appuntamenti.rpy (appuntamento3_amico*)"
+        },
+        {
+          "fact": "Joanie «Not Sorry»: Sara dorme da lei (ep3_d38_notte_joanie), nessuna tocca l'altra. Se chiede di essere provocata: racconto vero e fantasia, solo parole. Se Sara le confessa lo spinning (ep3_d38_joanie_vera == spinning) Joanie lo sa, Simon no. Il 39 deve chiamare joanie_risveglio.",
+          "condition": "sara_bad_girl oppure Corruption > 70 per la provocazione",
+          "producer": "day-38",
+          "consumers": [
+            "day-39",
+            "phone-amica"
+          ],
+          "source": "game/percorsi/terzi_appuntamenti.rpy (appuntamento3_amica*, joanie_risveglio)"
+        },
+        {
+          "fact": "Simon «The Brave One»: primo bacio (bacio_simon) con Interest >= 50 e Corruption >= 15; torna di corsa, niente Suspicion. Con «Just friends» simon_solo_amici: da lì Simon apre solo chat Casual o Friendly.",
+          "condition": "ep3_d38_simon_esito bacio/no/via/sotto; ep3_d38_simon_dopo tempo/amici",
+          "producer": "day-38",
+          "consumers": [
+            "day-39",
+            "phone-simon"
+          ],
+          "source": "game/percorsi/terzi_appuntamenti.rpy (appuntamento3_simon*), game/core/telefono.rpy (prende_iniziativa)"
+        },
+        {
+          "fact": "Jacob, quarto incontro «The Room Upstairs»: quaderno di Sara mai letto (sara_quaderno se lo porta via); bacio con Interest >= 50 e Corruption >= 25 (bacio_jacob), rientro dopo Josh, Suspicion +2. Jacob non scrive per primo finché jacob_aspetta_sara, che cade al primo messaggio di Sara.",
+          "condition": "jacob_incontri == 3; modulare, senza riferimenti al giorno",
+          "producer": "day-38",
+          "consumers": [
+            "day-39",
+            "phone-ex"
+          ],
+          "source": "game/percorsi/jacob_incontri.rpy (jacob_incontro_4), game/episodio3/ep3_giorno38.rpy (ep3_d38_jacob_taxi), game/core/telefono.rpy (prende_iniziativa, msg)"
+        },
+        {
+          "fact": "Chi resta a casa scrive nel romanzo il vero nome della persona preferita (ep3_d38_romanzo tenuto/cambiato/cancellato, ep3_d38_romanzo_dettaglio). Tenuto e fatto leggere a Josh, se è Daniel, Simon o Jacob: Suspicion +2.",
+          "condition": "ep2_d38_appuntamento is None",
+          "producer": "day-38",
+          "consumers": [
+            "day-39"
+          ],
+          "source": "game/episodio3/ep3_giorno38.rpy (ep3_d38_romanzo, ep3_d38_romanzo_josh)"
+        },
+        {
+          "fact": "Il libro di Magnus arriva a tutti (ep3_d38_magnus_libro letto/rimandato/nascosto); leggerlo la sera stessa solo restando a casa. La riga sulla chiave con tappa editore >= 3 (35).",
+          "condition": "sempre",
+          "producer": "day-38",
+          "consumers": [
+            "phone-editore"
+          ],
+          "source": "game/episodio3/ep3_giorno38.rpy (ep3_d38_magnus)"
+        },
+        {
+          "fact": "Inchiesta: Dawn e il cerchio nero (inchiesta_dawn_cerchio), dietro l'orecchio e sulla caviglia, mai sul polso; Sara non lo collega a Greene. Infruttuose: i fiori al lampione (inchiesta_fiori_lampione), la serratura (inchiesta_serratura_nadia).",
+          "condition": "dal 38; il cerchio dopo inchiesta_dawn_cliente e, se disponibile, dopo il fotografo; fiori dopo inchiesta_lampione_visto; serratura dopo inchiesta_appartamento",
+          "producer": "day-38",
+          "consumers": [
+            "inquiry-grid",
+            "inchiesta The Circle"
+          ],
+          "source": "game/percorsi/inchiesta_caselle.rpy"
+        },
+        {
+          "fact": "Palestra: livello 5 con Simon, trazioni alla sbarra (elastico +1, farsi sostenere +2); quinto allenamento generico, braccia e spalle: dal 38 la rotazione è di cinque.",
+          "condition": "simon_allenamento_livello == 4; generici dal 38 % 5",
+          "producer": "day-38",
+          "consumers": [
+            "day-39"
+          ],
+          "source": "game/percorsi/palestra_sessioni.rpy"
+        }
+      ],
+      "review": "mapped 16/12/2026; codice scritto il 16/12; lint e suite giorno38 passati; CG, video e testi NSFW ancora segnaposto; revisione di coerenza di fine giornata (§11) non ancora fatta"
     }
   ]
 }

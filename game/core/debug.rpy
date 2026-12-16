@@ -900,3 +900,66 @@ label debug_d31:
     call expression "ep3_d31"
     $ renpy.notify("DEBUG: fine del giorno 31")
     return
+
+## Dalla console: jump debug_d38
+## Giorno 38 da solo: chi ha già vissuto il secondo appuntamento scrive la mattina; Howard chiede sul pianerottolo.
+label debug_d38:
+    $ debug_azzera_stato()
+    python:
+        episodio = 3
+        giorno = 37
+        for _k, _v in (("amica", 30), ("daniel", 60), ("howard", 55), ("simon", 50), ("editore", 30), ("amico", 30), ("ex", 52)):
+            percorso(_k).incontrato = True
+            percorso(_k).interest = _v
+            if _k not in rubrica:
+                rubrica.append(_k)
+        simon_allenamento_livello = 4
+        segna("simon_coppia_fatto")
+        segna("simon_progressi_fatto")
+        segna("ep3_d37_darius_invito", "aperto")
+    menu:
+        "Day 38 — Who has already had the second date?"
+        "Everyone (and Jacob three meetings)":
+            python:
+                for _f in ("daniel_appuntamento_2", "darius_appuntamento_2", "joanie_appuntamento_2", "simon_appuntamento_2",
+                           "howard_appuntamento_2", "jacob_incontro_3"):
+                    segna(_f)
+                jacob_incontri = 3
+        "Darius, invited out loud on the 37th":
+            python:
+                segna("darius_appuntamento_2")
+                segna("ep3_d37_darius_invito", "accettato")
+        "Nobody":
+            $ segna("ep3_d37_darius_invito", False)
+    menu:
+        "Day 38 — Corruption?"
+        "20 (few kisses)":
+            $ sara_corruption = 20
+        "60 (kisses, and Daniel's last few inches)":
+            $ sara_corruption = 60
+        "75 (Joanie asks to be teased)":
+            $ sara_corruption = 75
+    menu:
+        "Day 38 — Daniel kissed before?"
+        "Yes, on the 31st":
+            python:
+                segna("ep3_d31_bacio_daniel")
+                segna("bacio_daniel")
+        "Never":
+            pass
+    menu:
+        "Day 38 — Howard?"
+        "Step 8 done, pyjamas accepted, Savior Complex":
+            python:
+                howard_visite = 8
+                howard_pigiama = "howard"
+                complesso_crocerossina = True
+        "Step 8 done, pyjamas taken home (quiet dinner)":
+            python:
+                howard_visite = 8
+                howard_pigiama = "sara"
+        "Still on the ladder (step 5, the album)":
+            $ howard_visite = 5
+    call expression "ep3_d38"
+    $ renpy.notify("DEBUG: fine del giorno 38")
+    return

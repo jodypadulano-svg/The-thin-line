@@ -197,7 +197,12 @@ init -5 python:
 
     def prende_iniziativa(d):
         """Iniziative romantiche degli altri: Daniel solo con Interest almeno pari al giorno,
-        Simon e Darius specchio di Sara, Magnus e Barbara mai. Le altre chat sono libere."""
+        Simon e Darius specchio di Sara, Magnus e Barbara mai. Le altre chat sono libere.
+        Dal 38: dopo il bacio Jacob aspetta che scriva Sara; dopo «Just friends» Simon scrive solo da amico."""
+        if d.chiave == "ex" and fatto("jacob_aspetta_sara"):
+            return False
+        if d.chiave == "simon" and fatto("simon_solo_amici"):
+            return d.tipo in ("Casual", "Friendly")
         return d.tipo in ("Casual", "Friendly") or interesse_altrui(d.chiave) in ("alto", "acceso")
 
     def discorsi_in_entrata(chiave):
@@ -398,6 +403,13 @@ init -5 python:
     D33_ORA_JACOB = 19 * 60 + 50        # giorno 33, Jacob ha chiuso il locale (terza riga +1, risposta di Sara +3)
     D33_ORA_JOANIE = 22 * 60 + 25       # giorno 33, «All sorted.» prima della sessione delle 22:30
     D33_ORA_JOANIE_TARDI = 23 * 60 + 40 # giorno 33, lo stesso messaggio se Sara è uscita con Jacob
+    D38_ORA_MATTINA = 8 * 60 + 41       # giorno 38, gli inviti del mattino (uno al minuto)
+    D38_ORA_INVITO = 8 * 60 + 50        # giorno 38, le risposte di Sara; se è lei a invitare, +10
+    D38_ORA_RIPENSA = 17 * 60 + 1       # giorno 38, i «ci penso» ripresi alle cinque
+    D38_ORA_COPERTA = 19 * 60 + 17      # giorno 38, «Cover for me tonight?» (risposta +1)
+    D38_ORA_TAXI = 23 * 60 + 38         # giorno 38, Sara scrive a Jacob dal taxi (risposta +1)
+    D38_ORA_NOTTE = 23 * 60 + 42        # giorno 38, la riga della persona dell'appuntamento
+    D38_ORA_NOTTE_TARDI = 23 * 60 + 54  # giorno 38, la stessa riga se Sara è rientrata tardi
 
     def d24_archivia_esclamativi():
         """I tre messaggi di Joanie mentre Sara si mette le scarpe: nello storico, senza aprire la chat."""
@@ -704,6 +716,8 @@ init -5 python:
         ## il valore oltre il massimo viene letto come «in fondo» dall'adjustment.
         tel_scorrimento.value = 10 ** 9
         aperto = store.discorso_aperto.get(k)
+        if chi == "sara" and k == "ex" and fatto("jacob_aspetta_sara"):
+            segna("jacob_aspetta_sara", False)
         if premia_avvio and chi == "sara" and aperto and aperto.pop("premio_avvio", False):
             interest(k, 1, "Sara started a new conversation.")
         if premia_avvio and chi == "sara" and aperto and aperto.pop("premio_risposta", False):

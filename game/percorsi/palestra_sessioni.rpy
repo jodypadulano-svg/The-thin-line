@@ -85,18 +85,24 @@ label palestra_lat_machine:
     return
 
 
-## Rotazione dei generici: tappetini, cavi, gambe (terza variante, Jody 09/12). Due ancora da progettare.
+## Rotazione dei generici: tappetini, cavi, gambe (terza variante, Jody 09/12), cardio dal 36, braccia e spalle dal 38.
 label palestra_allenamento_generico:
     ## Quarta variante dal 36 (Jody, 11/12): cardio e resistenza. La rotazione passa da 3 a 4.
-    if giorno >= 36 and palestra_generici_svolti % 4 == 3:
+    ## Quinta dal 38 (Jody, 16/12): braccia e spalle. Dal 38 la rotazione è di cinque.
+    $ _generico = palestra_generici_svolti % 5 if giorno >= 38 else (3 if giorno >= 36 and palestra_generici_svolti % 4 == 3 else palestra_generici_svolti % 3)
+    if _generico == 4:
+        $ cg("Evening at the gym. Medium shot of Sara in training clothes facing the wall mirror, lifting a pair of dumbbells out to shoulder height, looking straight at her own reflection", "images/cg/ep3/d38_e4_spalle.webp")
+        n "Arms and shoulders. She picks up the dumbbells she used to think were for other people. She does three sets in front of the mirror, facing it, and she only looks at the clock once."
+        n "When she lifts her bag afterwards her arm shakes. She lets it. She's stopped minding that people can see it working."
+    elif _generico == 3:
         $ cg("Evening at the gym. Medium side shot of Sara in training clothes on a rowing machine mid-stroke, flushed, a row of treadmills and cross-trainers behind her", "images/cg/ep3/d36_e5_vogatore.webp")
         n "Cardio today. Ten minutes on the treadmill, ten on the rowing machine, ten on the cross-trainer, which she has never once called by its real name."
         n "Then stretching, until her heartbeat stops being something she can hear."
-    elif palestra_generici_svolti % 3 == 2:
+    elif _generico == 2:
         $ cg("Evening at the gym. Medium shot of Sara in training clothes at the leg press, pushing the platform away with both feet, the stationary bikes and a leg curl machine behind her", "images/cg/ep3/d31_g3_sola_gambe.webp")
         n "Legs today. Ten minutes on the bike to warm up, then the leg press, then the leg curl, where she counts every repetition out loud under her breath."
         n "She finishes stretching on the mats with her forehead nearly on her knees. Tomorrow the stairs at home are going to have opinions."
-    elif palestra_generici_svolti % 3 == 0:
+    elif _generico == 0:
         $ cg("Wide view of the mats at the gym in the evening, Sara in training clothes taking a free spot at the end of the row after her warm-up", "images/cg/ep3/d29_g3_sola_tappetini.webp")
         n "Sara finishes warming up, then takes a free spot by the mats. By the time she's done, there's barely anyone left in that corner of the gym."
     else:
@@ -209,6 +215,42 @@ label palestra_stacco:
             n "He takes his hands away a second after he needs to. Maybe she imagined the second."
             $ interest("simon", 2, "Sara let Simon put her hips where they go.")
     $ simon_allenamento_livello = 4
+    $ via_cg()
+    return
+
+
+## Livello 5 con Simon · trazioni alla sbarra (Jody, 16/12/2026; scheda del giorno 38). Dopo lo stacco, alla prima visita utile.
+## Con l'elastico Simon +1; farsi sostenere per i fianchi Simon +2. Richiama la lat machine del primo livello.
+label palestra_trazioni:
+    $ cg("The gym in the evening: Simon standing beside a tall pull-up bar with a thick green resistance band over his shoulder and no weights in his hands; Sara in training clothes looking up at the bar with suspicion", "images/cg/ep3/d38_e1_sbarra.webp")
+    si "Level five."
+    n "He's standing under the bar. He isn't holding any weights. That's what worries her."
+    s "No."
+    si "You haven't heard what it is."
+    s "It's {i}that{/i}. It's the one in films."
+    si "First night, I sat you at the lat machine and you pulled the bar down to you. Remember? This is the same one. The bar's just stopped being polite."
+    n "She jumps, and gets hold of it, and hangs there. It turns out she weighs exactly as much as she weighs."
+    $ via_cg()
+    menu:
+        sp "The bar isn't coming down. It's going to have to be me."
+        "«Give me the elastic.»":
+            $ interest("simon", 1, "Sara did her first pull-ups with the elastic.")
+            $ cg("Sara in training clothes at the top of a pull-up, chin over the bar, one foot in a stretched green resistance band, laughing in surprise at something on top of the lockers; Simon below looking up", "images/cg/ep3/d38_e2_elastico.webp")
+            n "He loops the green band over the bar and under her foot. It pushes, like somebody giving her a leg-up over a wall."
+            n "Her elbows bend. The ceiling comes a bit nearer. Then her chin's over the bar, and she can see the top of the lockers. There's a lost trainer up there."
+            s "There's a {i}shoe{/i} up here!"
+            si "That's been there since March. You're the first person who's seen it."
+        "«You. Hold me up.»":
+            $ interest("simon", 2, "Sara let Simon hold her up.")
+            $ cg("Sara seen from behind in training clothes, halfway up a pull-up bar, back muscles working; Simon standing behind her with his open hands an inch away from her hips, not touching", "images/cg/ep3/d38_e3_sostegno.webp")
+            n "He stands behind her and puts his hands on her hips. They go most of the way round."
+            si "I'm not going to lift you. I'm going to take off what you don't need. Ready? Pull."
+            n "She pulls. Everything in her back wakes up at once. About halfway she feels his hands get lighter, and lighter, and she keeps going up."
+            n "Her chin's over the bar. She looks down. He's holding his hands an inch away from her, open, to show her."
+            s "When did you let go?"
+            si "Ages ago."
+            sp "I did that. The last bit. That was only me."
+    $ simon_allenamento_livello = 5
     $ via_cg()
     return
 

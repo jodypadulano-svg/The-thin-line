@@ -327,3 +327,171 @@ label jacob_incontro_3:
     call fine_retroscena from jacob_3_fine_retroscena
     $ via_cg()
     return True
+
+
+## ==========================================================================================
+## Quarto incontro · «The Room Upstairs» (Jody, 16/12/2026), scheda giorno38-jacob-the-room-upstairs.
+## Modulare: nessun riferimento al giorno. Restituisce "bacio" se Sara ricambia (taxi e rientro tardi li fa il giorno),
+## altrimenti True. Il quaderno chiuso non riscrive la fine: lei lo ha lasciato perché la tradiva (A5).
+## ==========================================================================================
+
+label jacob_incontro_4:
+    $ jacob_incontri = max(jacob_incontri, 4)
+    $ segna("jacob_incontro_4")
+    $ vai("strip_club", "Jacob's place — 8:20 p.m.")
+    $ ambiente(None)
+    $ musica(None)
+    $ cg("A closed bar at night with the chairs up on the tables and a jukebox glowing in the corner; behind the counter Jacob on a narrow staircase, shoulders turned sideways, one hand on the rail, looking back down at Sara", "images/cg/ep3/d38_k1_scala.webp")
+    n "The chairs are up on the tables again. The jukebox is on, down in its corner, not playing anything. He walks her past the bar, and past the door to the pool table, to another door. She'd taken it for a cupboard."
+    s "There's an upstairs."
+    jacob "There's always been an upstairs. You never asked."
+    s "I've been here twice."
+    jacob "And you never asked twice."
+    $ via_cg()
+    $ cg("A bare room above the bar at night: one window over the station tracks, a single chair, a lamp standing on the floor, a cardboard box closed with tape in the middle of the boards; Sara and Jacob in the doorway", "images/cg/ep3/d38_k2_stanza.webp")
+    $ musica("jacob_ricordi")
+    n "It's just a room. There's a window that looks over the station, and a lamp on the floor, and one chair. There isn't anything on the walls. It's the only place she's ever seen him in that isn't trying."
+    jacob "I lived up here the first winter. Before there was any money."
+    s "Where did you sleep?"
+    jacob "Badly."
+    call inizio_retroscena
+    rs "There was a hairbrush on the windowsill this morning. It isn't his, and it isn't Sara's. It's in the glove compartment of his car."
+    call fine_retroscena
+    n "There's a cardboard box in the middle of the floor, with tape on it that's gone brown. On the side, in marker, he's written one letter. {i}S.{/i}"
+    s "What's that?"
+    jacob "You packed in eleven minutes. You missed some things."
+    if fatto("jacob_3_creduto"):
+        jacob "You said you believed me, at that door. I thought I ought to bring some evidence."
+    if fatto("jacob_3_meta"):
+        jacob "You told me I'd only said half of it. This is something I {i}didn't{/i} do. I thought it might count."
+    $ via_cg()
+    $ cg("Sara kneeling on the bare floorboards beside the open cardboard box, wearing a squashed straw hat, a single flip-flop in her hand, laughing; Jacob leaning on the window frame", "images/cg/ep3/d38_k3_scatola.webp")
+    n "She kneels down. The tape gives up without a fight."
+    n "A hairdryer. One flip-flop. A mug with a chip in it. A big straw hat, squashed flat. She puts the hat on, because it's there, and he looks out of the window for a moment."
+    n "And underneath everything there's a notebook."
+    $ via_cg()
+    $ cg("Close-up of Sara's hands holding a worn blue notebook with a bent corner and an old elastic band round it, its cover label turned away from view", "images/cg/ep3/d38_k4_quaderno.webp")
+    n "Blue, with a bent corner. There's an elastic band round it. On the label, in her own handwriting, underlined three times: {i}PRIVATE. JACOB, THIS MEANS YOU.{/i}"
+    n "The laugh gets out before she can stop it. It's the loud one."
+    s "Oh, my God. I'd forgotten I was so {i}bossy{/i}."
+    jacob "I never read it."
+    n "She stops laughing."
+    s "Jacob."
+    jacob "I never read it."
+    s "You've had it for four years."
+    jacob "I read the cover. The cover was very clear."
+    n "She looks at the elastic. She puts one finger under it, to take it off, and it doesn't stretch. It just breaks, in three places at once, and drops into her lap in bits, like something that's been dead for years."
+    n "It's left a pale line in the blue, all the way round. Nobody's moved it. Not once."
+    sp "He isn't lying."
+    sp "«You know who never once looked in your notebook?» I thought she was just being Joanie."
+    s "Why not?"
+    jacob "I wanted to. Some nights I really wanted to."
+    s "So why {i}didn't{/i} you?"
+    n "He thinks about it. He doesn't seem to have the answer ready, and he's a man who always has the answer ready."
+    jacob "I'd lied to you about everything else. I thought I'd leave you one."
+    sp "[nome_compagno] is the kindest man I know, and he sat down and read mine."
+    sp "Jacob lied to me for years. And he didn't."
+    sp "I don't know where to put that. There isn't a drawer for it."
+    menu:
+        sp "Four years, and it still smells of sun cream."
+        "Read him the first page.":
+            $ segna("sara_quaderno")
+            $ segna("jacob_4_letto")
+            $ interest("ex", 2, "Sara read him the first page.")
+            n "She sits down on the floor in the squashed hat, and opens it. There's sand in the middle. It runs out over her knees."
+            s "«Things people said on the beach today. One. 'I'm not shouting, Derek, I'm {i}telling{/i} you.'»"
+            jacob "I remember Derek."
+            s "«Two. 'You can't get sunburnt on a Tuesday.' That was Jacob. He's lying here like a lobster.»"
+            n "He puts his hand over his eyes. His shoulders are shaking."
+            s "«Three. One day I'm going to write about a woman who doesn't say sorry.»"
+            n "Neither of them says anything. She reads it again, to herself this time."
+            sp "I've been looking for that sentence for weeks. I'd already written it. I was twenty-two, and I had sand in my ears."
+        "Put it in your bag.":
+            $ segna("sara_quaderno")
+            $ interest("ex", 1, "Sara took the notebook home.")
+            $ confidence(1, "Sara kept it to herself.")
+            n "She doesn't open it. She puts it in her bag, and does up the zip, and keeps her hand on the zip."
+            s "I'll let you know if it's any good."
+            jacob "I'd like that."
+            s "I didn't say I'd tell you what's {i}in{/i} it."
+            n "He holds up both hands. But he's smiling. She's just put the label back on."
+        "Leave it in the box.":
+            n "She puts it back, under the hat, and folds the cardboard over."
+            s "She can stay here. I'm not sure I'm ready for her."
+            jacob "I'll get her a new elastic."
+    $ via_cg()
+    $ _balla = False
+    n "He goes out to the top of the stairs. She hears him go down, and then a coin, and then nothing, and then him coming up again two at a time."
+    n "The music gets there just after he does. It comes up through the floorboards. It only knows the one song."
+    jacob "It's better from up here. You can't hear the crack."
+    n "He doesn't hold his hand out. He just stands in the middle of an empty room, and waits to see."
+    menu:
+        sp "It's a terrible song. It's always been a terrible song."
+        "Dance with him.":
+            $ _balla = True
+            $ interest("ex", 1, "Sara danced with Jacob.")
+            n "She crosses the floor. It takes four steps. She counts them."
+            jacob "You can have my shoes."
+            s "I don't need your shoes."
+            s "And I'm leading."
+            jacob "You always led. I just used to stand where you were going."
+            $ via_cg()
+            $ cg("Sara leading tall Jacob in a slow dance across the bare room, a lamp on the floor throwing their two enormous shadows up the wall and over the ceiling, a lit train passing in the window", "images/cg/ep3/d38_k5_ballo.webp")
+            n "She takes him round the lamp, and round the chair, and round the box. He's very big, and he goes wherever she puts him. Their shadows go right up the wall and bend over onto the ceiling."
+            n "A train comes in. All its windows slide across his face, one by one."
+        "«I've got a bus to catch.»":
+            jacob "There's a better one at ten."
+            s "There's a good one at half past nine."
+            n "He sees her down to the street. The song's still going, behind them, for nobody."
+    if not _balla:
+        $ via_cg()
+        return True
+    ## Le soglie si leggono dopo il quaderno e il ballo (Jody, 16/12).
+    if valore_interest("ex") < 50 or sara_corruption < 25:
+        n "The song finishes. They hear the arm lift, down there, and click back into its cradle. She's still got hold of his hand. She gives it back to him, like a coat."
+        s "Goodnight, Jacob."
+        jacob "Goodnight, boss."
+        $ via_cg()
+        return True
+    $ _jacob_bacio = False
+    n "The song finishes. They hear the arm lift, down there, and click back into its cradle. Neither of them has let go."
+    if fatto("jacob_1_rivalutato"):
+        sp "Tallest thing in any room. And I always found my way back. I was the one who called him that."
+    jacob "I'm going to do something you'll be cross about."
+    s "Then don't."
+    jacob "You're still leading."
+    n "It's true. Her hand's on the back of his neck. She doesn't know how long it's been there."
+    n "He bends down. It's a long way. He goes slowly enough for anybody to say anything."
+    menu:
+        sp "I know what comes next. I know exactly what it tastes like. That's what's so frightening."
+        "Kiss him back.":
+            $ _jacob_bacio = True
+            $ segna("bacio_jacob")
+            $ segna("jacob_aspetta_sara")
+            $ tappa("ex", 2)
+            $ interest("ex", 3, "Sara kissed Jacob back.")
+            $ corruption(2, "Sara kissed Jacob.")
+            $ via_cg()
+            $ filmato("images/video/ep3/d38_v_jacob_bacio.webm")
+            n "It isn't like a first kiss. It's like going into a house you used to live in, in the dark, and not bumping into anything."
+            n "Her body doesn't ask her. It goes straight to where everything is. She's up on her toes, and she's smiling, she can feel that she's smiling, and she's twenty-two, and it's August."
+            n "Then the train comes in, and the whole room lights up, and she opens her eyes, and she's twenty-seven."
+            s "No. No, no. Wait."
+            n "He lets go at once. He takes a step back, and then another one, so that she's got the whole middle of the room to herself."
+            jacob "All right."
+            s "I've got somebody at home."
+            jacob "I know you have."
+            s "I've never... I don't {i}do{/i} this. You did this."
+            n "It's out before she's looked at it. He takes it without moving."
+            if fatto("bacio_daniel"):
+                n "And then she hears what she's just said. She thinks of another mouth, and she has to look at the floor."
+                sp "I do, though. I do do this."
+            jacob "I did. You're better at stopping than I ever was."
+            jacob "I'll get you a taxi. I'm not going to ring you, Sara. If there's a next time, you'll have to say so."
+            sp "It's the nicest thing he could have said. It's also the cleverest. I can see both, and it doesn't help."
+        "Turn your face away.":
+            n "It lands on her cheek, near the ear. He leaves it there for a second, as if that had been the plan."
+            jacob "There. You can tell people I was a gentleman."
+            s "Nobody would believe me."
+    $ via_cg()
+    return "bacio" if _jacob_bacio else True

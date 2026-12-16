@@ -31,6 +31,9 @@ image bg galleria = Solid("#28262b")        ## mostra di manifesti (Darius, gior
 image bg mercatino = Solid("#2a2419")       ## mercatino serale sul fiume (Simon, giorno 31)
 image bg casa_barnett = Solid("#2a2622")    ## casa di Hugo e Samantha (giorno 35)
 image bg villa_magnus = Solid("#26222b")    ## villa di Magnus: salone, giardino, corridoio (giorno 35)
+image bg libreria = Solid("#2b251c")        ## retro della libreria dell'usato (Darius, giorno 38)
+image bg casa_simon = Solid("#1f2a2a")        ## casa di Simon sopra il negozio di biciclette (giorno 38)
+image bg casa_eleanor = Solid("#2c2220")        ## casa di Eleanor e Victor (Daniel, giorno 38)
 
 
 ## Cartello del luogo (in alto a sinistra) -------------------------------------

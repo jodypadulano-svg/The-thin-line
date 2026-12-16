@@ -37,6 +37,9 @@ init python:
         ## Giorno 37 (Jody, 11/12 e 15/12): il fotografo della redazione e lo scatto inedito.
         if store.giorno >= 37 and fatto("inchiesta_segretario_magnus") and not fatto("inchiesta_fotografo_magnus"):
             return "inchiesta_fotografo_gaston"
+        ## Giorno 38 (Jody, 16/12): Dawn e il cerchio nero, anche senza il fotografo del 37.
+        if store.giorno >= 38 and fatto("inchiesta_dawn_cliente") and not fatto("inchiesta_dawn_cerchio"):
+            return "inchiesta_dawn_cerchio"
         return None
 
     def inchiesta_attiva():
@@ -83,6 +86,11 @@ init python:
         ## Giorno 37 (Jody, 11/12 e 15/12): la somma di Nadia, raccontata da Dawn; era un prestito restituito.
         if store.giorno >= 37 and fatto("inchiesta_dawn_cliente") and not fatto("inchiesta_prestito_nadia"):
             infruttuose.append("inchiesta_prestito")
+        ## Giorno 38 (Jody, 16/12): chi porta i fiori al lampione, e la serratura cambiata.
+        if store.giorno >= 38 and fatto("inchiesta_lampione_visto") and not fatto("inchiesta_fiori_lampione"):
+            infruttuose.append("inchiesta_fiori")
+        if store.giorno >= 38 and fatto("inchiesta_appartamento") and not fatto("inchiesta_serratura_nadia"):
+            infruttuose.append("inchiesta_serratura")
         return parziali, infruttuose
 
     def inchiesta_secondarie(durante_sessione=False):
@@ -164,6 +172,12 @@ label inchiesta_sessione:
             call inchiesta_fotografo_gaston
         "Ask Dawn about Nadia and money." if "inchiesta_prestito" in _inchiesta_azioni:
             call inchiesta_prestito
+        "Ask Dawn about the men." if "inchiesta_dawn_cerchio" in _inchiesta_azioni:
+            call inchiesta_dawn_cerchio
+        "Find out who brings the flowers." if "inchiesta_fiori" in _inchiesta_azioni:
+            call inchiesta_fiori
+        "Ring the locksmith about Nadia's door." if "inchiesta_serratura" in _inchiesta_azioni:
+            call inchiesta_serratura
     $ confidence(1, "Sara followed a lead on her own.")
     return
 
@@ -762,5 +776,87 @@ label inchiesta_prestito:
     dawn "That's all it was. A girl paying back a friend."
     n "Sara crosses it out. She keeps the frog."
     $ segna("inchiesta_prestito_nadia")
+    $ via_cg()
+    return
+
+
+## --- Dawn e il cerchio nero (risolutiva, dal 38, dopo il cliente) · parti comuni del giorno 38, §2.1 -----------
+## Non richiede il fotografo. Dawn cita orecchio e caviglia, mai il polso: Sara non collega Greene, il giocatore sì.
+label inchiesta_dawn_cerchio:
+    $ vai("fiume", "The river path — 9:40 a.m.")
+    $ ambiente("fiume")
+    $ musica("inchiesta")
+    $ cg("Grey morning light on the river path: Dawn on the third bench in her hooded rain jacket with last night's make-up, a paper cup in both hands; Sara beside her in her buttoned coat, a closed notebook in her lap", "images/cg/ep3/d38_b2_dawn.webp")
+    if fatto("inchiesta_prestito_nadia"):
+        dawn "Twice in a week. People will think we're friends."
+    else:
+        dawn "It's morning. I don't do mornings. I'm still on last night."
+    s "You told me about the client. I never asked you about the others. The ones who take the money."
+    n "Dawn looks at the river for a bit."
+    dawn "They're nobody. That's the thing. This one's got a car wash. That one's got a kid at my sister's school. You'd stand behind them in a queue."
+    s "Do they know each other?"
+    dawn "No. Different streets. They'd cross the road. I used to think they didn't."
+    s "Used to?"
+    dawn "Give us your pen."
+    n "She doesn't take the notebook. She pulls her sleeve up and draws on her own arm: a circle, no bigger than a shirt button. Then she fills it in, very neatly, the way Nadia must have shown her."
+    $ via_cg()
+    $ cg("Close-up of Dawn's bare forearm in grey morning light, her sleeve pulled up: a small circle drawn in biro, no bigger than a shirt button, filled in solid black; the tip of Sara's pen just lifting away", "images/cg/ep3/d38_b3_cerchio.webp")
+    dawn "That. Just that. One had it behind his ear. I thought it was a mole. Then there's another one, other side of town, and he's got it on his ankle. Same size. Same black."
+    s "How many?"
+    dawn "Four that I've seen. And I don't look at them more than I have to."
+    sp "A gang? A prison thing? It's so small. If you wanted to frighten people, you'd make it bigger."
+    s "Did you ever ask what it was?"
+    dawn "Once. He was drunk, he was being nice. I said, what's that, then, did your pen leak?"
+    dawn "He stopped being nice."
+    n "She licks her thumb and rubs at the circle. It smudges. It doesn't come off."
+    dawn "Great. Now I've got one."
+    n "Neither of them laughs. She pulls her sleeve down over it, and goes home to bed."
+    sp "It isn't for frightening people. It's so they can find each other."
+    n "In the notebook she writes: {i}A small black circle. Four men who don't know each other. Dawn says they'd cross the road.{/i}"
+    $ segna("inchiesta_dawn_cerchio")
+    $ via_cg()
+    $ ambiente(None)
+    return
+
+
+## --- Chi porta i fiori (infruttuosa, dal 38, dopo il lampione) · §2.2 ------------------------------------------------
+label inchiesta_fiori:
+    $ vai("strada", "The lamppost — Mid-morning")
+    $ ambiente(None)
+    $ musica("inchiesta")
+    $ cg("A street corner in the morning: a woman in cleaning overalls tying fresh flowers to a lamppost, pulling the knot of string tight with her teeth, scissors in her pocket; Sara watching from a café doorway across the road", "images/cg/ep3/d38_b4_fiori.webp")
+    n "There's a café doorway with a good view of the lamppost. Sara stands in it for an hour and ten minutes with a coffee going cold."
+    sp "Somebody comes back. Somebody can't keep away. Guilty people bring flowers. I've read that."
+    n "At twenty to eleven a woman in cleaning overalls crosses the road, takes a pair of scissors out of her pocket, and cuts the old string."
+    s "Excuse me. Did you know her?"
+    "Cleaner" "Nadia? She did my nails for my daughter's wedding. Wouldn't take a penny."
+    s "So it's you. Every week."
+    "Cleaner" "Me? No, love. I'm only this week."
+    n "She takes a piece of paper out of her overalls. It's the back of a bus timetable. Eleven names in eleven different handwritings, and a tick by every one."
+    "Cleaner" "There's a rota. The chemist does holidays."
+    sp "Eleven people. I was looking for one who couldn't sleep."
+    n "Sara holds the flowers while she ties the knot. She crosses it out in the notebook. Then she writes down all eleven names, because somebody ought to."
+    $ segna("inchiesta_fiori_lampione")
+    $ via_cg()
+    return
+
+
+## --- La serratura cambiata (infruttuosa, dal 38, dopo l'appartamento) · §2.3 ------------------------------------------
+label inchiesta_serratura:
+    $ vai("redazione", "The newsroom — At Sara's desk")
+    $ ambiente("redazione")
+    $ musica("inchiesta")
+    $ barbara_cg_turno("Sara at her newsroom desk with the phone against her ear, starting to smile in spite of herself; on the open notebook in front of her a small drawing of a key", "images/cg/ep3/d38_b5_serratura.webp")
+    n "The letting agent rings back on his own. He's been clearing out the file, and he's found a bill he never sent on. A new lock, for Nadia's door. It's dated five days before she died."
+    sp "Five days. You don't change a lock unless you know who's got the key."
+    n "The locksmith answers from inside somebody's cupboard."
+    "Locksmith" "Nadia, Nadia. The nails! Yeah. I remember her. Half a key."
+    s "Half a key?"
+    "Locksmith" "Snapped off in the door. She'd tried to get it out herself with tweezers and nail glue. She'd glued the {i}tweezers{/i} in. I've still got it here. I show it to the apprentices."
+    s "She didn't seem frightened?"
+    "Locksmith" "She was crying with laughing, love. We both were. She made me a tea."
+    n "Sara thanks him. She draws a line through {i}who had the key?{/i}"
+    sp "Five days before. She was standing on a landing, laughing, with tweezers stuck in her door. I'm glad I know that. It isn't any use at all, and I'm so glad."
+    $ segna("inchiesta_serratura_nadia")
     $ via_cg()
     return

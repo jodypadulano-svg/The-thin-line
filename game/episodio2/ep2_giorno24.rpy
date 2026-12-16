@@ -311,6 +311,8 @@ label ep2_d24_tardi(contatto):
                 $ segna("ep2_d24_tardi")
             elif giorno == 33:
                 $ segna("ep3_d33_tardi")
+            elif giorno == 38:
+                $ segna("ep3_d38_tardi")
             else:
                 $ segna("ep3_d31_tardi")
             $ interest(contatto, 1, "Sara stayed a little longer.")
