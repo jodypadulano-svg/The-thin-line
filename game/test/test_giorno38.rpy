@@ -21,6 +21,22 @@ label test_giorno38_moduli:
     $ segna("test_giorno38_finito")
     jump test_giorno38_fermo
 
+## Le varianti della revisione di coerenza (§11), una di seguito all'altra.
+label test_giorno38_varianti:
+    call ep3_d38_josh_esce
+    call howard_serata_abito
+    call ep2_d26_howard_tende
+    call ep2_d24_uscita_amico
+    call inchiesta_dawn_cerchio
+    call appuntamento3_amico
+    $ segna("test_giorno38_finito")
+    jump test_giorno38_fermo
+
+label test_giorno38_cinque:
+    call ep3_d38_cinque
+    $ segna("test_giorno38_finito")
+    jump test_giorno38_fermo
+
 label test_giorno38_fermo:
     pause
     jump test_giorno38_fermo
@@ -105,13 +121,14 @@ testsuite giorno38:
             "simon": ["«Yes. Tonight.»", "Stay at your desk.", "Save it for another day.", "Go to the gym.", "«You. Hold me up.»",
                 "Close your eyes.", "«I want to see how far I can go.»", "Have some more stew.", "«I saw you with Joanie.»",
                 "«Then leave the second.»", "«Just friends, Simon.»"],
-            "howard": ["Put the phone away.", "Stay at your desk.", "Save it for another day.", "Go home.", "«I'll get changed and come over.»",
+            "howard": ["Put the phone away.", "Stay at your desk.", "Read it tonight.", "Go home.", "«I'll get changed and come over.»",
                 "«Just the first act.»", "«...Second drawer?»", "«Wake me if I miss the boat.»"],
             "jacob": ["«Yes. Tonight.»", "Stay at your desk.", "Save it for another day.", "Go home.", "Put it in your bag.",
                 "Dance with him.", "Kiss him back.", "Write to Jacob.", "«I was at Joanie's.»"],
             }[ramo]
         $ _test_menu_giorno15(_s38)
         $ _p38 = _d38_punti()
+        $ _history_list[:] = []
         run Jump("test_giorno38_intero")
         advance until eval fatto("test_giorno38_finito") timeout 180.0
         $ telefono_pilota = None
@@ -131,6 +148,18 @@ testsuite giorno38:
             "simon": (0, 0, 0, 11, 0, 0, 0, 4, 0),
             "howard": (0, 0, 0, 0, 5, 0, 0, 2, 0),
             "jacob": (0, 0, 0, 0, 0, 6, 1, 3, 2)}[ramo]
+        ## Revisione di coerenza (16/12): la cena da Howard rimanda il libro che Sara voleva leggere stasera.
+        assert eval ramo != "howard" or fatto("ep3_d38_magnus_libro") == "rimandato"
+        ## Daniel: il pensiero sull'equivoco non compare se ha chiarito; la bugia è «trovata» solo se l'ha indovinata;
+        ## la terrazza la ricorda solo chi l'ha baciato il 35 (daniel_6b l'ha baciato il 31).
+        $ _testo38 = " ".join(h.what or "" for h in _history_list)
+        assert eval ("I forgot to put them right" in _testo38) == (ramo == "daniel_6b")
+        assert eval ("She found the lie" in _testo38) == (ramo == "daniel_primo")
+        assert eval "from a terrace this time" not in _testo38 and "slower than the other times" not in _testo38
+        assert eval ("slower than the last time" in _testo38) == (ramo == "daniel_6b")
+        assert eval ("I'm using it to get home" in _testo38) == (ramo == "simon")
+        assert eval "Change of plan" not in _testo38
+        assert eval ("lying about the chair" in _testo38) == (ramo == "howard")
         assert eval fatto("ep3_d38_numero") == {"romanzo": False, "darius_2": 2, "howard": 1, "jacob": 4}.get(ramo, 3)
         ## Segreto solo quando Josh non sa; chi resta fuori a dormire non ha il rientro.
         assert eval ("ep3_d38_uscita" in segreti) == (ramo in ("daniel_6b", "daniel_primo", "darius_2", "simon", "jacob"))
@@ -159,6 +188,18 @@ testsuite giorno38:
         assert eval ep3_d38_scrivono() == ["daniel", "amico", "simon"]
         assert eval ep3_d38_invitabili(["daniel", "amico", "simon"]) == ["amica", "howard", "ex"]
         assert eval prossimo_appuntamento("daniel") == 3 and prossimo_appuntamento("amica") == 1 and prossimo_appuntamento("ex") == 1
+        ## Jacob si recupera anche dopo uno o due incontri; dal terzo scrive lui.
+        $ jacob_incontri = 2
+        assert eval "ex" in ep3_d38_invitabili() and d38_invita_testo("ex")[1].startswith("Bring a coat")
+        $ jacob_incontri = 1
+        assert eval "ex" in ep3_d38_invitabili() and "one drink" not in d38_invita_testo("ex")[0]
+        $ jacob_incontri = 3
+        assert eval "ex" not in ep3_d38_invitabili()
+        $ jacob_incontri = 0
+        assert eval d38_ispirazione() == "howard"
+        $ percorso("howard").chiuso = True
+        assert eval d38_ispirazione() == "daniel"
+        $ percorso("howard").chiuso = False
         $ percorso("simon").chiuso = True
         assert eval ep3_d38_scrivono() == ["daniel", "amico"]
         $ ep2_d38_appuntamento = "amico"
@@ -227,6 +268,41 @@ testsuite giorno38:
         run Jump("test_giorno38_risvegli")
         advance until eval fatto("test_giorno38_finito") timeout 60.0
         assert eval not in_retroscena
+
+    testcase varianti:
+        $ debug_azzera_stato()
+        $ giorno = 38
+        python:
+            _d38_incontra(howard=20, amico=20)
+            howard_visite = 7
+            ep2_d38_appuntamento = "amico"
+            for _f in ("ep3_d37_rifiuta_howard", "inchiesta_prestito_nadia"):
+                segna(_f)
+            segna("ep3_d38_numero", 3)
+        $ _s38 = ["«I'm tired, Howard.»", "Thank him and go.", "Talk about the book.", "«I should get back.»", "Wave and go.", "Get up."]
+        $ _test_menu_giorno15(_s38)
+        $ _history_list[:] = []
+        run Jump("test_giorno38_varianti")
+        advance until eval fatto("test_giorno38_finito") timeout 90.0
+        ## Il vestito rifiutato vale una cena tranquilla: +1, più +1 delle tende.
+        assert eval fatto("ep3_d38_howard_serata") == "tranquilla" and valore_interest("howard") == 22
+        $ _testo38 = " ".join(h.what or "" for h in _history_list)
+        $ print("D38 varianti", [t for t in ("Change of plan", "It's another time", "been a long day", "Biscuits on a Wednesday", "You again", "settled on something with pockets") if t not in _testo38])
+        assert eval all(t in _testo38 for t in ("Change of plan", "It's another time", "been a long day", "Biscuits on a Wednesday", "You again", "settled on something with pockets"))
+        assert eval not any(t in _testo38 for t in ("There was a programme on", "waiting for me", "Twice in", "looked at in"))
+
+    testcase in_sospeso:
+        ## Due «ci penso» anche alle 17: tutti e due ricevono il no.
+        $ debug_azzera_stato()
+        $ giorno = 38
+        $ _d38_incontra(daniel=45, simon=40)
+        $ _d38_in_sospeso = ["daniel", "simon"]
+        $ _s38 = ["Answer Daniel.", "«I'll think about it.»", "«I'll think about it.»"]
+        $ _test_menu_giorno15(_s38)
+        run Jump("test_giorno38_cinque")
+        advance until eval fatto("test_giorno38_finito") timeout 60.0
+        assert eval not _d38_in_sospeso and ep2_d38_appuntamento is None
+        assert eval all(any("Not tonight." in str(r) for r in chat_log.get(k, [])) for k in ("daniel", "simon"))
 
     testcase moduli:
         ## Le tre piste nuove e il quinto allenamento generico, giocati di fila.

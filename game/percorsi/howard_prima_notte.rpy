@@ -41,12 +41,13 @@ label howard_serata:
     else:
         sp "I've been tired since Sunday. I've just been too busy to notice."
     if not howard_camera_possibile():
-        n "They wash up. He tells her about the foreman, and she's home by half past nine with a square of lasagna in foil for [nome_compagno]."
+        n "They wash up. He tells her about the foreman."
         if howard_pigiama == "sara":
             ho "Those pyjamas. If you're not wearing them, you could always bring them here. Silk likes company."
             s "Goodnight, Howard."
         if howard_pigiama == "rifiutato":
             ho "Mind the step. All twenty of them."
+        n "She's home by half past nine with a square of lasagna in foil for [nome_compagno]."
         $ segna("ep3_d38_howard_serata", "tranquilla")
         $ interest("howard", 1, "Sara had dinner at Howard's.")
         $ via_cg()
@@ -85,9 +86,11 @@ label howard_serata_gradino:
     n "He has cut her a corner. He's cut himself a piece from the middle."
     s "Where's yours?"
     ho "I've got mine."
-    $ segna("ep3_d38_howard_serata", "gradino")
-    $ interest("howard", 2, "Sara came round for dinner.")
     $ _passo = howard_visite
+    ## Il vestito Sara può ancora rifiutarlo: punti ed esito li dà howard_serata_abito.
+    if _passo <= 6:
+        $ segna("ep3_d38_howard_serata", "gradino")
+        $ interest("howard", 2, "Sara came round for dinner.")
     if _passo <= 1:
         ho "The cups. The new ones. Nobody's had coffee out of them yet."
     elif _passo == 2:
@@ -123,9 +126,13 @@ label howard_serata_gradino:
 
 ## Step 8: la richiesta del 37, portata a tavola. Sara può dire di no se esita (howard_abito_senza_esitare).
 label howard_serata_abito:
-    ho "There was a programme on last night. All the old dances. The women in long gowns, coming down the stairs."
-    ho "My mother had one good dress. I used to do the zip up for her, for weddings."
-    ho "You went to a party on Sunday. A proper one. You must have worn something."
+    ## Chi arriva qui avendo rifiutato il 37 ha già sentito tutto il discorso sul programma e sul vestito.
+    if fatto("ep3_d37_rifiuta_howard"):
+        ho "You said another time. I told you I hold people to things. It's another time."
+    else:
+        ho "There was a programme on last night. All the old dances. The women in long gowns, coming down the stairs."
+        ho "My mother had one good dress. I used to do the zip up for her, for weddings."
+        ho "You went to a party on Sunday. A proper one. You must have worn something."
     if not howard_abito_senza_esitare():
         menu:
             sp "It's in the wardrobe, next door. It's only next door."
@@ -134,10 +141,14 @@ label howard_serata_abito:
             "«I'm tired, Howard.»":
                 s "I'm tired, Howard. You'll see it another time."
                 ho "Another time. I'll hold you to it. I hold people to things."
+                $ segna("ep3_d38_howard_serata", "tranquilla")
+                $ interest("howard", 1, "Sara had dinner at Howard's.")
                 $ via_cg()
                 return
     s "Howard, it's in my wardrobe. Next door."
     ho "Then it's only next door."
+    $ segna("ep3_d38_howard_serata", "gradino")
+    $ interest("howard", 2, "Sara came round for dinner.")
     $ via_cg()
     $ howard_visite += 1
     call howard_abito_prova(dal_guardaroba=True)
@@ -246,7 +257,11 @@ label howard_prima_notte:
     $ cg("Seen from above in dim lamplight: Sara in ivory silk pyjamas asleep on her side on top of the blanket, one hand under her cheek; Howard sitting up very straight on the far side of the bed in striped flannel, a whole pillow between them", "images/cg/ep3/d38_h6_addormentata.webp")
     call inizio_retroscena
     rs "11:52. Through the wall he can hear [nome_compagno] walking up and down with his shoes on. Then with his shoes off."
-    rs "Howard gets up and sits in the chair by the window. He was lying about the chair."
+    ## La bugia sulla sedia la dice solo a chi non era mai stata in camera (howard_2_camera).
+    if fatto("howard_2_camera"):
+        rs "Howard gets up and sits in the chair by the window."
+    else:
+        rs "Howard gets up and sits in the chair by the window. He was lying about the chair."
     call fine_retroscena
     $ via_cg()
     return

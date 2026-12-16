@@ -626,7 +626,11 @@ label ep2_d24_uscita_amico:
     $ ambiente("caffe")
     $ musica("darius_caffe")
     $ cg("The café opposite the newsroom in the evening, almost empty, Darius at the counter pointing at a jar of biscuits, Sara laughing beside him", "images/cg/ep2/d24_r1_biscotti.webp")
-    dr "Twice in one day. People will talk."
+    ## Il 38 Darius e Sara non si sono visti a pranzo.
+    if giorno == 38:
+        dr "Biscuits on a Wednesday night. People will talk."
+    else:
+        dr "Twice in one day. People will talk."
     s "What people?"
     dr "Him. The barista. He's already talking. Look at his face."
     n "They choose biscuits like it's a matter of state. Darius wants the ones with jam. Sara wants the ones that don't fall apart. They get both."

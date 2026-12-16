@@ -788,7 +788,7 @@ label inchiesta_dawn_cerchio:
     $ musica("inchiesta")
     $ cg("Grey morning light on the river path: Dawn on the third bench in her hooded rain jacket with last night's make-up, a paper cup in both hands; Sara beside her in her buttoned coat, a closed notebook in her lap", "images/cg/ep3/d38_b2_dawn.webp")
     if fatto("inchiesta_prestito_nadia"):
-        dawn "Twice in a week. People will think we're friends."
+        dawn "You again. People will think we're friends."
     else:
         dawn "It's morning. I don't do mornings. I'm still on last night."
     s "You told me about the client. I never asked you about the others. The ones who take the money."
@@ -827,7 +827,7 @@ label inchiesta_fiori:
     $ cg("A street corner in the morning: a woman in cleaning overalls tying fresh flowers to a lamppost, pulling the knot of string tight with her teeth, scissors in her pocket; Sara watching from a café doorway across the road", "images/cg/ep3/d38_b4_fiori.webp")
     n "There's a café doorway with a good view of the lamppost. Sara stands in it for an hour and ten minutes with a coffee going cold."
     sp "Somebody comes back. Somebody can't keep away. Guilty people bring flowers. I've read that."
-    n "At twenty to eleven a woman in cleaning overalls crosses the road, takes a pair of scissors out of her pocket, and cuts the old string."
+    n "At ten past ten a woman in cleaning overalls crosses the road, takes a pair of scissors out of her pocket, and cuts the old string."
     s "Excuse me. Did you know her?"
     "Cleaner" "Nadia? She did my nails for my daughter's wedding. Wouldn't take a penny."
     s "So it's you. Every week."

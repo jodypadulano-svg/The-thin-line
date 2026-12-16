@@ -259,6 +259,8 @@ label ep2_d26_howard_tende:
             $ interest("howard", 1, "Sara hung his curtains.")
             if giorno == 26:
                 s "Thank you, Howard. I really have to get ready."
+            elif giorno == 38:
+                s "Thank you, Howard. It's been a long day."
             else:
                 s "Thank you, Howard. [nome_compagno]'s waiting for me."
             ho "Of course. Of course. The apron stays here. It's yours."

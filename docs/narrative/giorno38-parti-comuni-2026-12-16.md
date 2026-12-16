@@ -33,7 +33,7 @@ Sigle: `n` narrazione, `sp` pensiero, `s` Sara, `c` Josh, `si` Simon, `ho` Howar
 
 - *(luogo: il fiume, 9:40 di mattina; Dawn non ha ancora dormito)*
 - *(CG: Dawn sulla terza panchina nella luce grigia del mattino, il trucco di ieri, un bicchiere di carta fra le mani; Sara accanto, il taccuino chiuso in grembo)*
-- *(con `inchiesta_prestito_nadia`)* dawn "Twice in a week. People will think we're friends."
+- *(con `inchiesta_prestito_nadia`)* dawn "You again. People will think we're friends."
 - *(altrimenti)* dawn "It's morning. I don't do mornings. I'm still on last night."
 - s "You told me about the client. I never asked you about the others. The ones who take the money."
 - n "Dawn looks at the river for a bit."
@@ -64,7 +64,7 @@ Sigle: `n` narrazione, `sp` pensiero, `s` Sara, `c` Josh, `si` Simon, `ho` Howar
 - *(CG: il lampione, i fiori freschi; una donna in tuta da lavoro che stringe il nodo dello spago coi denti)*
 - n "There's a café doorway with a good view of the lamppost. Sara stands in it for an hour and ten minutes with a coffee going cold."
 - sp "Somebody comes back. Somebody can't keep away. Guilty people bring flowers. I've read that."
-- n "At twenty to eleven a woman in cleaning overalls crosses the road, takes a pair of scissors out of her pocket, and cuts the old string."
+- n "At ten past ten a woman in cleaning overalls crosses the road, takes a pair of scissors out of her pocket, and cuts the old string."
 - s "Excuse me. Did you know her?"
 - "Cleaner" "Nadia? She did my nails for my daughter's wedding. Wouldn't take a penny."
 - s "So it's you. Every week."

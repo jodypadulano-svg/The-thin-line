@@ -122,7 +122,8 @@ label appuntamento3_daniel:
         s "I'm not sure yet. It's nice, though."
     $ via_cg()
     eleanor "Bring her back. That's not a question, Daniel."
-    sp "I forgot to put them right. No. I didn't forget."
+    if fatto("ep3_d38_daniel_conoscenza") != "chiarito":
+        sp "I forgot to put them right. No. I didn't forget."
 
     $ vai("strada", "In Daniel's car — 10 p.m.")
     $ musica("daniel_notte")
@@ -174,13 +175,18 @@ label appuntamento3_daniel:
         $ vai("strada", "The corner of Sara's street — " + ("11:50 p.m." if fatto("ep3_d38_tardi") else "11:15 p.m."))
         $ musica("daniel_notte")
         da "I'll stop at the corner."
-    if fatto("ep3_d38_daniel_conoscenza") == "alimentato" or fatto("ep3_d38_daniel_foto") == "migliore":
+    if fatto("ep3_d38_daniel_conoscenza") == "alimentato" or (fatto("ep3_d38_daniel_foto") == "migliore" and fatto("ep3_d38_daniel_conoscenza") != "chiarito"):
         sp "Five people think I live in a different life. I keep checking whether it's the wrong one."
     else:
         sp "It's strange how easy they were. I kept waiting to be found out, and there was nothing to find."
-    call inizio_retroscena
-    rs "Eleanor rings while he's still parked at the corner. «Well?» she says. Daniel watches a light go on in her building. «She found the lie,» he says."
-    call fine_retroscena
+    if fatto("ep3_d38_daniel_bugia"):
+        call inizio_retroscena
+        ## Se rientra tardi Josh è già in casa, con la luce accesa.
+        if fatto("ep3_d38_tardi"):
+            rs "Eleanor rings while he's still parked at the corner. «Well?» she says. «She found the lie,» he says."
+        else:
+            rs "Eleanor rings while he's still parked at the corner. «Well?» she says. Daniel watches a light go on in her building. «She found the lie,» he says."
+        call fine_retroscena
     $ musica(None)
     return True
 
@@ -199,8 +205,13 @@ label appuntamento3_daniel_villa:
     n "He doesn't come any closer. He leans on the back of the sofa with his hands in his pockets, and waits to see what she'll do with all that room."
     $ _d38_bacio = False
     if _bacio_prima:
+        ## La voce dalla terrazza ha interrotto il bacio del 35: chi l'ha baciato solo il 31 non la conosce.
+        if fatto("ep3_d35_bacio_daniel"):
+            $ _d38_pensiero = "Nobody's going to call him from a terrace this time."
+        else:
+            $ _d38_pensiero = "He's waiting. He'd wait all night. He'd drive me home and never mention it."
         menu:
-            sp "Nobody's going to call him from a terrace this time."
+            sp "[_d38_pensiero]"
             "Kiss him.":
                 $ _d38_bacio = True
                 $ segna("ep3_d38_daniel_bacio", "altro")
@@ -208,7 +219,10 @@ label appuntamento3_daniel_villa:
                 $ corruption(2, "Sara kissed Daniel in his house.")
                 $ via_cg()
                 $ cg("Daniel and Sara on a low sofa with a single lamp behind them, the valley lights beyond the glass: she holds his face in both hands, her forehead against his, laughing with her eyes closed", "images/cg/ep3/d38_d7_divano.webp")
-                n "It's slower than the other times. There's no car waiting and no party, and nobody's counting. She laughs against his mouth, for no reason except that it's nice."
+                if fatto("ep3_d35_bacio_daniel"):
+                    n "It's slower than the other times. There's no car waiting and no party, and nobody's counting. She laughs against his mouth, for no reason except that it's nice."
+                else:
+                    n "It's slower than the last time. Nobody's counting. She laughs against his mouth, for no reason except that it's nice."
                 da "What?"
                 s "Nothing. I'm just here."
             "«I only wanted to see the house.»":
@@ -351,7 +365,11 @@ label appuntamento3_amico:
     $ vai("libreria", "A second-hand bookshop — Wednesday, 7:30 p.m.")
     $ ambiente(None)
     $ musica("darius_caffe")
-    n "She's changed twice. Something you can be looked at in. She's decided that means something with pockets."
+    ## «Something you can be looked at in» lo dice Darius il 37, solo a chi accetta.
+    if fatto("ep3_d37_darius_invito") == "accettato":
+        n "She's changed twice. Something you can be looked at in. She's decided that means something with pockets."
+    else:
+        n "She's changed twice. She's settled on something with pockets."
     n "Darius is outside under the awning, eating a pear, as if people did."
     dr "You came. You brought a bag. I said bring nothing."
     s "It's a bag. It's got keys in it."
@@ -845,7 +863,7 @@ label appuntamento3_amica_notte:
     n "She puts the lamp out. About four seconds later her breathing changes."
     $ musica(None)
     $ via_cg()
-    $ cg("From Sara's pillow, very close: Joanie asleep on the pillow beside her, streetlight across half her face, her mouth just open, one freckle by her eye", "images/cg/ep3/d38_j7_addormentata.webp")
+    $ cg("From Sara's pillow, very close: Joanie asleep on the pillow beside her, streetlight across half her face, her mouth just open, one freckle by the corner of her mouth", "images/cg/ep3/d38_j7_addormentata.webp")
     n "Sara lies on her side and waits to be tired."
     n "Joanie's face is about a foot away. She's known it for eight years. It's always doing something. Selling you something, or about to laugh, or pretending it hasn't heard."
     n "Now it isn't doing anything. There's a freckle by the corner of her mouth. Sara's never seen it before. It must have been there the whole time."
@@ -999,8 +1017,11 @@ label appuntamento3_simon:
     $ cg("A living-room rug in lamplight: Sara and Simon lying on their stomachs with their elbows on a low coffee table, hands locked in an arm-wrestle; Sara with her tongue between her teeth, Simon perfectly serious", "images/cg/ep3/d38_s5_braccio.webp")
     s "Arm wrestle me."
     si "No."
-    s "You said you'd like to see how strong I'd got."
-    si "I said that about the {i}cables{/i}."
+    if fatto("ep3_d38_simon_motivo") == "lontano":
+        s "You said you'd like to see how strong I'd got."
+        si "I said that about the {i}cables{/i}."
+    else:
+        s "Come on. See how strong I've got."
     n "But he's already moving the coffee table."
     n "They lie on the rug with their elbows on the wood. Her hand disappears inside his. He's warm, and he isn't doing anything at all. He's just there, like a wall somebody's painted nicely."
     s "Are you even trying?"
@@ -1059,8 +1080,12 @@ label appuntamento3_simon:
     n "Sara looks at the timetable. Then she does up her coat, and runs."
     n "She runs past the shop with the bicycles and past the bakery, and over the bridge. She waits for the stitch, and for the burning, and for the bit where she has to stop and hold on to a wall."
     n "It doesn't come."
-    sp "A month ago I couldn't run for a bus. Now I'm beating one."
-    sp "He did that. He gave me the legs. I'm using them to get home before my boyfriend."
+    if palestra_sessioni >= PALESTRA_SOGLIA_PROGRESSI:
+        sp "A month ago I couldn't run for a bus. Now I'm beating one."
+        sp "He did that. He gave me the legs. I'm using them to get home before my boyfriend."
+    else:
+        sp "I didn't know I could do that."
+        sp "He said there was a lot in there I hadn't used. I'm using it to get home before my boyfriend."
     n "She's laughing. There's nobody in the street, and she's laughing out loud."
     $ via_cg()
     $ musica(None)

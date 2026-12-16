@@ -3307,7 +3307,7 @@
       "facts": [
         {
           "fact": "Inviti del mattino in chat, nessun punto: scrive chi ha vissuto il secondo appuntamento (Jacob il terzo incontro); Howard e Magnus mai. Un solo sì (ep2_d38_appuntamento, ep3_d38_numero), gli altri ricevono «Not tonight.»; i «ci penso» tornano alle 17. Sara può invitare con le soglie del 30.",
-          "condition": "nessun invito se Darius è già accettato il 37; Jacob invitabile solo con jacob_incontri == 0",
+          "condition": "nessun invito se Darius è già accettato il 37; Jacob invitabile con jacob_incontri < 3 (recupera l'incontro che manca); i «ci penso» ancora aperti dopo le 17 ricevono «Not tonight.»",
           "producer": "day-38",
           "consumers": [
             "day-39",
@@ -3394,7 +3394,7 @@
           "source": "game/episodio3/ep3_giorno38.rpy (ep3_d38_romanzo, ep3_d38_romanzo_josh)"
         },
         {
-          "fact": "Il libro di Magnus arriva a tutti (ep3_d38_magnus_libro letto/rimandato/nascosto); leggerlo la sera stessa solo restando a casa. La riga sulla chiave con tappa editore >= 3 (35).",
+          "fact": "Il libro di Magnus arriva a tutti (ep3_d38_magnus_libro letto/rimandato/nascosto); leggerlo la sera stessa solo restando a casa: se poi Sara accetta la cena da Howard torna «rimandato». La riga sulla chiave con tappa editore >= 3 (35).",
           "condition": "sempre",
           "producer": "day-38",
           "consumers": [
@@ -3422,7 +3422,7 @@
           "source": "game/percorsi/palestra_sessioni.rpy"
         }
       ],
-      "review": "mapped 16/12/2026; codice scritto il 16/12; lint e suite giorno38 passati; CG, video e testi NSFW ancora segnaposto; revisione di coerenza di fine giornata (§11) non ancora fatta"
+      "review": "mapped 16/12/2026; codice scritto il 16/12; lint e suite giorno38 passati; CG, video e testi NSFW ancora segnaposto; revisione di coerenza di fine giornata (§11) fatta il 16/12: applicati tutti i 12 punti (libro di Magnus rimandato se Sara cena da Howard, pensieri e retroscena di Daniel condizionati, sedia di Howard, fiori alle 10:10); otto battute nuove approvate da Jody e inserite; corretti anche gli 11 dettagli minori"
     }
   ]
 }

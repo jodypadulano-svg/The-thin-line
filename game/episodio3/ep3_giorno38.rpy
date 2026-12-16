@@ -40,7 +40,8 @@ init python:
         soglie = (("amica", 12), ("amico", 12), ("daniel", 24), ("howard", 14), ("simon", 16))
         chi = [k for k, v in soglie
                if k in contatti() and valore_interest(k) >= v and not percorso(k).chiuso and k not in scritto]
-        if "ex" in contatti() and store.jacob_incontri == 0 and not percorso("ex").chiuso and "ex" not in scritto:
+        ## Jacob: anche dopo uno o due incontri, per recuperare quello che manca (Jody, 16/12). Dal terzo scrive lui.
+        if "ex" in contatti() and store.jacob_incontri < 3 and not percorso("ex").chiuso and "ex" not in scritto:
             chi.append("ex")
         return chi
 
@@ -75,6 +76,13 @@ init python:
         "ex": ("You said one drink. Is this evening any good?", "This evening is perfect. I'll be the one by the jukebox."),
     }
 
+    def d38_invita_testo(k):
+        """Domanda di Sara e risposta. Jacob già incontrato: niente «one drink»; per il terzo incontro, la riga del 33."""
+        if k == "ex" and store.jacob_incontri:
+            return (D38_INVITA["amica"][0], D38_INVITA["ex"][1] if store.jacob_incontri == 1
+                    else "Bring a coat. I want to show you something, and it isn't here.")
+        return D38_INVITA[k]
+
     def d38_invito_testo(k):
         ## Darius senza l'invito a voce del 37 (Interest basso): lo stesso messaggio senza «Still on».
         if k == "amico" and not fatto("ep3_d37_darius_invito"):
@@ -95,7 +103,7 @@ init python:
     def d38_ispirazione():
         """La persona con l'Interest più alto, Josh e Barbara esclusi; a parità l'ordine della rubrica, altrimenti Magnus."""
         chi = [k for k in contatti() if k in ("daniel", "simon", "ex", "amica", "amico", "howard", "editore")]
-        chi = [k for k in chi if valore_interest(k) > 0]
+        chi = [k for k in chi if valore_interest(k) > 0 and not percorso(k).chiuso]
         return max(chi, key=valore_interest) if chi else "editore"
 
     def d38_riga_notte(k, quale):
@@ -258,7 +266,7 @@ label ep3_d38_inviti:
     return
 
 label ep3_d38_invita(contatto):
-    call ep3_d38_chat(contatto, (("sara", D38_INVITA[contatto][0]), (contatto, D38_INVITA[contatto][1])), D38_ORA_INVITO + 10)
+    call ep3_d38_chat(contatto, (("sara", d38_invita_testo(contatto)[0]), (contatto, d38_invita_testo(contatto)[1])), D38_ORA_INVITO + 10)
     $ ep2_d38_appuntamento = contatto
     $ segna("ep3_d38_numero", prossimo_appuntamento(contatto))
     $ segna("ep3_d38_invita_sara", contatto)
@@ -317,11 +325,15 @@ label ep3_d38_cinque:
         return
     $ vai("redazione", "The newsroom — 5 p.m.")
     $ ambiente("redazione")
-    n "Five o'clock. The message is still there, with its small blue dot. It's been very patient."
+    if len(_d38_in_sospeso) > 1:
+        n "Five o'clock. The messages are still there, with their small blue dots. They've been very patient."
+    else:
+        n "Five o'clock. The message is still there, with its small blue dot. It's been very patient."
     call ep3_d38_risponde(D38_ORA_RIPENSA)
     if ep2_d38_appuntamento is None:
+        ## Chi è ancora in sospeso riceve il no: nessuno resta senza risposta.
+        call ep3_d38_declina(D38_ORA_RIPENSA + 10)
         sp "Nobody, then. An evening with nobody in it. I used to dream about those."
-    $ _d38_in_sospeso = []
     return
 
 
@@ -400,7 +412,11 @@ label ep3_d38_jessica:
     $ ambiente("redazione")
     $ barbara_cg_turno("The small newsroom kitchen at lunchtime: Jessica sliding the larger half of a quiche across the table with a fork stuck in it, smiling with her lips pressed together; Sara in a pale blouse opposite her", "images/cg/ep3/d38_c1_quiche.webp")
     n "Jessica has brought half a quiche and two forks, and the look of someone with news she's decided not to tell."
-    je "Wednesday. The one night of the week this office empties like a fire drill. Plans?"
+    ## La battuta del «fire drill» l'ha già fatta sul terrazzino.
+    if fatto("ep3_d38_pausa"):
+        je "Wednesday. The one night of the week this office empties. Plans?"
+    else:
+        je "Wednesday. The one night of the week this office empties like a fire drill. Plans?"
     if ep2_d38_appuntamento in ("amico", "amica"):
         s "Out for a bit. A friend."
     if ep2_d38_appuntamento not in (None, "amico", "amica"):
@@ -520,10 +536,13 @@ label ep3_d38_pianerottolo:
         if complesso_crocerossina:
             sp "I was going to write tonight. I had the sentence and everything."
         menu:
-            sp "Four hours. He's been cooking since before I finished lunch."
+            sp "Four hours. He's been cooking since lunch."
             "«I'll get changed and come over.»":
                 $ ep2_d38_appuntamento = "howard"
                 $ segna("ep3_d38_numero", prossimo_appuntamento("howard"))
+                ## La cena prende il posto della lettura: il libro di Magnus resta in borsa.
+                if fatto("ep3_d38_magnus_libro") == "stasera":
+                    $ segna("ep3_d38_magnus_libro", "rimandato")
                 ho "Come as you are. It's only me."
             "«Not tonight, Howard.»" (rifiuto_howard=True):
                 $ segna("ep3_d38_rifiuta_howard")
@@ -550,6 +569,9 @@ label ep3_d38_josh_esce:
         sp "He didn't even ask what time I'd be back. Why would he? It's Howard."
     else:
         if ep2_d38_appuntamento == "amico" and d38_nota():
+            ## Se il 37 Sara non ha detto sì davanti a lui, Josh lo viene a sapere adesso.
+            if fatto("ep3_d37_darius_invito") != "accettato":
+                s "Change of plan. Darius has a thing at a bookshop. I said yes."
             c "Text me if he does a voice. I want to know {i}which{/i} voice."
         if ep2_d38_appuntamento == "amica":
             c "Say hi to Jo. If she gives you a fringe, ring me, and I'll come and get you."
