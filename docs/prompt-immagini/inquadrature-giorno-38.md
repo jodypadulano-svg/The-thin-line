@@ -9,14 +9,14 @@ Frase da mettere prima di ogni prompt, personaggi, abiti: come in [inquadrature-
 
 | N. | Fatto | File | Cosa mostra |
 |---|---|---|---|
-| 1 | | `d38_a1_colazione.webp` | Colazione: Josh in camicia versa il caffè, la borsa dei dadi per terra con i crisps in equilibrio; Sara in vestaglia guarda i crisps |
-| 2 | | `d38_a2_ascensore.webp` | Sara sola nell'ascensore del giornale, il telefono che si illumina |
-| 3 | | `d38_b2_dawn.webp` | Dawn sulla terza panchina, Sara accanto col taccuino chiuso |
-| 4 | | `d38_b3_cerchio.webp` | Avambraccio di Dawn con il cerchietto nero a biro |
-| 5 | | `d38_b4_fiori.webp` | La donna in tuta che lega i fiori al lampione |
-| 6 | | `d38_b5_serratura.webp` | Sara al telefono, sul taccuino il disegno di una chiave |
-| 7 | | `d38_b1_profilo.webp` | Barbara alla scrivania di Sara con la riga sulle didascalie |
-| 8 | | `d38_c1_quiche.webp` | Jessica e la quiche nella cucina della redazione |
+| 1 | ✅ | `d38_a1_colazione.webp` | Colazione: Josh in camicia versa il caffè, la borsa dei dadi per terra con i crisps in equilibrio; Sara in vestaglia guarda i crisps |
+| 2 | ✅ | `d38_a2_ascensore.webp` | Sara sola nell'ascensore del giornale, il telefono che si illumina |
+| 3 | ✅ | `d38_b2_dawn.webp` | Dawn sulla terza panchina, Sara accanto col taccuino chiuso |
+| 4 | ✅ | `d38_b3_cerchio.webp` | Avambraccio di Dawn con il cerchietto nero a biro |
+| 5 | ✅ | `d38_b4_fiori.webp` | La donna in tuta che lega i fiori al lampione |
+| 6 | ✅ | `d38_b5_serratura.webp` | Sara al telefono, sul taccuino il disegno di una chiave |
+| 7 | ✅ | `d38_b1_profilo.webp` | Barbara alla scrivania di Sara con la riga sulle didascalie |
+| 8 | ✅ | `d38_c1_quiche.webp` | Jessica e la quiche nella cucina della redazione |
 | 9 | | `d38_e1_sbarra.webp` | Palestra: Simon, la sbarra, l'elastico verde |
 | 10 | | `d38_e2_elastico.webp` | Sara in cima alla trazione, il piede nell'elastico |
 | 11 | | `d38_e3_sostegno.webp` | Sara di schiena sulla sbarra, le mani di Simon a un dito dai fianchi |
@@ -80,3 +80,14 @@ I prompt di ogni numero si scrivono al momento di generarlo (partendo dalla desc
 ## Prompt
 
 ## Controllo
+
+Tutte archiviate il 16/12/2026 su indicazione di Jody, con le differenze dal brief annotate da Claude (non ancora confermate una per una da Jody).
+
+- **1 `a1_colazione`**: capelli di Josh più ricci del character sheet; Sara guarda Josh invece dei crisps.
+- **2 `a2_ascensore`**: camicetta molto aperta, seno molto grande; dietro il cancello aperto si vede la redazione (non richiesta).
+- **3 `b2_dawn`**: Dawn piange (lacrima), il testo la vuole solo stanca; cappotto di Sara aperto; il taccuino è un libro rilegato in pelle; chiosco di gelati sullo sfondo.
+- **4 `b3_cerchio`**: braccio gonfio, gomito fuso con l'avambraccio; cerchio sul gomito e non sull'interno dell'avambraccio; sembra un adesivo lucido più che biro. Accettata con difetti.
+- **5 `b4_fiori`**: cappotto di Sara aperto; Sara piccola e lontana, non la figura più nitida (scelta compositiva).
+- **6 `b5_serratura`**: camicetta molto aperta, seno molto grande.
+- **7 `b1_profilo`**: Barbara in leopardato (canone) invece del «dark suit» del codice, da allineare nella descrizione; una sola diagonale sul foglio.
+- **8 `c1_quiche`**: Jessica sorride ma non a labbra strette; Sara ha già una fetta nel piatto.
