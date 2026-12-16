@@ -242,10 +242,10 @@ label palestra_trazioni:
             si "That's been there since March. You're the first person who's seen it."
         "«You. Hold me up.»":
             $ interest("simon", 2, "Sara let Simon hold her up.")
-            $ cg("Sara seen from behind in training clothes, halfway up a pull-up bar, back muscles working; Simon standing behind her with his open hands an inch away from her hips, not touching", "images/cg/ep3/d38_e3_sostegno.webp")
             n "He stands behind her and puts his hands on her hips. They go most of the way round."
             si "I'm not going to lift you. I'm going to take off what you don't need. Ready? Pull."
             n "She pulls. Everything in her back wakes up at once. About halfway she feels his hands get lighter, and lighter, and she keeps going up."
+            $ cg("Sara seen from behind in training clothes, halfway up a pull-up bar, back muscles working, smiling; Simon beside her and a little behind, looking up at her, one open hand hovering an inch below her hips and the other raised at her side, not touching", "images/cg/ep3/d38_e3_sostegno.webp")
             n "Her chin's over the bar. She looks down. He's holding his hands an inch away from her, open, to show her."
             s "When did you let go?"
             si "Ages ago."

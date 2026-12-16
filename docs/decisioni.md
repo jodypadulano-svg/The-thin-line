@@ -16,6 +16,16 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 - **Howard:** già discusso in precedenza; questa nota non sostituisce le decisioni precedenti e non inventa dettagli mancanti.
 - **Da completare:** Paul e Magnus, ordine finale, durata, flag e disponibilità delle CG. Conservare un registro narrativo adulto, coerente con le tappe raggiunte, distinguendo la pianificazione dalla realizzazione delle parti esplicite secondo le regole di lavoro.
 
+### Giorno 38 · Abito di Daniel (Jody, 16/12/2026, durante la generazione delle CG)
+- **Idea di Jody:** la serata di Daniel è il primo tocco del seno da parte di un interesse romantico (tappa 6b, brief `d38_daniel_tocco`: già così nel piano). Come promessa a giocatori e follower di Patreon, **l'abito della serata deve esaltare il seno di Sara**.
+- **Scartati tre approcci** (stesso blu notte ritoccato, abito nuovo con scollo profondo, regola dell'abito nero audace). **Direzione scelta:** un abito **chiaro, aderente, quasi virginale, che esalta le forme**: l'effetto sta nel contrasto fra l'innocenza del colore e del taglio e la forma del corpo, non nella scollatura.
+- **Conseguenze da applicare** (non ancora fatte; vanno decise e poi inserite nel lotto): il blu notte dei giorni 19, 20, 26 e 31 non compare più il 38; vanno riscritte la riga «the midnight-blue dress, because it's the only one that's ever been anywhere» (`terzi_appuntamenti.rpy`, `giorno38-daniel-…md`), le descrizioni delle CG D1–D10, il brief `d38_daniel_tocco` e il dettaglio della cerniera in D10.
+- **Risposte di Jody (16/12/2026):** colore **bianco latte**; **ce l'ha da prima ma non si era mai visto**; **non è un abito da sera, è più formale** (chiaro, aderente, quasi virginale); vale **tutta la serata, D1–D10**; **non scopre il seno**: la forma si legge dal taglio e dal tessuto, mai dalla nudità.
+- **Ordine di lavoro:** le CG di Daniel si generano **per ultime** (numeri 55–65 dell'indice).
+- **Fatto il 16/12 (solo CG):** riscritte le descrizioni `cg()` di D1–D10 in `terzi_appuntamenti.rpy` con l'abito bianco latte (D1, D2, D3, D4, D5, D5b, D6, D7, D8, D9, D10).
+- **Ancora da riscrivere nel lotto** (testo e brief, non toccati): la riga «the midnight-blue dress, because it's the only one that's ever been anywhere» e ogni «midnight-blue» in `ep3_giorno38.rpy` riga 735, `terzi_appuntamenti.rpy` riga 295 («over the blue silk»), nella scheda di Daniel e nel brief `d38_daniel_tocco`; perché Sara non l'ha mai indossato e perché lo sceglie per Eleanor e Victor; il dettaglio della cerniera in D10.
+- **Da verificare:** se altri percorsi (le missioni di Barbara) hanno già toccato il seno di Sara prima del 38: in quel caso «prima volta» vale per i percorsi romantici, non in assoluto.
+
 ### Giorno 38 · Q&A sulla scheda (Jody, 16/12/2026)
 
 **Stato: struttura e battute approvate da Jody il 16/12; codice, test e ledger scritti il 16/12. CG, video e testi NSFW da fare.** Dettagli nella [scheda del 38](narrative/giorno38-scheda-2026-12-15.md), «Decisioni del Q/A». Completa il Preventivo del 13/12; dove lo contraddice, prevale.
