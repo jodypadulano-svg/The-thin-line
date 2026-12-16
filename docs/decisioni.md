@@ -4,6 +4,18 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Giorno 42 · Montaggio conclusivo dell'episodio 3 (Jody, 16/12/2026)
+
+**Stato: decisioni narrative concordate, da applicare.** Nessuna modifica al codice o nuova soglia numerica.
+
+- **Regia e durata:** in Ren'Py costruire una lista dinamica delle CG ammesse dalle condizioni raggiunte nella partita. Ripartire la durata musicale del blocco variabile fra le immagini presenti, incluse le dissolvenze. Nessuna CG sostitutiva obbligatoria per quelle assenti: le altre durano di più. Il blocco finale con Sally ha durata fissa e inizia sempre nello stesso punto musicale; Hugo vi compare indirettamente, senza essere riconoscibile. Durate esatte, ordine definitivo e gestione di un'eventuale lista vuota da definire.
+- **Daniel:** tre casi, con priorità alla tappa più avanzata. Nessun bacio: nessuna CG. Bacio ma non successiva tappa d'intimità del 38: Daniel sul divano con un bicchiere di vino, rilegge la chat con Sara, sorride senza scriverle. Tappa successiva raggiunta: Daniel guarda la fotografia di lui e Sara scattata alla cena con Eleanor e Victor, usando la versione effettiva (a tavola o guancia a guancia se scelta). La cena e il bacio precedente sono prerequisiti della tappa; verificare i flag in implementazione.
+- **Jacob:** se Sara non è più interessata, nessuna CG. Se c'è stato un bacio ma non quello alle terme, Jacob a casa guarda il telefono aspettando un messaggio di Sara. Se c'è stato anche il bacio alle terme, la domenica sera Jacob è al bancone di un cocktail bar, con un drink; una mano femminile sulla spalla, lui si volta sorridendo. Il volto della donna non appare. **Identità nota agli autori: Dawn**, già introdotta nell'inchiesta. Suggerire un'altra frequentazione senza rivelare l'identità al giocatore né implicare Jacob nei delitti. Eventuale scoperta futura da definire. Escluse Joanie, Sally, Samantha, Jessica e Roberta; Sally è legata a Hugo, Samantha a Magnus.
+- **Joanie e Simon:** CG fissa condivisa, indipendente dalle scelte e dall'interesse di Sara. Mostra la progressione della loro relazione intima già consolidata; non un nuovo corteggiamento e non una scena in funzione di Sara. Realizzazione visiva specifica riservata all'autore.
+- **Barbara, Jessica e Roberta:** CG fissa, indipendente dalle scelte di Sara. Nella camera matrimoniale di Barbara le tre sono a letto insieme, Barbara al centro, Jessica appoggiata alla sua spalla e Roberta che bacia Barbara; lenzuola e abiti sul pavimento. Barbara rilassata e a suo agio. L'immagine conferma al giocatore la relazione intima fra tutte e tre, non soltanto due rapporti separati con Barbara. Richiama gli indizi precedenti dei finali del 13 e del 28. Sara non lo sa.
+- **Howard:** già discusso in precedenza; questa nota non sostituisce le decisioni precedenti e non inventa dettagli mancanti.
+- **Da completare:** Paul e Magnus, ordine finale, durata, flag e disponibilità delle CG. Conservare un registro narrativo adulto, coerente con le tappe raggiunte, distinguendo la pianificazione dalla realizzazione delle parti esplicite secondo le regole di lavoro.
+
 ### Giorno 38 · Q&A sulla scheda (Jody, 16/12/2026)
 
 **Stato: struttura e battute approvate da Jody il 16/12; codice, test e ledger scritti il 16/12. CG, video e testi NSFW da fare.** Dettagli nella [scheda del 38](narrative/giorno38-scheda-2026-12-15.md), «Decisioni del Q/A». Completa il Preventivo del 13/12; dove lo contraddice, prevale.
