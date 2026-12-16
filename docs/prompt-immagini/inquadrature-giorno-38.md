@@ -1,0 +1,82 @@
+# Inquadrature del giorno 38 — «Somewhere Else Tonight»
+
+Scheda: [giorno38-scheda-2026-12-15.md](../narrative/giorno38-scheda-2026-12-15.md) e le sei schede-serata in `docs/narrative/giorno38-*.md`. Codice: `game/episodio3/ep3_giorno38.rpy`, `game/percorsi/terzi_appuntamenti.rpy`, `howard_prima_notte.rpy`, `jacob_incontri.rpy`, `palestra_sessioni.rpy`, `inchiesta_caselle.rpy`.
+**65 immagini nuove e 5 video** (V-D1, V-D2, V-J1, V-S1, V-H, da fare dopo le CG). Le CG che il codice riusa (`ep1/d2_19`, `ep1/d2_22`, `ep2/d24_*`, `ep3/d31_*`) non si rigenerano. Le genera Jody con Mage o Imagen, **una alla volta**, nell'ordine del numero: Claude dà prompt, riferimenti da allegare e numero. Le approvate vanno in `game/images/cg/ep3/` con il nome indicato.
+
+Frase da mettere prima di ogni prompt, personaggi, abiti: come in [inquadrature-giorno-37.md](inquadrature-giorno-37.md) (stessa tabella dei riferimenti). I volti nuovi (Eleanor, Victor, il libraio, l'anziana, il fotografo ecc.) non hanno riferimento: si generano nella prima immagine in cui compaiono e da lì si riusano.
+
+## Ordine di lavoro (numero progressivo)
+
+| N. | Fatto | File | Cosa mostra |
+|---|---|---|---|
+| 1 | | `d38_a1_colazione.webp` | Colazione: Josh in camicia versa il caffè, la borsa dei dadi per terra con i crisps in equilibrio; Sara in vestaglia guarda i crisps |
+| 2 | | `d38_a2_ascensore.webp` | Sara sola nell'ascensore del giornale, il telefono che si illumina |
+| 3 | | `d38_b2_dawn.webp` | Dawn sulla terza panchina, Sara accanto col taccuino chiuso |
+| 4 | | `d38_b3_cerchio.webp` | Avambraccio di Dawn con il cerchietto nero a biro |
+| 5 | | `d38_b4_fiori.webp` | La donna in tuta che lega i fiori al lampione |
+| 6 | | `d38_b5_serratura.webp` | Sara al telefono, sul taccuino il disegno di una chiave |
+| 7 | | `d38_b1_profilo.webp` | Barbara alla scrivania di Sara con la riga sulle didascalie |
+| 8 | | `d38_c1_quiche.webp` | Jessica e la quiche nella cucina della redazione |
+| 9 | | `d38_e1_sbarra.webp` | Palestra: Simon, la sbarra, l'elastico verde |
+| 10 | | `d38_e2_elastico.webp` | Sara in cima alla trazione, il piede nell'elastico |
+| 11 | | `d38_e3_sostegno.webp` | Sara di schiena sulla sbarra, le mani di Simon a un dito dai fianchi |
+| 12 | | `d38_e4_spalle.webp` | Palestra generica: alzate laterali davanti allo specchio |
+| 13 | | `d38_m1_pacchetto.webp` | Il pacchetto di carta grigia con la ceralacca e la chiave |
+| 14 | | `d38_m2_libro.webp` | Il libro antico aperto sulla carta grigia |
+| 15 | | `d38_m3_lettura.webp` | Sara sul divano col libro e la matita (sera, a casa) |
+| 16 | | `d38_h1_guanto.webp` | Pianerottolo: Howard con un solo guanto da forno |
+| 17 | | `d38_h2_lasagna.webp` | Howard: la cucina, la lasagna enorme |
+| 18 | | `d38_h3_radio.webp` | Howard: la camera, la radio con la luce verde |
+| 19 | | `d38_h4_bagno.webp` | Howard: Sara allo specchio col pigiama avorio |
+| 20 | | `d38_h5_flanella.webp` | Howard in flanella a righe, Sara che ride sulla porta |
+| 21 | | `d38_h6_addormentata.webp` | Dall'alto: Sara addormentata, Howard seduto, il cuscino in mezzo |
+| 22 | | `d38_d1_tavola.webp` | Daniel: la tavola di Eleanor e Victor, l'arrivo |
+| 23 | | `d38_d2_let_her_finish.webp` | Daniel: tutti fermi, Sara al centro |
+| 24 | | `d38_d3_gioco.webp` | Daniel: lo sguardo fra Daniel e Sara, Eleanor in mezzo |
+| 25 | | `d38_d4_messaggio.webp` | Daniel: il telefono sotto la tovaglia |
+| 26 | | `d38_d5_fotografia.webp` | Daniel: la foto sullo schermo del suo telefono |
+| 27 | | `d38_d5b_migliore.webp` | Daniel: i due in auto, guancia a guancia |
+| 28 | | `d38_d6_villa.webp` | Daniel: la villa quasi al buio, una lampada |
+| 29 | | `d38_d7_divano.webp` | Daniel: il bacio sul divano |
+| 30 | | `d38_d8_cappotto.webp` | Daniel: il cappotto all'ingresso |
+| 31 | | `d38_d9_dopo.webp` | Daniel: Sara con la fronte sulla spalla di lui |
+| 32 | | `d38_d10_specchio.webp` | Daniel: lo specchio del bagno, la cerniera aperta |
+| 33 | | `d38_a1_libreria.webp` | Darius: il retro della libreria, il microfono |
+| 34 | | `d38_a2_facce.webp` | Darius: il gioco delle facce in fondo alla sala |
+| 35 | | `d38_a3_microfono.webp` | Darius: Sara al microfono |
+| 36 | | `d38_a4_darius_legge.webp` | Darius: Darius al microfono |
+| 37 | | `d38_a5_anziana.webp` | Darius: l'anziana col bastone |
+| 38 | | `d38_a6_portone.webp` | Darius: il portone, la pioggia, le patatine |
+| 39 | | `d38_a7_racconto.webp` | Darius: a casa, Sara racconta a Josh |
+| 40 | | `d38_j1_porta.webp` | Joanie: la porta, l'asporto, una calza sola |
+| 41 | | `d38_j2_smalto.webp` | Joanie: lo smalto sul tappeto, il film acceso |
+| 42 | | `d38_j3_scala.webp` | Joanie: lo schermo, la donna sulla scala |
+| 43 | | `d38_j3b_occhiolino.webp` | Joanie: l'occhiolino dal tappeto |
+| 44 | | `d38_j3c_racconta.webp` | Joanie: Sara che racconta, i piedi in grembo |
+| 45 | | `d38_j4_ascolta.webp` | Joanie: rossa fino alle orecchie, lo smalto sul polso |
+| 46 | | `d38_j5_foto_josh.webp` | Joanie: la foto di Josh e Mark al D&D |
+| 47 | | `d38_j6_letto.webp` | Joanie: il letto, la lampada col foulard |
+| 48 | | `d38_j7_addormentata.webp` | Joanie: addormentata, vista da Sara |
+| 49 | | `d38_s1_porta.webp` | Simon: la porta, il grembiule, il cucchiaio |
+| 50 | | `d38_s2_cucina.webp` | Simon: la cucina, la sbarra con gli strofinacci |
+| 51 | | `d38_s3_assaggio.webp` | Simon: l'assaggio a occhi chiusi |
+| 52 | | `d38_s4_fotografia.webp` | Simon: la fotografia del ragazzino magro sul frigo |
+| 53 | | `d38_s5_braccio.webp` | Simon: il braccio di ferro |
+| 54 | | `d38_s6_caduta.webp` | Simon: la caduta sul tappeto |
+| 55 | | `d38_s7_divano.webp` | Simon: seduti contro il divano, spalla a spalla |
+| 56 | | `d38_s8_corsa.webp` | Simon: la corsa nella notte |
+| 57 | | `d38_s9_casa.webp` | Simon: a casa, le guance rosse, Josh sulla porta |
+| 58 | | `d38_k1_scala.webp` | Jacob: il locale chiuso, la scala dietro il bancone |
+| 59 | | `d38_k2_stanza.webp` | Jacob: la stanza spoglia, la finestra sui binari |
+| 60 | | `d38_k3_scatola.webp` | Jacob: Sara col cappello di paglia schiacciato |
+| 61 | | `d38_k4_quaderno.webp` | Jacob: il quaderno, l'elastico |
+| 62 | | `d38_k5_ballo.webp` | Jacob: il ballo, le ombre sul soffitto |
+| 63 | | `d38_k6_taxi.webp` | Jacob: dal taxi, Josh sul marciapiede |
+| 64 | | `d38_k7_finestra.webp` | Jacob: la finestra accesa, l'ombra di Josh |
+| 65 | | `d38_k8_rientro.webp` | Jacob: a casa, la mano sulla borsa |
+
+I prompt di ogni numero si scrivono al momento di generarlo (partendo dalla descrizione del codice) e si registrano qui sotto, con i controlli.
+
+## Prompt
+
+## Controllo
