@@ -30,7 +30,7 @@ label appuntamento3_daniel:
     $ vai("casa_eleanor", "Eleanor and Victor's house — 8 p.m.")
     $ musica("ristorante")
     $ via_cg()
-    $ cg("A warm, crowded dining room in a tall narrow house full of books: six places, short candles, a wine stain on the cloth; Eleanor, silver-haired and laughing, opening her arms to Sara in a close-fitting milk-white formal dress with a high rounded neckline and long sleeves, almost virginal, the soft fabric clinging to her figure and her large bust without baring anything; Daniel beside her, Victor moving his chair to make room", "images/cg/ep3/d38_d1_tavola.webp")
+    $ cg("A warm, crowded dining room in a tall narrow house full of books: six places, short candles, a wine stain on the cloth; Eleanor, silver-haired and laughing, opening her arms to Sara in a close-fitting dark-green lace top with a high mock neckline and short sleeves, fully lined so nothing shows through, tucked into high-waisted black trousers, the fabric clinging to her figure and her large bust without baring anything; Daniel beside her, Victor moving his chair to make room", "images/cg/ep3/d38_d1_tavola.webp")
     n "It's a tall, narrow house with books on the stairs. Six places at the table. Somebody has already spilled something, and nobody minds."
     da "This is Sara."
     n "That's the whole introduction. He says it the way you'd put a card face up on a table."
@@ -75,7 +75,7 @@ label appuntamento3_daniel:
     victor "We had a cat like that! Nell, what was it called, the one that lived in the piano—"
     n "Daniel puts down his fork. He doesn't raise his voice. If anything he lowers it."
     $ via_cg()
-    $ cg("The whole dinner table frozen and listening: Victor with his mouth half open, Eleanor leaning in, Daniel's fork laid down on his plate; Sara in a close-fitting milk-white formal dress with a high rounded neckline and long sleeves, almost virginal, the soft fabric clinging to her figure and her large bust without baring anything in the middle of the picture with every face turned to her", "images/cg/ep3/d38_d2_let_her_finish.webp")
+    $ cg("The whole dinner table frozen and listening: Victor with his mouth half open, Eleanor leaning in, Daniel's fork laid down on his plate; Sara in a close-fitting dark-green lace top with a high mock neckline and short sleeves, fully lined so nothing shows through, tucked into high-waisted black trousers, the fabric clinging to her figure and her large bust without baring anything in the middle of the picture with every face turned to her", "images/cg/ep3/d38_d2_let_her_finish.webp")
     da "Let her finish."
     n "Victor stops with his mouth open. The table stops with him. The candles seem to stop."
     n "And then they're all looking at her, five people, with their forks down, waiting to hear about a man and his cat."
@@ -92,7 +92,7 @@ label appuntamento3_daniel:
     da "My first board meeting. Eleven men, all older than my father. I was so frightened I put my tie in my soup."
     victor "The soup! There was no soup. Who has soup at a board meeting?"
     eleanor "It's the tie. He's never spilled anything in his life."
-    $ cg("The end of a long dinner by candlelight: Daniel and Sara looking straight at each other across the table, his face almost still, hers about to smile, in a close-fitting milk-white formal dress with a high rounded neckline and long sleeves, almost virginal, the soft fabric clinging to her figure and her large bust without baring anything; Eleanor between them looking from one to the other", "images/cg/ep3/d38_d3_gioco.webp")
+    $ cg("The end of a long dinner by candlelight: Daniel and Sara looking straight at each other across the table, his face almost still, hers about to smile, in a close-fitting dark-green lace top with a high mock neckline and short sleeves, fully lined so nothing shows through, tucked into high-waisted black trousers, the fabric clinging to her figure and her large bust without baring anything; Eleanor between them looking from one to the other", "images/cg/ep3/d38_d3_gioco.webp")
     menu:
         sp "He's looking at me. He wants to know if I've got it."
         "«You weren't frightened.»":
@@ -109,7 +109,7 @@ label appuntamento3_daniel:
             n "Everybody groans. Eleanor leans over."
             eleanor "You let him have that one. I saw you. You can handle him, you know. Most of them can't."
     $ via_cg()
-    $ cg("Close-up under the edge of a white tablecloth: Sara's phone glowing on the milk-white dress over her knees, her thumb still, the candlelit table out of focus above", "images/cg/ep3/d38_d4_messaggio.webp")
+    $ cg("Close-up under the edge of a white tablecloth: Sara's phone glowing on the black trousers over her knees, her thumb still, the candlelit table out of focus above", "images/cg/ep3/d38_d4_messaggio.webp")
     n "{i}[nome_compagno]: We reached the mountain!! Mark's done nachos. Hope the book's being nice to you. Love you x{/i}"
     n "She reads it under the tablecloth. She reads it twice."
     sp "He's so happy. He's in a kitchen with four men and some nachos, and he's so happy."
@@ -128,7 +128,7 @@ label appuntamento3_daniel:
     $ vai("strada", "In Daniel's car — 10 p.m.")
     $ musica("daniel_notte")
     $ via_cg()
-    $ cg("Close-up of Daniel's phone in his hand in the dark car: on the screen a candid photo of him and Sara at the candlelit table, both laughing, Sara in the milk-white formal dress turned towards him with her eyes half shut", "images/cg/ep3/d38_d5_fotografia.webp")
+    $ cg("Close-up of Daniel's phone in his hand in the dark car: on the screen a candid photo of him and Sara at the candlelit table, both laughing, Sara in the dark-green lace top turned towards him with her eyes half shut", "images/cg/ep3/d38_d5_fotografia.webp")
     n "His phone lights up before they've reached the end of the street. Eleanor. A photograph, and no words."
     n "The two of them at the table. Sara's laughing at something off to the left. Daniel isn't looking at whatever it was."
     sp "I didn't know anyone had taken that. I didn't know I looked like that."
@@ -151,7 +151,7 @@ label appuntamento3_daniel:
             $ interest("daniel", 3, "Sara wanted a better photograph of the two of them.")
             $ corruption(1, "Sara posed for a photograph with Daniel.")
             $ via_cg()
-            $ cg("Daniel and Sara cheek to cheek in the front of his dark car at a red light, his arm holding the phone out, both faces lit red and laughing, Sara in the milk-white formal dress, its fabric hugging her shoulders and bust", "images/cg/ep3/d38_d5b_migliore.webp")
+            $ cg("Daniel and Sara cheek to cheek in the front of his dark car at a red light, his arm holding the phone out, both faces lit red and laughing, Sara in the dark-green lace top, its fabric hugging her shoulders and bust", "images/cg/ep3/d38_d5b_migliore.webp")
             s "My eyes are half shut. We could take a better one."
             n "At the red light he holds the phone out at arm's length. She leans in. Her cheek's almost against his. She looks straight into the lens, and this time she knows exactly what she looks like."
             da "That one I'll keep."
@@ -194,7 +194,7 @@ label appuntamento3_daniel:
 label appuntamento3_daniel_villa:
     $ vai("villa_daniel", "Daniel's villa — 10:25 p.m.")
     $ musica("daniel_villa")
-    $ cg("The great room of a modern villa almost in the dark, a single lamp lit, the lights of the valley spread out behind the glass wall; Sara in a close-fitting milk-white formal dress with a high rounded neckline and long sleeves, almost virginal, the soft fabric clinging to her figure and her large bust without baring anything alone in the middle of the empty floor", "images/cg/ep3/d38_d6_villa.webp")
+    $ cg("The great room of a modern villa almost in the dark, a single lamp lit, the lights of the valley spread out behind the glass wall; Sara in a close-fitting dark-green lace top with a high mock neckline and short sleeves, fully lined so nothing shows through, tucked into high-waisted black trousers, the fabric clinging to her figure and her large bust without baring anything alone in the middle of the empty floor", "images/cg/ep3/d38_d6_villa.webp")
     n "She's only ever seen this room with a hundred people in it. He turns on one lamp. It's enormous, and it's very quiet, and it's just a house."
     if fatto("ep1_d13_cerniera"):
         sp "That's the terrace. That's where he did up my zip."
@@ -218,7 +218,7 @@ label appuntamento3_daniel_villa:
                 $ interest("daniel", 3, "Sara kissed Daniel in his house.")
                 $ corruption(2, "Sara kissed Daniel in his house.")
                 $ via_cg()
-                $ cg("Daniel and Sara on a low sofa with a single lamp behind them, the valley lights beyond the glass: she, in a close-fitting milk-white formal dress with a high rounded neckline and long sleeves, almost virginal, the soft fabric clinging to her figure and her large bust without baring anything, holds his face in both hands, her forehead against his, laughing with her eyes closed", "images/cg/ep3/d38_d7_divano.webp")
+                $ cg("Daniel and Sara on a low sofa with a single lamp behind them, the valley lights beyond the glass: she, in a close-fitting dark-green lace top with a high mock neckline and short sleeves, fully lined so nothing shows through, tucked into high-waisted black trousers, the fabric clinging to her figure and her large bust without baring anything, holds his face in both hands, her forehead against his, laughing with her eyes closed", "images/cg/ep3/d38_d7_divano.webp")
                 if fatto("ep3_d35_bacio_daniel"):
                     n "It's slower than the other times. There's no car waiting and no party, and nobody's counting. She laughs against his mouth, for no reason except that it's nice."
                 else:
@@ -260,7 +260,7 @@ label appuntamento3_daniel_villa:
     if _bacio_prima and valore_interest("daniel") >= 55 and sara_corruption >= 48 and not fatto("daniel_tocco"):
         call appuntamento3_daniel_tocco
     $ via_cg()
-    $ cg("The entrance of the dark villa: Daniel holding Sara's coat open behind her, her milk-white formal dress clinging to her figure, both seen from the side, the valley lights in the glass", "images/cg/ep3/d38_d8_cappotto.webp")
+    $ cg("The entrance of the dark villa: Daniel holding Sara's coat open behind her, her dark-green lace top clinging to her figure, both seen from the side, the valley lights in the glass", "images/cg/ep3/d38_d8_cappotto.webp")
     n "The clock on the wall has a very quiet tick. She's been looking at it. She didn't know she had, until he turns his head and looks at it too."
     da "Twenty past eleven. He'll be packing up his dice."
     s "I could..."
@@ -316,7 +316,7 @@ label appuntamento3_daniel_tocco:
             $ musica("daniel_villa")
             call scena_nsfw("d38_daniel_tocco")
             $ via_cg()
-            $ cg("Sara in a close-fitting milk-white formal dress with a high rounded neckline and long sleeves, almost virginal, the soft fabric clinging to her figure and her large bust without baring anything on the low sofa in the lamplight, her forehead resting on Daniel's shoulder, her eyes open and a smile she isn't hiding; his head bent towards hers", "images/cg/ep3/d38_d9_dopo.webp")
+            $ cg("Sara in a close-fitting dark-green lace top with a high mock neckline and short sleeves, fully lined so nothing shows through, tucked into high-waisted black trousers, the fabric clinging to her figure and her large bust without baring anything on the low sofa in the lamplight, her forehead resting on Daniel's shoulder, her eyes open and a smile she isn't hiding; his head bent towards hers", "images/cg/ep3/d38_d9_dopo.webp")
             n "The record finished a while ago. The needle is ticking round and round in the last groove, and neither of them has got up."
             n "Daniel always has the next sentence ready. She waits for it. It takes him a long time."
             da "There you are."
@@ -334,7 +334,7 @@ label appuntamento3_daniel_specchio:
     $ vai("casa", "Home — Wednesday, 11:50 p.m.")
     $ ambiente(None)
     $ musica(None)
-    $ cg("Sara seen in the bathroom mirror at night in a close-fitting milk-white formal dress with a high rounded neckline and long sleeves, almost virginal, the soft fabric clinging to her figure and her large bust without baring anything, the zip undone at the back but the dress still on her shoulders, her arms loose at her sides, looking at her own face", "images/cg/ep3/d38_d10_specchio.webp")
+    $ cg("Sara seen in the bathroom mirror at night in a close-fitting dark-green lace top with a high mock neckline and short sleeves, fully lined so nothing shows through, tucked into high-waisted black trousers, the fabric clinging to her figure and her large bust without baring anything, one hand resting at the hem of the lace top as if about to lift it but not doing it, the other arm loose at her side, looking at her own face", "images/cg/ep3/d38_d10_specchio.webp")
     n "She locks the bathroom door and reaches for the zip, and then she stops, and looks."
     n "Same face. Same dress. She waits for her arms to come up and cross themselves, the way they always do in front of a mirror. They don't."
     sp "So that's what he was looking at."
