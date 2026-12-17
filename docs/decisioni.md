@@ -36,6 +36,11 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 - **Ancora da riscrivere nel lotto** (testo e brief, non toccati): ogni «midnight-blue», «blue silk» e «dress» riferito a Daniel in `ep3_giorno38.rpy` riga 735, `terzi_appuntamenti.rpy` (riga 295 e dove si parla di cerniera, abito o gonna), nella scheda di Daniel (righe 34 e 229) e nel brief `d38_daniel_tocco`; la riga che spiega perché Sara indossa per la prima volta questo top e perché lo sceglie per Eleanor e Victor; il gesto di D10.
 - **Da verificare:** il giorno 31 dice che il blu notte è stato «comprato in pausa pranzo» per il secondo appuntamento, quindi il 38 Daniel non deve più riferirsi a quell'abito.
 
+### Giorno 38 · Video V-H, clip 3 (Jody, 17/12/2026): la mano si allunga
+- **Deroga alla scheda approvata il 16/12** («la mano resta ferma, nessun contatto»): nel video generato Howard **allunga la mano aperta verso Sara** e la ferma a pochi centimetri dalla seta, senza toccarla. **Jody l'ha approvato il 17/12** («a me va bene così»). Il contatto resta escluso; cambia il gesto: da «la mano resta dov'è» a «la mano si avvicina e si ferma».
+- **Da riallineare nel lotto:** la scheda breve `giorno38-howard-prima-notte-2026-12-16.md` (punti 3-4 del video V-H, pensiero di Howard «he leaves his hand on his own knee»), perché il testo dica ciò che il video mostra, oppure si tiene la scheda e il video resta come variante.
+- Telefono nella clip 5 sul **mobile a destra** del letto, a portata di Howard (scelta di Claude, non contestata da Jody).
+
 ### Giorno 38 · Q&A sulla scheda (Jody, 16/12/2026)
 
 **Stato: struttura e battute approvate da Jody il 16/12; codice, test e ledger scritti il 16/12. CG, video e testi NSFW da fare.** Dettagli nella [scheda del 38](narrative/giorno38-scheda-2026-12-15.md), «Decisioni del Q/A». Completa il Preventivo del 13/12; dove lo contraddice, prevale.

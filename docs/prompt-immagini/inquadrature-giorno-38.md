@@ -1,7 +1,7 @@
 # Inquadrature del giorno 38 — «Somewhere Else Tonight»
 
 Scheda: [giorno38-scheda-2026-12-15.md](../narrative/giorno38-scheda-2026-12-15.md) e le sei schede-serata in `docs/narrative/giorno38-*.md`. Codice: `game/episodio3/ep3_giorno38.rpy`, `game/percorsi/terzi_appuntamenti.rpy`, `howard_prima_notte.rpy`, `jacob_incontri.rpy`, `palestra_sessioni.rpy`, `inchiesta_caselle.rpy`.
-**65 immagini nuove e 5 video** (V-D1, V-D2, V-J1, V-S1, V-H, da fare dopo le CG). Le CG che il codice riusa (`ep1/d2_19`, `ep1/d2_22`, `ep2/d24_*`, `ep3/d31_*`) non si rigenerano. Le genera Jody con Mage o Imagen, **una alla volta**, nell'ordine del numero: Claude dà prompt, riferimenti da allegare e numero. Le approvate vanno in `game/images/cg/ep3/` con il nome indicato.
+**65 immagini nuove e 5 video** (V-D1, V-D2, V-J1, V-S1, V-H, da fare dopo le CG; **V-H fatto il 17/12**, vedi sotto). Le CG che il codice riusa (`ep1/d2_19`, `ep1/d2_22`, `ep2/d24_*`, `ep3/d31_*`) non si rigenerano. Le genera Jody con Mage o Imagen, **una alla volta**, nell'ordine del numero: Claude dà prompt, riferimenti da allegare e numero. Le approvate vanno in `game/images/cg/ep3/` con il nome indicato.
 
 Frase da mettere prima di ogni prompt, personaggi, abiti: come in [inquadrature-giorno-37.md](inquadrature-giorno-37.md) (stessa tabella dei riferimenti). I volti nuovi (Eleanor, Victor, il libraio, l'anziana, il fotografo ecc.) non hanno riferimento: si generano nella prima immagine in cui compaiono e da lì si riusano.
 
@@ -150,3 +150,6 @@ Tutte archiviate il 16/12/2026 su indicazione di Jody, con le differenze dal bri
 - **63 `d8_cappotto`**: inquadratura di tre quarti, non di profilo; seno molto grande.
 - **64 `d9_dopo`**: Daniel bacia i capelli di Sara; camino acceso sullo sfondo; mano di Sara sulla coscia di lui.
 - **65 `d10_specchio`**: il pizzo è trasparente sul retro e sulle maniche, con una zona chiara a «V» sul petto nel riflesso: la fodera opaca non è rispettata (da rigenerare se si vuole); capelli di spalle più castani che nel riflesso.
+
+## Video
+- **V-H `d38_v_howard_notte.webm`** (Howard guarda Sara dormire) ✅ 17/12/2026: 43 s, 1280×720, 24 fps, senza audio, montato con `ffmpeg` da 4 spezzoni generati da Jody (clip 1; clip 2+3; clip 4+5; clip 6), ognuno partito dall'ultimo fotogramma del precedente. Il file è in `game/images/video/ep3/`, chiamato da `howard_prima_notte.rpy:256`. **Differenze dalla scheda:** la luce passa dall'ambra al blu freddo; la mano di Howard si allunga verso Sara e si ferma a pochi centimetri, senza toccarla (deroga approvata da Jody, vedi `decisioni.md`); il telefono si vede solo come bagliore azzurro sul bordo destro e Howard lo gira allungando l'altro braccio, quindi il nome «[nome_compagno]» va mostrato dal gioco come testo; il finale è un fade a nero di circa 1 s. Mancano ancora V-D1, V-D2, V-J1, V-S1.
