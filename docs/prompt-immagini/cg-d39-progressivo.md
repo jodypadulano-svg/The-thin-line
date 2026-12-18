@@ -1,0 +1,33 @@
+# CG del giorno 39 «Track Nine» · progressivo (18/12/2026)
+
+Scheda: [giorno39-scheda-2026-12-18.md](../narrative/giorno39-scheda-2026-12-18.md). Codice: `game/episodio3/ep3_giorno39.rpy` (nomi e descrizioni dalle chiamate `cg(...)`). Prompt, riferimenti ed esiti: [cg-d39.md](cg-d39.md). Le approvate vanno in `game/images/cg/ep3/`. Le genera Jody (Mage o Imagen); Claude scrive i prompt e controlla le immagini.
+
+**Legenda:** ⬜ da fare · ✅ approvata · 🟡 provvisoria (difetto e riga per rifarla in «Esiti»).
+
+| N. | Fatto | File | Scena | Ramo |
+|---|---|---|---|---|
+| 0 | ⬜ | `riferimenti/attori/paul_acquerello_riferimento.webp` | Scheda attore di Paul Kerrigan (serve prima del wine bar) | — |
+| 1/20 | ⬜ | `d39_m0_biglietto.webp` | Risveglio: il biglietto di Josh contro il bollitore (solo risveglio da Joanie) | fuori casa |
+| 2/20 | ⬜ | `d39_m1_josh.webp` | Colazione, Josh col pane imburrato | tutti |
+| 3/20 | ⬜ | `d39_m2_cucina.webp` | Josh abbraccia Sara da dietro, la mano sulle costole | 6b |
+| 4/20 | ⬜ | `d39_d1_armadio.webp` | Sara davanti all'armadio, il top a portafoglio scollato | 6b |
+| 5/20 | ⬜ | `d39_d2_autobus.webp` | Sull'autobus, scollata, l'uomo in cappotto | 6b |
+| 6/20 | ⬜ | `d39_d2b_spillatrice.webp` | In redazione, il ragazzo dello sport e la spillatrice | 6b |
+| 7/20 | ⬜ | `d39_r0_posta.webp` | La posta dei lettori sulla scrivania | tutti |
+| 8/20 | ⬜ | `d39_d3_chat.webp` | Il telefono: la chat di Daniel, il messaggio non inviato | 6b |
+| 9/20 | ⬜ | `d39_r1_romanzo.webp` | Sara al portatile, Josh e la tv | tutti (sera) |
+| 10/20 | ⬜ | `d39_r2_presentazione.webp` | Lo schermo con la pagina degli eventi | senza Paul |
+| 11/20 | ⬜ | `d39_p0_preparazione.webp` | Preparazione, abito color vino a maniche lunghe al ginocchio | con Paul |
+| 12/20 | ⬜ | `d39_p1_locale.webp` | Wine bar «Blue Hour» dall'ingresso | con Paul |
+| 13/20 | ⬜ | `d39_p2_paul.webp` | Paul si volta dal bancone (prima immagine di Paul) | con Paul |
+| 14/20 | ⬜ | `d39_p3_tavolo.webp` | Il tavolino a tre | con Paul |
+| 15/20 | ⬜ | `d39_p4_biscuit.webp` | Il telefono con la foto di Biscuit | con Paul |
+| 16/20 | ⬜ | `d39_p6_soli.webp` | Sara e Paul soli, Josh lontano al bancone | con Paul |
+| 17/20 | ⬜ | `d39_p5_pianista.webp` | Paul al pianoforte col pianista | con Paul |
+| 18/20 | ⬜ | `d39_v_paul_ballo_fine.webp` | Ultimo fotogramma del video V-P1 (da fare dopo il video) | con Paul, se balla |
+| 19/20 | ⬜ | `d39_p7_strada.webp` | La strada bagnata, Paul si volta | con Paul |
+| 20/20 | ⬜ | `d39_p8_letto.webp` | A letto, Sara sveglia | tutti (notte) |
+
+**Fuori elenco:** `d39_t1_telefono` (volto di Sara al telefono, «unica CG della matrice» della scheda) non è chiamata nel codice del 39 e non è in questo progressivo. Il video V-P1 (ballo) si progetta a parte, dopo le CG del wine bar.
+
+**Stato:** 0 su 20 fatte; scheda di Paul da generare.
