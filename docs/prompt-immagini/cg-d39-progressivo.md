@@ -24,7 +24,7 @@ Scheda: [giorno39-scheda-2026-12-18.md](../narrative/giorno39-scheda-2026-12-18.
 | 15/20 | ✅ | `d39_p4_biscuit.webp` | Il telefono con la foto di Biscuit | con Paul |
 | 16/20 | ✅ | `d39_p6_soli.webp` | Sara e Paul soli, Josh lontano al bancone | con Paul |
 | 17/20 | ✅ | `d39_p5_pianista.webp` | Paul al pianoforte col pianista | con Paul |
-| 18/20 | ⬜ | `d39_v_paul_ballo_fine.webp` | Ultimo fotogramma del video V-P1 (da fare dopo il video) | con Paul, se balla |
+| 18/20 | ⬜ | `d39_v_paul_ballo_fine.webp` | Ultimo fotogramma del video V-P1: **si estrae dal video con ffmpeg, non si genera**; piano in [video-v-p1.md](video-v-p1.md) | con Paul, se balla |
 | 19/20 | ✅ | `d39_p7_strada.webp` | La strada bagnata, Paul si volta | con Paul |
 | 20/20 | ✅ | `d39_p8_letto.webp` | A letto, Sara sveglia | tutti (notte) |
 
