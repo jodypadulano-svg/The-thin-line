@@ -54,6 +54,17 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 **Da controllare quando arriva:** cucina uguale alla base; Josh magro, spalle strette, braccia sottili, occhiali neri, capelli spettinati, lentiggini (F3: non muscoloso); il piatto con due fette; Sara in vestaglia crema al tavolo, sorridente; composizione diversa da `d38_a1_colazione`; due persone.
 
+### 3/20 · `d39_m2_cucina.webp` · Josh abbraccia Sara da dietro, la mano sulle costole (solo 6b)
+Scena (codice): chi ha fatto la tappa 6b (`ep3_d38_daniel_tocco`). Al bancone Josh la bacia sulla testa; il braccio le gira intorno, sotto il suo; la mano piatta sulle costole, «un pollice sotto dove erano quelle di Daniel» (il testo lo dice, l'immagine no). Sara con la tazza, occhi aperti, un piccolo sorriso privato (regola §7: sorride). Nessuna espressione di disagio.
+
+**Allega, in quest'ordine:** 1 luogo e abiti `game/images/cg/ep3/d39_m1_josh.webp` (stessa cucina, camicia di Josh, vestaglia di Sara: cambia la composizione); 2 Josh `riferimenti/attori/Josh_ufficiale/Josh_character_sheet_ufficiale.webp`; 3 Sara `riferimenti/attori/Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg`; 4 Sara `riferimenti/attori/sara_acquerello_riferimento_v2_capelli_mossi.webp`.
+
+```
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. Full-bleed image, no torn paper edges. No readable text, watermarks, logos or UI. The kitchen of the first location reference, Thursday morning, soft grey-gold light from the window, close framing at the kitchen counter by the stove, seen from the front in three-quarter view. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, stands at the counter in her cream fluffy dressing gown from the first reference, closed and tied at the waist, holding a mug in both hands, eyes open, looking at nothing in particular with a small private smile. Behind her stands Josh, 27, exactly as in the character sheet: slim, gentle face, messy tousled wavy brown hair, black rectangular glasses, light freckles, not athletic, thin arms, narrow shoulders, in the grey button-down shirt of the first reference; he is slightly taller than her. His right arm wraps round her waist from behind and under her arm, his hand resting flat on her side against her ribs, low on her ribcage at waist level and well below her chest; his eyes are closed and he is kissing the top of her head. Tender, habitual, quiet morning intimacy. Exactly two people.
+```
+
+**Da controllare quando arriva:** la mano di Josh sulle costole, in basso e di lato, mai sul petto; vestaglia chiusa; Sara con la tazza, occhi aperti, sorriso privato (non imbarazzo, non tristezza); Josh magro con occhiali, occhi chiusi sulla testa di lei; cucina uguale; due persone; nessuna descrizione nuova del seno (A4).
+
 ## Esiti
 
 ### 1/20 · `d39_m0_biglietto.webp` ✅ (18/12)
