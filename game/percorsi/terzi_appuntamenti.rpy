@@ -304,7 +304,7 @@ label appuntamento3_daniel_tocco:
     $ renpy.pause(1.5)
     menu:
         sp "It's only a few inches. I could live my whole life on this side of them."
-        "Take his hand, and move it.\n{size=-8}{i}This changes things between Sara and Daniel. For good.{/i}{/size}":
+        "Don't stop him.\n{size=-8}{i}This changes things between Sara and Daniel. For good.{/i}{/size}":
             n "She doesn't say anything. She lets her hands go slack on top of his, and lets the record carry them."
             $ via_cg()
             ## V-D2 in quattro spezzoni (circa 14 s l'uno). Dopo ogni spezzone una scelta a due strade:
@@ -356,9 +356,9 @@ label appuntamento3_daniel_tocco:
             $ filmato("images/video/ep3/d38_v_daniel_tocco_5.webm", stop_music=False)
             $ segna("daniel_tocco")
             $ segna("ep3_d38_daniel_tocco")
-            $ corruption(5, "Sara moved Daniel's hand herself.")
+            $ corruption(5, "Sara let Daniel's hands find her breasts.")
             $ confidence(2, "Sara decided, and did it.")
-            $ segreto("daniel_tocco", "I moved his hand. Me.", sospetto=0)
+            $ segreto("daniel_tocco", "I didn't stop him. I didn't want to.", sospetto=0)
             $ musica("daniel_villa")
             call scena_nsfw("d38_daniel_tocco")
             $ via_cg()

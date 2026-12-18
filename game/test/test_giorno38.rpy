@@ -108,7 +108,7 @@ testsuite giorno38:
             "romanzo": ["Stay at your desk.", "Read it tonight.", "Go home.", "Leave it.", "«Go on, then.»"],
             "daniel_6b": ["«Yes. Tonight.»", "Stay at your desk.", "Save it for another day.", "Go home.",
                 "«At a dinner. He was rude about the wine.»", "«The soup.»", "«We could take a better one.»", "«Turn left.»", "Kiss him.",
-                "Take his hand, and move it.\n{size=-8}{i}This changes things between Sara and Daniel. For good.{/i}{/size}",
+                "Don't stop him.\n{size=-8}{i}This changes things between Sara and Daniel. For good.{/i}{/size}",
                 "«Just a walk. I couldn't settle.»"],
             "daniel_primo": ["«I'll think about it.»", "Stay at your desk.", "«Yes. Tonight.»", "Save it for another day.", "Go home.",
                 "«We're not together. We know each other through work.»", "«You weren't frightened.»", "«He'd say we look nice.»",

@@ -237,7 +237,7 @@ Massimo 3 + 1 + 3 + 3 = **+10**. L'uscita dà anche Corruption +1 e un segreto, 
 
 **4. La scelta** *(da sola sullo schermo, senza tempo, dopo una pausa; avviso sotto la prima voce: «This changes things between Sara and Daniel. For good.»)*
 - menu, sp "It's only a few inches. I could live my whole life on this side of them."
-  - **Take his hand, and move it.** Corruption +5, Confidence +2, `daniel_tocco`
+  - **Don't stop him.** Corruption +5, Confidence +2, `daniel_tocco`
     - n "She doesn't say anything. She takes hold of his wrist, and moves his hand the last few inches herself."
     - *(**video V-D2, circa 60 s**: le dita di lei sul polso di lui; gli occhi di Daniel che per la prima volta si abbassano; il viso di Sara, il respiro che si ferma e poi un sorriso che non riesce a trattenere; la mano di lei sopra quella di lui, che la tiene lì; la valle accesa dietro il vetro. La canzone rientra sul sorriso, non prima)*
     - *(**[SEGNAPOSTO NSFW, tappa 6b]** · brief per LM Studio: è lei che guida; sopra l'abito, poi sotto; lui lento, quasi solenne; lei ride piano e se la gode tantissimo; nessuno si spoglia del tutto, nient'altro accade)*
@@ -294,7 +294,7 @@ Massimo 3 + 1 + 3 + 3 = **+10**. L'uscita dà anche Corruption +1 e un segreto, 
 ### Solo dopo la tappa 6b: che cosa cambia nel gioco
 | Quando | Cosa |
 |---|---|
-| Da subito | Segreto a sé nel Diario, con parole di Sara: «I moved his hand. Me.» Il filmato resta fra i ricordi. Non si ripete mai come «prima volta» |
+| Da subito | Segreto a sé nel Diario, con parole di Sara: «I didn't stop him. I didn't want to.» Il filmato resta fra i ricordi. Non si ripete mai come «prima volta» |
 | 39 mattina | Si veste senza cercare il maglione largo; in redazione regge uno sguardo invece di incrociare le braccia |
 | 39 sera, con Paul | L'attrazione resta, ma Sara ha un metro di paragone: «He asks. Daniel waited.» |
 | 40, palestra | Davanti allo specchio non si copre |
