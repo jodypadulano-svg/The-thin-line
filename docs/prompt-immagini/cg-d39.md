@@ -125,6 +125,21 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 **Da controllare quando arriva:** redazione come il riferimento; Sara seduta, maglioncino grigio largo (nessun top senape nella base); scrivania piena di lettere, tutte illeggibili; il foglio col gatto disegnato a pastello e il sorriso divertito; la piccola pila di buste messa da parte; una sola persona; nessun testo leggibile.
 
+### 8/20 · `d39_d3_chat.webp` · il telefono di Sara: la chat di Daniel, il messaggio non inviato (solo 6b)
+Scena (codice): 13:00, pranzo, in redazione. L'ultima riga di Daniel resta in fondo alla chat; nella barra di scrittura c'è una riga non inviata: «I can still feel your hands.» Poi lei la cancella una lettera alla volta, «like taking off a ring». **Unica CG del giorno con testo leggibile** (come B1, B3 e H6 del 37: si toglie «No readable text» dall'apertura e si scrive il testo tra virgolette). Il viso di Sara non si vede, solo la mano e la manica del top senape; niente seno, niente persone.
+
+**Da decidere (Jody), prima di generare:** il messaggio di Daniel è firmato «DR» nel codice (giorno 38 e 39) e nelle schede, ma il vademecum lo chiama Daniel **Blake** (D1): le iniziali sarebbero DB. Non ho trovato nei documenti una spiegazione di «DR». Nel prompt ho lasciato «DR» come nel codice; se vuoi «DB» (o altro), lo cambio qui e, con la tua approvazione, nel codice e nelle schede.
+
+**Controllo lettera per lettera:** i modelli sbagliano spesso il testo. Quando arriva, leggo le due frasi; se una lettera è sbagliata si rigenera, perché il gioco non sovrappone testo all'immagine.
+
+**Allega, in quest'ordine:** 1 telefono e mano `game/images/cg/ep2/d18_autobus_avvisa_josh_top.webp` (solo il telefono scuro e la mano di Sara; ignora tutto il resto); 2 luogo e abito `game/images/cg/ep3/d39_d2b_spillatrice.webp` (scrivania della redazione e manica del top senape; ignora le persone). Niente riferimenti di Sara: il viso non è inquadrato.
+
+```
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. Full-bleed image, no torn paper edges. No watermarks, logos or interface elements other than the chat on the phone screen. Extreme close-up of a smartphone held in a woman's right hand at a newsroom desk at lunchtime, soft golden light; only her hand, thumb and forearm in a warm mustard-ochre sleeve are visible, her face is out of frame; the dark phone is the sharpest thing in the image, the desk, a half-eaten sandwich in paper and a mug blurred behind it. On the screen a plain messaging app with the contact name "Daniel" at the top and no photo; in the middle of the screen a single grey incoming message bubble reading exactly: "Eleanor wants your number. I said she'd have to ask you. DR". Below it the text box with a thin cursor and one unsent line of typed text reading exactly: "I can still feel your hands." Her thumb hovers just above the delete key. No other readable words, no time stamps, no other messages. Quiet, intimate, a little guilty mood. Exactly one hand and no faces.
+```
+
+**Da controllare quando arriva:** il nome «Daniel» in alto; la bolla con la frase esatta, firma compresa; la riga non inviata «I can still feel your hands.» scritta bene; il pollice sopra il tasto di cancellazione; nessun altro testo né orari; solo mano e manica senape (niente viso); telefono nitido e sfondo sfocato.
+
 ## Esiti
 
 ### 1/20 · `d39_m0_biglietto.webp` ✅ (18/12)
@@ -144,3 +159,6 @@ Salvata in `game/images/cg/ep3/d39_d2_autobus.webp` (1672×941). Controllo: auto
 
 ### 6/20 · `d39_d2b_spillatrice.webp` ✅ (18/12)
 Salvata in `game/images/cg/ep3/d39_d2b_spillatrice.webp` (1672×941). Controllo: redazione open space come il riferimento (monitor e portapenne a destra, finestra con la città, scrivanie vuote sullo sfondo); Sara seduta, top senape a portafoglio senza cappotto, spillatrice sulla scrivania, capelli ramati ondulati, lentiggini, sorriso gentile, sereno e divertito con la testa un po' inclinata; il ragazzo dello Sport sui vent'anni, capelli neri corti, polo, cartellino bianco senza scritte, senza occhiali, mano aperta tesa, sguardo basso di lato (non sul viso di lei); due persone; nessun testo leggibile (i fogli sulla scrivania sono scarabocchi). La scollatura è vestita, senza nudità; il seno ha la taglia dei riferimenti (A4). Nota minore: il ragazzo ha lentiggini, come Josh, ma è chiaramente un altro (niente occhiali, capelli neri lisci, polo).
+
+### 7/20 · `d39_r0_posta.webp` ✅ (18/12), base col maglioncino grigio
+Salvata in `game/images/cg/ep3/d39_r0_posta.webp` (1672×941). Controllo: redazione come il riferimento (finestra con la città, monitor e portapenne a destra, scrivanie vuote); Sara seduta in maglioncino grigio largo a girocollo, capelli ramati ondulati, lentiggini, sorriso aperto e divertito, quasi una risata; tiene un foglio con il disegno a pastello di un gatto che suona il campanello (nessuna parola); scrivania coperta di lettere con scrittura illeggibile; la pila di buste messa da parte con lo schizzo di un bidone; tazza, matita e anche la spillatrice (richiamo della CG 6, innocuo); una sola persona; nessun testo leggibile. Seno della taglia dei riferimenti, vestito (A4). **Variante `d39_r0_posta_top.webp` per la 6b:** non ancora decisa (vedi sopra); se manca, il gioco mostrerà la base anche a chi ha il top senape.

@@ -13,7 +13,7 @@ Scheda: [giorno39-scheda-2026-12-18.md](../narrative/giorno39-scheda-2026-12-18.
 | 4/20 | ✅ | `d39_d1_armadio.webp` | Sara davanti all'armadio, il top a portafoglio scollato | 6b |
 | 5/20 | ✅ | `d39_d2_autobus.webp` | Sull'autobus, scollata, l'uomo in cappotto | 6b |
 | 6/20 | ✅ | `d39_d2b_spillatrice.webp` | In redazione, il ragazzo dello sport e la spillatrice | 6b |
-| 7/20 | ⬜ | `d39_r0_posta.webp` | La posta dei lettori sulla scrivania | tutti |
+| 7/20 | ✅ | `d39_r0_posta.webp` | La posta dei lettori sulla scrivania (base col maglioncino grigio; variante `d39_r0_posta_top` per la 6b in attesa di decisione) | senza inchiesta |
 | 8/20 | ⬜ | `d39_d3_chat.webp` | Il telefono: la chat di Daniel, il messaggio non inviato | 6b |
 | 9/20 | ⬜ | `d39_r1_romanzo.webp` | Sara al portatile, Josh e la tv | tutti (sera) |
 | 10/20 | ⬜ | `d39_r2_presentazione.webp` | Lo schermo con la pagina degli eventi | senza Paul |
@@ -30,6 +30,6 @@ Scheda: [giorno39-scheda-2026-12-18.md](../narrative/giorno39-scheda-2026-12-18.
 
 **Fuori elenco:** `d39_t1_telefono` (volto di Sara al telefono, «unica CG della matrice» della scheda) non è chiamata nel codice del 39 e non è in questo progressivo. Il video V-P1 (ballo) si progetta a parte, dopo le CG del wine bar.
 
-**Stato:** 6 su 20 fatte (1-6/20 ✅; la 3 rifatta il 18/12 con la riga corretta); scheda di Paul ✅ (con uno scostamento dalla scheda scritta da decidere, vedi `cg-d39.md`).
+**Stato:** 7 su 20 fatte (1-7/20 ✅; la 3 rifatta il 18/12 con la riga corretta); scheda di Paul ✅ (con uno scostamento dalla scheda scritta da decidere, vedi `cg-d39.md`).
 
 **Fuori elenco, file mancante:** il codice chiama `ep3/d39_j8_cucina.webp` (cucina di Joanie, risveglio del 39, ramo `ep3_d38_notte_joanie`), che non esiste e non è nella lista.
