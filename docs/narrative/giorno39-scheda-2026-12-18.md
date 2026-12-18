@@ -270,7 +270,7 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 - p "Devastated. Always."
 - *(CG: Sara e Paul soli al tavolino, le candele, Josh lontano al bancone di spalle)*
 - **Aggancio del 45** (Josh torna, decisione 14/12): Josh lo dice a entrambi.
-  - c "Oh, Sara, did you see? [AUTORE] is doing a reading on Wednesday. At the [LUOGO]."
+  - c "Oh, Sara, did you see? Rebecca Grandeur is doing a reading on Wednesday. At the [LUOGO]."
   - s "What? This Wednesday? How did I miss that?"
   - c "You've had a lot on. I can't, I've got D&D."
   - p "Dungeons and what?"
@@ -283,7 +283,7 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
   - n "Paul taps the rim of his glass twice."
   - c "You two should go. Honestly. I'd only fall asleep. I fell asleep at the last one, didn't I?"
   - s "You did. During the questions."
-  - p "I've read everything [AUTORE] has written. I'd go with you. If you wanted."
+  - p "I've read everything Rebecca Grandeur has written. I'd go with you. If you wanted."
   - s "I'll think about it."
   - sp "That's not a yes. I didn't say yes."
   - p "Then you'd better have my number. So you can think about it properly."
@@ -319,8 +319,8 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 - n "A quiet Thursday. [nome_compagno] has the television on low. Sara has the laptop and the novel, and the novel is winning, for once."
 - *(variante secondo il romanzo: usare le sessioni effettive del romanzo, decisione 09/12)*
 - n "She stops to look up a word and ends up, the way you do, on a bookshop's events page."
-- sp "[AUTORE]. Wednesday. Here. In this city. And I'd have missed it."
-- s "[nome_compagno]. [AUTORE] is doing a reading on Wednesday."
+- sp "Rebecca Grandeur. Wednesday. Here. In this city. And I'd have missed it."
+- s "[nome_compagno]. Rebecca Grandeur is doing a reading on Wednesday."
 - c "That's the one you made me read on holiday."
 - s "You read four pages."
 - c "Four good pages. Wednesday, though. I've got D&D. I'm sorry. I really am. You should go."
@@ -350,7 +350,7 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 Più la scheda attore di **Paul** (regole §5).
 
 ## Domande aperte per Jody
-1. **[AUTORE] e [LUOGO] del 45**: nome dell'autore e della libreria (decisione 14/12: da definire). Servono già al 39.
+1. **Autrice del 45: Rebecca Grandeur** (Jody, 18/12). Resta da decidere il **[LUOGO]**.
 2. ~~Incastro della canzone~~ **Approvato (18/12):** «Disturbing Perfection», con l'eco di Daniel per chi l'ha vissuta.
 3. **Paul**: tennista, cognome Kerrigan, 183 cm, aspetto: ok?
 4. **Interest Paul** visibile da subito o nascosto fino al 40? E il riparto 17–25 della tabella.

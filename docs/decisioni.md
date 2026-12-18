@@ -12,6 +12,7 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 - **Paul:** 33 anni, ex atleta e imprenditore. Sport, cognome, altezza e aspetto sono proposte della scheda, non ancora approvate.
 - **Video obbligatorio della serata:** il ballo sulla canzone preferita di Sara; su un segnale di Paul, Josh dice che non balla e Paul le porge la mano. Il ballo resta una scelta del giocatore.
 - **Canzone del ballo:** «Disturbing Perfection» di Patty Ivory (traccia nove di *Life in Watercolor*), la canzone preferita di Sara. Paul la conosce da Josh, come Daniel il 22; Sara non lo sa. Chi ha vissuto la canzone in auto con Daniel il 31 (`ep3_d31_canzone_alza` / `ep3_d31_canzone_ascolta`) pensa che sia la seconda volta in un mese.
+- **Autrice della presentazione del 45:** **Rebecca Grandeur**. Luogo, biografia e opere ancora da definire.
 - **Codice Josh–Paul:** orologio girato sul polso = «lasciaci soli» (almeno due volte); due colpetti sul bordo del bicchiere = «sminuisciti» (più volte). Mai spiegato in gioco.
 
 ### Inchiesta · Cronologia, infiltrazione e deduzione finale (Jody, 18/12/2026)
