@@ -4,6 +4,12 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### CG per le scene su sfondo scuro (Jody, 18/12/2026)
+
+- **Richiesta di Jody:** dare una CG a tutte le scene in cui il testo scorre senza immagine, anche se serve molto lavoro: l'esperienza del giocatore viene prima. Claude scrive anche i prompt delle CG intime (Mage/Imagen), nei limiti del canone di ogni scena.
+- **Strumento:** `tools/continuity/buchi_cg.py` → [buchi-cg.md](buchi-cg.md). Al 18/12: **176 buchi, 1563 battute** (almeno 3 battute di fila senza CG; analisi statica, i buchi «ereditati» vanno verificati in gioco).
+- **Lotto 1 (18/12):** scena intima della 6b di Daniel, cinque CG `d38_d11`–`d38_d15`, segnaposto già nel codice; prompt in [cg-buchi-lotto-01-d38-6b.md](prompt-immagini/cg-buchi-lotto-01-d38-6b.md).
+
 ### Scene intime · Chi le scrive, e la 6b di Daniel (Jody, 18/12/2026)
 
 - **Nuova regola (sostituisce il §7 delle regole di lavoro):** le parti intime le scrive Claude se riesce e può; LM Studio solo per quello che Claude non può scrivere. Aggiornato `regole-di-lavoro.md` §7.

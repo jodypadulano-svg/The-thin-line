@@ -1,0 +1,38 @@
+# CG per i buchi · lotto 1 · giorno 38, tappa 6b di Daniel (18/12/2026)
+
+Richiesta di Jody (18/12): dare una CG alle scene che scorrono su sfondo scuro. Elenco completo dei buchi in [buchi-cg.md](../buchi-cg.md) (script `tools/continuity/buchi_cg.py`). Questo lotto copre la scena intima `game/nsfw/d38_daniel_tocco.rpy` (29 battute senza immagini). Le cinque `cg()` sono già nel codice: finché manca il file il gioco mostra la didascalia `[CG]`.
+
+**Canone (Jody, 18/12):** è Daniel a prenderle il seno, **solo da sopra il top**, mai a nudo; il top è **foderato**, non traspare nulla, nessun contorno visibile. Sara **sorride o ride** (regole di lavoro §7), non si vergogna, si arrende. Daniel guarda il suo viso, non il seno.
+
+**Riferimenti da allegare:** Sara (`Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg` + `sara_acquerello_riferimento_v2_capelli_mossi.webp`), Daniel (`daniel_acquerello_candidato.webp`), il top (`riferimenti/abiti/daniel_top_pizzo_verde.webp`, solo per il tessuto), e come luogo `d38_d7_divano.webp` (stesso divano, stessa lampada, stessa vetrata).
+
+**Frase prima di ogni prompt:** come in [inquadrature-giorno-37.md](inquadrature-giorno-37.md). Frasi fisse: Sara «Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images»; Daniel «Daniel, 43, exactly as in the reference, assured, elegant».
+
+**Abito fisso:** close-fitting dark-green lace top with a high mock neckline and short sleeves, fully lined so nothing shows through, tucked into high-waisted black trousers.
+
+| N. | Fatto | File | Battuta su cui compare |
+|---|---|---|---|
+| 1 | | `d38_d11_mani.webp` | «The kiss ends, and his hands don't.» |
+| 2 | | `d38_d12_pollici.webp` | «His thumbs move. Once, slowly, across the lace, and back.» |
+| 3 | | `d38_d13_presa.webp` | «His hands close, firmer now, lifting…» |
+| 4 | | `d38_d14_daniel.webp` | «God, Sara.» |
+| 5 | | `d38_d15_risata.webp` | «She laughs again, properly this time…» |
+
+Dopo la 5 il codice riprende con `d38_d9_dopo.webp` (già fatta).
+
+## 1 · `d38_d11_mani.webp`
+> On a low modern sofa in a dark villa, a single warm lamp, the lights of the valley beyond a glass wall. Medium close two-shot, slightly from the side. Daniel's hands are closed over Sara's breasts through her green lace top, firm and unhurried, both hands. [abito fisso]. Sara's face tilted up towards his, lips parted, eyes on his face, a dazed, happy smile. Daniel looks at her face, not down. Intimate, warm, consensual, sensual but clothed: nothing shows through the lined lace.
+
+## 2 · `d38_d12_pollici.webp`
+> Close two-shot on the same sofa in lamplight. Daniel's thumbs resting on the green lace over Sara's breasts, mid-movement; the lace is fully lined and opaque. Sara laughing breathlessly against his mouth, their faces almost touching, her eyes bright and amused. [abito fisso]. Shallow depth of field, warm amber light, dark blue night behind.
+
+## 3 · `d38_d13_presa.webp`
+> Sara sinking back against the sofa cushions, her back arching into Daniel's hands as they lift and hold her breasts over the green lace. Her own hands lie open on the sofa beside her, palms up, relaxed, surrendered. Eyes half closed, a slow smile. [abito fisso]. Daniel leaning over her, still looking at her face. A record turning on a player on the shelf behind them, in the lamplight.
+
+## 4 · `d38_d14_daniel.webp`
+> Over-the-shoulder shot from behind Sara: close on Daniel's face in the lamplight, for once undone, jaw tight, eyes on Sara's face with something like wonder. Sara's smiling profile soft in the foreground, copper-brown hair. His hands still on her over the green lace, at the lower edge of the frame. Warm lamp, dark glass and valley lights behind him.
+
+## 5 · `d38_d15_risata.webp`
+> Sara with her head thrown back on the sofa cushions, eyes shut, laughing openly and happily. Daniel kissing the corner of her mouth, his hands resting over her breasts on the green lace. [abito fisso]. Single lamp, valley lights through the glass, a feeling of warmth and abandon. Clothed, nothing shows through the lined lace.
+
+**Controlli:** top verde foderato e opaco (nessun contorno); nessun bottone aperto; mani di Daniel sempre sopra il tessuto; Sara sorride o ride in tutte e cinque; stesso divano e stessa luce di D7; Daniel guarda il viso.
