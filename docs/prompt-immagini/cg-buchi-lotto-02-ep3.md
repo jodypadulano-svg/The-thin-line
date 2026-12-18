@@ -59,7 +59,9 @@ Richiesta di Jody (18/12): dare una CG a ogni scena dell'episodio 3 che scorre s
 > The dark gym corridor of the first image, medium shot. Sara stands with her back against the doorframe beside the porthole, head turned towards the glowing window, biting her lower lip and smiling. One hand rests flat on the waistband of her grey trousers, the other against the wooden frame. White blouse, damp hair, her coat slipped to the floor by her gym bag. Blue light across her face and body. Sensual, secret, fully clothed, nothing explicit. Exactly one person.
 
 ### 5 · `d36_f6_vetro.webp`
-> Tight close-up framed from the shoulders up in the dark gym corridor. Sara's forehead rests against the cold porthole glass, eyes half closed, lips parted, cheeks flushed, damp copper-brown hair falling forward. The glass is fogged by her breath, blue light glowing through it. Her hands are out of frame. Intimate, flushed, nothing explicit, no nudity. Exactly one person.
+> Medium close shot from the side at the riveted porthole of the first image, framed from the head to the hips. Sara rests her forehead against the cold glass, eyes half closed, lips parted, cheeks flushed, a dazed smile, damp copper-brown hair falling forward. The glass is fogged by her breath, blue light glowing through it onto her face. Her white blouse is open at the collar as in the second image. Her grey trousers are unbuttoned and one hand is slipped inside them, completely hidden by the fabric, which pulls tight round her wrist. Her other hand is pressed flat against the wooden doorframe, knuckles white. Intimate and sensual: it is clear what she is doing, but nothing is shown, no nudity. Exactly one person.
+
+**Cambiata il 18/12 (Jody):** si vede che si masturba, ma la mano è dentro i pantaloni e coperta dalla stoffa; prima era solo un primo piano del viso.
 
 ### 6 · `d36_f7_dopo.webp`
 > The dark gym corridor of the first image. Sara leans back against the doorframe with her knees soft, head tipped back against the wood, eyes closed, a slow, dazed, happy smile. White blouse slightly untucked, grey trousers, damp hair. Beside her the porthole is fogged over and glows blue. Calm after the storm, fully clothed, nothing explicit. Exactly one person.
@@ -96,7 +98,7 @@ Richiesta di Jody (18/12): dare una CG a ogni scena dell'episodio 3 che scorre s
 
 ## Controlli
 
-- **3–6 (NSFW, spinning):** Sara sempre vestita (camicetta bianca, pantaloni grigi), nessuna nudità né dettaglio esplicito; la mano mai dentro l'inquadratura oltre la cintura; capelli **bagnati** (le CG del 36 li avevano asciutti: qui li vogliamo umidi); Sara sorride o è persa nel piacere, mai in colpa (§7); Joanie e Simon non si vedono, al massimo una macchia blu.
+- **3–6 (NSFW, spinning):** Sara sempre vestita (camicetta bianca, pantaloni grigi), nessuna nudità né dettaglio esplicito; la mano dentro i pantaloni solo nella 5, sempre coperta dalla stoffa (Jody, 18/12); capelli **bagnati** (le CG del 36 li avevano asciutti: qui li vogliamo umidi); Sara sorride o è persa nel piacere, mai in colpa (§7); Joanie e Simon non si vedono, al massimo una macchia blu.
 - **7–9:** il top verde foderato e opaco, come nelle CG già fatte del 38.
 - **10:** Sara col top verde salvia della notte, non col pizzo verde; Josh senza occhiali (dorme quasi).
 - **1:** Josh nella camicia azzurra stirata (dopo l'incontro con Joanie), non in canottiera.

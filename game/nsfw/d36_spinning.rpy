@@ -20,7 +20,7 @@ label nsfw_d36_spinning:
     n "She doesn’t look down. She watches the glass. Joanie’s head tips back against Simon’s shoulder; his hand is under her top and stays there, patient."
     sp "Just this. Just until the next song. I can stop whenever I want."
     n "She pushes the underwear aside. The first touch makes her breath catch and stay caught. She presses the heel of her hand against herself, then lets two fingers settle, slow circles, the same unhurried pace as the couple on the other side of the door."
-    $ cg("Sara's forehead resting against the cold porthole glass, eyes half closed, lips parted, cheeks flushed, framed from the shoulders up; blue light and the fogged glass soften the room beyond", "images/cg/ep3/d36_f6_vetro.webp")
+    $ cg("Sara with her forehead against the fogged porthole glass, eyes half closed, lips parted, cheeks flushed and smiling; her grey trousers unbuttoned, one hand slipped inside them, hidden by the fabric pulled tight round her wrist; the other hand flat on the wooden doorframe, knuckles white; blue light on her face", "images/cg/ep3/d36_f6_vetro.webp")
     n "The music covers the small sound she makes when she pushes deeper. Her forehead rests against the cold glass. Through it she can see the way Joanie’s hips move, the way Simon’s other hand is braced on the wall, the way neither of them is performing."
     sp "They don’t know. They don’t have to know."
     n "She rocks into her own hand, shallow at first, then longer, matching the low pulse under the floor. The trousers pull tight around her wrist. Her free hand stays flat against the doorframe, knuckles white. The corridor is still empty."
