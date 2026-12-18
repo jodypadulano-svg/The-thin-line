@@ -24,6 +24,8 @@ Le CG da fare dei lotti 1 e 2, in ordine cronologico di gioco, con un solo numer
 | 18 | ✅ | `d38_j3d_golosa.webp` | 38 · Joanie: «Can I be greedy?» | lotto 2 n. 13 |
 | 19 | ✅ | `d38_j3e_poltrona.webp` | 38 · Joanie ascolta il finale, NSFW a parole | lotto 2 n. 16 |
 | 20 | ✅ | `d38_k4b_attesa.webp` | 38 · Jacob aspetta nella stanza vuota | lotto 2 n. 14 |
-| 21 | | `d38_s6b_cappotto.webp` | 38 · Simon porge il cappotto | lotto 2 n. 15 |
+| 21 | ✅ | `d38_s6b_cappotto.webp` | 38 · Simon porge il cappotto | lotto 2 n. 15 |
 
 **In sospeso (Jody, 18/12):** la scena dopo il bacio di Daniel e Sara in villa, con il teasing successivo: CG e prompt NSFW da discutere dopo questo progressivo.
+
+**Stato al 18/12:** 20 su 21 fatte ✅; la 15 (`d38_d16_abbraccio`) è provvisoria 🟡 (Josh troppo muscoloso rispetto al vademecum F3), da rigenerare se Jody vuole.
