@@ -68,4 +68,4 @@ Sara sorride/ride (mai costretta); le mani di Paul **non salgono sopra la vita**
 1. Montaggio con `ffmpeg` in `game/images/video/ep3/d39_v_paul_ballo.webm` (1280×720, 24 fps, senza audio, circa 43 s).
 2. Estrazione dell'ultimo fotogramma nitido in `game/images/cg/ep3/d39_v_paul_ballo_fine.webp` (CG 18).
 3. Controlli: `ffprobe` su durata e formato; test Ren'Py non eseguibili qui (manca l'SDK), li segnalo. Nessuna modifica narrativa, quindi ledger e canone invariati.
-4. Aggiornamento di questo file, del progressivo e di `inquadrature-giorno-38.md` non serve (è del 38): l'esito del V-P1 va nel progressivo del 39.
+4. Aggiornamento di questo file e del progressivo del 39 con l'esito del V-P1 e della CG 18, poi commit e push.
