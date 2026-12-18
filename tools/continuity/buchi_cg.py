@@ -17,7 +17,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 GAME = os.path.join(ROOT, "game")
 DIALOGO = re.compile(r'^\s*(?:[A-Za-z_][A-Za-z0-9_]*\s+)?"(?:[^"\\]|\\.)*"\s*(?:with\s+\w+)?\s*$')
 NOME_TRA_VIRGOLETTE = re.compile(r'^\s*"(?:[^"\\]|\\.)*"\s+"(?:[^"\\]|\\.)*"\s*$')
-CG = re.compile(r'\b(?:cg|zoom_cg)\(\s*"(?:[^"\\]|\\.)*"\s*,\s*"([^"]+)"')
+CG = re.compile(r'\b(?:cg|zoom_cg|barbara_cg_turno|cg_ricordo|quadro|vc_quadro)\(\s*"(?:[^"\\]|\\.)*"\s*,\s*"([^"]+)"')
+## prologo_cg(nuova, riserva): il primo argomento è già il file.
+CG_PROLOGO = re.compile(r'\bprologo_cg\(\s*"([^"]+)"')
 CG_SENZA_FILE = re.compile(r'\bcg\(\s*"(?:[^"\\]|\\.)*"\s*\)')
 SPEGNE = re.compile(r'\bvia_cg\(\)|\bvai\(|^\s*scene\s|nuovo_giorno')
 LABEL = re.compile(r'^label\s+([A-Za-z0-9_\.]+)')
@@ -49,7 +51,7 @@ def analizza(path, minimo):
             continue
         if label is None or r.strip().startswith("#"):
             continue
-        c = CG.search(r)
+        c = CG.search(r) or CG_PROLOGO.search(r)
         if c:
             chiudi(i - 1)
             stato = "cg" if os.path.exists(os.path.join(GAME, c.group(1))) else "mancante"

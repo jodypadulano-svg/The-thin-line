@@ -3,7 +3,7 @@
 Generato da `tools/continuity/buchi_cg.py --min 3`. Analisi statica e approssimata (vedi il docstring).
 «ereditata» = la label parte senza comando di CG: se il chiamante ha una CG attiva, il buco non c'è.
 
-**171 buchi, 1514 battute.**
+**135 buchi, 1177 battute.**
 
 | File | Label | Righe | Battute | Nota |
 |---|---|---|---|---|
@@ -58,36 +58,17 @@ Generato da `tools/continuity/buchi_cg.py --min 3`. Analisi statica e approssima
 | game/episodio2/ep2_giorno20.rpy | ep2_d20_messaggio | 194–220 | 3 |  |
 | game/episodio2/ep2_giorno20.rpy | ep2_d20_cena | 447–460 | 6 |  |
 | game/episodio2/ep2_giorno21.rpy | ep2_d21_colpa | 253–277 | 16 | ereditata |
-| game/episodio2/ep2_giorno22.rpy | ep2_d22_dawn | 145–156 | 10 |  |
-| game/episodio2/ep2_giorno22.rpy | ep2_d22_dawn | 159–166 | 8 |  |
-| game/episodio2/ep2_giorno24.rpy | ep2_d24_darius | 84–91 | 8 |  |
-| game/episodio2/ep2_giorno24.rpy | ep2_d24_darius | 94–101 | 7 |  |
 | game/episodio2/ep2_giorno24.rpy | ep2_d24_joanie_menu | 556–614 | 25 | ereditata |
 | game/episodio2/ep2_giorno24.rpy | ep2_d24_darius_alibi | 822–842 | 10 | ereditata |
-| game/episodio2/ep2_giorno25.rpy | ep2_d25_telefonata_hugo | 139–147 | 9 |  |
 | game/episodio2/ep2_giorno26.rpy | ep2_d26_rientro | 166–183 | 8 |  |
 | game/episodio2/ep2_giorno26.rpy | ep2_d26_rientro | 195–197 | 3 |  |
 | game/episodio2/ep2_giorno26.rpy | ep2_d26_invito | 391–438 | 8 | ereditata |
 | game/episodio2/ep2_giorno28.rpy | ep2_d28 | 37–52 | 4 |  |
 | game/episodio2/ep2_giorno28.rpy | ep2_d28_pranzo | 120–129 | 3 |  |
 | game/episodio2/ep2_giorno28.rpy | ep2_d28_intimita | 280–385 | 3 |  |
-| game/episodio3/ep3_giorno29.rpy | ep3_d29_jessica | 105–138 | 31 |  |
-| game/episodio3/ep3_giorno29.rpy | ep3_d29_jessica | 141–143 | 3 |  |
-| game/episodio3/ep3_giorno29.rpy | ep3_d29_jessica | 146–163 | 13 |  |
-| game/episodio3/ep3_giorno29.rpy | ep3_d29_magnus | 178–202 | 14 |  |
-| game/episodio3/ep3_giorno29.rpy | ep3_d29_quaderno | 218–251 | 27 |  |
 | game/episodio3/ep3_giorno30.rpy | ep3_d30_pianerottolo | 184–188 | 3 |  |
-| game/episodio3/ep3_giorno31.rpy | ep3_d31_darius | 130–134 | 5 |  |
-| game/episodio3/ep3_giorno31.rpy | ep3_d31_darius | 137–165 | 20 |  |
-| game/episodio3/ep3_giorno31.rpy | ep3_d31_darius | 168–171 | 4 |  |
 | game/episodio3/ep3_giorno31.rpy | ep3_d31_darius_alibi | 470–496 | 12 | ereditata |
 | game/episodio3/ep3_giorno31.rpy | ep3_d31_racconto_josh | 499–512 | 7 | ereditata |
-| game/episodio3/ep3_giorno32.rpy | ep3_d32_magnus | 256–258 | 3 |  |
-| game/episodio3/ep3_giorno32.rpy | ep3_d32_magnus | 272–275 | 3 |  |
-| game/episodio3/ep3_giorno32.rpy | ep3_d32_daniel_brindisi | 291–295 | 4 |  |
-| game/episodio3/ep3_giorno32.rpy | ep3_d32_daniel_brindisi | 311–314 | 4 |  |
-| game/episodio3/ep3_giorno32.rpy | ep3_d32_daniel_brindisi | 325–330 | 5 |  |
-| game/episodio3/ep3_giorno32.rpy | ep3_d32_jessica | 344–353 | 8 |  |
 | game/episodio3/ep3_giorno32.rpy | ep3_d32_jacob_messaggio | 392–400 | 3 |  |
 | game/episodio3/ep3_giorno33.rpy | ep3_d33_terrazzino | 95–106 | 3 |  |
 | game/episodio3/ep3_giorno33.rpy | ep3_d33_jacob | 373–400 | 3 | ereditata |
@@ -118,13 +99,10 @@ Generato da `tools/continuity/buchi_cg.py --min 3`. Analisi statica e approssima
 | game/episodio3/ep3_giorno35.rpy | ep3_d35_letto | 944–962 | 11 |  |
 | game/episodio3/ep3_giorno36.rpy | ep3_d36_terrazzino | 108–118 | 3 |  |
 | game/nsfw/d36_spinning.rpy | nsfw_d36_spinning | 7–28 | 20 | ereditata |
-| game/episodio3/ep3_giorno37.rpy | ep3_d37_didascalie | 77–81 | 4 |  |
 | game/episodio3/ep3_giorno37.rpy | ep3_d37_hugo | 118–124 | 6 |  |
 | game/episodio3/ep3_giorno37.rpy | ep3_d37_hugo_speciale | 164–169 | 3 | ereditata |
 | game/episodio3/ep3_giorno37.rpy | ep3_d37_howard_gradino | 218–235 | 7 | ereditata |
 | game/episodio3/ep3_giorno38.rpy | ep3_d38_cinque | 329–341 | 3 |  |
-| game/episodio3/ep3_giorno38.rpy | ep3_d38_articolo | 347–352 | 4 |  |
-| game/episodio3/ep3_giorno38.rpy | ep3_d38_jessica | 414–428 | 9 |  |
 | game/episodio3/ep3_giorno38.rpy | ep3_d38_racconto_josh | 897–902 | 3 | ereditata |
 | game/episodio3/ep3_giorno38.rpy | ep3_d38_voci | 907–921 | 4 | ereditata |
 | game/episodio3/ep3_giorno38.rpy | ep3_d38_scusa | 925–946 | 10 | ereditata |
@@ -132,8 +110,6 @@ Generato da `tools/continuity/buchi_cg.py --min 3`. Analisi statica e approssima
 | game/episodio3/ep3_giorno38.rpy | ep3_d38_darius_alibi | 961–982 | 9 | ereditata |
 | game/episodio3/ep3_giorno38.rpy | ep3_d38_jacob_quaderno | 986–1001 | 5 | ereditata |
 | game/core/telefono.rpy | serata_sostituibile | 1006–1345 | 9 | ereditata |
-| game/episodio1/ep1_prologo_apertura.rpy | prologo_apertura | 40–66 | 10 |  |
-| game/episodio1/ep1_prologo_apertura.rpy | prologo_apertura | 80–121 | 13 |  |
 | game/percorsi/barbara_convocazioni.rpy | barbara_gattina_te | 225–228 | 4 |  |
 | game/percorsi/barbara_missioni.rpy | barbara_missione_04 | 46–51 | 5 |  |
 | game/percorsi/barbara_missioni.rpy | barbara_missione_19 | 261–268 | 3 | ereditata |
@@ -145,18 +121,6 @@ Generato da `tools/continuity/buchi_cg.py --min 3`. Analisi statica e approssima
 | game/percorsi/howard_prima_notte.rpy | howard_serata | 56–75 | 10 |  |
 | game/percorsi/howard_prima_notte.rpy | howard_serata_gradino | 84–108 | 11 | ereditata |
 | game/percorsi/howard_prima_notte.rpy | howard_serata_abito | 131–145 | 7 | ereditata |
-| game/percorsi/inchiesta_caselle.rpy | inchiesta_mendicante_ascolta | 234–247 | 9 |  |
-| game/percorsi/inchiesta_caselle.rpy | inchiesta_cronista | 292–299 | 7 |  |
-| game/percorsi/inchiesta_caselle.rpy | inchiesta_roberta | 333–340 | 7 |  |
-| game/percorsi/inchiesta_caselle.rpy | inchiesta_foto_archivio | 365–369 | 4 |  |
-| game/percorsi/inchiesta_caselle.rpy | inchiesta_ricevimento_foto | 598–601 | 4 |  |
-| game/percorsi/inchiesta_caselle.rpy | inchiesta_appartamento | 624–631 | 7 |  |
-| game/percorsi/inchiesta_caselle.rpy | inchiesta_registro | 644–656 | 12 |  |
-| game/percorsi/inchiesta_caselle.rpy | inchiesta_segretario | 669–692 | 19 |  |
-| game/percorsi/inchiesta_caselle.rpy | inchiesta_viaggio | 703–710 | 7 |  |
-| game/percorsi/inchiesta_caselle.rpy | inchiesta_fotografo_gaston | 723–738 | 14 |  |
-| game/percorsi/inchiesta_caselle.rpy | inchiesta_prestito | 767–778 | 11 |  |
-| game/percorsi/inchiesta_caselle.rpy | inchiesta_serratura | 850–860 | 10 |  |
 | game/percorsi/jacob_incontri.rpy | jacob_incontro_1_rivalutato | 124–127 | 4 | ereditata |
 | game/percorsi/jacob_incontri.rpy | jacob_incontro_3 | 289–292 | 4 |  |
 | game/percorsi/jacob_incontri.rpy | jacob_incontro_4 | 425–438 | 10 |  |
