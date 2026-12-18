@@ -272,13 +272,13 @@ label ep3_d39_wine_bar:
     $ segna("ep3_d39_paul_serata")
     $ vai("enoteca", "Blue Hour — Thursday, 8:30 p.m.")
     $ musica("enoteca")
-    $ cg("A small brick wine bar seen from the door at night, candles in bottles, a trio on a tiny stage (piano, double bass, a singer with her eyes shut); Josh and Sara from behind in the foreground; a broad-shouldered dark-haired man with his back to them at the bar", "images/cg/ep3/d39_p1_locale.webp")
+    $ cg("A small brick wine bar seen from the door at night, candles in bottles, a trio on a tiny stage (piano, double bass, a singer with her eyes shut); Josh and Sara from behind in the foreground; a broad-shouldered man with copper-brown hair tied up in a bun, his back to them at the bar", "images/cg/ep3/d39_p1_locale.webp")
     n "The band is three people and a piano that has seen things. The singer has her eyes shut. Nobody is talking very loudly."
     s "This is nice. This is actually nice. Who told you about this place?"
     c "Nobody. I just— oh. No way."
     n "A man at the bar turns round."
     $ via_cg()
-    $ cg("Paul turning round from the bar with a glass in his hand and a half smile: short dark hair, neat stubble, court tan, broad shoulders, white shirt with rolled sleeves, a thin steel watch", "images/cg/ep3/d39_p2_paul.webp")
+    $ cg("Paul turning round from the bar with a glass in his hand and a half smile: copper-brown hair tied up in a loose bun, full trimmed beard, green eyes, court tan, broad shoulders, white shirt with rolled sleeves, a thin steel watch", "images/cg/ep3/d39_p2_paul.webp")
     $ incontra("paul")
     $ tappa("paul", 1)
     n "It's not that he's handsome, although he is. It's that he turns round as if he'd known exactly when to."

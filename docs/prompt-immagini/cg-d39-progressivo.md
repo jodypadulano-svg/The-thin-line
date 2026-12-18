@@ -30,6 +30,6 @@ Scheda: [giorno39-scheda-2026-12-18.md](../narrative/giorno39-scheda-2026-12-18.
 
 **Fuori elenco:** `d39_t1_telefono` (volto di Sara al telefono, «unica CG della matrice» della scheda) non è chiamata nel codice del 39 e non è in questo progressivo. Il video V-P1 (ballo) si progetta a parte, dopo le CG del wine bar.
 
-**Stato:** 12 su 20 fatte (1-12/20 ✅; la 11 accettata da Jody con la gonna sopra il ginocchio; la 3 rifatta il 18/12 con la riga corretta); scheda di Paul ✅ (con uno scostamento dalla scheda scritta da decidere, vedi `cg-d39.md`).
+**Stato:** 12 su 20 fatte (1-12/20 ✅; la 11 accettata da Jody con la gonna sopra il ginocchio; la 3 rifatta il 18/12 con la riga corretta); scheda di Paul ✅ (scheda scritta, decisioni e didascalie allineate alla figura di Jody il 18/12).
 
 **Fuori elenco, file mancante:** il codice chiama `ep3/d39_j8_cucina.webp` (cucina di Joanie, risveglio del 39, ramo `ep3_d38_notte_joanie`), che non esiste e non è nella lista.

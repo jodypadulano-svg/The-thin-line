@@ -28,7 +28,7 @@ Luoghi già visti: camera da letto `ep3/d38_d16_abbraccio.webp` e `ep3/d33_n6_ta
 
 Cosa si vede nel riferimento: capelli castano ramato mossi, raccolti in uno chignon morbido; barba piena color rame, curata; occhi verdi; lentiggini leggere; abbronzatura; spalle larghe, fisico atletico e asciutto; camicia bianca di lino aperta sul petto, maniche arrotolate; pantaloni scuri. Mancano nel riferimento la giacca blu e l'orologio d'acciaio: nelle scene vanno aggiunti nel prompt.
 
-**Scostamento dalla scheda scritta (da decidere, Jody):** la scheda del 18/12 (§0) e le didascalie `cg(...)` del codice dicono «capelli scuri corti» e «un filo di barba curata»; il riferimento ha capelli ramati raccolti e barba piena. Finché Jody non decide, nei prompt Paul si indica solo «exactly as in the reference» e si allega sempre la scheda; non si descrivono i capelli.
+**Scostamento dalla scheda scritta: risolto il 18/12 (Jody: «Sì, allinea»).** La scheda scritta («capelli scuri corti», «un filo di barba curata») è stata allineata alla figura di Jody: scheda del giorno 39 §0, voce Paul Kerrigan in `docs/decisioni.md` e le didascalie `cg(...)` di `d39_p1_locale` e `d39_p2_paul` in `ep3_giorno39.rpy`; due righe nuove in `tools/continuity/canone_vietato.txt` perché la vecchia descrizione non torni. Invariati: 33 anni, 183 cm, ex tennista, spalle larghe, camicia bianca con le maniche arrotolate, giacca blu, orologio d'acciaio sottile. Nei prompt si può ora descrivere l'aspetto (chignon ramato, barba piena, occhi verdi, lentiggini) oltre a «exactly as in the reference».
 
 ## Prompt delle CG
 

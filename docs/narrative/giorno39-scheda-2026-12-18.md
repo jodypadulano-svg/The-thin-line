@@ -29,7 +29,7 @@ Sigle: `n` narrazione, `sp` pensiero, `s` Sara, `c` Josh, `p` **Paul** (nuovo `C
 - **33 anni, ex atleta e imprenditore** (Jody, 18/12).
 - **Approvato (Jody, 18/12):** ex tennista professionista: sei anni nel circuito, mai fra i primi; un infortunio alla spalla a 27 anni. Oggi possiede una piccola catena di circoli di tennis e padel in città. Ex atleta individuale, non allenatore: non pesta il terreno di Simon (la palestra, il personal training), e il tennis gli dà un mondo di soci, tornei di beneficenza e cene che spiega il benessere e la posizione sociale.
 - **Approvato (18/12):** cognome **Kerrigan** (nessuna collisione nel repository). Altezza 183 cm (sotto Simon, 184, come prestanza: «appena sotto Simon»). Niente data di nascita, per non toccare lo zodiaco dei dodici.
-- **Aspetto per la scheda attore (approvato 18/12):** capelli scuri corti, un filo di barba curata, abbronzatura da campo, spalle larghe, camicia bianca con le maniche arrotolate, giacca blu sulla spalliera, un orologio d'acciaio sottile (serve al codice).
+- **Aspetto per la scheda attore (approvato 18/12; aggiornato 18/12 sulla figura generata da Jody, `riferimenti/attori/paul_acquerello_riferimento.webp`, che sostituisce «capelli scuri corti, un filo di barba curata»):** capelli castano ramato mossi, raccolti in uno chignon morbido, barba piena color rame tenuta curata, occhi verdi, lentiggini leggere, abbronzatura da campo, spalle larghe, camicia bianca con le maniche arrotolate, giacca blu sulla spalliera, un orologio d'acciaio sottile (serve al codice).
 
 ### Ereditato dal 38 (flag letti)
 | Flag / valore | Da dove | Cosa cambia il 39 |
