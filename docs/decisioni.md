@@ -4,6 +4,10 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ## Da applicare
 
+### Inchiesta · Cronologia, infiltrazione e deduzione finale (Jody, 18/12/2026)
+
+**Stato: struttura narrativa e game design approvati, da applicare.** Documento completo: [Cronologia dell'inchiesta e infiltrazione](narrative/inchiesta-cronologia-2026-12-18.md). Durata ordinaria massima 12 episodi (168 giorni); eventuale tredicesimo facoltativo con Sara/Ofiuco come special art. Paul è un ramo breve. Finestre mobili: Frank entra al 56–70, muore al 70–84, agenda e collegamento Greene/Circle al 84–98, deduzione e prove per il confronto al 98–112. Giorno 112 fisso: festa alla villa, confronto soltanto con requisiti raggiunti. Episodio 8: recupero, dieci giornate lavorative possibili; nessun nuovo indizio indispensabile. Unico snodo di nome digitato: capo del Circle, Greene; Josh errato costa un giorno, Magnus quattro; altri costi da definire. Offerta di Greene al 112: rifiuto o accettazione per infiltrarsi, Barbara informata, lavoro ufficiale presso Greene. Greene conosce la vera intenzione di Sara e cerca di convertirla. Episodi 9–11 (113–154): sei settimane di infiltrazione, compromessi e raccolta delle prove; episodio 12 (155–168): due settimane di conseguenze, nuovo status professionale positivo se l'inchiesta riesce, o autentica adesione al Circle nel ramo negativo. Rimangono possibili inchiesta incompleta e rifiuto. Il documento distingue decisioni, esempi e questioni aperte; prevale sulle ipotesi incompatibili del fascicolo del 9 dicembre. Nessuna modifica al codice o agli asset.
+
 ### Giorno 42 · Montaggio conclusivo dell'episodio 3 (Jody, 16/12/2026)
 
 **Stato: decisioni narrative concordate, da applicare.** Nessuna modifica al codice o nuova soglia numerica.
