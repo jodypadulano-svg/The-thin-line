@@ -79,14 +79,11 @@ label start:
     scene bg nero
     $ luogo_corrente = ""
 
-    call nota_autrice
-
-    n "Before we begin: Sara lives with her boyfriend."
+    ## BRANCH DI TEST: il gioco parte direttamente dal giorno 38 (menu di debug_d38).
+    ## Non va unito a main: su main `start` resta quello originale.
     $ nome = renpy.input("What is his name? (Press Enter for «Josh»)", default="Josh", length=20).strip()
     $ nome_compagno = nome if nome else "Josh"
-
-    call prologo_apertura
-    jump ep1_inizio
+    jump debug_d38
 
 
 label nota_autrice:

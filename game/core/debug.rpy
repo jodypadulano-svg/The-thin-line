@@ -905,6 +905,7 @@ label debug_d31:
 ## Giorno 38 da solo: chi ha già vissuto il secondo appuntamento scrive la mattina; Howard chiede sul pianerottolo.
 label debug_d38:
     $ debug_azzera_stato()
+    $ _debug_sera = None
     python:
         episodio = 3
         giorno = 37
@@ -960,6 +961,64 @@ label debug_d38:
                 howard_pigiama = "sara"
         "Still on the ladder (step 5, the album)":
             $ howard_visite = 5
-    call expression "ep3_d38"
+    menu:
+        "Day 38 — Where do we start?"
+        "The whole day, from the breakfast":
+            pass
+        "Straight to the evening: Daniel, third date (V-D1 kiss, V-D2 touch)":
+            python:
+                ## V-D2 chiede un bacio prima, Interest 55, Corruption 48 e la tappa 6b non fatta.
+                segna("daniel_appuntamento_2")
+                segna("ep3_d35_bacio_daniel")
+                segna("bacio_daniel")
+                percorso("daniel").interest = max(percorso("daniel").interest, 60)
+                sara_corruption = max(sara_corruption, 60)
+                abito_gala = "nero"
+                _debug_sera = ("daniel", 3)
+        "Straight to the evening: Daniel, third date, never kissed (V-D1 only)":
+            python:
+                segna("daniel_appuntamento_2")
+                percorso("daniel").interest = max(percorso("daniel").interest, 60)
+                sara_corruption = max(sara_corruption, 60)
+                _debug_sera = ("daniel", 3)
+        "Straight to the evening: Simon, third date (V-S1 kiss)":
+            python:
+                segna("simon_appuntamento_2")
+                _debug_sera = ("simon", 3)
+        "Straight to the evening: Jacob, fourth meeting (V-J1 kiss)":
+            python:
+                segna("jacob_incontro_3")
+                jacob_incontri = 3
+                _debug_sera = ("ex", 4)
+        "Straight to the evening: Howard (V-H)":
+            python:
+                howard_visite = max(howard_visite, 8)
+                segna("howard_appuntamento_2")
+                _debug_sera = ("howard", 3)
+        "Straight to the evening: Joanie, third date":
+            python:
+                segna("joanie_appuntamento_2")
+                _debug_sera = ("amica", 3)
+        "Straight to the evening: Darius, third date":
+            python:
+                segna("darius_appuntamento_2")
+                _debug_sera = ("amico", 3)
+    if _debug_sera:
+        ## Salta il giorno: stesso stato di ep3_d38 a metà pomeriggio, poi la sera scelta e la notte.
+        call nuovo_giorno(38, "Somewhere Else Tonight")
+        $ ep3_d38_coperta = False
+        $ ep2_d38_appuntamento = _debug_sera[0]
+        $ segna("ep3_d38_numero", _debug_sera[1])
+        $ fascia_corrente = FASCE.index("sera")
+        call ep3_d38_uscita
+        $ fascia_corrente = FASCE.index("notte")
+        if not d38_fuori_casa():
+            call ep3_d38_notte
+            call ep3_d38_telefono
+        $ ambiente(None)
+        $ musica(None)
+        $ luogo_corrente = ""
+    else:
+        call expression "ep3_d38"
     $ renpy.notify("DEBUG: fine del giorno 38")
     return
