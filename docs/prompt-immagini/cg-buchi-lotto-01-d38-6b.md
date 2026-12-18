@@ -12,11 +12,11 @@ Richiesta di Jody (18/12): dare una CG alle scene che scorrono su sfondo scuro. 
 
 | N. | Fatto | File | Battuta su cui compare |
 |---|---|---|---|
-| 1 | | `d38_d11_mani.webp` | «The kiss ends, and his hands don't.» |
-| 2 | | `d38_d12_pollici.webp` | «His thumbs move. Once, slowly, across the lace, and back.» |
-| 3 | | `d38_d13_presa.webp` | «His hands close, firmer now, lifting…» |
-| 4 | | `d38_d14_daniel.webp` | «God, Sara.» |
-| 5 | | `d38_d15_risata.webp` | «She laughs again, properly this time…» |
+| 1 | ✅ | `d38_d11_mani.webp` | «The kiss ends, and his hands don't.» |
+| 2 | ✅ | `d38_d12_pollici.webp` | «His thumbs move. Once, slowly, across the lace, and back.» |
+| 3 | ✅ | `d38_d13_presa.webp` | «His hands close, firmer now, lifting…» |
+| 4 | ✅ | `d38_d14_daniel.webp` | «God, Sara.» |
+| 5 | ✅ | `d38_d15_risata.webp` | «She laughs again, properly this time…» |
 
 Dopo la 5 il codice riprende con `d38_d9_dopo.webp` (già fatta).
 
@@ -46,3 +46,4 @@ Dopo la 5 il codice riprende con `d38_d9_dopo.webp` (già fatta).
 - **2 `d38_d12_pollici`** (18/12): accettata. Stessa posa e salone della 1, Sara ride a bocca aperta col viso contro il suo; le mani sopra il pizzo (il movimento dei pollici si intuisce appena). Bordi un po' sfumati negli angoli bassi, 1344×768.
 - **3 `d38_d13_presa`** (18/12): accettata. Braccia di Sara aperte e abbandonate, sorride guardandolo; presa sopra il pizzo; giradischi visibile. Testa non appoggiata alla spalla e poco inarcata, occhi aperti.
 - **4 `d38_d14_daniel`** (18/12): accettata. Primo piano a due più stretto: Daniel intenso, serio, gli occhi sul viso di lei; Sara sorride, nitida (non sfocata in primo piano come chiedeva il prompt); mano sopra il pizzo.
+- **5 `d38_d15_risata`** (18/12): accettata. Sara ride a occhi chiusi con la testa indietro e le braccia aperte, Daniel la bacia vicino all'angolo della bocca, mani sopra il pizzo; composizione gemella della 3, ottima come sequenza (eventuale video V-D3 con le CG 1–5 come fotogrammi chiave).
