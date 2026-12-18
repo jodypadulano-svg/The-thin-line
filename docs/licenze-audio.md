@@ -23,6 +23,8 @@ Altri file (3 musiche, 7 ambienti, 8 suoni, voci del prologo): **Mage**, che con
 | `game/audio/musica/daniel_villa.ogg` | Villa Theme | 173286531203074 | 22/11/2026 | ✅ Ownership Certificate |
 | `game/audio/musica/daniel_seduzione.ogg` | Villa Seduction | 173287068139521 | 22/11/2026 | ✅ Ownership Certificate |
 | `game/audio/musica/daniel_notte.ogg` | Daniel's NIght | 173287653113858 | 22/11/2026 | ✅ Ownership Certificate |
+| `game/audio/musica/simon_bacio.ogg` | Simon Kiss | 178010762510337 | 18/12/2026 | ✅ Ownership Certificate |
+| `game/audio/musica/daniel_wins.ogg` | Daniel Wins | 178010947059713 | 18/12/2026 | ✅ Ownership Certificate |
 | `game/audio/musica/chiusura_ep1.ogg` | Episode 1 | 173288156430337 | 22/11/2026 | ✅ Ownership Certificate |
 | `game/audio/musica/darius_caffe.mp3` | Darius' Cafe | 173460139737089 | 22/11/2026 | ✅ Ownership Certificate |
 | `game/audio/musica/magnus.mp3` | — | — | 26/11/2026 | ⚠️ certificato da scaricare e conservare |

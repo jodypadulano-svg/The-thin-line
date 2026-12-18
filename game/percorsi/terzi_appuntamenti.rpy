@@ -305,14 +305,60 @@ label appuntamento3_daniel_tocco:
     menu:
         sp "It's only a few inches. I could live my whole life on this side of them."
         "Take his hand, and move it.\n{size=-8}{i}This changes things between Sara and Daniel. For good.{/i}{/size}":
+            n "She doesn't say anything. She lets her hands go slack on top of his, and lets the record carry them."
+            $ via_cg()
+            ## V-D2 in quattro spezzoni (circa 14 s l'uno). Dopo ogni spezzone una scelta a due strade:
+            ## «It feels so wrong.» interrompe tutto; l'altra prosegue con tre pensieri (paragoni con
+            ## [nome_compagno] ed esaltazioni di Daniel, 12 in tutto). Gli effetti si applicano solo
+            ## se Sara arriva in fondo. Se un file manca ancora, filmato() lo salta.
+            $ musica("daniel_wins")
+            $ filmato("images/video/ep3/d38_v_daniel_tocco_1.webm", stop_music=False)
+            menu:
+                sp "It's only a dance. ...Isn't it?"
+                "It feels so wrong.":
+                    jump appuntamento3_daniel_tocco_sbagliato
+                "Let him.":
+                    pass
+            sp "Daniel moves like he owns the floor, and still asks it nicely."
+            sp "[nome_compagno] holds me as if I might break. Daniel holds me as if he knows I won't."
+            sp "He smells of cedar and something warm I can't name. I could pick him out in a dark room."
+            $ filmato("images/video/ep3/d38_v_daniel_tocco_2.webm", stop_music=False)
+            menu:
+                sp "His hands are rising, and I'm so confused. Do I let him carry on, or don't I?"
+                "It feels so wrong.":
+                    jump appuntamento3_daniel_tocco_sbagliato
+                "Let him.":
+                    pass
+            sp "[nome_compagno] would have asked three times by now. Daniel hasn't asked once, and I've never felt more asked."
+            sp "Those hands sign contracts that move whole companies. And they're moving this slowly for me."
+            sp "Nobody's ever been this patient with me. Nobody's ever made patience feel like a compliment."
+            $ filmato("images/video/ep3/d38_v_daniel_tocco_3.webm", stop_music=False)
+            menu:
+                sp "He's really going to do it."
+                "It feels so wrong.":
+                    jump appuntamento3_daniel_tocco_sbagliato
+                "Let him.":
+                    pass
+            sp "[nome_compagno] would be fidgeting by now. Daniel doesn't fidget. He waits, and the waiting is the best thing he does."
+            sp "At that party every eye was on him. All of it is on me now."
+            sp "Every woman in that villa would trade places with me. I know she would. I'm not giving it to her."
+            $ filmato("images/video/ep3/d38_v_daniel_tocco_4.webm", stop_music=False)
+            menu:
+                sp "I've never felt like this. I ought to say something."
+                "It feels so wrong.":
+                    jump appuntamento3_daniel_tocco_sbagliato
+                "Let him.":
+                    pass
+            sp "[nome_compagno] has never once made me feel like the most dangerous thing in a room. Daniel does it just by looking at my face."
+            sp "He could have anyone, and he's here, with his hands on me, and he hasn't looked anywhere but my face."
+            sp "You want my breasts? Take them."
+            ## Quinto spezzone, senza bivio: il palpaggio e il bacio che chiude (circa 26 s).
+            $ filmato("images/video/ep3/d38_v_daniel_tocco_5.webm", stop_music=False)
             $ segna("daniel_tocco")
             $ segna("ep3_d38_daniel_tocco")
             $ corruption(5, "Sara moved Daniel's hand herself.")
             $ confidence(2, "Sara decided, and did it.")
             $ segreto("daniel_tocco", "I moved his hand. Me.", sospetto=0)
-            n "She doesn't say anything. She takes hold of his wrist, and moves his hand the last few inches herself."
-            $ via_cg()
-            $ filmato("images/video/ep3/d38_v_daniel_tocco.webm")
             $ musica("daniel_villa")
             call scena_nsfw("d38_daniel_tocco")
             $ via_cg()
@@ -326,6 +372,17 @@ label appuntamento3_daniel_tocco:
             da "Then it's enough."
             n "He takes his hand away as carefully as he'd put it there, and the song goes on without them."
             $ musica("daniel_villa")
+    return
+
+## Sara interrompe la scena di V-D2 («It feels so wrong.»): nessun effetto, come «This is enough».
+label appuntamento3_daniel_tocco_sbagliato:
+    $ musica(None)
+    s "Stop. Please. I'm sorry. I can't."
+    n "His hands are gone before she's finished the word. He steps back, and he doesn't look hurt. He looks like a man who has heard a no and means to honour it."
+    da "Then that's all it is. Tonight was already more than I'd asked for."
+    n "The needle ticks round and round in the last groove of the record."
+    sp "It feels so wrong. And I can still feel exactly where his hands were."
+    $ musica("daniel_villa")
     return
 
 
@@ -1134,7 +1191,8 @@ label appuntamento3_simon_bacio:
     $ interest("simon", 3, "Sara let Simon kiss her.")
     $ corruption(2, "Sara kissed Simon.")
     $ via_cg()
-    $ filmato("images/video/ep3/d38_v_simon_bacio.webm")
+    $ musica("simon_bacio", dissolvenza=1.5)
+    $ filmato("images/video/ep3/d38_v_simon_bacio.webm", stop_music=False)
     $ cg("Simon and Sara sitting on the rug against the sofa, shoulder to shoulder and out of breath, the coffee table still on its side in front of them", "images/cg/ep3/d38_s7_divano.webp")
     $ musica("simon_coppia")
     n "He kisses the way he trains. He isn't in a hurry, he's paying attention, and he's got a great deal in reserve."

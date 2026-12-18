@@ -3335,7 +3335,7 @@
           "source": "game/percorsi/howard_prima_notte.rpy"
         },
         {
-          "fact": "Daniel «A Different Life»: cena da Eleanor e Victor, villa. Primo bacio con Interest e Corruption > 50; con un bacio precedente, Interest >= 55 e Corruption >= 48, tappa 6b una volta sola (daniel_tocco, Corruption +5, Confidence +2, segreto, NSFW d38_daniel_tocco). Il bacio alla villa fa rientrare tardi.",
+          "fact": "Daniel «A Different Life»: cena da Eleanor e Victor, villa. Primo bacio con Interest e Corruption > 50; con un bacio precedente, Interest >= 55 e Corruption >= 48, tappa 6b una volta sola (daniel_tocco, Corruption +5, Confidence +2, segreto, NSFW d38_daniel_tocco; il video V-D2 è in quattro spezzoni d38_v_daniel_tocco_1-4; dopo ciascuno Sara può interrompere («It feels so wrong.», nessun effetto) o proseguire con tre pensieri; gli effetti si applicano solo in fondo). Il bacio alla villa fa rientrare tardi.",
           "condition": "ep3_d38_numero == 3",
           "producer": "day-38",
           "consumers": [
