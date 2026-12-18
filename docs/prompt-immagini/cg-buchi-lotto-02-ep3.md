@@ -37,7 +37,7 @@ Richiesta di Jody (18/12): dare una CG a ogni scena dell'episodio 3 che scorre s
 | 11 | ✅ | `d38_a0_pera.webp` | 38 · Darius davanti alla libreria con la pera | `ep3/d38_a2_facce.webp` (abiti), Darius, Sara |
 | 12 | ✅ | `d38_j3a_domanda.webp` | 38 · Joanie: «Who does that to you?» | `ep3/d38_j2_smalto.webp`, Joanie, Sara |
 | 13 | ✅ | `d38_j3d_golosa.webp` | 38 · Joanie: «Can I be greedy?» (senza occhiolini) | `ep3/d38_j3b_occhiolino.webp`, Joanie, Sara |
-| 14 | | `d38_k4b_attesa.webp` | 38 · Jacob aspetta nella stanza vuota, la musica sale | `ep3/d38_k3_scatola.webp`, Jacob, Sara |
+| 14 | ✅ | `d38_k4b_attesa.webp` | 38 · Jacob aspetta nella stanza vuota, la musica sale | `ep3/d38_k3_scatola.webp`, Jacob, Sara |
 | 15 | | `d38_s6b_cappotto.webp` | 38 · Simon: «I'll walk you to the bus» | `ep3/d38_s1_porta.webp` (casa, abiti), Simon, Sara |
 
 | 16 | ✅ | `d38_j3e_poltrona.webp` | 38 · Joanie ascolta il finale della storia (scena intima a parole, 18/12) | `ep3/d38_j3c_racconta.webp`, Joanie, Sara |
@@ -122,3 +122,4 @@ Richiesta di Jody (18/12): dare una CG a ogni scena dell'episodio 3 che scorre s
 - **12 `d38_j3a_domanda`** (18/12): accettata. Stessa stanza e stessa posa di `d38_j2_smalto` (Sara sul divano, piede in mano a Joanie): il prompt del lotto diceva «piede in grembo», corretto all'invio per continuità. Joanie seria col pennello fermo, Sara colta a labbra aperte.
 - **13 `d38_j3d_golosa`** (18/12): accettata. Joanie col calzino solo (continuità con `d38_j1_porta`), timida, senza occhiolino; Sara sul divano divertita, con le unghie dei piedi già smaltate (continuità con `j2`).
 - **16 `d38_j3e_poltrona`** (18/12): accettata. Stesse pose di `j3c_racconta`, Joanie ha lasciato i piedi e tiene le mani piatte sul tappeto, rossa fino alle orecchie, labbra aperte; Sara ride. L'espressione di Joanie tende più allo stupore che al desiderio: regge per «as if she'd forgotten to breathe».
+- **14 `d38_k4b_attesa`** (18/12): accettata. Stanza, pioggia, semafori e lampada di `k3_scatola`; Jacob in piedi al centro con le mani lungo i fianchi (anello visibile), Sara inginocchiata senza cappello (il cappello è sul cappotto a terra), ombre lunghe sul muro. La scatola resta aperta: va bene per entrambi i rami.
