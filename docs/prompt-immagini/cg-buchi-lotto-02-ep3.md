@@ -40,7 +40,7 @@ Richiesta di Jody (18/12): dare una CG a ogni scena dell'episodio 3 che scorre s
 | 14 | | `d38_k4b_attesa.webp` | 38 · Jacob aspetta nella stanza vuota, la musica sale | `ep3/d38_k3_scatola.webp`, Jacob, Sara |
 | 15 | | `d38_s6b_cappotto.webp` | 38 · Simon: «I'll walk you to the bus» | `ep3/d38_s1_porta.webp` (casa, abiti), Simon, Sara |
 
-| 16 | | `d38_j3e_poltrona.webp` | 38 · Joanie ascolta il finale della storia (scena intima a parole, 18/12) | `ep3/d38_j3c_racconta.webp`, Joanie, Sara |
+| 16 | ✅ | `d38_j3e_poltrona.webp` | 38 · Joanie ascolta il finale della storia (scena intima a parole, 18/12) | `ep3/d38_j3c_racconta.webp`, Joanie, Sara |
 
 (La 15 compare in due punti del codice: dopo la caduta senza bacio e dopo il «no».)
 
@@ -121,3 +121,4 @@ Richiesta di Jody (18/12): dare una CG a ogni scena dell'episodio 3 che scorre s
 - **11 `d38_a0_pera`** (18/12): accettata. Abiti identici a `d38_a2_facce` (cappotto cammello, maglione crema, borsa a tracolla; giacca di jeans, felpa verde, catenina), quattro libri in vetrina, pera, luce del crepuscolo.
 - **12 `d38_j3a_domanda`** (18/12): accettata. Stessa stanza e stessa posa di `d38_j2_smalto` (Sara sul divano, piede in mano a Joanie): il prompt del lotto diceva «piede in grembo», corretto all'invio per continuità. Joanie seria col pennello fermo, Sara colta a labbra aperte.
 - **13 `d38_j3d_golosa`** (18/12): accettata. Joanie col calzino solo (continuità con `d38_j1_porta`), timida, senza occhiolino; Sara sul divano divertita, con le unghie dei piedi già smaltate (continuità con `j2`).
+- **16 `d38_j3e_poltrona`** (18/12): accettata. Stesse pose di `j3c_racconta`, Joanie ha lasciato i piedi e tiene le mani piatte sul tappeto, rossa fino alle orecchie, labbra aperte; Sara ride. L'espressione di Joanie tende più allo stupore che al desiderio: regge per «as if she'd forgotten to breathe».
