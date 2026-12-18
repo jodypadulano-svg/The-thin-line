@@ -3469,7 +3469,7 @@
           "source": "game/episodio3/ep3_giorno39.rpy; game/percorsi/howard_faccende.rpy (riga del giorno 39)"
         },
         {
-          "fact": "Sera con Paul al wine bar «Blue Hour»: nuovo percorso paul (Interest visibile, minimo 17, massimo 25), incontra e tappa 1; incongruenze ep3_d39_paul_dubbi da 0 a 3 senza punti; ballo su «Disturbing Perfection» (video V-P1, ep3_d39_paul_ballo, Corruption +1); numero scambiato (ep3_d39_paul_numero) ma Paul entra in rubrica il 40; pensiero a letto ep3_d39_pensiero (niente/piaciuto/josh). Nessuna Suspicion, nessun punto a Josh, nessun retroscena.",
+          "fact": "Sera con Paul al wine bar «Blue Hour»: nuovo percorso paul (Interest visibile, minimo 17, massimo 25), incontra e tappa 1; incongruenze ep3_d39_paul_dubbi da 0 a 3 senza punti; ballo su «Disturbing Perfection» (video V-P1, ep3_d39_paul_ballo, Corruption +1; con Corruption >= 40, soglia di Paul in stato.rpy, versione lunga ep3_d39_paul_ballo_audace: Sara si lascia andare davanti a Josh, Paul si trattiene, mani alla vita, deroga approvata da Jody il 18/12); numero scambiato (ep3_d39_paul_numero) ma Paul entra in rubrica il 40; pensiero a letto ep3_d39_pensiero (niente/piaciuto/josh). Nessuna Suspicion, nessun punto a Josh, nessun retroscena.",
           "condition": "paul_abilitato",
           "producer": "day-39",
           "consumers": [

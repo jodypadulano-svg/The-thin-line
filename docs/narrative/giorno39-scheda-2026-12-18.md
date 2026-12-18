@@ -310,6 +310,11 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 - menu, sp "[nome_compagno] is smiling. He's actually waving me on."
   - **Dance with Paul.** Paul +5, Corruption +1 → **video V-P1**
     - *(VIDEO V-P1: il ballo lento fra i tavolini; Sara prima rigida, poi ride per un passo sbagliato e si lascia guidare; mezzo giro sotto il braccio di Paul; in fondo all'inquadratura Josh al tavolo, il mento sulla mano, che guarda; Paul alza gli occhi verso Josh per un istante sopra la spalla di Sara)*
+    - *(**Variante con Corruption >= 40**, deroga approvata da Jody il 18/12: video lungo `d39_v_paul_ballo_alto`, dopo il mezzo giro Sara si lascia andare e balla più sensuale davanti a Josh, Paul si trattiene; flag `ep3_d39_paul_ballo_audace`)*
+    - *(con `ep3_d39_paul_ballo_audace`, dopo le due righe seguenti)* n "Somewhere in the second verse she stopped counting. Her hips found the beat before her head did, and she let them. Her hands went up into her hair, and she looked straight across the room at the man she came with, and he grinned."
+    - *(idem)* sp "I wasn't dancing with Paul. I was dancing in front of him, in front of [nome_compagno]. There's a difference, and I just spent three minutes standing on it."
+    - *(idem)* n "Paul never took more than he was given. His hands stayed where they landed, his eyes stayed on her, and it was the most deliberate restraint she has ever been on the receiving end of."
+    - *(idem)* sp "He was waiting for me to cross the line by myself. Nobody has ever been that polite about it. I'd have preferred a hand an inch lower. I'm not sure I'd have stopped it."
     - n "He doesn't hold her too close. That's almost worse. He holds her exactly as close as the song does."
     - sp "I'm dancing with a stranger to my song, and my boyfriend is sitting over there looking pleased about it."
     - *(senza la 6b)* sp "It's a dance. People dance. My heart is going like it's been caught at something, and I haven't done anything."

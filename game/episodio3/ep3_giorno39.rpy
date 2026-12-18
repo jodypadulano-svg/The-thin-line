@@ -476,10 +476,20 @@ label ep3_d39_canzone:
             $ interest("paul", 5, "Sara danced with Paul to track nine.")
             $ corruption(1, "Sara chose to dance with Paul.")
             $ via_cg()
-            $ filmato("images/video/ep3/d39_v_paul_ballo.webm", stop_music=False)
+            ## Sopra la soglia di Corruption di Paul (40) la versione lunga del video: Sara si lascia andare, Paul si trattiene (Jody, 18/12).
+            if oltre_soglia("paul"):
+                $ segna("ep3_d39_paul_ballo_audace")
+                $ filmato("images/video/ep3/d39_v_paul_ballo_alto.webm", stop_music=False)
+            else:
+                $ filmato("images/video/ep3/d39_v_paul_ballo.webm", stop_music=False)
             $ cg("Last frame of the video d39_v_paul_ballo", "images/cg/ep3/d39_v_paul_ballo_fine.webp")
             n "He doesn't hold her too close. That's almost worse. He holds her exactly as close as the song does."
             sp "I'm dancing with a stranger to my song, and my boyfriend is sitting over there looking pleased about it."
+            if fatto("ep3_d39_paul_ballo_audace"):
+                n "Somewhere in the second verse she stopped counting. Her hips found the beat before her head did, and she let them. Her hands went up into her hair, and she looked straight across the room at the man she came with, and he grinned."
+                sp "I wasn't dancing with Paul. I was dancing in front of him, in front of [nome_compagno]. There's a difference, and I just spent three minutes standing on it."
+                n "Paul never took more than he was given. His hands stayed where they landed, his eyes stayed on her, and it was the most deliberate restraint she has ever been on the receiving end of."
+                sp "He was waiting for me to cross the line by myself. Nobody has ever been that polite about it. I'd have preferred a hand an inch lower. I'm not sure I'd have stopped it."
             if d39_tocco():
                 n "Paul's hand settles at her waist and stays there, exactly where a hand goes in a dance, and not an inch higher."
                 sp "Twenty-four hours ago a man's hands went a lot higher than that, and I let them. Nobody in this room knows. Not Paul. Not [nome_compagno], smiling at us from the table."

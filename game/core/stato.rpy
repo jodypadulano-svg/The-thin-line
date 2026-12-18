@@ -23,6 +23,8 @@ init -10 python:
     SOGLIA_CORRUPTION = {
         "simon": 15, "ex": 25, "amico": 35, "daniel": 45,
         "amica": 55, "editore": 65, "howard": 75, "capa": 85,
+        ## Paul (giorno 39, Jody 18/12): sopra questa soglia il ballo del 39 è la versione lunga, in cui Sara si lascia andare.
+        "paul": 40,
     }
 
     ## Sotto questo Interest verso Josh, Sara non riesce più a fare gesti carini
