@@ -11,7 +11,7 @@
 
 **Deroghe a decisioni precedenti:** nessuna. **Una precisazione da confermare:** la decisione del 14/12 dice che Josh «inscena un incontro apparentemente casuale», quella del 15/12 che «Sara e Paul escono insieme di persona». Le leggo insieme: è un'uscita di coppia Sara–Josh in cui Paul compare «per caso»; Sara e Paul passano del tempo da soli solo quando Josh si allontana. **Confermato da Jody il 18/12.**
 
-**Abiti:** giorno, maglioncino grigio largo e pantaloni da lavoro (non gli abiti del 37–38); **dopo la tappa 6b** (`ep3_d38_daniel_tocco`) Sara lascia il maglione nell'armadio e mette la **maglia nera aderente a collo alto** (decisione del 16/12: «si veste senza cercare il maglione largo»); da Howard la divisa del modulo; sera, **abito color vino a maniche lunghe, al ginocchio**, nuovo. Non blu: il blu notte è l'abito della villa di Daniel nel brief del 38. Chi si sveglia da Howard o da Joanie passa da casa a cambiarsi (scena della lasagna già scritta, oppure la riga del biglietto per Joanie, §1).
+**Abiti:** giorno, maglioncino grigio largo e pantaloni da lavoro (non gli abiti del 37–38); **dopo la tappa 6b** (`ep3_d38_daniel_tocco`) Sara mette il **top a portafoglio scollato** che tiene per i giorni in cui si sente bene: non si vergogna del suo seno (Jody, 18/12); lo sceglie pensando a Daniel; da Howard la divisa del modulo; sera, **abito color vino a maniche lunghe, al ginocchio**, nuovo. Non blu: il blu notte è l'abito della villa di Daniel nel brief del 38. Chi si sveglia da Howard o da Joanie passa da casa a cambiarsi (scena della lasagna già scritta, oppure la riga del biglietto per Joanie, §1).
 
 Nel codice ogni «Josh» detto da Paul o da altri diventa `[nome_compagno]` (controllo del Continuity Engine).
 
@@ -92,8 +92,9 @@ Nessuna Suspicion e nessun punto a Josh in tutta la giornata. **Unica Corruption
   - sp "Four times I could have said it felt wrong. Four times I let him. Nobody tricked me. I just stopped holding on."
   - n "[nome_compagno] comes up behind her at the counter and kisses the top of her head. His arm goes round her, under hers, the way it has every morning for years."
   - n "His hand rests flat against her ribs. An inch below where Daniel's were."
-  - sp "Same place, nearly. Different hand. I keep waiting to feel sick about it."
-  - sp "I don't feel sick. I feel awake. I feel as if I've been asleep in this kitchen for a very long time."
+  - sp "His hands know them. He's held them a thousand times, half asleep, the way you hold something that's always been yours."
+  - sp "Last night another man held them as if they were becoming his. The first man who wasn't my boyfriend. Ever."
+  - sp "I keep looking for the guilt, the way you pat your pockets for your keys. It isn't there. There's only that feeling. His."
 - *(con `paul_abilitato`)*
   - c "Don't make plans tonight."
   - s "Why? What have you done?"
@@ -114,26 +115,24 @@ Breve sessione del telefono alle 12:30, nessuna scelta.
 
 ## 1 bis. Il filo della tappa 6b (solo con `ep3_d38_daniel_tocco`)
 
-Jody, 18/12: **se Sara si è fatta toccare il seno da Daniel, è il tema centrale del 39 e non va addolcito.** Il fatto si nomina per quello che è («his hands on my breasts», «I let him»): **è Daniel che le prende, da sopra il top di pizzo, mai a nudo; Sara non lo guida, si arrende e non lo ferma** (Jody, 18/12, in linea con V-D2 rifatto), nei pensieri di Sara, a ogni passaggio della giornata. Sara non si pente per forza e non si castiga: la tappa richiede Corruption ≥ 48, e la scheda del 38 dice «I gave it to him». **A4:** si nomina il gesto e cosa ha sentito Sara; nessuna descrizione nuova di come è fatto il seno. Nessun punto aggiuntivo: la 6b ha già dato Corruption +5 e Confidence +2.
+Jody, 18/12: **se Sara si è fatta toccare il seno da Daniel, è il tema centrale del 39 e non va addolcito.** Il fatto si nomina per quello che è («his hands on my breasts», «I let him»): **è Daniel che le prende, da sopra il top di pizzo, mai a nudo; Sara non lo guida, si arrende e non lo ferma** (Jody, 18/12, in linea con V-D2 rifatto), nei pensieri di Sara, a ogni passaggio della giornata. **Premessa corretta da Jody (18/12):** Sara è fidanzata, il seno lo tocca anche Josh e lei a volte va in giro scollata: **non si vergogna del suo seno**. La novità è un'altra: **è la prima volta che la tocca un uomo che non è il suo compagno**. Daniel è speciale per lei; sa che è un seduttore, ma vuole vivere il flusso senza chiedersi se è giusto o sbagliato, e il modo in cui la tocca glielo conferma. **Solo piacere, nessuna colpa, nessun senso di errore:** sente che quei seni a poco a poco diventano di Daniel. Questa sensazione precisa è il filo del 39. **A4:** si nomina il gesto e cosa ha sentito Sara; nessuna descrizione nuova di come è fatto il seno. Nessun punto aggiuntivo: la 6b ha già dato Corruption +5 e Confidence +2.
 
 ### L'armadio · 8:00
-- n "Her hand goes to the big grey jumper, the one that hides everything from the collarbone down. It's been her Thursday jumper for three years."
-- n "It stops there."
-- sp "Last night a man had his hands on my breasts, and I let him. I'm not going to spend today hiding them from people who only get to look."
-- n "She puts on the fitted black top with the high neck instead, and doesn't check the mirror twice."
+- n "She takes out the wrap top with the deep neckline, the one she keeps for days when she feels good. She's never been shy of it. Today she holds it up a second longer than usual."
+- sp "I'm dressing them for him. He isn't even going to see me today, and I'm dressing them for Daniel."
+- sp "Last night, under his hands, it felt as if they were stopping being mine. A little more with every second. This morning the feeling's still there. I don't want it to go."
 
 ### L'autobus · 8:40
-- n "On the bus a man in a good coat looks at her chest, then at the window, then at her chest again."
-- n "Her arms start to come up and cross, the way they always have."
-- n "She puts them down."
-- sp "Look, then. You're looking at something Daniel Blake had in his hand last night. You'd die if you knew."
-- sp "I'd die if I'd said it out loud. I nearly smiled."
+- n "On the bus a man in a good coat looks at her neckline, then at the window, then at her neckline again. Men have always looked. She's never minded much."
+- sp "Look all you like. They aren't yours. This morning they aren't even all mine."
+- sp "Daniel Blake had them in his hands last night, and I let him, and nobody on this bus will ever know."
+- n "She looks out of the window, and has to bite the inside of her cheek not to smile."
 
 ### In redazione · 9:00 (prima della sessione o della posta)
-- n "Somebody from Sport stops by her desk to borrow a stapler and talks to her chest for the whole of the sentence."
-- n "Sara doesn't cross her arms. She waits, and holds his eyes when they come back up, and keeps holding them."
-- n "He's the one who looks away. He forgets the stapler."
-- sp "That's new. That's last night, still working."
+- n "Somebody from Sport stops by her desk to borrow a stapler and talks to her neckline for the whole of the sentence."
+- n "She lets him. She smiles at him, quite kindly, the way you'd smile at a man admiring a car that's already been sold."
+- sp "Spoken for. And not by the person everybody would think."
+- n "He forgets the stapler."
 
 ### Il telefono · 13:00
 - n "At lunch she opens the chat with Daniel. His last message is still at the bottom, from the corner of her street."
@@ -145,7 +144,7 @@ Jody, 18/12: **se Sara si è fatta toccare il seno da Daniel, è il tema central
 - sp "{i}Next time, Sara, I don't want you looking at the clock.{/i} I keep hearing it. He's already decided what next time is. I keep not saying no."
 
 ### Con Howard · faccenda (se c'è)
-- *(una riga, al momento del lavoro chinata)* sp "Howard looks the way he always looks when I bend over. Yesterday I'd have tugged the uniform straight. Today I just carry on scrubbing."
+- *(una riga, al momento del lavoro chinata)* sp "Howard looks the way he always looks when I bend over. Let him look. He's looking at something that belongs to somebody else now, a little."
 
 ## 2. Redazione · 9:00
 
@@ -312,7 +311,7 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
     - *(senza la 6b)* sp "It's a dance. People dance. My heart is going like it's been caught at something, and I haven't done anything."
     - *(con `ep3_d38_daniel_tocco`)* n "Paul's hand settles at her waist and stays there, exactly where a hand goes in a dance, and not an inch higher."
     - *(con la 6b)* sp "Twenty-four hours ago a man's hands went a lot higher than that, and I let them. Nobody in this room knows. Not Paul. Not [nome_compagno], smiling at us from the table."
-    - *(con la 6b)* sp "What I'm carrying round under this dress isn't shame. I keep checking. It's heat."
+    - *(con la 6b)* sp "He's dancing with a woman who's half somebody else's tonight, and he doesn't know it. Neither does [nome_compagno]. Only Daniel does."
   - **Stay at the table.** Paul +1
     - s "I'm all right here. I want to listen to it."
     - n "Paul sits back down without any fuss. All through the song she can feel him not looking at her."
@@ -411,8 +410,8 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 | d39_p8_letto | Sara e Josh a letto, lei sveglia | |
 | d39_m1_josh | colazione, Josh col pane imburrato | |
 | d39_m2_cucina | Josh abbraccia Sara da dietro al bancone, la mano sulle costole | solo 6b |
-| d39_d1_armadio | Sara davanti all'armadio aperto, la mano ferma sul maglione grigio, addosso la maglia nera a collo alto | solo 6b |
-| d39_d2_autobus | Sara in piedi sull'autobus, le braccia lungo i fianchi, un uomo in cappotto che guarda | solo 6b |
+| d39_d1_armadio | Sara davanti all'armadio aperto, tiene sollevato il top a portafoglio scollato, sorriso trattenuto | solo 6b |
+| d39_d2_autobus | Sara in piedi sull'autobus, scollata, guarda fuori dal finestrino e si morde l'interno della guancia per non sorridere; un uomo in cappotto che guarda | solo 6b |
 | d39_d3_chat | il telefono di Sara: la chat di Daniel, il messaggio scritto e non inviato | solo 6b |
 | d39_t1_telefono | il volto di Sara al telefono | **unica CG della matrice** (riusabile) |
 | d39_r1_romanzo | Sara al portatile, Josh e la tv | ramo senza Paul |

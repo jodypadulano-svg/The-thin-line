@@ -19,7 +19,7 @@ Dondolano abbracciati sul disco. Le mani di Daniel salgono lungo i fianchi di Sa
 4. Si ferma lì: nessuno si spoglia, non accade nient'altro.
 
 ## Stato d'animo di Sara
-Si è arresa e se lo gode: travolta, felice, sorride e ride (regole di lavoro §7). Non è «padrona del momento»: è lui che prende, lei che lascia fare (Jody, 18/12). Nessun senso di colpa durante la scena e nessun pensiero su [nome_compagno]: i dubbi stanno dopo, a casa, fuori dal brief.
+Si è arresa e se lo gode: sorride e ride (regole di lavoro §7). **Premessa (Jody, 18/12):** Sara è fidanzata, il seno lo tocca anche [nome_compagno] e lei a volte va in giro scollata; **non si vergogna del suo seno**. La novità è che **è la prima volta che la tocca un uomo che non è il suo compagno**. Daniel è speciale; sa che è un seduttore, ma vuole vivere il flusso senza chiedersi se è giusto o sbagliato, e il modo in cui la tocca glielo conferma. **Solo piacere, nessuna colpa, nessun senso di errore:** sente che i suoi seni, a poco a poco, diventano di Daniel. Questa sensazione precisa è il cuore della scena. Nessun pensiero che svaluti [nome_compagno].
 
 ## Tono
 Intimo e importante, è una scena capitale del percorso. Calmo, con un po' di gioco.

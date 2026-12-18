@@ -50,11 +50,11 @@ Regole fissate da Jody il 16 novembre 2026. Valgono sopra le abitudini di Claude
 - **Non sono percorsi**: non hanno affinità né tappe. Hanno una funzione narrativa (dare informazioni, creare occasioni, testimoniare, mettere pressione).
 - Li propone Claude quando servono a un incastro; entrano nel gioco dopo l'approvazione di Jody. Esempi validi: un collega di Josh, la receptionist della palestra, il fidanzato di Joanie.
 
-## 7. Parti NSFW con LM Studio
-- Le parti esplicite non le scrive Claude: si generano con un modello in **LM Studio** addestrato apposta.
+## 7. Parti NSFW: Claude, e LM Studio solo se serve
+- **Dal 18/12/2026 (Jody):** le parti intime **le scrive Claude** se riesce e può farlo; **LM Studio solo per quello che Claude non può scrivere**. Superata la regola precedente («le parti esplicite non le scrive Claude»). Non addolcire: il fatto si nomina per quello che è, con il punto di vista e il piacere di Sara.
 - Claude scrive tutto il resto: la struttura della scena, cosa succede prima e dopo, le scelte, le variabili, e un **brief** per ogni parte esplicita (chi, dove, a che punto del percorso, tono, limiti, cosa deve cambiare dopo).
 - **Regola fissa:** ogni scena erotica è pienamente consensuale e Sara la desidera e se la gode tantissimo: **sorride o ride**, nel testo e nelle immagini. Niente costrizione, niente disagio durante l'atto (vincolo anche di Patreon). I dubbi stanno prima o dopo, nei suoi pensieri.
-- Nel codice la parte esplicita resta un segnaposto riconoscibile, che poi si sostituisce con il testo generato.
+- Se Claude non può scriverla, nel codice la parte resta un segnaposto riconoscibile, che poi si sostituisce con il testo generato da LM Studio.
 - Procedura e strumenti: [guida-lm-studio.md](guida-lm-studio.md) (brief in `docs/nsfw/brief/`, script `tools/nsfw/genera_scena.py`).
 - Attenzione: LM Studio con un modello grande occupa molta memoria; non tenerlo carico mentre si lavora con Unity o Premiere.
 
