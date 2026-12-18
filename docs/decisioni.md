@@ -9,7 +9,11 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 - **Richiesta di Jody:** scrivere la scena intima mancante `d38_joanie_racconto` (prima il gioco mostrava il segnaposto rosso NSFW). Scritta da Claude secondo il brief: `game/nsfw/d38_joanie_racconto.rpy`.
 - **Contenuto:** solo parole; Sara racconta il finale inventato con la persona scelta (`daniel`, `simon`, `ex`, `scala`) guardando Joanie, ride e se la gode; Joanie ascolta dalla «poltrona» della storia (canone G2). Nessuna delle due si tocca, niente è successo davvero, [nome_compagno] non si nomina. Una CG nuova, `d38_j3e_poltrona` (lotto 2, n. 16).
 - **Approvata da Jody (18/12)** così com'è.
-- **Da valutare (Jody, 18/12):** che il rito possa ripetersi in futuro per chi ha dato il finale (`ep3_d38_joanie_finale == "dato"`), con Sara che osa di più e Joanie che si lascia andare di più. Idee proposte da Claude in chat, nessuna ancora approvata.
+- **Da valutare (Jody, 18/12):** che il rito possa ripetersi in futuro per chi ha dato il finale (`ep3_d38_joanie_finale == "dato"`), con Sara che osa di più e Joanie che si lascia andare di più. Idee proposte da Claude in chat il 18/12. **Approvate da Jody come direzione (da sviluppare in scheda, Q&A una per volta):**
+  - **1 · Il resoconto vero:** quando Sara usa Joanie come alibi, Joanie riscuote il racconto di quello che è successo davvero (tappe vissute), con un dettaglio in più ogni volta; lo smalto «Not Sorry» come segnale.
+  - **2 · I compiti:** prima di un appuntamento Joanie dà una sfida a Sara (cosa indossare, un messaggio dal bagno a metà serata, una parola in codice…); messaggi durante la serata e resoconto il giorno dopo.
+  - **4a · Joanie si lascia andare:** durante il racconto Joanie si tocca; Sara se ne accorge e continua apposta, guardandola. **Solo se i numeri lo permettono** (soglie da definire con Jody). Supera il limite «solo parole» del brief del 38 solo per questa scena futura.
+  - **Non approvate per ora:** 3 (Joanie presente agli appuntamenti), 4b (Joanie racconta Simon a Sara), la variante con Josh vicino. Nessun contatto fisico fra Sara e Joanie.
 
 ### CG per le scene su sfondo scuro (Jody, 18/12/2026)
 
