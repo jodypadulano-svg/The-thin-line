@@ -25,7 +25,7 @@ Richiesta di Jody (18/12): dare una CG a ogni scena dell'episodio 3 che scorre s
 | N. | Fatto | File | Giorno · scena | Allega, in quest'ordine |
 |---|---|---|---|---|
 | 1 | ✅ | `d33_n6_tardi.webp` | 33 · Sara rientra dopo Josh (Jacob #3) | `ep3/d33_n5_josh_canta.webp` (camera, camicia), Josh, Sara |
-| 2 | | `d33_j0_auto.webp` | 33/38 · Jacob #3, in auto davanti al vecchio portone | `ep3/d33_j1_portone.webp`, Jacob, Sara |
+| 2 | ✅ | `d33_j0_auto.webp` | 33/38 · Jacob #3, in auto davanti al vecchio portone | `ep3/d33_j1_portone.webp`, Jacob, Sara |
 | 3 | | `d36_f4_respiro.webp` | 36 · spinning, NSFW: il fiato sul vetro | `ep3/d36_f3_sara_oblo.webp`, Sara |
 | 4 | | `d36_f5_cintura.webp` | 36 · spinning, NSFW: la mano alla cintura | `ep3/d36_f3_sara_oblo.webp`, Sara |
 | 5 | | `d36_f6_vetro.webp` | 36 · spinning, NSFW: la fronte sul vetro | `ep3/d36_f3_sara_oblo.webp`, Sara |
@@ -106,3 +106,4 @@ Richiesta di Jody (18/12): dare una CG a ogni scena dell'episodio 3 che scorre s
 ## Esiti
 
 - **1 `d33_n6_tardi`** (18/12): accettata. Camicia di Josh grigio-lilla più che azzurra; Sara sorride serena più che colpevole; camera diversa dalla `d33_n5` (letto, coperta a fiori blu, specchio). Cappotto abbottonato e borsa a tracolla come chiesto.
+- **2 `d33_j0_auto`** (18/12): accettata. Stesso portone verde, bicicletta, lampione e giacca di pelle di `d33_j1_portone`. Sara a labbra chiuse più che socchiuse.
