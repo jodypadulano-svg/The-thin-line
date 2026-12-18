@@ -3288,7 +3288,8 @@
         "docs/narrative/giorno38-jacob-the-room-upstairs-2026-12-16.md",
         "game/nsfw/d38_daniel_tocco.rpy",
         "docs/nsfw/brief/d38_daniel_tocco.md",
-        "docs/nsfw/brief/d38_joanie_racconto.md"
+        "docs/nsfw/brief/d38_joanie_racconto.md",
+        "game/nsfw/d38_joanie_racconto.rpy"
       ],
       "depends_on": [
         "day-17",

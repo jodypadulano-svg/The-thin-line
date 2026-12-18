@@ -33,3 +33,6 @@ Già scritto: un silenzio, il frigorifero che si accende, e «I'd like to be bur
 
 ## Lunghezza
 8-12 righe per ogni variante
+
+## Stato
+Scritta da Claude il 18/12/2026 (regole di lavoro §7): `game/nsfw/d38_joanie_racconto.rpy`, quattro varianti di 8-10 righe più un'apertura e una chiusura comuni; una CG nuova, `d38_j3e_poltrona` (lotto 2, n. 16).

@@ -40,6 +40,8 @@ Richiesta di Jody (18/12): dare una CG a ogni scena dell'episodio 3 che scorre s
 | 14 | | `d38_k4b_attesa.webp` | 38 · Jacob aspetta nella stanza vuota, la musica sale | `ep3/d38_k3_scatola.webp`, Jacob, Sara |
 | 15 | | `d38_s6b_cappotto.webp` | 38 · Simon: «I'll walk you to the bus» | `ep3/d38_s1_porta.webp` (casa, abiti), Simon, Sara |
 
+| 16 | | `d38_j3e_poltrona.webp` | 38 · Joanie ascolta il finale della storia (scena intima a parole, 18/12) | `ep3/d38_j3c_racconta.webp`, Joanie, Sara |
+
 (La 15 compare in due punti del codice: dopo la caduta senza bacio e dopo il «no».)
 
 ## Prompt
@@ -89,10 +91,14 @@ Richiesta di Jody (18/12): dare una CG a ogni scena dell'episodio 3 che scorre s
 ### 15 · `d38_s6b_cappotto.webp`
 > The narrow hallway of Simon's flat from the first image. Simon, in his white T-shirt, holds Sara's coat open for her like a doorman, grinning. Sara turns her back to slip her arms into it, cheeks still pink from laughing, hair a little messy from the fall. Exactly two people.
 
+### 16 · `d38_j3e_poltrona.webp`
+> The same carpet, take-away cartons and black-and-white film light as the first image. Joanie sits very still with both hands flat on the carpet, flushed to the tips of her ears, lips parted, listening as if she had forgotten to breathe. Sara in fox pyjamas leans back on her elbows with her feet in Joanie's lap, laughing softly as she talks, looking straight into Joanie's eyes. Nobody touches anyone else with their hands. Warm, secret, fully clothed. Exactly two people.
+
 ## Controlli
 
 - **3–6 (NSFW, spinning):** Sara sempre vestita (camicetta bianca, pantaloni grigi), nessuna nudità né dettaglio esplicito; la mano mai dentro l'inquadratura oltre la cintura; capelli **bagnati** (le CG del 36 li avevano asciutti: qui li vogliamo umidi); Sara sorride o è persa nel piacere, mai in colpa (§7); Joanie e Simon non si vedono, al massimo una macchia blu.
 - **7–9:** il top verde foderato e opaco, come nelle CG già fatte del 38.
 - **10:** Sara col top verde salvia della notte, non col pizzo verde; Josh senza occhiali (dorme quasi).
 - **1:** Josh nella camicia azzurra stirata (dopo l'incontro con Joanie), non in canottiera.
+- **16:** solo parole: le mani di Joanie ferme sul tappeto, nessuna tocca sé stessa o l'altra; entrambe in pigiama, nessuna nudità; Sara ride.
 - **12–13:** Sara in pigiama con le volpi, seduta sul tappeto (in `j2_smalto` era sul divano: va bene uno o l'altro, ma uguale nelle due).
