@@ -286,6 +286,7 @@ label jacob_incontro_3:
     $ vai("strada", "Another part of town — 8:30 p.m.")
     $ ambiente(None)
     $ musica("jacob_ricordi")
+    $ cg("Night inside Jacob's parked car on a quiet residential street, engine off, no music: Jacob at the wheel looking at his hands, not at her; Sara in the passenger seat in her coat staring through the windscreen at the front door of an old apartment building under a street lamp, recognising it", "images/cg/ep3/d33_j0_auto.webp")
     n "He drives. He doesn't put any music on. After a while she stops asking where, because she's seen the bakery, and then the church."
     s "No. Jacob."
     jacob "You don't have to get out."
@@ -421,6 +422,7 @@ label jacob_incontro_4:
             s "She can stay here. I'm not sure I'm ready for her."
             jacob "I'll get her a new elastic."
     $ via_cg()
+    $ cg("The bare room above the bar at night, a lamp standing on the floor, the open cardboard box: Jacob alone in the middle of the empty boards with his hands at his sides, not holding them out, waiting; Sara kneeling by the box looking up at him, the window over the tracks behind", "images/cg/ep3/d38_k4b_attesa.webp")
     $ _balla = False
     n "He goes out to the top of the stairs. She hears him go down, and then a coin, and then nothing, and then him coming up again two at a time."
     n "The music gets there just after he does. It comes up through the floorboards. It only knows the one song."

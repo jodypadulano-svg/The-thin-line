@@ -156,6 +156,7 @@ label howard_tre_faccende:
     call howard_faccende_dopo_lavoro(True, True, False, alla_porta=True) from howard_tre_faccende_prima
     if not _return:
         return False
+    $ cg("Sara does the housework while Howard watches", _cg_faccenda_howard if renpy.loadable(_cg_faccenda_howard) else "images/cg/ep1/d9_05_casa_howard.webp")
     $ interest("howard", 1, "Sara did a job for Howard after work.")
     n "Sara puts everything back where it lives and turns to go."
     ho "While you're dressed for it."
@@ -164,10 +165,12 @@ label howard_tre_faccende:
     sp "I was going to say I've got people coming. The words are there. They just don't come out."
     s "Of course."
     call howard_faccenda_seguente from howard_tre_faccende_seconda
+    $ cg("Sara does the housework while Howard watches", _cg_faccenda_howard if renpy.loadable(_cg_faccenda_howard) else "images/cg/ep1/d9_05_casa_howard.webp")
     $ interest("howard", 1, "Sara did a second job for Howard without being asked twice.")
     n "When she straightens up, he's already standing, as if he'd been waiting for the exact moment."
     ho "There's one more. Then I'll let you go. I promise."
     call howard_faccenda_seguente from howard_tre_faccende_terza
+    $ cg("Sara does the housework while Howard watches", _cg_faccenda_howard if renpy.loadable(_cg_faccenda_howard) else "images/cg/ep1/d9_05_casa_howard.webp")
     $ interest("howard", 1, "Sara did a third job for Howard.")
     sp "Three. I've done three, and I didn't decide to do any of them. I just kept saying yes."
     sp "And the strange part is that I liked the last one best."

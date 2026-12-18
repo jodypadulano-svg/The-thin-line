@@ -351,11 +351,13 @@ label ep3_d32_jessica:
     s "A bus driver's got your {i}Anna Karenina{/i}."
     je "He reads it at the terminus, with the engine off. She's seen him."
     n "Jessica has drawn the route of the number nine on a napkin. She's put a small star at the end of it."
-    $ via_cg()
     if "ex" in contatti() and ep2_d31_appuntamento != "ex":
         call ep3_d32_jacob_messaggio
+        ## Buchi CG 18/12: dopo il telefono si torna al tavolo del caffè, non al nero.
+        $ barbara_cg_turno("The café opposite the newsroom at lunchtime: Jessica at the window table showing Sara a paper napkin with a bus route drawn on it, Sara in a cream blouse and jeans, two plates between them", "images/cg/ep3/d32_g1_jessica.webp")
     je "Do you think he minds the coffee rings?"
     s "I think he's adding his own."
+    $ via_cg()
     $ ambiente(None)
     return
 
@@ -375,7 +377,6 @@ label ep3_d32_jacob_messaggio:
         sp "I look so pleased with myself."
         "«You blinked in all four.»":
             $ segna("ep3_d32_jacob_risposta")
-            $ via_cg()
             $ interest("ex", 1, "Sara answered Jacob's old photo.")
             $ chat_aperta = "ex"
             show screen telefono_chat("ex")
@@ -385,10 +386,11 @@ label ep3_d32_jacob_messaggio:
             $ msg("ex", "I was dazzled.", premia_avvio=False)
             hide screen telefono_chat
             $ chat_aperta = None
+            $ barbara_cg_turno("The café opposite the newsroom at lunchtime: Jessica at the window table showing Sara a paper napkin with a bus route drawn on it, Sara in a cream blouse and jeans, two plates between them", "images/cg/ep3/d32_g1_jessica.webp")
             je "Who's that?"
             s "Somebody who blinks."
         "Turn the phone over.":
-            $ via_cg()
+            $ barbara_cg_turno("The café opposite the newsroom at lunchtime: Jessica at the window table showing Sara a paper napkin with a bus route drawn on it, Sara in a cream blouse and jeans, two plates between them", "images/cg/ep3/d32_g1_jessica.webp")
             n "She puts the phone face down next to the salt."
             je "Is it important?"
             s "It's old."

@@ -20,6 +20,7 @@ label appuntamento3_daniel:
     $ vai("strada", "The corner of Sara's street — 7:45 p.m.")
     $ ambiente(None)
     $ musica("daniel_notte")
+    $ cg("The corner of Sara's street at dusk under the first street lamps: Daniel standing beside his long dark car holding the passenger door open, not leaning on it; Sara walking towards him with her coat open over a close-fitting dark-green lace top with a high mock neckline and short sleeves, fully lined so nothing shows through, tucked into high-waisted black trousers, a small amused smile", "images/cg/ep3/d38_d0_angolo.webp")
     n "He doesn't wait at the corner with the engine running. He gets out."
     da "You'll like them. They're rude, and they cook."
     s "What have you told them about me?"
@@ -86,6 +87,7 @@ label appuntamento3_daniel:
     n "Nobody says anything. Eleanor is looking at her plate. Victor gets up and fills Sara's glass, and only hers."
     victor "I'm an oaf. Go on. Please."
     $ via_cg()
+    $ cg("The candlelit dinner table in the tall narrow house: Victor on his feet holding his hands impossibly far apart to show the size of a fish, Eleanor rolling her eyes with her glass raised, Daniel leaning back amused; Sara in the close-fitting dark-green lace top with a high mock neckline and short sleeves, fully lined so nothing shows through, tucked into high-waisted black trousers laughing with her elbows on the table", "images/cg/ep3/d38_d2b_pesce.webp")
     s "My turn to be rude. Everybody tells a story. One thing in it's a lie. We find it."
     eleanor "Oh, I like her."
     n "Victor's lie is the size of the fish. Eleanor's is her age. Then it's Daniel's turn, and the room leans in."
@@ -156,6 +158,7 @@ label appuntamento3_daniel:
             n "At the red light he holds the phone out at arm's length. She leans in. Her cheek's almost against his. She looks straight into the lens, and this time she knows exactly what she looks like."
             da "That one I'll keep."
     $ via_cg()
+    $ cg("Night, inside Daniel's dark car stopped at the bottom of a hill under a green traffic light, the road splitting two ways in the headlights: Daniel with one hand on the wheel, turned towards Sara, calm, asking; Sara in the passenger seat in the close-fitting dark-green lace top with a high mock neckline and short sleeves, fully lined so nothing shows through, tucked into high-waisted black trousers, looking straight ahead through the windscreen, lips pressed together", "images/cg/ep3/d38_d5c_bivio.webp")
     n "At the bottom of the hill there are two ways to go. He stops, although the light's green."
     da "Come home with me."
     s "Is there something you want to show me?"
@@ -410,6 +413,7 @@ label appuntamento3_daniel_specchio:
     $ vai("camera", "Home — Wednesday night")
     $ musica("notte")
     call ep3_d38_chat("daniel", (("daniel", d38_riga_notte("daniel", 3)),), D38_ORA_NOTTE_TARDI)
+    $ cg("The bedroom in the dark, a line of street light across the duvet: Josh asleep-warm behind Sara with his arms round her waist; Sara on her side in her sage green top, eyes open, holding both his hands where they are against her stomach, thoughtful, not sad", "images/cg/ep3/d38_d16_abbraccio.webp")
     n "In the dark [nome_compagno] puts his arms round her waist from behind, the way he has every night for years. Sara takes hold of both his hands, and keeps them where they are."
     sp "He smells of nachos. I love him. Both of those are still true."
     sp "It's just that there's another true thing now."
@@ -433,6 +437,7 @@ label appuntamento3_amico:
         n "She's changed twice. Something you can be looked at in. She's decided that means something with pockets."
     else:
         n "She's changed twice. She's settled on something with pockets."
+    $ cg("Outside a second-hand bookshop at dusk, its window lit with four books on display: Darius leaning under the faded awning eating a pear; Sara arriving with her bag on her shoulder, her hands in her pockets, eyebrows raised", "images/cg/ep3/d38_a0_pera.webp")
     n "Darius is outside under the awning, eating a pear, as if people did."
     dr "You came. You brought a bag. I said bring nothing."
     s "It's a bag. It's got keys in it."
@@ -483,7 +488,7 @@ label appuntamento3_amico:
         sp "He's been carrying that about."
     else:
         n "Her notebook's in the bag. Of course it is. The first page has been the first page for so long that she doesn't need to look at it."
-    $ via_cg()
+    ## Buchi CG 18/12: resta la CG delle facce in fondo alla sala anche durante la scelta e il ramo «Chips».
     menu:
         sp "Thirty people. None of them love me. None of them have to be nice."
         "Get up.":
@@ -528,6 +533,7 @@ label appuntamento3_amico:
         "Old woman" "Then finish it. I'm eighty-four."
         n "She doesn't smile. She's not being charming. She writes {i}Sara Collins{/i} on the back of her hand with a biro, and checks the spelling."
     if fatto("ep3_d38_darius_lettura") == "rifiuta":
+        $ cg("The back room of a second-hand bookshop in the evening: mismatched chairs, thirty people in coats, a microphone standing on a fruit crate under a reading lamp; the bookseller with a clipboard looking up at Sara and Darius in the doorway", "images/cg/ep3/d38_a1_libreria.webp")
         libraia "Next time, then. I'll keep your name on the list. Writers always want a second go at saying yes."
         s "I'm not really a—"
         libraia "You are. I'd put you in the window."
@@ -675,6 +681,7 @@ label appuntamento3_amica:
     ch "Makes you forget the end of your own sentence."
     n "She says it to Sara's foot. The brush has stopped moving."
     $ via_cg()
+    $ cg("Joanie's living-room carpet by the light of the black-and-white film: Joanie with the nail-varnish brush stopped above Sara's foot, looking up at her, serious and soft for once; Sara in fox pyjamas, caught, her mouth just open", "images/cg/ep3/d38_j3a_domanda.webp")
     $ _persona = None
     menu:
         sp "She said something real. She gave me a week."
@@ -750,6 +757,7 @@ label appuntamento3_amica_golosa:
         ch "Tease me. Properly. Tell me something you've done that you shouldn't have. And don't be nice about it."
         $ _joanie_pensiero = "She's doing the wanting. I'd only have to open my mouth."
     else:
+        $ cg("Joanie sitting on the carpet in front of the flickering black-and-white film, blushing, picking at her one sock and looking up at Sara from under her fringe; Sara in fox pyjamas leaning back on her hands, surprised and amused", "images/cg/ep3/d38_j3d_golosa.webp")
         n "Joanie puts the little bottle down on the carpet, very neatly, with the label facing out. She doesn't get up. She doesn't reach for the remote either."
         s "What?"
         ch "Nothing. You've changed, that's all. You used to go pink when I said {i}ankle{/i}."
@@ -1105,6 +1113,7 @@ label appuntamento3_simon:
         si "Right. There's pudding. Loser washes up."
         sp "That was quite close. It was only close, though. It's a small rug."
         $ via_cg()
+        $ cg("The narrow hallway of Simon's flat: Simon holding Sara's coat open for her like a doorman, grinning; Sara turning her back to slip her arms into it, cheeks still pink from laughing", "images/cg/ep3/d38_s6b_cappotto.webp")
         si "I'll walk you to the bus."
         s "I can walk to a bus."
         si "I know you can. I've seen your calves. I'll walk you anyway."
@@ -1131,6 +1140,7 @@ label appuntamento3_simon:
         call appuntamento3_simon_joanie
     if not _simon_bacio:
         $ via_cg()
+        $ cg("The narrow hallway of Simon's flat: Simon holding Sara's coat open for her like a doorman, grinning; Sara turning her back to slip her arms into it, cheeks still pink from laughing", "images/cg/ep3/d38_s6b_cappotto.webp")
         si "I'll walk you to the bus."
         s "I can walk to a bus."
         si "I know you can. I've seen your calves. I'll walk you anyway."

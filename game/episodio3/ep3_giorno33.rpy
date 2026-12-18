@@ -404,6 +404,7 @@ label ep3_d33_notte:
     $ musica("notte")
     if fatto("ep3_d33_joanie_josh"):
         if fatto("ep3_d33_tardi"):
+            $ cg("The bedroom late at night under the bedside lamp: Josh in his light blue ironed shirt sitting on the edge of the bed, turning towards the door; Sara in the doorway in her buttoned dark coat, bag still on her shoulder, caught", "images/cg/ep3/d33_n6_tardi.webp")
             $ suspicion(2, "Sara came home after him.")
             c "Hey. I thought you were writing."
             s "I was. I went for a walk. I couldn't get a sentence to end."

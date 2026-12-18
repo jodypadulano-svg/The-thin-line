@@ -222,6 +222,7 @@ label barbara_gattina_te:
     $ ambiente(None)
     $ musica("barbara")
     $ segna("barbara_gattina_te")
+    $ cg("Barbara at her desk taking off her glasses; Sara standing in front of the desk", "images/cg/ep3/d33_b1_bussa.webp")
     ba "I didn't send for you."
     s "I know. Have you got anything for me to do?"
     ba "Not a thing. I've got forty minutes and a pot of tea."

@@ -112,7 +112,8 @@ label ep3_d37_hugo:
             s "I'll have the risotto, please. And water."
             n "Hugo looks at her across the tablecloth for a moment. Then he smiles, as if she'd passed something, or failed it, and he hasn't decided which."
             hugo "The risotto. Well. Somebody has to."
-    $ via_cg()
+    ## Buchi CG 18/12: la CG del grazie sale qui, così il ricordo del discorso non scorre sul nero.
+    $ cg("Hugo seated at the white tablecloth lifting his wine glass a few centimetres, almost a toast; Sara surprised, her fork stopped halfway to her plate", "images/cg/ep3/d37_c5_grazie.webp")
 
     if fatto("ep2_d25_hugo_obbedito"):
         hugo "You wrote it at my desk. With my pen. Three people asked me afterwards who'd written it for me."
@@ -122,7 +123,6 @@ label ep3_d37_hugo:
         hugo "Nine forty-eight. Twelve minutes to spare. I gave them the second after the humming, the way you said."
         s "Did they laugh?"
         hugo "They laughed. The chairman laughed. He doesn't."
-    $ cg("Hugo seated at the white tablecloth lifting his wine glass a few centimetres, almost a toast; Sara surprised, her fork stopped halfway to her plate", "images/cg/ep3/d37_c5_grazie.webp")
     hugo "So. Thank you for the speech. I don't say it often, so you'll have to take my word that I mean it."
 
     $ cg("Hugo leaning back with his arms folded, looking straight at Sara across the tablecloth; Sara answering with her chin lifted, one hand beside her plate", "images/cg/ep3/d37_c6_cinque_anni.webp")

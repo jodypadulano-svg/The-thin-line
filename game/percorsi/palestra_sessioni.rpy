@@ -230,7 +230,6 @@ label palestra_trazioni:
     s "It's {i}that{/i}. It's the one in films."
     si "First night, I sat you at the lat machine and you pulled the bar down to you. Remember? This is the same one. The bar's just stopped being polite."
     n "She jumps, and gets hold of it, and hangs there. It turns out she weighs exactly as much as she weighs."
-    $ via_cg()
     menu:
         sp "The bar isn't coming down. It's going to have to be me."
         "«Give me the elastic.»":
