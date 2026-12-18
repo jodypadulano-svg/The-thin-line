@@ -16,31 +16,32 @@ Flusso: una CG per volta, in ordine cronologico. Per ognuna Claude dà il prompt
 |---|---|---|
 | Sara | `Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg` + `sara_acquerello_riferimento_v2_capelli_mossi.webp` | Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images |
 | Josh | `Josh_ufficiale/Josh_character_sheet_ufficiale.webp` | Josh, 27, exactly as in the character sheet: slim, gentle face, messy tousled wavy brown hair, black rectangular glasses, light freckles, not athletic, thin arms, narrow shoulders |
-| Paul | `paul_acquerello_riferimento.webp` (da generare, passo 0) | Paul, 33, exactly as in the reference |
+| Paul | `paul_acquerello_riferimento.webp` (scheda di Jody) | Paul, 33, exactly as in the reference |
 | Howard | riferimento ufficiale | Howard, exactly as in the reference |
 | Joanie | `joanie_acquerello_riferimento.webp` | Joanie, 27, exactly as in the reference, no freckles |
 
 Luoghi già visti: camera da letto `ep3/d38_d16_abbraccio.webp` e `ep3/d33_n6_tardi.webp`; telefono a letto `ep3/d31_h1_telefono.webp`.
 
-## Passo 0 · scheda attore di Paul Kerrigan
+## Passo 0 · scheda attore di Paul Kerrigan ✅
 
-Canone (scheda 18/12, §0): 33 anni, 183 cm, ex tennista; capelli scuri corti, un filo di barba curata, abbronzatura da campo, spalle larghe, camicia bianca con le maniche arrotolate, giacca blu, orologio d'acciaio sottile. Per Sara è l'uomo più bello visto finora, «appena sotto Simon» per prestanza (Simon 184 cm, molto muscoloso: Paul è atletico e asciutto, non massiccio). Proposti da Claude, non canonici **(P)**: occhi castano scuro, niente lentiggini, giacca blu navy, pantaloni grigio antracite, scarpe di cuoio marrone, orologio al polso sinistro. Da tenere distinto da Daniel (capelli all'indietro con striature grigie, abito scuro) e da Simon (rasato, molto muscoloso).
+**Fatto da Jody (18/12):** la scheda di Paul è la figura intera che Jody ha già generato e messo nei riferimenti: `riferimenti/attori/paul.jpg`. Copia con il nome concordato: `riferimenti/attori/paul_acquerello_riferimento.webp` (stesso disegno, 1152×1728). Nessun prompt da dare.
 
-Formato 2:3 come gli altri candidati (832×1216), sfondo carta chiaro, figura intera, volto ben visibile. Si porta con sé la giacca sulla spalla perché la sera compare con la giacca sulla spalliera e poi sulla spalla in strada (p3, p7).
+Cosa si vede nel riferimento: capelli castano ramato mossi, raccolti in uno chignon morbido; barba piena color rame, curata; occhi verdi; lentiggini leggere; abbronzatura; spalle larghe, fisico atletico e asciutto; camicia bianca di lino aperta sul petto, maniche arrotolate; pantaloni scuri. Mancano nel riferimento la giacca blu e l'orologio d'acciaio: nelle scene vanno aggiunti nel prompt.
 
-```
-Soft watercolor and visible graphite pencil on textured paper, hand-painted character reference sheet in the same style as the supplied character references. Single full-body portrait of Paul, 33, standing in a relaxed confident three-quarter pose, facing the viewer with a half smile and a self-assured, slightly cocky gaze, plain warm off-white paper background with a few soft watercolor washes, tall 183 cm. Former professional tennis player: athletic lean-muscular build, broad shoulders, strong neck, trim waist, defined forearms, powerful but not bulky, clearly fit but less massive than a bodybuilder. Very handsome face, square jaw, straight nose, dark brown eyes, no freckles. Short dark brown, almost black hair, neat and slightly textured on top, short at the sides, no grey, not slicked back. A short, carefully groomed dark beard. Warm outdoor court tan on face, neck, forearms and hands, faint sun lines at the corners of the eyes. He wears a crisp white cotton shirt, open at the collar, sleeves rolled to the elbows, tucked into slim dark charcoal trousers, brown leather shoes; a navy-blue tailored jacket hooked on two fingers of his right hand over his right shoulder; a thin steel wristwatch on his left wrist, clearly visible. Natural anatomy and hands. No readable text, watermarks, logos or UI. Exactly one person.
-```
-
-**Allega (facoltativo, solo per lo stile):** `riferimenti/attori/darius_acquerello_candidato.webp`, scelto perché è il candidato col volto più lontano da quello di Paul: serve solo a ripetere tratto e colori dell'acquerello. Se il volto esce contaminato, rigenera senza allegati.
-
-**Da controllare quando arriva:** capelli scuri corti senza grigio e non all'indietro; barba corta curata; abbronzatura; spalle larghe ma non da culturista (sotto Simon); camicia bianca con maniche arrotolate; giacca blu; orologio sottile sul polso sinistro visibile; niente lentiggini; non somiglia a Daniel, Simon o Josh; una sola persona. Poi si salva in `riferimenti/attori/paul_acquerello_riferimento.webp`.
-
-**Nota:** `riferimenti/attori/paul.jpg` (uomo con capelli ramati raccolti e barba rossa) non corrisponde al canone e non è usato da nessun file: non è il riferimento di Paul.
+**Scostamento dalla scheda scritta (da decidere, Jody):** la scheda del 18/12 (§0) e le didascalie `cg(...)` del codice dicono «capelli scuri corti» e «un filo di barba curata»; il riferimento ha capelli ramati raccolti e barba piena. Finché Jody non decide, nei prompt Paul si indica solo «exactly as in the reference» e si allega sempre la scheda; non si descrivono i capelli.
 
 ## Prompt delle CG
 
-*(Si aggiungono uno alla volta, nell'ordine del progressivo.)*
+### 1/20 · `d39_m0_biglietto.webp` · risveglio da Joanie, il biglietto di Josh
+Scena (codice): Sara passa da casa per un maglione pulito alle 7:50; Josh è già uscito; il biglietto in stampatello contro il bollitore. Il testo cambia col ramo («THURSDAY. DON'T MAKE PLANS. x» con Paul, «MILK. x» senza), quindi sul biglietto si vedono solo righe illeggibili. Abiti: quelli di ieri, come all'arrivo da Joanie nel 38 (`d38_j1_porta`): maglione di maglia color crema, jeans grigio-marrone, borsa marrone a tracolla.
+
+**Allega, in quest'ordine:** 1 luogo `game/images/cg/ep1/casa_cucina_base.webp` (cucina vuota di casa, di mattina); 2 abiti `game/images/cg/ep3/d38_j1_porta.webp` (solo i vestiti di Sara, ignora Joanie); 3 Sara `riferimenti/attori/Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg`; 4 Sara `riferimenti/attori/sara_acquerello_riferimento_v2_capelli_mossi.webp`.
+
+```
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. Full-bleed image, no torn paper edges. No readable text, watermarks, logos or UI. The kitchen of the first location reference, early on a Thursday morning, pale grey-gold light from the window, completely empty except for Sara. A small folded note is propped against the kettle on the counter, covered in lines of tiny square capital letters in black ink, too small and blurred to read. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, a little rumpled after a night away from home, wearing the same clothes as the second reference: cream knit sweater, grey-brown jeans, brown shoulder bag still on her shoulder. She stands at the counter in three-quarter view, one hand reaching out to take the note, with a tired, fond half smile. Quiet, slightly sleepy mood. Exactly one person.
+```
+
+**Da controllare quando arriva:** cucina uguale alla base (frigo, mensole, finestra a destra); nessun altro nella stanza; biglietto contro il bollitore e illeggibile; Sara con maglione crema, jeans e borsa (non pigiama, non vestaglia); capelli ondulati ramati, non ricci; sorriso lieve; una sola persona.
 
 ## Esiti
 
