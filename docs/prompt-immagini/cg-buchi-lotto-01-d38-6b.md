@@ -38,3 +38,7 @@ Dopo la 5 il codice riprende con `d38_d9_dopo.webp` (già fatta).
 > Standing in the great room of Daniel's villa at night: a glowing ring chandelier, a glass wall with the valley lights, a record player on the sideboard, a low sofa in the background. Sara with her head thrown back, eyes shut, laughing openly and happily. Daniel kissing the corner of her mouth, his hands resting over her breasts on the green lace. [abito fisso]. A feeling of warmth and abandon. Clothed, nothing shows through the lined lace.
 
 **Controlli:** top verde foderato e opaco (nessun contorno); nessun bottone aperto; mani di Daniel sempre sopra il tessuto; Sara sorride o ride in tutte e cinque; stessa stanza, abiti e luce del video V-D2; Daniel guarda il viso.
+
+## Esiti
+
+- **1 `d38_d11_mani`** (18/12): **provvisoria**. Salone, luce, vestiti e top foderato coerenti con V-D2; mano di Daniel sopra il pizzo. Ma Sara non sorride (§7 lo chiede anche nelle immagini), Daniel usa una mano sola, bordi a carta strappata in basso e a destra, 1344×768.
