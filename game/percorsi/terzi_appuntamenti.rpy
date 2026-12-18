@@ -243,6 +243,7 @@ label appuntamento3_daniel_villa:
                 $ corruption(2, "Sara kissed Daniel for the first time.")
                 $ via_cg()
                 $ filmato("images/video/ep3/d38_v_daniel_primo_bacio.webm")
+                $ cg("Last frame of the video d38_v_daniel_primo_bacio", "images/cg/ep3/d38_v_daniel_primo_bacio_fine.webp")
                 s "You didn't move."
                 da "I wanted to be sure it was you."
                 sp "It was me. Every single step of it."
@@ -313,6 +314,7 @@ label appuntamento3_daniel_tocco:
             ## se Sara arriva in fondo. Se un file manca ancora, filmato() lo salta.
             $ musica("daniel_wins")
             $ filmato("images/video/ep3/d38_v_daniel_tocco_1.webm", stop_music=False)
+            $ cg("Last frame of V-D2 clip 1: Sara and Daniel in the great room of his villa", "images/cg/ep3/d38_v_daniel_tocco_1_fine.webp")
             menu:
                 sp "It's only a dance. ...Isn't it?"
                 "It feels so wrong.":
@@ -323,6 +325,7 @@ label appuntamento3_daniel_tocco:
             sp "[nome_compagno] holds me as if I might break. Daniel holds me as if he knows I won't."
             sp "He smells of cedar and something warm I can't name. I could pick him out in a dark room."
             $ filmato("images/video/ep3/d38_v_daniel_tocco_2.webm", stop_music=False)
+            $ cg("Last frame of V-D2 clip 2: Sara and Daniel in the great room of his villa", "images/cg/ep3/d38_v_daniel_tocco_2_fine.webp")
             menu:
                 sp "His hands are rising, and I'm so confused. Do I let him carry on, or don't I?"
                 "It feels so wrong.":
@@ -333,6 +336,7 @@ label appuntamento3_daniel_tocco:
             sp "Those hands sign contracts that move whole companies. And they're moving this slowly for me."
             sp "Nobody's ever been this patient with me. Nobody's ever made patience feel like a compliment."
             $ filmato("images/video/ep3/d38_v_daniel_tocco_3.webm", stop_music=False)
+            $ cg("Last frame of V-D2 clip 3: Sara and Daniel in the great room of his villa", "images/cg/ep3/d38_v_daniel_tocco_3_fine.webp")
             menu:
                 sp "He's really going to do it."
                 "It feels so wrong.":
@@ -343,6 +347,7 @@ label appuntamento3_daniel_tocco:
             sp "At that party every eye was on him. All of it is on me now."
             sp "Every woman in that villa would trade places with me. I know she would. I'm not giving it to her."
             $ filmato("images/video/ep3/d38_v_daniel_tocco_4.webm", stop_music=False)
+            $ cg("Last frame of V-D2 clip 4: Sara and Daniel in the great room of his villa", "images/cg/ep3/d38_v_daniel_tocco_4_fine.webp")
             menu:
                 sp "I've never felt like this. I ought to say something."
                 "It feels so wrong.":
@@ -354,6 +359,7 @@ label appuntamento3_daniel_tocco:
             sp "You want my breasts? Take them."
             ## Quinto spezzone, senza bivio: il palpaggio e il bacio che chiude (circa 26 s).
             $ filmato("images/video/ep3/d38_v_daniel_tocco_5.webm", stop_music=False)
+            $ cg("Last frame of V-D2 clip 5: Sara and Daniel in the great room of his villa", "images/cg/ep3/d38_v_daniel_tocco_5_fine.webp")
             $ segna("daniel_tocco")
             $ segna("ep3_d38_daniel_tocco")
             $ corruption(5, "Sara let Daniel's hands find her breasts.")

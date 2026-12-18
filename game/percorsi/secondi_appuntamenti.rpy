@@ -385,6 +385,7 @@ label appuntamento2_daniel:
             $ interest("daniel", 1, "Sara listened to her favourite song with Daniel.")
             n "She doesn't say anything. She leans her head on the window and listens to it all the way through, the way she used to, in the dark, years ago."
     $ filmato("images/video/ep3/d31_daniel_sguardi.webm", stop_music=False)
+    $ cg("Last frame of the video d31_daniel_sguardi", "images/cg/ep3/d31_daniel_sguardi_fine.webp")
     n "At the red lights she looks at him. He looks back. Neither of them looks away first, and the song goes on deciding for them."
     call inizio_retroscena
     rs "On Monday the 22nd, between two agenda items, Daniel asked [nome_compagno] what Sara listens to. [nome_compagno] answered straight away, and even named the track nobody gets to."
@@ -417,6 +418,7 @@ label appuntamento2_daniel_bacio:
     ## Primo bacio di Sara verso qualcuno: filmato di 40 s (09/12), sostituisce le CG D7 e D8.
     $ via_cg()
     $ filmato("images/video/ep3/d31_bacio_daniel.webm")
+    $ cg("Last frame of the video d31_bacio_daniel", "images/cg/ep3/d31_bacio_daniel_fine.webp")
     sp "I did that. Not him. Me."
     $ nota_sara("daniel", "Outside my door I called him back and kissed him. Me, not him.")
     $ tappa("daniel", 3)

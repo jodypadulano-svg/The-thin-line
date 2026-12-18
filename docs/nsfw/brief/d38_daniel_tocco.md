@@ -4,7 +4,7 @@ id: d38_daniel_tocco
 Sara (27) e Daniel, adulti. Codici: `s`, `da`, `sp`, `n`. Non c'è nessun altro in casa.
 
 ## Dove e quando
-Episodio 3, giorno 38, mercoledì, verso le 22:45. Il salone della villa di Daniel, una sola lampada accesa, un disco con pianoforte e voce. Sono sul divano basso. Sara ha il top di pizzo verde bosco a collo alto, foderato (non traspare nulla), e i pantaloni neri a vita alta (decisione del 17/12).
+Episodio 3, giorno 38, mercoledì, verso le 22:45. Il salone della villa di Daniel (lampadario ad anello, vetrata sulla valle, giradischi), un disco con pianoforte e voce. Sono **in piedi** e dondolano come in un lento (video V-D2); alla fine si ritrovano sul divano basso (CG `d38_d9_dopo`). Sara ha il top di pizzo verde bosco a collo alto, foderato (non traspare nulla), e i pantaloni neri a vita alta (decisione del 17/12).
 
 ## Percorso e tappa
 Tappa 6b di Daniel, la prima volta che lui la tocca. Solo con un bacio prima del 38, un bacio stasera, Interest Daniel ≥ 55 e Corruption ≥ 48. Una volta sola in tutto il gioco. Effetti già applicati nel codice: Corruption +5, Confidence +2, segreto.

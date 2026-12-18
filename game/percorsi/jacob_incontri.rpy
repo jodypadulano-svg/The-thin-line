@@ -242,6 +242,7 @@ label jacob_incontro_2:
                 $ via_cg()
                 ## Il lento con Jacob è un filmato di 15 s (Jody, 10/12), sostituisce la CG J6; l'audio è del video.
                 $ filmato("images/video/ep3/d31_lento_jacob.webm")
+                $ cg("Last frame of the video d31_lento_jacob", "images/cg/ep3/d31_lento_jacob_fine.webp")
                 n "The jukebox plays the only song it knows. He holds her the way you'd hold something you'd already dropped once."
                 n "She doesn't stand on his shoes. She doesn't need to any more."
                 n "He doesn't say it. She can see him not saying it, all the way through the song."
@@ -473,6 +474,7 @@ label jacob_incontro_4:
             $ corruption(2, "Sara kissed Jacob.")
             $ via_cg()
             $ filmato("images/video/ep3/d38_v_jacob_bacio.webm")
+            $ cg("Last frame of the video d38_v_jacob_bacio", "images/cg/ep3/d38_v_jacob_bacio_fine.webp")
             n "It isn't like a first kiss. It's like going into a house you used to live in, in the dark, and not bumping into anything."
             n "Her body doesn't ask her. It goes straight to where everything is. She's up on her toes, and she's smiling, she can feel that she's smiling, and she's twenty-two, and it's August."
             n "Then the train comes in, and the whole room lights up, and she opens her eyes, and she's twenty-seven."

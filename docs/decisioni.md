@@ -8,6 +8,8 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 - **Richiesta di Jody:** dare una CG a tutte le scene in cui il testo scorre senza immagine, anche se serve molto lavoro: l'esperienza del giocatore viene prima. Claude scrive anche i prompt delle CG intime (Mage/Imagen), nei limiti del canone di ogni scena.
 - **Strumento:** `tools/continuity/buchi_cg.py` → [buchi-cg.md](buchi-cg.md). Al 18/12: **176 buchi, 1563 battute** (almeno 3 battute di fila senza CG; analisi statica, i buchi «ereditati» vanno verificati in gioco).
+- **Ultimo fotogramma dei video (18/12):** dove dopo un video il testo scorreva sul nero, il gioco tiene a schermo l'ultimo fotogramma nitido del video come CG (`<video>_fine.webp`, estratto con ffmpeg prima della dissolvenza). Applicato a 11 video dell'episodio 3: i cinque spezzoni di V-D2, il primo bacio di Daniel del 38, il bacio di Jacob del 38, il lento di Jacob del 31, sguardi e bacio di Daniel del 31, Hugo del 35. Nessuna immagine da generare.
+- **Scena della 6b:** si svolge **in piedi** nel salone, come nel video V-D2, non sul divano; alla fine si ritrovano sul divano (`d38_d9_dopo`). Corretti brief, CG e prompt.
 - **Lotto 1 (18/12):** scena intima della 6b di Daniel, cinque CG `d38_d11`–`d38_d15`, segnaposto già nel codice; prompt in [cg-buchi-lotto-01-d38-6b.md](prompt-immagini/cg-buchi-lotto-01-d38-6b.md).
 
 ### Scene intime · Chi le scrive, e la 6b di Daniel (Jody, 18/12/2026)

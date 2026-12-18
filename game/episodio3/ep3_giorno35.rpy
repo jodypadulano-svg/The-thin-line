@@ -277,6 +277,7 @@ label ep3_d35_pollice:
                             pass
                     $ via_cg()
                     $ filmato("images/video/ep3/d35_hugo_d.webm")
+                    $ cg("Last frame of the video d35_hugo_d", "images/cg/ep3/d35_hugo_d_fine.webp")
                     n "Her hair is a mess. Her cheeks are burning. She's smiling anyway, and he knows exactly what that smile means."
                 "Pull away.":
                     n "She turns her head. His thumb leaves her lips, and Hugo only nods, as if she'd answered a question he'd asked a long time ago."

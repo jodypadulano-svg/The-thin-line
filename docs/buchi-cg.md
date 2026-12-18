@@ -3,7 +3,7 @@
 Generato da `tools/continuity/buchi_cg.py --min 3`. Analisi statica e approssimata (vedi il docstring).
 «ereditata» = la label parte senza comando di CG: se il chiamante ha una CG attiva, il buco non c'è.
 
-**177 buchi, 1592 battute.**
+**171 buchi, 1514 battute.**
 
 | File | Label | Righe | Battute | Nota |
 |---|---|---|---|---|
@@ -94,29 +94,28 @@ Generato da `tools/continuity/buchi_cg.py --min 3`. Analisi statica e approssima
 | game/episodio3/ep3_giorno33.rpy | ep3_d33_notte | 408–413 | 5 |  |
 | game/episodio3/ep3_giorno34.rpy | ep3_d34_howard_abito | 185–200 | 9 | ereditata |
 | game/episodio3/ep3_giorno35.rpy | ep3_d35_hugo | 186–197 | 7 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_pollice | 280–284 | 3 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_abito | 321–336 | 13 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_arrivo | 349–351 | 3 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_arrivo | 354–363 | 8 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_arrivo | 366–402 | 26 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_greene | 412–417 | 6 | ereditata |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_greene | 420–427 | 8 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_lily | 444–459 | 16 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_giardino | 515–553 | 20 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_giardino_tensione | 563–569 | 4 | ereditata |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_giardino_dovere | 571–574 | 4 | ereditata |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_bacio | 606–637 | 18 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_alleanza | 639–660 | 11 | ereditata |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_brindisi | 667–690 | 17 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_sfotto1 | 699–712 | 8 | ereditata |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_buffet | 722–733 | 10 | ereditata |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_ballo | 751–800 | 23 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_sfotto2 | 809–825 | 9 | ereditata |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_capannello | 838–862 | 17 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_magnus | 876–878 | 3 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_magnus | 892–903 | 7 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_rientro | 917–931 | 12 |  |
-| game/episodio3/ep3_giorno35.rpy | ep3_d35_letto | 943–961 | 11 |  |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_abito | 322–337 | 13 |  |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_arrivo | 350–352 | 3 |  |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_arrivo | 355–364 | 8 |  |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_arrivo | 367–403 | 26 |  |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_greene | 413–418 | 6 | ereditata |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_greene | 421–428 | 8 |  |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_lily | 445–460 | 16 |  |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_giardino | 516–554 | 20 |  |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_giardino_tensione | 564–570 | 4 | ereditata |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_giardino_dovere | 572–575 | 4 | ereditata |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_bacio | 607–638 | 18 |  |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_alleanza | 640–661 | 11 | ereditata |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_brindisi | 668–691 | 17 |  |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_sfotto1 | 700–713 | 8 | ereditata |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_buffet | 723–734 | 10 | ereditata |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_ballo | 752–801 | 23 |  |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_sfotto2 | 810–826 | 9 | ereditata |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_capannello | 839–863 | 17 |  |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_magnus | 877–879 | 3 |  |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_magnus | 893–904 | 7 |  |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_rientro | 918–932 | 12 |  |
+| game/episodio3/ep3_giorno35.rpy | ep3_d35_letto | 944–962 | 11 |  |
 | game/episodio3/ep3_giorno36.rpy | ep3_d36_terrazzino | 108–118 | 3 |  |
 | game/nsfw/d36_spinning.rpy | nsfw_d36_spinning | 7–28 | 20 | ereditata |
 | game/episodio3/ep3_giorno37.rpy | ep3_d37_didascalie | 77–81 | 4 |  |
@@ -132,7 +131,6 @@ Generato da `tools/continuity/buchi_cg.py --min 3`. Analisi statica e approssima
 | game/episodio3/ep3_giorno38.rpy | ep3_d38_piastrelle | 949–958 | 4 | ereditata |
 | game/episodio3/ep3_giorno38.rpy | ep3_d38_darius_alibi | 961–982 | 9 | ereditata |
 | game/episodio3/ep3_giorno38.rpy | ep3_d38_jacob_quaderno | 986–1001 | 5 | ereditata |
-| game/nsfw/d38_daniel_tocco.rpy | nsfw_d38_daniel_tocco | 7–37 | 29 | ereditata |
 | game/core/telefono.rpy | serata_sostituibile | 1006–1345 | 9 | ereditata |
 | game/episodio1/ep1_prologo_apertura.rpy | prologo_apertura | 40–66 | 10 |  |
 | game/episodio1/ep1_prologo_apertura.rpy | prologo_apertura | 80–121 | 13 |  |
@@ -160,27 +158,23 @@ Generato da `tools/continuity/buchi_cg.py --min 3`. Analisi statica e approssima
 | game/percorsi/inchiesta_caselle.rpy | inchiesta_prestito | 767–778 | 11 |  |
 | game/percorsi/inchiesta_caselle.rpy | inchiesta_serratura | 850–860 | 10 |  |
 | game/percorsi/jacob_incontri.rpy | jacob_incontro_1_rivalutato | 124–127 | 4 | ereditata |
-| game/percorsi/jacob_incontri.rpy | jacob_incontro_2 | 245–251 | 6 |  |
-| game/percorsi/jacob_incontri.rpy | jacob_incontro_3 | 288–291 | 4 |  |
-| game/percorsi/jacob_incontri.rpy | jacob_incontro_4 | 424–437 | 10 |  |
-| game/percorsi/jacob_incontri.rpy | jacob_incontro_4 | 451–453 | 3 |  |
-| game/percorsi/jacob_incontri.rpy | jacob_incontro_4 | 457–473 | 8 |  |
-| game/percorsi/jacob_incontri.rpy | jacob_incontro_4 | 476–495 | 18 |  |
+| game/percorsi/jacob_incontri.rpy | jacob_incontro_3 | 289–292 | 4 |  |
+| game/percorsi/jacob_incontri.rpy | jacob_incontro_4 | 425–438 | 10 |  |
+| game/percorsi/jacob_incontri.rpy | jacob_incontro_4 | 452–454 | 3 |  |
+| game/percorsi/jacob_incontri.rpy | jacob_incontro_4 | 458–474 | 8 |  |
 | game/percorsi/palestra_sessioni.rpy | palestra_invito_coppia | 56–72 | 3 | ereditata |
 | game/percorsi/terzi_appuntamenti.rpy | appuntamento3_daniel | 23–29 | 6 |  |
 | game/percorsi/terzi_appuntamenti.rpy | appuntamento3_daniel | 89–94 | 6 |  |
 | game/percorsi/terzi_appuntamenti.rpy | appuntamento3_daniel | 159–174 | 10 |  |
 | game/percorsi/terzi_appuntamenti.rpy | appuntamento3_daniel | 177–193 | 5 |  |
-| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_daniel_villa | 246–254 | 6 |  |
-| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_daniel_tocco | 279–308 | 22 | ereditata |
-| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_daniel_tocco | 317–363 | 16 |  |
-| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_daniel_tocco_sbagliato | 380–389 | 5 | ereditata |
-| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_daniel_specchio | 407–410 | 3 |  |
-| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_amico | 427–435 | 8 |  |
-| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_amica | 674–720 | 28 |  |
-| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_amica_racconto | 775–826 | 25 | ereditata |
-| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_simon | 1102–1126 | 12 |  |
-| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_simon | 1128–1132 | 3 |  |
-| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_simon_joanie | 1152–1186 | 23 | ereditata |
+| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_daniel_tocco | 280–309 | 22 | ereditata |
+| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_daniel_tocco_sbagliato | 386–395 | 5 | ereditata |
+| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_daniel_specchio | 413–416 | 3 |  |
+| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_amico | 433–441 | 8 |  |
+| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_amica | 680–726 | 28 |  |
+| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_amica_racconto | 781–832 | 25 | ereditata |
+| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_simon | 1108–1132 | 12 |  |
+| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_simon | 1134–1138 | 3 |  |
+| game/percorsi/terzi_appuntamenti.rpy | appuntamento3_simon_joanie | 1158–1192 | 23 | ereditata |
 | game/script.rpy | nota_autrice | 111–143 | 4 | ereditata |
 | game/script.rpy | istruzioni | 145–151 | 5 | ereditata |
