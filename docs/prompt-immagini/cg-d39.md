@@ -45,4 +45,5 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 ## Esiti
 
-*(Nessuna CG ancora consegnata.)*
+### 1/20 · `d39_m0_biglietto.webp` ✅ (18/12)
+Salvata in `game/images/cg/ep3/d39_m0_biglietto.webp` (1672×941). Controllo: cucina identica alla base (frigo con magneti, mensole, finestra a destra); nessun altro nella stanza; biglietto a tenda contro la moka, con pseudo-scrittura illeggibile (anche il post-it sul frigo è illeggibile); Sara con maglione crema, jeans grigio-marrone e borsa marrone a tracolla, capelli ramati ondulati, lentiggini, sorriso lieve a occhi bassi sul biglietto; una sola persona; nessuna scritta, logo o interfaccia. Seno come nei riferimenti, vestito, senza nuove descrizioni (A4). Nota minore, accettata: sul piano c'è la moka della cucina base, non un bollitore come nel testo del codice (il biglietto è «against the kettle»); non contraddice nulla di visibile.
