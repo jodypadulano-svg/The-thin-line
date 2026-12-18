@@ -153,6 +153,17 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 **Da controllare quando arriva:** stanza come il riferimento; Sara al tavolo col portatile, maglia verde e pantaloni grigi (non top senape), matita dietro l'orecchio; Josh sul divano, magro, felpa larga, occhiali visibili di profilo o dietro (F3: niente spalle larghe né braccia muscolose); luce della tv sul lato; tv senza immagine leggibile; due persone; nessun testo.
 
+### 10/20 · `d39_r2_presentazione.webp` · lo schermo con la pagina degli eventi (senza Paul)
+Scena (codice): Sara cerca una parola e finisce sulla pagina eventi di una libreria: una lettura di Rebecca Grandeur, mercoledì, da Halden's; «the text too small to read». Primo piano del portatile. **Rebecca Grandeur non ha ancora aspetto né biografia** (decisioni, 18/12: «Biografia e opere ancora da definire»): la pagina mostra la **copertina astratta di un libro**, non il suo volto, e nessun nome leggibile. Niente testo leggibile: ogni scritta è una riga di segni grigi minuscoli.
+
+**Allega:** `game/images/cg/ep3/d39_r1_romanzo.webp` (solo il portatile, la lampada, la tazza e la manica verde di Sara; ignora le persone). Niente riferimenti di Sara: il viso non è inquadrato.
+
+```
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied reference. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. Full-bleed image, no torn paper edges. No readable text, watermarks, logos or UI labels: every piece of writing on the screen is only rows of tiny blurred grey marks. Close-up of an open laptop on the wooden table of the reference, seen slightly from the side, evening lamplight, the dark blue window blurred behind it. The screen shows the events page of a large city bookshop: a wide soft banner at the top painted with rows of bookshelves, below it one highlighted event card with a small abstract watercolor book cover on the left (a sweep of teal and ochre, no title, no face) and to the right of it a small square calendar block and three short lines of tiny illegible grey marks, and a plain rounded button shape; the rest of the page is a calm grid of smaller cards. Only a woman's hand with natural short nails on the trackpad and her forearm in an olive-green sleeve are visible, her face out of frame; her mug and a pencil beside the laptop. Quiet, curious, a little excited mood. Exactly one hand and no faces.
+```
+
+**Da controllare quando arriva:** schermo con pagina di libreria (banner di scaffali, scheda in evidenza con copertina astratta, blocco calendario, bottone); nessuna parola leggibile (solo segni); nessun volto (né l'autrice né Sara); mano e manica verde; portatile, tazza, matita, lampada come nel riferimento.
+
 ## Esiti
 
 ### 1/20 · `d39_m0_biglietto.webp` ✅ (18/12)
@@ -178,3 +189,6 @@ Salvata in `game/images/cg/ep3/d39_r0_posta.webp` (1672×941). Controllo: redazi
 
 ### 8/20 · `d39_d3_chat.webp` ✅ (18/12)
 Salvata in `game/images/cg/ep3/d39_d3_chat.webp` (1672×941). Testo controllato lettera per lettera: intestazione «Daniel»; bolla grigia «Eleanor wants your number. I said she'd have to ask you. DR»; riga non inviata «I can still feel your hands.» con cursore; nessun altro testo né orario. Il pollice sta appena sopra il tasto di cancellazione; manica senape del top; solo mano e manica, nessun viso, nessuna persona; sfondo sfocato di redazione con panino a metà, tazza, giornali, portamatite. Note minori, accettate: la mano è un po' larga e il telefono con l'interfaccia è più nitido e «digitale» del resto dell'acquerello, inevitabile per un testo leggibile. Firma «DR» confermata da Jody.
+
+### 9/20 · `d39_r1_romanzo.webp` ✅ (18/12)
+Salvata in `game/images/cg/ep3/d39_r1_romanzo.webp` (1672×941). Controllo: stanza come il riferimento (cucina in fondo, tavolo, lampada ad arco, finestra blu di notte con piante, libreria, divano azzurro con coperta); Sara al tavolo, di profilo, maglia verde oliva a maniche lunghe e pantaloni grigi morbidi, portatile, tazza, matita tra i capelli, sorriso lieve; Josh sul divano in primo piano, di schiena e di profilo, felpa blu scura col cappuccio, occhiali neri rettangolari, capelli mossi spettinati, lentiggini, mangia una patatina (F3 ok: non si vedono spalle larghe né braccia muscolose); luce blu della tv sul bordo destro, senza immagine; due persone; nessun testo leggibile (i dorsi dei libri sono segni). Note minori, accettate: Josh è seduto e non sdraiato, e mangia una patatina invece di avere la ciotola sulle ginocchia.
