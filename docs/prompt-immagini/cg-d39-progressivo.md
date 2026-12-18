@@ -25,11 +25,11 @@ Scheda: [giorno39-scheda-2026-12-18.md](../narrative/giorno39-scheda-2026-12-18.
 | 16/20 | ✅ | `d39_p6_soli.webp` | Sara e Paul soli, Josh lontano al bancone | con Paul |
 | 17/20 | ✅ | `d39_p5_pianista.webp` | Paul al pianoforte col pianista | con Paul |
 | 18/20 | ⬜ | `d39_v_paul_ballo_fine.webp` | Ultimo fotogramma del video V-P1 (da fare dopo il video) | con Paul, se balla |
-| 19/20 | ⬜ | `d39_p7_strada.webp` | La strada bagnata, Paul si volta | con Paul |
+| 19/20 | ✅ | `d39_p7_strada.webp` | La strada bagnata, Paul si volta | con Paul |
 | 20/20 | ⬜ | `d39_p8_letto.webp` | A letto, Sara sveglia | tutti (notte) |
 
 **Fuori elenco:** `d39_t1_telefono` (volto di Sara al telefono, «unica CG della matrice» della scheda) non è chiamata nel codice del 39 e non è in questo progressivo. Il video V-P1 (ballo) si progetta a parte, dopo le CG del wine bar.
 
-**Stato:** 17 su 20 fatte (1-17/20 ✅; la 17 accettata da Jody con un difetto noto: il pianista guarda Paul e non il tavolo, teste a contatto; la 18 si fa dopo il video V-P1; la 11 accettata da Jody con la gonna sopra il ginocchio; la 3 rifatta il 18/12 con la riga corretta); scheda di Paul ✅ (scheda scritta, decisioni e didascalie allineate alla figura di Jody il 18/12).
+**Stato:** 18 su 20 fatte (1-17/20 e 19/20 ✅; resta la 20 e la 18, che si fa dopo il video V-P1; la 17 accettata da Jody con un difetto noto: il pianista guarda Paul e non il tavolo, teste a contatto; la 18 si fa dopo il video V-P1; la 11 accettata da Jody con la gonna sopra il ginocchio; la 3 rifatta il 18/12 con la riga corretta); scheda di Paul ✅ (scheda scritta, decisioni e didascalie allineate alla figura di Jody il 18/12).
 
 **Fuori elenco, file mancante:** il codice chiama `ep3/d39_j8_cucina.webp` (cucina di Joanie, risveglio del 39, ramo `ep3_d38_notte_joanie`), che non esiste e non è nella lista.
