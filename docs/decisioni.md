@@ -6,13 +6,19 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ### Giorno 39 · Q&A sulla scheda (Jody, 18/12/2026)
 
-**Stato: quattro scelte di Jody, da applicare; il resto della [bozza di scheda](narrative/giorno39-scheda-2026-12-18.md) attende approvazione.** Nessun codice, CG o test.
+**Stato: Q&A completato il 18/12, da applicare. Restano da approvare le battute della [bozza di scheda](narrative/giorno39-scheda-2026-12-18.md) e le voci [PROPOSTA] rimaste.** Nessun codice, CG o test.
 
 - **Luogo della sera:** wine bar con musica dal vivo (trio), dove Josh inscena l'incontro «casuale» con Paul.
-- **Paul:** 33 anni, ex atleta e imprenditore. Sport, cognome, altezza e aspetto sono proposte della scheda, non ancora approvate.
+- **Paul Kerrigan:** 33 anni, 183 cm. Ex tennista professionista: sei anni nel circuito, mai fra i primi; ha smesso a 27 anni per un infortunio alla spalla. Oggi possiede una piccola catena di circoli di tennis e padel in città. Capelli scuri corti, barba curata, abbronzato da campo, spalle larghe, camicia bianca con le maniche arrotolate, giacca blu, orologio d'acciaio sottile. Nessuna data di nascita, per non toccare lo zodiaco dei dodici.
 - **Video obbligatorio della serata:** il ballo sulla canzone preferita di Sara; su un segnale di Paul, Josh dice che non balla e Paul le porge la mano. Il ballo resta una scelta del giocatore.
 - **Canzone del ballo:** «Disturbing Perfection» di Patty Ivory (traccia nove di *Life in Watercolor*), la canzone preferita di Sara. Paul la conosce da Josh, come Daniel il 22; Sara non lo sa. Chi ha vissuto la canzone in auto con Daniel il 31 (`ep3_d31_canzone_alza` / `ep3_d31_canzone_ascolta`) pensa che sia la seconda volta in un mese.
-- **Autrice della presentazione del 45:** **Rebecca Grandeur**. Luogo, biografia e opere ancora da definire.
+- **Forma dell'uscita:** è un'uscita di coppia Sara–Josh in cui Paul compare «per caso» (concilia le decisioni del 14 e del 15/12). Sara e Paul restano soli solo quando Josh si allontana, due volte, sul segnale dell'orologio.
+- **Le tre incongruenze sull'amicizia:** (1) «Tennis» / «Five-a-side» detti insieme; (2) Sara conosce Josh dall'infanzia e non ha mai sentito il nome di Paul; (3) Paul non sa del D&D del mercoledì. Per ognuna Sara può farla notare (`ep3_d39_paul_dubbi` +1, nessun punto) o lasciar correre. Al 41 il contatore cambia solo i pensieri di Sara mentre legge la chat di Darius, senza effetti sulla scelta.
+- **Lavoro:** per la stagista i moduli di Barbara come al 38 (convocazione, gattina, fine turno). **Niente terrazzino**, come il 37: nessuna pausa, nessuno step del fumo, contatore e `bimbo` invariati.
+- **Howard nel pomeriggio:** a chi ha dormito da lui il 38 non chiede faccende (la notte vale come visita della settimana); dice solo, sul pianerottolo, «Not today. Today you rest. Go on.». Per tutti gli altri faccende secondo il modulo, con la rotazione che riparte dalla n. 12.
+- **Inchiesta:** nessuna nuova pista risolutiva il 39 (Dawn e il cerchio nero tornano nei giorni 43–56; il segretario c'è solo il lunedì 43); resta la regola della prima risolutiva mancante. Nel lotto entrano: il bacino con due secondarie sempre disponibili; la riserva delle 144 telefonate, dopo circa dieci sessioni senza progressi e con una sola CG; la verifica dal 23 al 42 col simulatore. Prima dell'attivazione, Jody riceve l'elenco delle coppie escluse perché contrarie al canone.
+- **Interest Paul il 39:** visibile da subito. Minimo +17 tutto automatico, massimo +25. Automatici: il volto +3, le presentazioni +2, il cane +2, la carbonara +2, i numeri +2, il saluto +3. Scelte: il vino +2/+1, il romanzo +4/+1, il ballo +5/+1. **Ballare con Paul vale anche Corruption +1** (è una scelta, non attrazione automatica); il resto della giornata non dà né Corruption, né Suspicion, né punti a Josh.
+- **Autrice della presentazione del 45:** **Rebecca Grandeur**, alla **libreria Halden's**: la grande libreria del centro, sala eventi al primo piano, sedie pieghevoli, fila per le firme. È diversa dalle librerie del 34 e del 38. Biografia e opere ancora da definire.
 - **Codice Josh–Paul:** orologio girato sul polso = «lasciaci soli» (almeno due volte); due colpetti sul bordo del bicchiere = «sminuisciti» (più volte). Mai spiegato in gioco.
 
 ### Inchiesta · Cronologia, infiltrazione e deduzione finale (Jody, 18/12/2026)

@@ -1,6 +1,6 @@
 # Giorno 39 · giovedì · «Track Nine» **[PROPOSTA di titolo]** · scheda (18/12/2026)
 
-**Stato: BOZZA da approvare.** Struttura dalla decisione «Giorno 39 · Giovedì, esordio di Paul» (14/12), dal TODO del bacino delle piste (17/12, [matrice delle 144 telefonate](../inchiesta-matrice-telefonate.md)), da [giorni 39–42](day-40-42-paul-darius-weekend.md) (15/12), da «Giorno 42» e «Montaggio del 42» (14 e 16/12) e dal **Q&A di Jody del 18/12** (voce «Giorno 39 · Q&A sulla scheda» in [decisioni.md](../decisioni.md)). Le voci **[PROPOSTA]** e **[DA DECIDERE]** sono mie e aspettano un sì esplicito. **Nessun codice, nessuna CG, nessun commit** senza un nuovo via di Jody.
+**Stato: BOZZA. Q&A di Jody del 18/12 completato (nove domande, tutte chiuse). Restano da approvare le battute e le voci [PROPOSTA]:** titolo, abiti, nome del locale, introduzione delle telefonate, posta dei lettori, elenco CG. Struttura dalla decisione «Giorno 39 · Giovedì, esordio di Paul» (14/12), dal TODO del bacino delle piste (17/12, [matrice delle 144 telefonate](../inchiesta-matrice-telefonate.md)), da [giorni 39–42](day-40-42-paul-darius-weekend.md) (15/12), da «Giorno 42» e «Montaggio del 42» (14 e 16/12) e dal **Q&A di Jody del 18/12** (voce «Giorno 39 · Q&A sulla scheda» in [decisioni.md](../decisioni.md)). Le voci **[PROPOSTA]** sono mie e aspettano un sì esplicito. **Nessun codice, nessuna CG, nessun commit** senza un nuovo via di Jody.
 
 **Regola 0:** nessuna deroga al vademecum proposta. Punti sorvegliati:
 - **A2** (Sara ama gli animali: è una delle affinità che Paul recita), **A3** (la scrittura è il cuore della seconda affinità), **A4** (Paul guarda Sara, ma nessuna descrizione nuova del seno; lo sguardo resta di tono).
@@ -9,7 +9,7 @@
 - **Visione §3, §4, §11** (il colpo di fulmine è autentico dal punto di vista di Sara, involontario, e **non** equivale a scegliere un tradimento; i pensieri distinguono emozione e volontà; nessun pensiero di Sara rivela il patto).
 - **Regole di lavoro §7** (nessuna parte intima: il 39 non ha baci né contatti oltre il ballo e il saluto).
 
-**Deroghe a decisioni precedenti:** nessuna. **Una precisazione da confermare:** la decisione del 14/12 dice che Josh «inscena un incontro apparentemente casuale», quella del 15/12 che «Sara e Paul escono insieme di persona». Le leggo insieme: è un'uscita di coppia Sara–Josh in cui Paul compare «per caso»; Sara e Paul passano del tempo da soli solo quando Josh si allontana. **[DA DECIDERE]** se va bene così.
+**Deroghe a decisioni precedenti:** nessuna. **Una precisazione da confermare:** la decisione del 14/12 dice che Josh «inscena un incontro apparentemente casuale», quella del 15/12 che «Sara e Paul escono insieme di persona». Le leggo insieme: è un'uscita di coppia Sara–Josh in cui Paul compare «per caso»; Sara e Paul passano del tempo da soli solo quando Josh si allontana. **Confermato da Jody il 18/12.**
 
 **Abiti [PROPOSTA]:** giorno, maglioncino grigio e pantaloni da lavoro (non gli abiti del 37–38); da Howard la divisa del modulo; sera, **abito blu notte a maniche lunghe, al ginocchio**, nuovo (lo sceglie lei: «somewhere with a band» le basta per tirarlo fuori). Chi si sveglia da Howard o da Joanie passa da casa a cambiarsi: lo dice la scena del risveglio già scritta (lasagna di Josh) o una riga nuova per Joanie (§1).
 
@@ -25,9 +25,9 @@ Sigle: `n` narrazione, `sp` pensiero, `s` Sara, `c` Josh, `p` **Paul** (nuovo `C
 
 ### Paul (Q&A del 18/12 e [PROPOSTE])
 - **33 anni, ex atleta e imprenditore** (Jody, 18/12).
-- **[PROPOSTA]** Ex tennista professionista: sei anni nel circuito, mai fra i primi; un infortunio alla spalla a 27 anni. Oggi possiede una piccola catena di circoli di tennis e padel in città. Ex atleta individuale, non allenatore: non pesta il terreno di Simon (la palestra, il personal training), e il tennis gli dà un mondo di soci, tornei di beneficenza e cene che spiega il benessere e la posizione sociale.
-- **[PROPOSTA]** Cognome **Kerrigan** (nessuna collisione nel repository). Altezza 183 cm (sotto Simon, 184, come prestanza: «appena sotto Simon»). Niente data di nascita, per non toccare lo zodiaco dei dodici.
-- **[PROPOSTA] Aspetto per la scheda attore:** capelli scuri corti, un filo di barba curata, abbronzatura da campo, spalle larghe, camicia bianca con le maniche arrotolate, giacca blu sulla spalliera, un orologio d'acciaio sottile (serve al codice).
+- **Approvato (Jody, 18/12):** ex tennista professionista: sei anni nel circuito, mai fra i primi; un infortunio alla spalla a 27 anni. Oggi possiede una piccola catena di circoli di tennis e padel in città. Ex atleta individuale, non allenatore: non pesta il terreno di Simon (la palestra, il personal training), e il tennis gli dà un mondo di soci, tornei di beneficenza e cene che spiega il benessere e la posizione sociale.
+- **Approvato (18/12):** cognome **Kerrigan** (nessuna collisione nel repository). Altezza 183 cm (sotto Simon, 184, come prestanza: «appena sotto Simon»). Niente data di nascita, per non toccare lo zodiaco dei dodici.
+- **Aspetto per la scheda attore (approvato 18/12):** capelli scuri corti, un filo di barba curata, abbronzatura da campo, spalle larghe, camicia bianca con le maniche arrotolate, giacca blu sulla spalliera, un orologio d'acciaio sottile (serve al codice).
 
 ### Ereditato dal 38 (flag letti)
 | Flag / valore | Da dove | Cosa cambia il 39 |
@@ -44,7 +44,7 @@ Sigle: `n` narrazione, `sp` pensiero, `s` Sara, `c` Josh, `p` **Paul** (nuovo `C
 | Verso | Cosa passa dal 39 |
 |---|---|
 | **40, chat con Paul** | il numero scambiato al wine bar (`ep3_d39_paul_numero`); il soprammobile identico resta per il 40, **non** anticipato qui |
-| **41, Darius** | le incongruenze notate da Sara (`ep3_d39_paul_dubbi`, da 0 a 3): **[DA DECIDERE]** se cambiano qualche battuta del 41 (proposta: solo i pensieri di Sara mentre legge la chat, nessun punto) |
+| **41, Darius** | le incongruenze notate da Sara (`ep3_d39_paul_dubbi`, da 0 a 3): al 41 cambiano **solo i pensieri di Sara** mentre legge la chat di Darius, nessun punto né effetto sulla scelta (Jody, 18/12) |
 | **41, invito al 45** | Paul candidato solo con `ep3_d39_paul_numero`; Interest Paul per la soglia ancora da fissare |
 | **42, terme e montaggio** | Interest Paul e la serata del 39 decidono il ramo Paul secondo la scelta su Darius del 41 |
 | **45, presentazione** | chi non ha Paul ne ha notizia online (§7); chi ha Paul la sente da Josh al wine bar (§6.6) |
@@ -53,7 +53,7 @@ Sigle: `n` narrazione, `sp` pensiero, `s` Sara, `c` Josh, `p` **Paul** (nuovo `C
 
 ## Punteggi della giornata
 
-Nuovo percorso **`paul`** (Interest visibile come gli altri) **[DA DECIDERE se nascosto il 39 e visibile dal 40]**.
+Nuovo percorso **`paul`**, Interest **visibile dal 39** come gli altri (Jody, 18/12). Riparto approvato il 18/12, con ballo +5 e romanzo +4 per arrivare al massimo di 25.
 
 | Momento | Scelta | Effetto |
 |---|---|---|
@@ -64,14 +64,14 @@ Nuovo percorso **`paul`** (Interest visibile come gli altri) **[DA DECIDERE se n
 | Il cane del rifugio (A2) | automatico | Paul +2 |
 | «Get us a bottle of the red.» | ridere / alzare un sopracciglio | Paul +2 / Paul +1 |
 | Incongruenza 1, 2, 3 | farla notare / lasciar correre | `ep3_d39_paul_dubbi` +1 / niente; **nessun punto** |
-| Da soli 1, la scrittura (A3) | raccontargli del romanzo / restare sul vago | Paul +3 / Paul +1 |
+| Da soli 1, la scrittura (A3) | raccontargli del romanzo / restare sul vago | Paul +4 / Paul +1 |
 | Carbonara | automatico | Paul +2 |
-| La canzone, ballo (video V-P1) | ballare / restare al tavolo | Paul +4 / Paul +1 |
+| La canzone, ballo (video V-P1) | ballare / restare al tavolo | Paul +5 e Corruption +1 / Paul +1 |
 | Da soli 2, la presentazione e i numeri | automatico | Paul +2, `ep3_d39_paul_numero` |
 | Saluto in strada | automatico | Paul +3 |
 | **Totale** | | **minimo 17 (tutto automatico), massimo 25** |
 
-Nessuna Corruption, nessuna Suspicion, nessun punto a Josh in tutta la giornata (decisione 14/12: nessun incremento automatico di Corruption per la sola attrazione). **[DA DECIDERE]** se la scelta di ballare con Paul davanti a Josh vale Corruption +1: io proporrei di no.
+Nessuna Suspicion e nessun punto a Josh in tutta la giornata. **Unica Corruption: +1 se Sara sceglie di ballare con Paul** (Jody, 18/12). È una scelta, non l'attrazione automatica esclusa dalla decisione del 14/12.
 
 ---
 
@@ -102,7 +102,7 @@ Sessione breve alle 12:30 (orario coperto da `telefono_minuti_sessione`).
 ## 2. Redazione · 9:00
 
 ### Con l'inchiesta: la sessione (una sola azione)
-- **Risolutiva:** resta la regola in vigore (la prima mancante). **[DA DECIDERE]** Il 39 **non** aggiungerei una nuova risolutiva: la cronologia del 18/12 rimanda ai giorni 43–56 il consolidamento di Dawn e del cerchio nero, e il segretario ricomincia solo il lunedì 43. Chi ha fatto tutto trova solo secondarie.
+- **Risolutiva:** resta la regola in vigore (la prima mancante). **Approvato (Jody, 18/12):** il 39 **non** ha una nuova risolutiva: la cronologia del 18/12 rimanda ai giorni 43–56 il consolidamento di Dawn e del cerchio nero, e il segretario ricomincia solo il lunedì 43. Chi ha fatto tutto trova solo secondarie.
 - **Bacino delle secondarie (TODO del 17/12, da implementare in questo lotto):**
   1. sempre **due** secondarie non consumate offerte insieme alla risolutiva, a qualunque casella, anche per chi non ha mai scelto l'archivio;
   2. quando le secondarie narrative non bastano, **riserva delle 144 telefonate** (12 destinatari × 12 domande), selezione procedurale senza ripetizione, ID stabile consumato una volta, dopo circa **dieci** sessioni consecutive senza progressi;
@@ -122,11 +122,11 @@ Sessione breve alle 12:30 (orario coperto da `telefono_minuti_sessione`).
 - n "She puts it at the top. Barbara, reading the proofs, doesn't move it."
 
 ## 3. Lavoro · prima di pranzo
-**[DA DECIDERE]** Moduli come al 38: **stagista** `barbara_convocazione`, `barbara_gattina`, `barbara_fine_turno`; **terrazzino**: proposta **niente** il 39 (come il 37), per lasciare il peso della giornata alla sera; nessuno step del fumo, contatore invariato.
+**Approvato (Jody, 18/12):** per la **stagista** i moduli come al 38 (`barbara_convocazione`, `barbara_gattina`, `barbara_fine_turno`). **Niente terrazzino** il 39, come il 37: nessuna pausa, nessuno step del fumo, contatore e `bimbo` invariati.
 
 ## 4. Pomeriggio · Howard, 17:30
 Faccende secondo `howard_faccende_dopo_lavoro`, rotazione dalla n. 12, requisiti e tenute del modulo; distinte da visite e serate (decisione 14/12).
-- **[DA DECIDERE]** Chi ha dormito da Howard il 38: io proporrei che il 39 Howard **non** chieda faccende (la notte vale come visita della settimana, come la regola del 10/12 fa con le visite del 37), con una sola riga sul pianerottolo:
+- **Approvato (Jody, 18/12):** a chi ha dormito da lui il 38 Howard **non** chiede faccende il 39 (la notte vale come visita della settimana), con una sola riga sul pianerottolo:
   - ho "Not today. Today you rest. Go on."
   - n "He shuts the door before she can argue. Through it, she can hear him whistling."
 - Con `paul_abilitato` la faccenda resta possibile: Sara rientra alle 19:00 circa, l'uscita è alle 20:30.
@@ -226,7 +226,7 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 - p "That's not what he said. He said you've got a novel in a drawer and you don't let anyone read it."
 - sp "He tells people that? He's never said it to me like it mattered."
 - menu, sp "He's looking at me as if it's the most interesting thing anyone's told him this year."
-  - **Tell him about the novel.** Paul +3
+  - **Tell him about the novel.** Paul +4
     - s "It's not in a drawer. It's in about four drawers. It's about a woman who— it's hard to say what it's about without it sounding stupid."
     - p "Try. I'll tell you if it sounds stupid."
     - n "She tries. He doesn't tell her it sounds stupid. He asks what the woman does next, and Sara realises she's never been asked that by anybody who wasn't being polite."
@@ -254,7 +254,7 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 - c "Don't look at me. It sounds like a dentist's waiting room. I can't dance anyway. I dance like a folding chair."
 - p "Then somebody should." *(si alza, le porge la mano)*
 - menu, sp "[nome_compagno] is smiling. He's actually waving me on."
-  - **Dance with Paul.** Paul +4 → **video V-P1**
+  - **Dance with Paul.** Paul +5, Corruption +1 → **video V-P1**
     - *(VIDEO V-P1: il ballo lento fra i tavolini; Sara prima rigida, poi ride per un passo sbagliato e si lascia guidare; mezzo giro sotto il braccio di Paul; in fondo all'inquadratura Josh al tavolo, il mento sulla mano, che guarda; Paul alza gli occhi verso Josh per un istante sopra la spalla di Sara)*
     - n "He doesn't hold her too close. That's almost worse. He holds her exactly as close as the song does."
     - sp "I'm dancing with a stranger to my song, and my boyfriend is sitting over there looking pleased about it."
@@ -270,7 +270,7 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 - p "Devastated. Always."
 - *(CG: Sara e Paul soli al tavolino, le candele, Josh lontano al bancone di spalle)*
 - **Aggancio del 45** (Josh torna, decisione 14/12): Josh lo dice a entrambi.
-  - c "Oh, Sara, did you see? Rebecca Grandeur is doing a reading on Wednesday. At the [LUOGO]."
+  - c "Oh, Sara, did you see? Rebecca Grandeur is doing a reading on Wednesday. At Halden's."
   - s "What? This Wednesday? How did I miss that?"
   - c "You've had a lot on. I can't, I've got D&D."
   - p "Dungeons and what?"
@@ -350,10 +350,10 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 Più la scheda attore di **Paul** (regole §5).
 
 ## Domande aperte per Jody
-1. **Autrice del 45: Rebecca Grandeur** (Jody, 18/12). Resta da decidere il **[LUOGO]**.
+1. **Autrice del 45: Rebecca Grandeur** (Jody, 18/12). Luogo: **libreria Halden's**, la grande libreria del centro, sala eventi al primo piano (Jody, 18/12).
 2. ~~Incastro della canzone~~ **Approvato (18/12):** «Disturbing Perfection», con l'eco di Daniel per chi l'ha vissuta.
-3. **Paul**: tennista, cognome Kerrigan, 183 cm, aspetto: ok?
-4. **Interest Paul** visibile da subito o nascosto fino al 40? E il riparto 17–25 della tabella.
-5. **Terrazzino e Barbara** il 39 (§3), **Howard dopo la notte** (§4), **risolutiva del 39** (§2).
-6. Uscita di coppia con Paul «per caso» (precisazione in testa).
-7. **Incongruenze**: le tre proposte (tennis/calcetto, mai sentito nominare, D&D) e se `ep3_d39_paul_dubbi` serve al 41.
+3. ~~Paul~~ **Approvato (18/12):** tennista, Kerrigan, 183 cm, aspetto come in §0.
+4. ~~Interest Paul~~ **Approvato (18/12):** visibile dal 39; minimo 17, massimo 25 (ballo +5, romanzo +4).
+5. ~~Terrazzino e Barbara~~ **Approvato (18/12)** (§3). Approvato anche **Howard dopo la notte** (§4). Approvata anche l'**inchiesta** (§2): nessuna nuova risolutiva, bacino e telefonate nel lotto.
+6. ~~Uscita di coppia~~ **Confermata (18/12):** Paul «per caso», due momenti da soli.
+7. ~~Incongruenze~~ **Approvate (18/12):** le tre della scheda; `ep3_d39_paul_dubbi` al 41 solo nei pensieri.
