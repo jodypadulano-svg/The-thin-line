@@ -13,7 +13,7 @@ Le CG da fare dei lotti 1 e 2, in ordine cronologico di gioco, con un solo numer
 | 7 | ✅ | `d38_d0_angolo.webp` | 38 · Daniel all'angolo della strada | lotto 2 n. 7 |
 | 8 | ✅ | `d38_d2b_pesce.webp` | 38 · il pesce di Victor | lotto 2 n. 8 |
 | 9 | ✅ | `d38_d5c_bivio.webp` | 38 · «Come home with me» al semaforo | lotto 2 n. 9 |
-| 10 | 🟡 | `d38_d11_mani.webp` | 38 · 6b, NSFW: le mani | lotto 1 n. 1 |
+| 10 | ✅ | `d38_d11_mani.webp` | 38 · 6b, NSFW: le mani | lotto 1 n. 1 |
 | 11 | | `d38_d12_pollici.webp` | 38 · 6b, NSFW: i pollici | lotto 1 n. 2 |
 | 12 | | `d38_d13_presa.webp` | 38 · 6b, NSFW: la presa | lotto 1 n. 3 |
 | 13 | | `d38_d14_daniel.webp` | 38 · 6b, NSFW: il viso di Daniel | lotto 1 n. 4 |

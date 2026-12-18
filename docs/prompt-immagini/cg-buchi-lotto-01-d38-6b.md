@@ -42,3 +42,4 @@ Dopo la 5 il codice riprende con `d38_d9_dopo.webp` (già fatta).
 ## Esiti
 
 - **1 `d38_d11_mani`** (18/12): **provvisoria**. Salone, luce, vestiti e top foderato coerenti con V-D2; mano di Daniel sopra il pizzo. Ma Sara non sorride (§7 lo chiede anche nelle immagini), Daniel usa una mano sola, bordi a carta strappata in basso e a destra, 1344×768.
+- **1 `d38_d11_mani`, seconda versione** (18/12): accettata, sostituisce la provvisoria. Daniel accanto e un po' dietro di lei come nel terzo spezzone di V-D2, entrambe le mani sopra il pizzo, Sara sorride e lo guarda; salone identico al video. Fa da riferimento di posa per le CG 2–5.
