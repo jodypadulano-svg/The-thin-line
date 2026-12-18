@@ -43,6 +43,17 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 **Da controllare quando arriva:** cucina uguale alla base (frigo, mensole, finestra a destra); nessun altro nella stanza; biglietto contro il bollitore e illeggibile; Sara con maglione crema, jeans e borsa (non pigiama, non vestaglia); capelli ondulati ramati, non ricci; sorriso lieve; una sola persona.
 
+### 2/20 · `d39_m1_josh.webp` · colazione, Josh col pane imburrato
+Scena (codice): giovedì 7:30, Josh è alzato prima di lei (succede forse quattro volte da quando vivono insieme) e porge due fette di pane tostato imburrate fino ai bordi; Sara in vestaglia al tavolo, divertita. Vale per tutti i percorsi che dormono a casa (anche chi ha fatto la 6b: i pensieri su Daniel stanno nel testo, l'immagine resta quella di una mattina tenera e normale).
+
+**Allega, in quest'ordine:** 1 luogo e abiti `game/images/cg/ep3/d38_a1_colazione.webp` (stessa cucina, camicia di Josh, vestaglia di Sara: serve solo come luogo e vestiti, la composizione va cambiata); 2 Josh `riferimenti/attori/Josh_ufficiale/Josh_character_sheet_ufficiale.webp`; 3 Sara `riferimenti/attori/Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg`; 4 Sara `riferimenti/attori/sara_acquerello_riferimento_v2_capelli_mossi.webp`.
+
+```
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. Full-bleed image, no torn paper edges. No readable text, watermarks, logos or UI. The kitchen of the first location reference, Thursday morning, soft grey-gold light from the window. Josh, 27, exactly as in the character sheet: slim, gentle face, messy tousled wavy brown hair, black rectangular glasses, light freckles, not athletic, thin arms, narrow shoulders, wearing the pale button-down shirt and dark trousers of the first reference, sleeves rolled, stands at the counter proudly holding out a plate with two slices of toast buttered right to the edges, a little shy and very pleased with himself. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, sits at the kitchen table in her cream fluffy dressing gown from the first reference, both hands round a mug, chin lifted, one eyebrow raised, amused and fond. Warm, domestic, tender morning. Exactly two people.
+```
+
+**Da controllare quando arriva:** cucina uguale alla base; Josh magro, spalle strette, braccia sottili, occhiali neri, capelli spettinati, lentiggini (F3: non muscoloso); il piatto con due fette; Sara in vestaglia crema al tavolo, sorridente; composizione diversa da `d38_a1_colazione`; due persone.
+
 ## Esiti
 
 ### 1/20 · `d39_m0_biglietto.webp` ✅ (18/12)
