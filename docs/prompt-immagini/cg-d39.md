@@ -179,6 +179,12 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 **Da controllare quando arriva:** camera come il riferimento (lampade accese, specchio appoggiato, piumino blu); Sara con abito vino, maniche lunghe, al ginocchio, scollo rotondo alto, orecchino, sorriso allo specchio; Josh magro con occhiali, camicia verde salvia mezza abbottonata, camicia azzurra sul letto; il riflesso mostra solo Sara; due persone; nessun testo.
 
+**Riga per rifarla (da aggiungere in fondo al prompt, prima di «Exactly two people»):**
+
+```
+The dress is knee-length: the hem of the skirt falls exactly at her knees, her thighs fully covered, and the frame shows her at least down to below the knees.
+```
+
 ## Esiti
 
 ### 1/20 · `d39_m0_biglietto.webp` ✅ (18/12)
@@ -210,3 +216,6 @@ Prima versione sostituita: Josh era girato verso il muro, di schiena. Versione d
 
 ### 10/20 · `d39_r2_presentazione.webp` ✅ (18/12)
 Salvata in `game/images/cg/ep3/d39_r2_presentazione.webp` (1672×941). Controllo: primo piano del portatile con una pagina di libreria (banner dipinto di scaffali con lampade e finestra ad arco; scheda in evidenza con copertina astratta verde-petrolio e ocra, blocco calendario con un giorno evidenziato, bottone arrotondato; tre schede più piccole con libri e tazza); tutte le scritte sono righe di segni sfocati, compreso l'URL nel browser (nessuna parola leggibile); nessun volto (né dell'autrice né di Sara); solo una mano sul trackpad e la manica verde oliva; tazza, matita, lampada e finestra blu sfocata come nella stanza di casa. Nota minore: il browser mostra i tre pallini colorati e i pulsanti di navigazione, dettagli generici di interfaccia senza testo.
+
+### 11/20 · `d39_p0_preparazione.webp` 🟡 provvisoria (18/12)
+Salvata in `game/images/cg/ep3/d39_p0_preparazione.webp` (1672×941), da rifare se Jody vuole. Bene: camera come il riferimento (lampade accese, finestra scura con stelle, piumino blu, specchio appoggiato); Sara con abito vino a maniche lunghe, scollo rotondo alto, vita segnata, orecchini d'oro, sorriso allo specchio, il riflesso mostra solo lei; Josh magro con occhiali e capelli mossi, camicia verde salvia mezza abbottonata, sorriso timido a occhi bassi sui bottoni, orologio al polso, pantaloni scuri; camicia chiara buttata sul letto (grigio-lilla invece di azzurra, accettabile); due persone; nessun testo. **Difetto:** la gonna finisce sopra il ginocchio, a metà coscia circa (e l'inquadratura taglia le gambe a metà coscia), mentre l'abito approvato è «al ginocchio» (Jody, 18/12). Riga per rifarla sopra. Nelle CG del wine bar l'abito va scritto «knee-length» anche se questa immagine fosse allegata come riferimento. **Camicia verde salvia di Josh per tutta la sera:** confermata di fatto da Jody (generata così).
