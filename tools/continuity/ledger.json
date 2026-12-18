@@ -3426,6 +3426,83 @@
         }
       ],
       "review": "mapped 16/12/2026; codice scritto il 16/12; lint e suite giorno38 passati; CG, video e testi NSFW ancora segnaposto; revisione di coerenza di fine giornata (§11) fatta il 16/12: applicati tutti i 12 punti (libro di Magnus rimandato se Sara cena da Howard, pensieri e retroscena di Daniel condizionati, sedia di Howard, fiori alle 10:10); otto battute nuove approvate da Jody e inserite; corretti anche gli 11 dettagli minori"
+    },
+    {
+      "id": "day-39",
+      "files": [
+        "game/episodio3/ep3_giorno39.rpy",
+        "game/episodio3/ep3_giorno29.rpy",
+        "game/core/personaggi.rpy",
+        "game/core/stato.rpy",
+        "game/core/telefono.rpy",
+        "game/core/debug.rpy",
+        "game/percorsi/howard_faccende.rpy",
+        "game/test/test_giorno39.rpy",
+        "docs/narrative/giorno39-scheda-2026-12-18.md"
+      ],
+      "depends_on": [
+        "day-31",
+        "day-33",
+        "day-38",
+        "inquiry-grid",
+        "howard-housework",
+        "phone-engine"
+      ],
+      "facts": [
+        {
+          "fact": "Risvegli fuori casa al posto della colazione: howard_prima_notte_risveglio (ep3_d38_notte_howard) o joanie_risveglio (ep3_d38_notte_joanie) con il biglietto di Josh sul bollitore («THURSDAY. DON'T MAKE PLANS.» con paul_abilitato, altrimenti «MILK.»). Con paul_abilitato chi si è svegliato fuori riceve l'invito di Josh in chat alle 12:30 (D39_ORA_JOSH).",
+          "condition": "ep3_d38_notte_howard / ep3_d38_notte_joanie",
+          "producer": "day-38",
+          "consumers": [
+            "day-39",
+            "phone-engine"
+          ],
+          "source": "game/episodio3/ep3_giorno39.rpy (ep3_d39_mattina, ep3_d39_messaggio_josh)"
+        },
+        {
+          "fact": "Filo della tappa 6b (Jody, 18/12): colazione con la mano di Josh sulle costole, armadio (top a portafoglio scollato), autobus, la spillatrice in redazione, la chat di Daniel col messaggio scritto e cancellato, una riga da Howard durante la faccenda, il wine bar o il romanzo e il letto. Nessun punto aggiuntivo.",
+          "condition": "ep3_d38_daniel_tocco",
+          "producer": "day-38",
+          "consumers": [
+            "day-39"
+          ],
+          "source": "game/episodio3/ep3_giorno39.rpy; game/percorsi/howard_faccende.rpy (riga del giorno 39)"
+        },
+        {
+          "fact": "Sera con Paul al wine bar «Blue Hour»: nuovo percorso paul (Interest visibile, minimo 17, massimo 25), incontra e tappa 1; incongruenze ep3_d39_paul_dubbi da 0 a 3 senza punti; ballo su «Disturbing Perfection» (video V-P1, ep3_d39_paul_ballo, Corruption +1); numero scambiato (ep3_d39_paul_numero) ma Paul entra in rubrica il 40; pensiero a letto ep3_d39_pensiero (niente/piaciuto/josh). Nessuna Suspicion, nessun punto a Josh, nessun retroscena.",
+          "condition": "paul_abilitato",
+          "producer": "day-39",
+          "consumers": [
+            "day-40",
+            "day-41",
+            "day-42",
+            "day-45",
+            "phone-engine"
+          ],
+          "source": "game/episodio3/ep3_giorno39.rpy (ep3_d39_wine_bar, ep3_d39_canzone, ep3_d39_letto)"
+        },
+        {
+          "fact": "Presentazione di Rebecca Grandeur da Halden's, mercoledì 45: ep3_d39_presentazione = 'paul' (Josh la annuncia al wine bar) oppure 'online' (Sara la trova sul sito della libreria, Josh ha il D&D).",
+          "condition": "sempre",
+          "producer": "day-39",
+          "consumers": [
+            "day-41",
+            "day-45"
+          ],
+          "source": "game/episodio3/ep3_giorno39.rpy"
+        },
+        {
+          "fact": "Howard: dopo la notte da lui niente faccende, solo «Not today. Today you rest. Go on.» sul pianerottolo; altrimenti howard_faccende_dopo_lavoro con la rotazione. Niente terrazzino il 39. Inchiesta: una sessione ordinaria (nessuna nuova risolutiva); bacino delle secondarie e riserva delle 144 telefonate non ancora implementati.",
+          "condition": "ep3_d38_notte_howard; inchiesta_attiva()",
+          "producer": "day-39",
+          "consumers": [
+            "howard-housework",
+            "inquiry-grid"
+          ],
+          "source": "game/episodio3/ep3_giorno39.rpy (ep3_d39_howard)"
+        }
+      ],
+      "review": "mapped 18/12/2026; codice scritto il 18/12 da Claude dalla scheda approvata; suite giorno39 scritta ma NON eseguita (SDK Ren'Py assente); CG e video V-P1 ancora segnaposto; revisione di coerenza di fine giornata (§11) da fare"
     }
   ]
 }

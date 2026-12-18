@@ -26,6 +26,6 @@ Generato da `tools/continuity/buchi_cg.py --min 3`. Analisi statica e approssima
 | game/episodio2/ep2_giorno20.rpy | ep2_d20_cena | 452–454 | 3 |  |
 | game/episodio2/ep2_giorno24.rpy | ep2_d24_joanie_menu | 565–568 | 3 | ereditata |
 | game/episodio2/ep2_giorno24.rpy | ep2_d24_joanie_menu | 610–612 | 3 | ereditata |
-| game/core/telefono.rpy | serata_sostituibile | 1020–1039 | 3 | ereditata |
+| game/core/telefono.rpy | serata_sostituibile | 1021–1040 | 3 | ereditata |
 | game/script.rpy | nota_autrice | 111–143 | 4 | ereditata |
 | game/script.rpy | istruzioni | 145–151 | 5 | ereditata |

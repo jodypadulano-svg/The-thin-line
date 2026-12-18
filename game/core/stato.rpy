@@ -33,7 +33,7 @@ init -10 python:
     COLORI = {
         "josh": "#8fb3e0", "simon": "#7fd1a8", "daniel": "#c9a0ff",
         "howard": "#b5a48a", "editore": "#d4b483", "amica": "#f0c674",
-        "ex": "#e0a07f", "amico": "#9fd0e0", "capa": "#e07fb0",
+        "ex": "#e0a07f", "amico": "#9fd0e0", "capa": "#e07fb0", "paul": "#6fc3c9",
         "corruption": "#ff5c7a", "confidence": "#ffd36b", "suspicion": "#ff9f43",
     }
 
@@ -85,6 +85,8 @@ init -10 python:
                    "She kissed him in the room upstairs. She was the one who stopped."],
         "amica":  ["Her best friend. Loud, loyal, impossible to lie to."],
         "amico":  ["[nome_compagno]'s best friend since school. Almost family."],
+        ## Paul (giorno 39): testo provvisorio della prima tappa, da approvare con Jody.
+        "paul":   ["Still a stranger.", "[nome_compagno]'s old friend from tennis. He knows track nine."],
     }
 
     NOMI_VARIABILI = {
@@ -109,12 +111,14 @@ init -10 python:
     NOMI_PERCORSI = {
         "daniel": "Daniel", "simon": "Simon", "howard": "Howard", "editore": "Magnus",
         "amica": "Joanie", "ex": "Jacob", "amico": "Darius", "capa": "Barbara",
+        "paul": "Paul",
     }
     RUOLI_PERCORSI = {
         "daniel": "Your partner's boss", "simon": "The personal trainer",
         "howard": "The neighbour", "editore": "The publisher",
         "amica": "Your best friend", "ex": "Your ex-boyfriend",
         "amico": "Your partner's best friend", "capa": "The newspaper's owner",
+        "paul": "Your partner's old friend",
     }
 
     def nome_percorso(p):
@@ -336,7 +340,15 @@ default percorsi = {
     "ex":      Percorso("ex", "Jacob", "Your ex-boyfriend"),
     "amico":   Percorso("amico", "Darius", "Your partner's best friend"),
     "capa":    Percorso("capa", "Barbara", "The newspaper's owner"),
+    ## Paul (giorno 39, Jody 14 e 18/12): Interest visibile dal 39. I vecchi salvataggi lo ricevono al caricamento.
+    "paul":    Percorso("paul", "Paul", "Your partner's old friend"),
 }
+
+init python:
+    def _aggiungi_percorso_paul():
+        if "paul" not in store.percorsi:
+            store.percorsi["paul"] = Percorso("paul", "Paul", "Your partner's old friend")
+    config.after_load_callbacks.append(_aggiungi_percorso_paul)
 
 ## Segreti di Sara: chiave -> descrizione.
 default segreti = {}

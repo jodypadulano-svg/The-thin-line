@@ -410,6 +410,7 @@ init -5 python:
     D38_ORA_TAXI = 23 * 60 + 38         # giorno 38, Sara scrive a Jacob dal taxi (risposta +1)
     D38_ORA_NOTTE = 23 * 60 + 42        # giorno 38, la riga della persona dell'appuntamento
     D38_ORA_NOTTE_TARDI = 23 * 60 + 54  # giorno 38, la stessa riga se Sara è rientrata tardi
+    D39_ORA_JOSH = 12 * 60 + 30         # giorno 39, Josh invita Sara (chi si è svegliata fuori casa)
 
     def d24_archivia_esclamativi():
         """I tre messaggi di Joanie mentre Sara si mette le scarpe: nello storico, senza aprire la chat."""

@@ -1,5 +1,7 @@
 # Giorno 39 · giovedì · «Track Nine» · scheda (18/12/2026)
 
+**Codice scritto il 18/12** (`game/episodio3/ep3_giorno39.rpy`, 202 battute; test scritto, non eseguito). CG nuove oltre l'elenco minimo, per non lasciare testo sul nero: `d39_m0_biglietto` (biglietto di Josh), `d39_d2b_spillatrice`, `d39_r0_posta`, `d39_p0_preparazione`, `d39_v_paul_ballo_fine` (ultimo fotogramma di V-P1).
+
 **Stato: Q&A di Jody completato il 18/12 (nove domande). Battute, titolo, abiti, nome del locale, telefonate, posta dei lettori ed elenco CG approvati da Jody in blocco il 18/12, scritti da Claude, a una condizione: se Sara si è fatta toccare il seno da Daniel (tappa 6b), quel fatto è centrale nella giornata e non va addolcito (§1 bis). Se la scrittura lo addolcisce, Jody preferisce scrivere a mano quelle righe.**
 
 **Regola 0:** nessuna deroga al vademecum proposta. Punti sorvegliati:

@@ -26,6 +26,8 @@ define hugo = Character("Hugo", color="#c1a692")
 define samantha = Character("Samantha", color="#e6b6a0")
 define sally = Character("Sally", color="#d5a6b8")
 define andrew = Character("Andrew", color="#aab9c3")
+## Paul Kerrigan (giorno 39): `pa`, non `p`, per non scontrarsi con le variabili locali.
+define pa = Character("Paul", color="#6fc3c9")
 ## Personaggio funzionale (giorno 3): moglie di un collega del compagno.
 define em = Character("Emma", color="#b8c9a3")
 

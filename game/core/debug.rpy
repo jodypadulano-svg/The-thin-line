@@ -963,3 +963,42 @@ label debug_d38:
     call expression "ep3_d38"
     $ renpy.notify("DEBUG: fine del giorno 38")
     return
+
+## Dalla console: jump debug_d39
+## Giorno 39 da solo: con o senza Paul, con o senza la tappa 6b, risvegli fuori casa.
+label debug_d39:
+    $ debug_azzera_stato()
+    python:
+        episodio = 3
+        giorno = 38
+        sara_corruption = 60
+        for _k, _v in (("amica", 30), ("daniel", 60), ("howard", 55)):
+            percorso(_k).incontrato = True
+            percorso(_k).interest = _v
+            if _k not in rubrica:
+                rubrica.append(_k)
+    menu:
+        "Day 39 — Paul?"
+        "Joanie talked to [nome_compagno] (paul_abilitato)":
+            $ segna("paul_abilitato")
+        "No":
+            pass
+    menu:
+        "Day 39 — Daniel's stage 6b on the 38th?"
+        "Yes":
+            python:
+                segna("daniel_tocco")
+                segna("ep3_d38_daniel_tocco")
+        "No":
+            pass
+    menu:
+        "Day 39 — Where did Sara wake up?"
+        "At home":
+            pass
+        "At Joanie's":
+            $ segna("ep3_d38_notte_joanie")
+        "At Howard's":
+            $ segna("ep3_d38_notte_howard")
+    call expression "ep3_d39"
+    $ renpy.notify("DEBUG: fine del giorno 39")
+    return

@@ -119,6 +119,9 @@ label howard_faccende_dopo_lavoro(libero, howard_in_casa, altro_incontro_howard,
     else:
         $ cg("Inside Howard's flat", "images/cg/ep1/d9_05_casa_howard.webp")
     n "[_lavoro_howard]"
+    ## Giorno 39, filo della tappa 6b (scheda del 39, §1 bis): una riga sola, mentre lavora chinata.
+    if giorno == 39 and fatto("ep3_d38_daniel_tocco"):
+        sp "Howard looks the way he always looks when I bend over. Let him look. He's looking at something that belongs to somebody else now, a little."
     n "Howard settles into his chair and watches while she finishes."
     if not sara_cameriera:
         sp "I suppose I'm his maid now. I don't mind doing it for free. I'm helping an older man who could use a hand."
