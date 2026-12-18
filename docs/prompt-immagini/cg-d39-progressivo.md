@@ -9,7 +9,7 @@ Scheda: [giorno39-scheda-2026-12-18.md](../narrative/giorno39-scheda-2026-12-18.
 | 0 | ✅ | `riferimenti/attori/paul_acquerello_riferimento.webp` | Scheda attore di Paul Kerrigan: la figura di Jody (`paul.jpg`), copia in webp | — |
 | 1/20 | ✅ | `d39_m0_biglietto.webp` | Risveglio: il biglietto di Josh contro il bollitore (solo risveglio da Joanie) | fuori casa |
 | 2/20 | ✅ | `d39_m1_josh.webp` | Colazione, Josh col pane imburrato | tutti |
-| 3/20 | ⬜ | `d39_m2_cucina.webp` | Josh abbraccia Sara da dietro, la mano sulle costole | 6b |
+| 3/20 | 🟡 | `d39_m2_cucina.webp` | Josh abbraccia Sara da dietro, la mano sulle costole | 6b |
 | 4/20 | ⬜ | `d39_d1_armadio.webp` | Sara davanti all'armadio, il top a portafoglio scollato | 6b |
 | 5/20 | ⬜ | `d39_d2_autobus.webp` | Sull'autobus, scollata, l'uomo in cappotto | 6b |
 | 6/20 | ⬜ | `d39_d2b_spillatrice.webp` | In redazione, il ragazzo dello sport e la spillatrice | 6b |
@@ -30,6 +30,6 @@ Scheda: [giorno39-scheda-2026-12-18.md](../narrative/giorno39-scheda-2026-12-18.
 
 **Fuori elenco:** `d39_t1_telefono` (volto di Sara al telefono, «unica CG della matrice» della scheda) non è chiamata nel codice del 39 e non è in questo progressivo. Il video V-P1 (ballo) si progetta a parte, dopo le CG del wine bar.
 
-**Stato:** 2 su 20 fatte (1-2/20 ✅); scheda di Paul ✅ (con uno scostamento dalla scheda scritta da decidere, vedi `cg-d39.md`).
+**Stato:** 3 su 20 salvate (1-2/20 ✅, 3/20 🟡 provvisoria: mano sulla pancia, Sara guarda Josh); scheda di Paul ✅ (con uno scostamento dalla scheda scritta da decidere, vedi `cg-d39.md`).
 
 **Fuori elenco, file mancante:** il codice chiama `ep3/d39_j8_cucina.webp` (cucina di Joanie, risveglio del 39, ramo `ep3_d38_notte_joanie`), che non esiste e non è nella lista.

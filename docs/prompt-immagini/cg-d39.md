@@ -65,6 +65,25 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 **Da controllare quando arriva:** la mano di Josh sulle costole, in basso e di lato, mai sul petto; vestaglia chiusa; Sara con la tazza, occhi aperti, sorriso privato (non imbarazzo, non tristezza); Josh magro con occhiali, occhi chiusi sulla testa di lei; cucina uguale; due persone; nessuna descrizione nuova del seno (A4).
 
+**Riga per rifarla (sostituisce le ultime frasi del prompt, da «His right arm wraps…»):**
+
+```
+His right arm wraps round her from behind and under her arm, his hand resting flat on the side of her ribcage, high on her ribs, a clear hand's width above the belt of her dressing gown and nowhere near her stomach or her chest; his forearm crosses her at the level of her lower ribs. Sara is not looking at Josh: her eyes are open and turned away towards the window, with a small private smile, as if at a thought she keeps to herself. Josh's eyes are closed and he is kissing the top of her head. Tender, habitual, quiet morning intimacy. Exactly two people.
+```
+
+### 4/20 · `d39_d1_armadio.webp` · Sara davanti all'armadio con il top scollato (solo 6b)
+Scena (codice): le 8:00, camera. Sara estrae il top a portafoglio con la scollatura profonda, «quello che tiene per i giorni in cui si sente bene», lo tiene sollevato un secondo più del solito; sorriso trattenuto. Pensiero: lo sta scegliendo per Daniel. Lei non ne ha mai avuto vergogna: nessuna esitazione né imbarazzo nel volto. L'immagine mostra il capo e la sua espressione, mai una descrizione nuova del seno (A4). È ancora in vestaglia (come in cucina alle 7:30).
+
+**Scelta mia (P), da confermare:** il colore del top. Il canone non lo fissa e il top ricompare nelle CG 5 (autobus), 6 (spillatrice) e 8 (chat). Propongo **senape/ocra caldo**: non verde (il pizzo di Daniel), non blu (l'abito della villa), non vino (l'abito della sera del 39). Lo allegherò come riferimento d'abito alle CG successive.
+
+**Allega, in quest'ordine:** 1 luogo `game/images/cg/ep3/d38_d16_abbraccio.webp` (la camera: armadio aperto a sinistra con ripiani e cesto, specchio appoggiato, finestra, letto con piumino a fiori blu; ignora le due persone, qui è mattina); 2 abiti `game/images/cg/ep3/d39_m1_josh.webp` (solo la vestaglia crema di Sara; ignora Josh); 3 Sara `riferimenti/attori/Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg`; 4 Sara `riferimenti/attori/sara_acquerello_riferimento_v2_capelli_mossi.webp`.
+
+```
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. Full-bleed image, no torn paper edges. No readable text, watermarks, logos or UI. The bedroom of the first location reference in soft morning daylight, the open wardrobe on the left with its shelves and basket, the leaning mirror, the window with pale curtains, the bed with the blue floral duvet. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, still in her cream fluffy dressing gown from the second reference, closed and tied, stands in front of the open wardrobe holding up on a hanger, at arm's length in front of her, a warm mustard-ochre wrap top with a deep V neckline. She looks at the top with a smile she is trying to hold back, lips pressed together, a dimple, eyes bright, a private and pleased expression, not shy and not worried. Quiet, warm, secretive morning mood. Exactly one person.
+```
+
+**Da controllare quando arriva:** camera uguale al riferimento (armadio a sinistra, specchio, finestra, piumino blu); Sara in vestaglia chiusa; il top color senape con scollatura a V a portafoglio, ben visibile sulla stampella; sorriso trattenuto, luminoso (non imbarazzo, non tristezza); una sola persona; seno senza nuove descrizioni.
+
 ## Esiti
 
 ### 1/20 · `d39_m0_biglietto.webp` ✅ (18/12)
@@ -72,3 +91,6 @@ Salvata in `game/images/cg/ep3/d39_m0_biglietto.webp` (1672×941). Controllo: cu
 
 ### 2/20 · `d39_m1_josh.webp` ✅ (18/12)
 Salvata in `game/images/cg/ep3/d39_m1_josh.webp` (1672×941). Controllo: cucina uguale alla base; Josh magro, spalle strette, braccia sottili, occhiali neri rettangolari, capelli mossi e spettinati, lentiggini, camicia grigio-malva a maniche arrotolate (F3 rispettato: niente muscoli); piatto con due fette imburrate fino ai bordi; Sara in vestaglia crema al tavolo con la tazza, capelli ramati ondulati, lentiggini, sorriso affettuoso con occhi alzati verso Josh; taglia del seno e vestaglia identiche a `d38_a1_colazione` (nessuna descrizione nuova, A4); composizione diversa dal riferimento; due persone; nessun testo leggibile. Nota minore, accettata: a sinistra c'è il sacco dei dadi con le patatine, ripreso dal riferimento del 38; è plausibile dopo il D&D di mercoledì sera.
+
+### 3/20 · `d39_m2_cucina.webp` 🟡 provvisoria (18/12)
+Salvata in `game/images/cg/ep3/d39_m2_cucina.webp` (1672×941), da rifare se Jody vuole. Bene: cucina uguale alla base; Josh magro con occhiali, capelli mossi, lentiggini, occhi chiusi, la bacia sulla testa (F3 ok); Sara in vestaglia chiusa, capelli ramati ondulati, lentiggini, sorriso; seno coperto e senza nuove descrizioni (A4); due persone; nessun testo leggibile. **Difetti:** (1) la mano di Josh è sulla pancia, sotto la cintura della vestaglia, non sulle costole: il testo dice «flat against her ribs, an inch below where Daniel's were», e una mano sul ventre con la vestaglia che si gonfia si legge come gesto di gravidanza, una nota falsa per la scena; (2) Sara guarda Josh con un sorriso affettuoso, mentre il testo la vuole con un sorriso privato, il pensiero rivolto a Daniel («I keep looking for the guilt… there's only that feeling. His»). La riga per rifarla è sopra, sotto il prompt.
