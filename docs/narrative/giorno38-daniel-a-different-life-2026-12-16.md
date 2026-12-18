@@ -226,14 +226,15 @@ Massimo 3 + 1 + 3 + 3 = **+10**. L'uscita dà anche Corruption +1 e un segreto, 
 - *(solo con il bacio del 31)* da "I know. I sat in the car for ten minutes, knowing it."
 
 **3. La mano che si ferma**
-- n "His hand comes up her side, slowly, over the blue silk. It gets as far as her ribs. And it stops."
+- n "His hand comes up her side, slowly, over the green lace. It gets as far as her ribs. And it stops."
 - n "He doesn't look down. He looks at her."
 - da "Say no, and I'll get your coat. And I'll still have had the best evening of the year."
 - *(la musica scende fino a sparire; resta il battito del cuore, come nel video di Hugo del 37 ma più lento)*
-- sp "All my life people have looked. On trains. In lifts. In meetings, when they thought I was reading."
-- sp "As if it were something I'd done to them. I got so good at crossing my arms."
-- sp "He looked too, the very first night. He just never pretended he hadn't."
-- sp "My arms aren't crossed."
+- *(Jody, 18/12: Sara non si vergogna del suo seno; la novità è un uomo che non è il suo compagno)*
+- sp "Nobody but my boyfriend has ever touched me there. Not once."
+- sp "He knows exactly what he is. So do I."
+- sp "And right now I don't want to know if it's right. I want to know what it feels like."
+- sp "A few more inches, and they won't be only [nome_compagno]'s any more."
 
 **4. La scelta** *(da sola sullo schermo, senza tempo, dopo una pausa; avviso sotto la prima voce: «This changes things between Sara and Daniel. For good.»)*
 - menu, sp "It's only a few inches. I could live my whole life on this side of them."
@@ -278,10 +279,10 @@ Massimo 3 + 1 + 3 + 3 = **+10**. L'uscita dà anche Corruption +1 e un segreto, 
 - *(retroscena)* rs "Eleanor rings while he's still parked at the corner. «Well?» she says. Daniel watches a light go on in her building. «She found the lie,» he says."
 
 ### Solo dopo la tappa 6b: a casa, 23:50
-- *(CG: lo specchio del bagno, Sara con la cerniera aperta sulla schiena, le braccia lungo i fianchi)*
-- n "She locks the bathroom door and reaches for the zip, and then she stops, and looks."
-- n "Same face. Same dress. She waits for her arms to come up and cross themselves, the way they always do in front of a mirror. They don't."
-- sp "So that's what he was looking at."
+- *(CG: lo specchio del bagno, Sara nel top di pizzo verde, una mano all'orlo; niente cerniera, decisione del 17/12)*
+- n "She locks the bathroom door and looks at herself in the mirror. Same face. Same green lace."
+- n "Under it she can still feel exactly where his hands were, as if they'd left something there and kept the key."
+- sp "They were mine this morning. I'm not sure whose they are now. I like not being sure."
 - c "Babe? You in there? How was the book?"
 - *(poi la scusa del rientro tardivo, come il 31, Suspicion +2)*
 - s "She made up her mind."

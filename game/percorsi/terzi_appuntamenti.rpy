@@ -292,15 +292,15 @@ label appuntamento3_daniel_tocco:
         da "On your doorstep you kissed me and walked away. You didn't look back."
         s "If I'd looked back I'd have done it again."
         da "I know. I sat in the car for ten minutes, knowing it."
-    n "His hand comes up her side, slowly, over the blue silk. It gets as far as her ribs. And it stops."
+    n "His hand comes up her side, slowly, over the green lace. It gets as far as her ribs. And it stops."
     n "He doesn't look down. He looks at her."
     da "Say no, and I'll get your coat. And I'll still have had the best evening of the year."
     $ musica(None)
     $ suono("battito")
-    sp "All my life people have looked. On trains. In lifts. In meetings, when they thought I was reading."
-    sp "As if it were something I'd done to them. I got so good at crossing my arms."
-    sp "He looked too, the very first night. He just never pretended he hadn't."
-    sp "My arms aren't crossed."
+    sp "Nobody but my boyfriend has ever touched me there. Not once."
+    sp "He knows exactly what he is. So do I."
+    sp "And right now I don't want to know if it's right. I want to know what it feels like."
+    sp "A few more inches, and they won't be only [nome_compagno]'s any more."
     $ renpy.pause(1.5)
     menu:
         sp "It's only a few inches. I could live my whole life on this side of them."
@@ -392,9 +392,9 @@ label appuntamento3_daniel_specchio:
     $ ambiente(None)
     $ musica(None)
     $ cg("Sara seen in the bathroom mirror at night in a close-fitting dark-green lace top with a high mock neckline and short sleeves, fully lined so nothing shows through, tucked into high-waisted black trousers, the fabric clinging to her figure and her large bust without baring anything, one hand resting at the hem of the lace top as if about to lift it but not doing it, the other arm loose at her side, looking at her own face", "images/cg/ep3/d38_d10_specchio.webp")
-    n "She locks the bathroom door and reaches for the zip, and then she stops, and looks."
-    n "Same face. Same dress. She waits for her arms to come up and cross themselves, the way they always do in front of a mirror. They don't."
-    sp "So that's what he was looking at."
+    n "She locks the bathroom door and looks at herself in the mirror. Same face. Same green lace."
+    n "Under it she can still feel exactly where his hands were, as if they'd left something there and kept the key."
+    sp "They were mine this morning. I'm not sure whose they are now. I like not being sure."
     c "Babe? You in there? How was the book?"
     $ suspicion(2, "Sara came home after him.")
     call ep3_d38_voci
