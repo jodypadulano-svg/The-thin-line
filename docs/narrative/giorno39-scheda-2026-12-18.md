@@ -3,7 +3,7 @@
 **Stato: Q&A di Jody completato il 18/12 (nove domande). Battute, titolo, abiti, nome del locale, telefonate, posta dei lettori ed elenco CG approvati da Jody in blocco il 18/12, scritti da Claude, a una condizione: se Sara si è fatta toccare il seno da Daniel (tappa 6b), quel fatto è centrale nella giornata e non va addolcito (§1 bis). Se la scrittura lo addolcisce, Jody preferisce scrivere a mano quelle righe.**
 
 **Regola 0:** nessuna deroga al vademecum proposta. Punti sorvegliati:
-- **A2** (Sara ama gli animali: è una delle affinità che Paul recita), **A3** (la scrittura è il cuore della seconda affinità), **A4** (Paul guarda Sara, ma nessuna descrizione nuova del seno; lo sguardo resta di tono. Nel filo della 6b si nomina senza giri di parole che la mano di Daniel era sul suo seno e che ce l'ha messa lei, senza descrivere come è fatto il seno).
+- **A2** (Sara ama gli animali: è una delle affinità che Paul recita), **A3** (la scrittura è il cuore della seconda affinità), **A4** (Paul guarda Sara, ma nessuna descrizione nuova del seno; lo sguardo resta di tono. Nel filo della 6b si nomina senza giri di parole che le mani di Daniel erano sul suo seno, da sopra il top, e che lei lo ha lasciato fare, senza descrivere come è fatto il seno).
 - **F1/F3 e visione §8** (Josh 27 anni, mingherlino, occhiali; si sminuisce davanti a Paul su segnale, senza sentenza della voce narrante e senza nuova biografia: niente lavoro, niente famiglia, solo il D&D e l'infanzia con Sara, già canonici).
 - **F2** (non coinvolto: Daniel non compare il 39).
 - **Visione §3, §4, §11** (il colpo di fulmine è autentico dal punto di vista di Sara, involontario, e **non** equivale a scegliere un tradimento; i pensieri distinguono emozione e volontà; nessun pensiero di Sara rivela il patto).
@@ -87,11 +87,11 @@ Nessuna Suspicion e nessun punto a Josh in tutta la giornata. **Unica Corruption
 ### Colazione con Josh (chi ha dormito a casa)
 - n "Thursday. [nome_compagno] is up before her, which has happened perhaps four times since they've lived together."
 - *(con `ep3_d38_daniel_tocco`, il filo della tappa 6b: vedi anche §1 bis)*
-  - sp "I moved his hand. Me. It's still the first thing I think, before the kettle."
-  - n "Last night, on a low sofa with one lamp on, she took Daniel's wrist and put his hand on her breast. Over the silk first. Then under it."
-  - sp "I didn't trip. I hadn't had too much wine. I decided, and I did it, and he let me be the one who decided."
+  - sp "{i}You want my breasts? Take them.{/i} I thought it, in those words. And then he did. It's the first thing in my head, before the kettle."
+  - n "Last night, on a low sofa with one lamp on, Daniel's hands came up her sides while the record played, and closed over her breasts, over the green lace. She didn't move them away."
+  - sp "Four times I could have said it felt wrong. Four times I let him. Nobody tricked me. I just stopped holding on."
   - n "[nome_compagno] comes up behind her at the counter and kisses the top of her head. His arm goes round her, under hers, the way it has every morning for years."
-  - n "His hand rests flat against her ribs. An inch below where Daniel's was."
+  - n "His hand rests flat against her ribs. An inch below where Daniel's were."
   - sp "Same place, nearly. Different hand. I keep waiting to feel sick about it."
   - sp "I don't feel sick. I feel awake. I feel as if I've been asleep in this kitchen for a very long time."
 - *(con `paul_abilitato`)*
@@ -114,12 +114,12 @@ Breve sessione del telefono alle 12:30, nessuna scelta.
 
 ## 1 bis. Il filo della tappa 6b (solo con `ep3_d38_daniel_tocco`)
 
-Jody, 18/12: **se Sara si è fatta toccare il seno da Daniel, è il tema centrale del 39 e non va addolcito.** Il fatto si nomina per quello che è («his hand on my breast», «I put it there»), nei pensieri di Sara, a ogni passaggio della giornata. Sara non si pente per forza e non si castiga: la tappa richiede Corruption ≥ 48, e la scheda del 38 dice «I gave it to him». **A4:** si nomina il gesto e cosa ha sentito Sara; nessuna descrizione nuova di come è fatto il seno. Nessun punto aggiuntivo: la 6b ha già dato Corruption +5 e Confidence +2.
+Jody, 18/12: **se Sara si è fatta toccare il seno da Daniel, è il tema centrale del 39 e non va addolcito.** Il fatto si nomina per quello che è («his hands on my breasts», «I let him»): **è Daniel che le prende, da sopra il top di pizzo, mai a nudo; Sara non lo guida, si arrende e non lo ferma** (Jody, 18/12, in linea con V-D2 rifatto), nei pensieri di Sara, a ogni passaggio della giornata. Sara non si pente per forza e non si castiga: la tappa richiede Corruption ≥ 48, e la scheda del 38 dice «I gave it to him». **A4:** si nomina il gesto e cosa ha sentito Sara; nessuna descrizione nuova di come è fatto il seno. Nessun punto aggiuntivo: la 6b ha già dato Corruption +5 e Confidence +2.
 
 ### L'armadio · 8:00
 - n "Her hand goes to the big grey jumper, the one that hides everything from the collarbone down. It's been her Thursday jumper for three years."
 - n "It stops there."
-- sp "Last night a man had his hand on my breast because I put it there. I'm not going to spend today hiding the same thing from people who only get to look."
+- sp "Last night a man had his hands on my breasts, and I let him. I'm not going to spend today hiding them from people who only get to look."
 - n "She puts on the fitted black top with the high neck instead, and doesn't check the mirror twice."
 
 ### L'autobus · 8:40
@@ -138,7 +138,7 @@ Jody, 18/12: **se Sara si è fatta toccare il seno da Daniel, è il tema central
 ### Il telefono · 13:00
 - n "At lunch she opens the chat with Daniel. His last message is still at the bottom, from the corner of her street."
 - *(la riga della notte del 38)* "Eleanor wants your number. I said she'd have to ask you. DR"
-- n "She types {i}I can still feel your hand.{/i}"
+- n "She types {i}I can still feel your hands.{/i}"
 - n "She reads it. She deletes it one letter at a time, slowly, like taking off a ring."
 - sp "Not because it isn't true. Because he'd like reading it too much, and I'd like him liking it, and then where would I be."
 - n "He doesn't write either. She checks twice more before two o'clock, and is annoyed with herself both times."
@@ -213,7 +213,7 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 - sp "Say something normal. Say literally anything normal."
 - s "And you're— Paul. Hi."
 - n "His hand is warm and dry and he holds hers exactly one second too long, which she notices, which annoys her, which she also notices."
-- *(con `ep3_d38_daniel_tocco`)* sp "It's a handshake. Last night I took a man's hand and put it on my breast, and held it there. And this is a handshake, and my face is hot."
+- *(con `ep3_d38_daniel_tocco`)* sp "It's a handshake. Last night a man's hands were on my breasts, and my arms went slack, and I didn't stop him. And this is a handshake, and my face is hot."
 - *(con `ep3_d38_daniel_tocco`)* sp "Maybe that's what last night did. It took the lid off something, and now everything gets in."
 - automatico: Paul +3, poi Paul +2.
 
@@ -311,13 +311,13 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
     - sp "I'm dancing with a stranger to my song, and my boyfriend is sitting over there looking pleased about it."
     - *(senza la 6b)* sp "It's a dance. People dance. My heart is going like it's been caught at something, and I haven't done anything."
     - *(con `ep3_d38_daniel_tocco`)* n "Paul's hand settles at her waist and stays there, exactly where a hand goes in a dance, and not an inch higher."
-    - *(con la 6b)* sp "Twenty-four hours ago a hand went a lot higher than that, because I took it there. Nobody in this room knows. Not Paul. Not [nome_compagno], smiling at us from the table."
+    - *(con la 6b)* sp "Twenty-four hours ago a man's hands went a lot higher than that, and I let them. Nobody in this room knows. Not Paul. Not [nome_compagno], smiling at us from the table."
     - *(con la 6b)* sp "What I'm carrying round under this dress isn't shame. I keep checking. It's heat."
   - **Stay at the table.** Paul +1
     - s "I'm all right here. I want to listen to it."
     - n "Paul sits back down without any fuss. All through the song she can feel him not looking at her."
     - sp "I wanted to say yes. That's the bit I didn't expect."
-    - *(con `ep3_d38_daniel_tocco`)* sp "One man's hand is enough to think about this week. I can still feel exactly where it was."
+    - *(con `ep3_d38_daniel_tocco`)* sp "One man's hands are enough to think about this week. I can still feel exactly where they were."
 
 ### 6.6 Soli, la seconda volta · la presentazione e i numeri (incongruenza 3)
 - n "Paul turns the watch on his wrist again."
@@ -361,8 +361,8 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 - sp "It's just Paul."
 - *(con `ep3_d38_daniel_tocco`)* n "In the dark [nome_compagno] fits himself against her back. His hand finds her stomach, and in his sleep it drifts up, and stops at her ribs."
 - *(con la 6b)* sp "There. Just there, and no further. Last night I didn't stop anybody. I didn't want to."
-- *(con la 6b e il ballo)* sp "I love him. I let Daniel touch my breast. I danced with a stranger in front of him, and he waved. I can't make those into one sentence."
-- *(con la 6b, senza ballo)* sp "I love him. I let Daniel touch my breast. Both of those are still true. I keep waiting for one of them to stop being."
+- *(con la 6b e il ballo)* sp "I love him. I let Daniel touch my breasts. I danced with a stranger in front of him, and he waved. I can't make those into one sentence."
+- *(con la 6b, senza ballo)* sp "I love him. I let Daniel touch my breasts. Both of those are still true. I keep waiting for one of them to stop being."
 - menu, sp "I can still feel the song in my shoulders. I didn't choose that. I don't have to choose anything." **[nessun punto, solo flag `ep3_d39_pensiero`]**
   - **«It was a nice evening. That's all it was.»** → "niente"
     - sp "A nice evening. A man who likes my song. It happens to people. It's allowed to happen."
@@ -377,9 +377,9 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 ## 7. Sera senza Paul · il romanzo e la presentazione (senza `paul_abilitato`)
 - n "A quiet Thursday. [nome_compagno] has the television on low. Sara has the laptop and the novel."
 - *(senza la 6b)* n "The novel is winning, for once."
-- *(con `ep3_d38_daniel_tocco`)* n "Chapter six. The woman in it is supposed to be at a railway station. She keeps ending up on a low sofa, with her hand round a man's wrist."
+- *(con `ep3_d38_daniel_tocco`)* n "Chapter six. The woman in it is supposed to be at a railway station. She keeps ending up on a low sofa, with a man's hands coming up her sides and her own hands gone slack."
 - *(con la 6b)* sp "I can't write her doing anything else until I've written her doing that. And I can't write that with him on the sofa behind me."
-- *(con la 6b)* n "She writes it anyway, in a document called {i}notes 2{/i}. Three lines. His hand, over the silk, then under it, and her own hand deciding. She reads them back once and closes the file without saving, and then opens it again and saves it."
+- *(con la 6b)* n "She writes it anyway, in a document called {i}notes 2{/i}. Three lines. His hands coming up, closing over the lace, and hers not stopping them. She reads them back once and closes the file without saving, and then opens it again and saves it."
 - *(variante secondo il romanzo: usare le sessioni effettive del romanzo, decisione 09/12)*
 - n "She stops to look up a word and ends up, the way you do, on a bookshop's events page."
 - sp "Rebecca Grandeur. Wednesday. Here. In this city. And I'd have missed it."
