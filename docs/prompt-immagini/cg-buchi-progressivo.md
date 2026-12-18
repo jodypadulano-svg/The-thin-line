@@ -15,7 +15,7 @@ Le CG da fare dei lotti 1 e 2, in ordine cronologico di gioco, con un solo numer
 | 9 | ✅ | `d38_d5c_bivio.webp` | 38 · «Come home with me» al semaforo | lotto 2 n. 9 |
 | 10 | ✅ | `d38_d11_mani.webp` | 38 · 6b, NSFW: le mani | lotto 1 n. 1 |
 | 11 | ✅ | `d38_d12_pollici.webp` | 38 · 6b, NSFW: i pollici | lotto 1 n. 2 |
-| 12 | | `d38_d13_presa.webp` | 38 · 6b, NSFW: la presa | lotto 1 n. 3 |
+| 12 | ✅ | `d38_d13_presa.webp` | 38 · 6b, NSFW: la presa | lotto 1 n. 3 |
 | 13 | | `d38_d14_daniel.webp` | 38 · 6b, NSFW: il viso di Daniel | lotto 1 n. 4 |
 | 14 | | `d38_d15_risata.webp` | 38 · 6b, NSFW: la risata | lotto 1 n. 5 |
 | 15 | | `d38_d16_abbraccio.webp` | 38 · dopo la 6b, a letto con Josh | lotto 2 n. 10 |
