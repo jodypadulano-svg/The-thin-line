@@ -33,7 +33,7 @@ Richiesta di Jody (18/12): dare una CG a ogni scena dell'episodio 3 che scorre s
 | 7 | ✅ | `d38_d0_angolo.webp` | 38 · Daniel scende dall'auto all'angolo | `ep3/d38_d5_fotografia.webp` (auto), `riferimenti/abiti/daniel_top_pizzo_verde.webp`, Daniel, Sara |
 | 8 | ✅ | `d38_d2b_pesce.webp` | 38 · il gioco delle bugie, il pesce di Victor | `ep3/d38_d1_tavola.webp` (stanza, Eleanor, Victor), Daniel, Sara |
 | 9 | ✅ | `d38_d5c_bivio.webp` | 38 · «Come home with me» al semaforo | `ep3/d38_d5b_migliore.webp` (abitacolo), Daniel, Sara |
-| 10 | | `d38_d16_abbraccio.webp` | 38 · dopo la 6b, a letto, le mani di Josh | `ep3/d33_n5_josh_canta.webp` (camera), Josh, Sara |
+| 10 | 🟡 | `d38_d16_abbraccio.webp` | 38 · dopo la 6b, a letto, le mani di Josh | `ep3/d33_n5_josh_canta.webp` (camera), Josh, Sara |
 | 11 | | `d38_a0_pera.webp` | 38 · Darius davanti alla libreria con la pera | `ep3/d38_a2_facce.webp` (abiti), Darius, Sara |
 | 12 | | `d38_j3a_domanda.webp` | 38 · Joanie: «Who does that to you?» | `ep3/d38_j2_smalto.webp`, Joanie, Sara |
 | 13 | | `d38_j3d_golosa.webp` | 38 · Joanie: «Can I be greedy?» (senza occhiolini) | `ep3/d38_j3b_occhiolino.webp`, Joanie, Sara |
@@ -117,3 +117,4 @@ Richiesta di Jody (18/12): dare una CG a ogni scena dell'episodio 3 che scorre s
 - **7 `d38_d0_angolo`** (18/12): accettata. Daniel in completo scuro a tre pezzi con camicia aperta, come in `d38_d1_tavola` (più fedele del «charcoal jacket» del prompt); Sara con cappotto marrone aperto, top verde, pantaloni scuri e borsa come in `d1`; crepuscolo e lampioni.
 - **8 `d38_d2b_pesce`** (18/12): accettata. Victor a braccia spalancate, Eleanor alza gli occhi col calice, Sara ride di gusto, Daniel divertito; stessa stanza di `d1`. Quattro persone invece di sei.
 - **9 `d38_d5c_bivio`** (18/12): accettata. Semaforo verde, strada che si divide (colline a sinistra, città dritto), luce verde sui volti. Sara guarda Daniel invece del parabrezza: si guardano entrambi, serio, funziona.
+- **10 `d38_d16_abbraccio`** (18/12): **provvisoria**. Scena giusta (Josh senza occhiali addormentato, Sara col top verde salvia, occhi aperti, gli tiene le mani sulla pancia, stessa camera di `d33_n6`), ma Josh ha spalle e braccia muscolose: contrasta col vademecum F3 («non è molto prestante»).
