@@ -6,7 +6,9 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 ### Giorno 39 · Q&A sulla scheda (Jody, 18/12/2026)
 
-**Stato: Q&A completato il 18/12, da applicare. Restano da approvare le battute della [bozza di scheda](narrative/giorno39-scheda-2026-12-18.md) e le voci [PROPOSTA] rimaste.** Nessun codice, CG o test.
+**Stato: Q&A completato il 18/12, da applicare. Le battute della [scheda](narrative/giorno39-scheda-2026-12-18.md) sono scritte da Claude e approvate da Jody in blocco il 18/12.** Nessun codice ancora.
+
+- **Condizione di Jody sulle battute:** se Sara si è fatta toccare il seno da Daniel il 38 (`ep3_d38_daniel_tocco`, tappa 6b), quel fatto è **centralissimo** nel 39 e non va addolcito, nemmeno in modo sottile. Va nominato per quello che è, a ogni passaggio della giornata (scheda §1 bis). Se la scrittura di Claude lo addolcisce, Jody preferisce scrivere quelle righe a mano. Nessun codice, CG o test.
 
 - **Luogo della sera:** wine bar con musica dal vivo (trio), dove Josh inscena l'incontro «casuale» con Paul.
 - **Paul Kerrigan:** 33 anni, 183 cm. Ex tennista professionista: sei anni nel circuito, mai fra i primi; ha smesso a 27 anni per un infortunio alla spalla. Oggi possiede una piccola catena di circoli di tennis e padel in città. Capelli scuri corti, barba curata, abbronzato da campo, spalle larghe, camicia bianca con le maniche arrotolate, giacca blu, orologio d'acciaio sottile. Nessuna data di nascita, per non toccare lo zodiaco dei dodici.

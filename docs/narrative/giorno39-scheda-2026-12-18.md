@@ -1,9 +1,9 @@
-# Giorno 39 · giovedì · «Track Nine» **[PROPOSTA di titolo]** · scheda (18/12/2026)
+# Giorno 39 · giovedì · «Track Nine» · scheda (18/12/2026)
 
-**Stato: BOZZA. Q&A di Jody del 18/12 completato (nove domande, tutte chiuse). Restano da approvare le battute e le voci [PROPOSTA]:** titolo, abiti, nome del locale, introduzione delle telefonate, posta dei lettori, elenco CG. Struttura dalla decisione «Giorno 39 · Giovedì, esordio di Paul» (14/12), dal TODO del bacino delle piste (17/12, [matrice delle 144 telefonate](../inchiesta-matrice-telefonate.md)), da [giorni 39–42](day-40-42-paul-darius-weekend.md) (15/12), da «Giorno 42» e «Montaggio del 42» (14 e 16/12) e dal **Q&A di Jody del 18/12** (voce «Giorno 39 · Q&A sulla scheda» in [decisioni.md](../decisioni.md)). Le voci **[PROPOSTA]** sono mie e aspettano un sì esplicito. **Nessun codice, nessuna CG, nessun commit** senza un nuovo via di Jody.
+**Stato: Q&A di Jody completato il 18/12 (nove domande). Battute, titolo, abiti, nome del locale, telefonate, posta dei lettori ed elenco CG approvati da Jody in blocco il 18/12, scritti da Claude, a una condizione: se Sara si è fatta toccare il seno da Daniel (tappa 6b), quel fatto è centrale nella giornata e non va addolcito (§1 bis). Se la scrittura lo addolcisce, Jody preferisce scrivere a mano quelle righe.**
 
 **Regola 0:** nessuna deroga al vademecum proposta. Punti sorvegliati:
-- **A2** (Sara ama gli animali: è una delle affinità che Paul recita), **A3** (la scrittura è il cuore della seconda affinità), **A4** (Paul guarda Sara, ma nessuna descrizione nuova del seno; lo sguardo resta di tono).
+- **A2** (Sara ama gli animali: è una delle affinità che Paul recita), **A3** (la scrittura è il cuore della seconda affinità), **A4** (Paul guarda Sara, ma nessuna descrizione nuova del seno; lo sguardo resta di tono. Nel filo della 6b si nomina senza giri di parole che la mano di Daniel era sul suo seno e che ce l'ha messa lei, senza descrivere come è fatto il seno).
 - **F1/F3 e visione §8** (Josh 27 anni, mingherlino, occhiali; si sminuisce davanti a Paul su segnale, senza sentenza della voce narrante e senza nuova biografia: niente lavoro, niente famiglia, solo il D&D e l'infanzia con Sara, già canonici).
 - **F2** (non coinvolto: Daniel non compare il 39).
 - **Visione §3, §4, §11** (il colpo di fulmine è autentico dal punto di vista di Sara, involontario, e **non** equivale a scegliere un tradimento; i pensieri distinguono emozione e volontà; nessun pensiero di Sara rivela il patto).
@@ -11,7 +11,7 @@
 
 **Deroghe a decisioni precedenti:** nessuna. **Una precisazione da confermare:** la decisione del 14/12 dice che Josh «inscena un incontro apparentemente casuale», quella del 15/12 che «Sara e Paul escono insieme di persona». Le leggo insieme: è un'uscita di coppia Sara–Josh in cui Paul compare «per caso»; Sara e Paul passano del tempo da soli solo quando Josh si allontana. **Confermato da Jody il 18/12.**
 
-**Abiti [PROPOSTA]:** giorno, maglioncino grigio e pantaloni da lavoro (non gli abiti del 37–38); da Howard la divisa del modulo; sera, **abito blu notte a maniche lunghe, al ginocchio**, nuovo (lo sceglie lei: «somewhere with a band» le basta per tirarlo fuori). Chi si sveglia da Howard o da Joanie passa da casa a cambiarsi: lo dice la scena del risveglio già scritta (lasagna di Josh) o una riga nuova per Joanie (§1).
+**Abiti:** giorno, maglioncino grigio largo e pantaloni da lavoro (non gli abiti del 37–38); **dopo la tappa 6b** (`ep3_d38_daniel_tocco`) Sara lascia il maglione nell'armadio e mette la **maglia nera aderente a collo alto** (decisione del 16/12: «si veste senza cercare il maglione largo»); da Howard la divisa del modulo; sera, **abito color vino a maniche lunghe, al ginocchio**, nuovo. Non blu: il blu notte è l'abito della villa di Daniel nel brief del 38. Chi si sveglia da Howard o da Joanie passa da casa a cambiarsi (scena della lasagna già scritta, oppure la riga del biglietto per Joanie, §1).
 
 Nel codice ogni «Josh» detto da Paul o da altri diventa `[nome_compagno]` (controllo del Continuity Engine).
 
@@ -23,7 +23,7 @@ Sigle: `n` narrazione, `sp` pensiero, `s` Sara, `c` Josh, `p` **Paul** (nuovo `C
 
 **Giovedì 39** ((39−1) % 7 = 3 → giovedì). Niente D&D (è il mercoledì). Niente palestra (è il venerdì 40).
 
-### Paul (Q&A del 18/12 e [PROPOSTE])
+### Paul (Q&A del 18/12)
 - **33 anni, ex atleta e imprenditore** (Jody, 18/12).
 - **Approvato (Jody, 18/12):** ex tennista professionista: sei anni nel circuito, mai fra i primi; un infortunio alla spalla a 27 anni. Oggi possiede una piccola catena di circoli di tennis e padel in città. Ex atleta individuale, non allenatore: non pesta il terreno di Simon (la palestra, il personal training), e il tennis gli dà un mondo di soci, tornei di beneficenza e cene che spiega il benessere e la posizione sociale.
 - **Approvato (18/12):** cognome **Kerrigan** (nessuna collisione nel repository). Altezza 183 cm (sotto Simon, 184, come prestanza: «appena sotto Simon»). Niente data di nascita, per non toccare lo zodiaco dei dodici.
@@ -35,7 +35,7 @@ Sigle: `n` narrazione, `sp` pensiero, `s` Sara, `c` Josh, `p` **Paul** (nuovo `C
 | `paul_abilitato` | 33 | **unico** interruttore della sera: con il flag l'uscita con Paul (§6), senza il romanzo e la presentazione del 45 (§7). Nessuna soglia di Interest, Corruption o Suspicion |
 | `ep3_d38_notte_howard` | 38 | al posto della colazione `howard_prima_notte_risveglio` (già scritto, 6:45, Suspicion +0) |
 | `ep3_d38_notte_joanie` | 38 | al posto della colazione `joanie_risveglio` (già scritto, 7:10) |
-| `ep3_d38_daniel_tocco` (tappa 6b) | 38 | il 38 è finito allo specchio; il 39 riparte normalmente dalla colazione, con una riga di pensiero **[PROPOSTA]** (§1) |
+| `ep3_d38_daniel_tocco` (tappa 6b) | 38 | il 38 è finito allo specchio. **Tema centrale del 39** (Jody, 18/12): il filo del §1 bis attraversa armadio, autobus, redazione, telefono, Howard, il wine bar o il romanzo, e il letto |
 | `ep3_d31_canzone_alza` / `ep3_d31_canzone_ascolta` | 31, auto di Daniel | chi ha vissuto la canzone con Daniel riconosce che è la seconda volta (§6.4) |
 | `inchiesta_dawn_cerchio`, `inchiesta_fiori_lampione`, `inchiesta_serratura_nadia` | 38 | stato del bacino (§2) |
 | `howard_prossima_faccenda` | 37 | la rotazione riprende dalla n. 12 (il 38 non dà faccende) |
@@ -78,26 +78,74 @@ Nessuna Suspicion e nessun punto a Josh in tutta la giornata. **Unica Corruption
 ## 1. Mattina · 7:30
 
 ### Risvegli fuori casa
-- `ep3_d38_notte_howard` → `howard_prima_notte_risveglio` (scritto).
-- `ep3_d38_notte_joanie` → `joanie_risveglio` (scritto) e poi **[PROPOSTA]** una riga di rientro:
-  - n "She stops at home for a clean jumper. [nome_compagno] has already gone; there's a note on the kettle in his small square capitals."
-  - n "{i}THURSDAY. DON'T MAKE PLANS. x{/i}"
+- `ep3_d38_notte_howard` → `howard_prima_notte_risveglio` (già scritto: finisce in cucina con Josh e la lasagna fredda).
+- `ep3_d38_notte_joanie` → `joanie_risveglio` (già scritto), poi il passaggio da casa:
+  - n "She stops at home for a clean jumper. [nome_compagno] has already gone. There's a note propped against the kettle in his small square capitals."
+  - *(con `paul_abilitato`)* n "{i}THURSDAY. DON'T MAKE PLANS. x{/i}"
+  - *(senza)* n "{i}MILK. x{/i}"
 
 ### Colazione con Josh (chi ha dormito a casa)
 - n "Thursday. [nome_compagno] is up before her, which has happened perhaps four times since they've lived together."
-- c "Don't make plans tonight."
-- s "Why? What have you done?"
-- c "Nothing. I'm taking you out. Drinks. There's a place with a band."
-- s "A band. You."
-- c "I can be a man who goes to places with bands."
-- *(con `paul_abilitato`)* sp "He's buttered my toast. Both slices. Right to the edges."
-- *(senza `paul_abilitato`)* **la proposta non c'è**: c "I'm late. Are you in tonight?" s "With the book. If it lets me." c "It always lets you in the end."
-- *(con `ep3_d38_daniel_tocco`)* sp "I keep putting my hand to the back of my neck. As if something might still be there."
+- *(con `ep3_d38_daniel_tocco`, il filo della tappa 6b: vedi anche §1 bis)*
+  - sp "I moved his hand. Me. It's still the first thing I think, before the kettle."
+  - n "Last night, on a low sofa with one lamp on, she took Daniel's wrist and put his hand on her breast. Over the silk first. Then under it."
+  - sp "I didn't trip. I hadn't had too much wine. I decided, and I did it, and he let me be the one who decided."
+  - n "[nome_compagno] comes up behind her at the counter and kisses the top of her head. His arm goes round her, under hers, the way it has every morning for years."
+  - n "His hand rests flat against her ribs. An inch below where Daniel's was."
+  - sp "Same place, nearly. Different hand. I keep waiting to feel sick about it."
+  - sp "I don't feel sick. I feel awake. I feel as if I've been asleep in this kitchen for a very long time."
+- *(con `paul_abilitato`)*
+  - c "Don't make plans tonight."
+  - s "Why? What have you done?"
+  - c "Nothing. I'm taking you out. Drinks. There's a place with a band."
+  - s "A band. You."
+  - c "I can be a man who goes to places with bands."
+  - sp "He's buttered my toast. Both slices. Right to the edges."
+- *(senza `paul_abilitato`)*
+  - c "I'm late. Are you in tonight?"
+  - s "With the book. If it lets me."
+  - c "It always lets you in the end."
 
-### Il messaggio di Josh per chi non ha fatto colazione a casa (con `paul_abilitato`)
-Sessione breve alle 12:30 (orario coperto da `telefono_minuti_sessione`).
+### Il messaggio di Josh per chi si è svegliato fuori casa (con `paul_abilitato`)
+Breve sessione del telefono alle 12:30, nessuna scelta.
 - c "Drinks tonight. Just us. There's a place with a band. My treat. Don't argue"
-- Sara risponde senza scelta: "Who are you and what have you done with him?" / c "Half eight. Wear the blue thing"
+- s "Who are you and what have you done with him?"
+- c "Half eight. Wear the red one"
+
+## 1 bis. Il filo della tappa 6b (solo con `ep3_d38_daniel_tocco`)
+
+Jody, 18/12: **se Sara si è fatta toccare il seno da Daniel, è il tema centrale del 39 e non va addolcito.** Il fatto si nomina per quello che è («his hand on my breast», «I put it there»), nei pensieri di Sara, a ogni passaggio della giornata. Sara non si pente per forza e non si castiga: la tappa richiede Corruption ≥ 48, e la scheda del 38 dice «I gave it to him». **A4:** si nomina il gesto e cosa ha sentito Sara; nessuna descrizione nuova di come è fatto il seno. Nessun punto aggiuntivo: la 6b ha già dato Corruption +5 e Confidence +2.
+
+### L'armadio · 8:00
+- n "Her hand goes to the big grey jumper, the one that hides everything from the collarbone down. It's been her Thursday jumper for three years."
+- n "It stops there."
+- sp "Last night a man had his hand on my breast because I put it there. I'm not going to spend today hiding the same thing from people who only get to look."
+- n "She puts on the fitted black top with the high neck instead, and doesn't check the mirror twice."
+
+### L'autobus · 8:40
+- n "On the bus a man in a good coat looks at her chest, then at the window, then at her chest again."
+- n "Her arms start to come up and cross, the way they always have."
+- n "She puts them down."
+- sp "Look, then. You're looking at something Daniel Blake had in his hand last night. You'd die if you knew."
+- sp "I'd die if I'd said it out loud. I nearly smiled."
+
+### In redazione · 9:00 (prima della sessione o della posta)
+- n "Somebody from Sport stops by her desk to borrow a stapler and talks to her chest for the whole of the sentence."
+- n "Sara doesn't cross her arms. She waits, and holds his eyes when they come back up, and keeps holding them."
+- n "He's the one who looks away. He forgets the stapler."
+- sp "That's new. That's last night, still working."
+
+### Il telefono · 13:00
+- n "At lunch she opens the chat with Daniel. His last message is still at the bottom, from the corner of her street."
+- *(la riga della notte del 38)* "Eleanor wants your number. I said she'd have to ask you. DR"
+- n "She types {i}I can still feel your hand.{/i}"
+- n "She reads it. She deletes it one letter at a time, slowly, like taking off a ring."
+- sp "Not because it isn't true. Because he'd like reading it too much, and I'd like him liking it, and then where would I be."
+- n "He doesn't write either. She checks twice more before two o'clock, and is annoyed with herself both times."
+- sp "{i}Next time, Sara, I don't want you looking at the clock.{/i} I keep hearing it. He's already decided what next time is. I keep not saying no."
+
+### Con Howard · faccenda (se c'è)
+- *(una riga, al momento del lavoro chinata)* sp "Howard looks the way he always looks when I bend over. Yesterday I'd have tugged the uniform straight. Today I just carry on scrubbing."
 
 ## 2. Redazione · 9:00
 
@@ -109,14 +157,14 @@ Sessione breve alle 12:30 (orario coperto da `telefono_minuti_sessione`).
   3. un'introduzione comune (Sara al telefono, una sola CG del volto) e la risposta scritta della coppia; **nessun** indizio nuovo, nessuna conferma;
   4. filtro di canone: escludere le coppie in conflitto con piste già scritte (esempi da verificare: L01-Q02 se Sara ha già la versione ufficiale del commissariato; L03 se Sara ha già fatto l'albergo/Gaston). **Le 144 risposte vanno verificate una per una prima di attivarle**: lo faccio nel lotto e ti porto l'elenco delle coppie escluse;
   5. verifica retroattiva dal 23 al 42 col simulatore, compreso il giocatore che sceglie sempre una secondaria e non prende mai il primo indizio.
-- **[PROPOSTA] Introduzione comune della telefonata** (battute da approvare):
+- **Introduzione comune della telefonata:**
   - n "Sara takes the phone to the far end of the desk, where the cord just reaches, and dials a number she found in the directory."
   - sp "One more door. Most of them don't open. You knock anyway."
   - *(domanda di Sara, poi la risposta della matrice)*
   - n "She thanks them. She means it about half."
   - sp "Nothing. Nothing is something. It's one fewer place she isn't."
 
-### Senza inchiesta **[PROPOSTA]**: la posta dei lettori
+### Senza inchiesta: la posta dei lettori
 - n "Barbara has given her the letters page. Forty envelopes, three of them about the bins."
 - sp "Somebody's cat has learnt to ring the doorbell. That's going in. I don't care what Barbara says."
 - n "She puts it at the top. Barbara, reading the proofs, doesn't move it."
@@ -132,13 +180,13 @@ Faccende secondo `howard_faccende_dopo_lavoro`, rotazione dalla n. 12, requisiti
 - Con `paul_abilitato` la faccenda resta possibile: Sara rientra alle 19:00 circa, l'uscita è alle 20:30.
 
 ## 5. Sera, preparazione (con `paul_abilitato`) · 19:30
-- n "The blue dress has been at the back of the wardrobe since a wedding she didn't enjoy. It deserves a better evening."
+- n "The wine-red dress has been at the back of the wardrobe since a wedding she didn't enjoy. It deserves a better evening."
 - n "[nome_compagno] puts on a clean shirt and then, after some thought, a different clean shirt."
 - s "Since when do you change your shirt twice?"
 - c "Since tonight. Come on. We'll be late."
 - sp "Late for what? It's a bar."
 
-## 6. Sera · il wine bar · 20:30 **[nome del locale: PROPOSTA «Blue Hour»]**
+## 6. Sera · il wine bar «Blue Hour» · 20:30
 Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianoforte, contrabbasso, una cantante). **Non** è il locale del jazz di Daniel (18), né il pub del biliardo di Jacob, né la libreria di Darius.
 
 ### Il codice (Q&A del 18/12; verità riservata, mai spiegata)
@@ -165,6 +213,8 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 - sp "Say something normal. Say literally anything normal."
 - s "And you're— Paul. Hi."
 - n "His hand is warm and dry and he holds hers exactly one second too long, which she notices, which annoys her, which she also notices."
+- *(con `ep3_d38_daniel_tocco`)* sp "It's a handshake. Last night I took a man's hand and put it on my breast, and held it there. And this is a handshake, and my face is hot."
+- *(con `ep3_d38_daniel_tocco`)* sp "Maybe that's what last night did. It took the lid off something, and now everything gets in."
 - automatico: Paul +3, poi Paul +2.
 
 ### 6.2 Al tavolo · l'amicizia (incongruenze 1–2)
@@ -252,17 +302,22 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 - s "I know it."
 - n "Paul taps the rim of his glass twice."
 - c "Don't look at me. It sounds like a dentist's waiting room. I can't dance anyway. I dance like a folding chair."
-- p "Then somebody should." *(si alza, le porge la mano)*
+- p "Then somebody should. May I?" *(si alza, le porge la mano)*
+- *(con `ep3_d38_daniel_tocco`)* sp "He asks. Daniel waited."
 - menu, sp "[nome_compagno] is smiling. He's actually waving me on."
   - **Dance with Paul.** Paul +5, Corruption +1 → **video V-P1**
     - *(VIDEO V-P1: il ballo lento fra i tavolini; Sara prima rigida, poi ride per un passo sbagliato e si lascia guidare; mezzo giro sotto il braccio di Paul; in fondo all'inquadratura Josh al tavolo, il mento sulla mano, che guarda; Paul alza gli occhi verso Josh per un istante sopra la spalla di Sara)*
     - n "He doesn't hold her too close. That's almost worse. He holds her exactly as close as the song does."
     - sp "I'm dancing with a stranger to my song, and my boyfriend is sitting over there looking pleased about it."
-    - sp "It's a dance. People dance. My heart is going like it's been caught at something, and I haven't done anything."
+    - *(senza la 6b)* sp "It's a dance. People dance. My heart is going like it's been caught at something, and I haven't done anything."
+    - *(con `ep3_d38_daniel_tocco`)* n "Paul's hand settles at her waist and stays there, exactly where a hand goes in a dance, and not an inch higher."
+    - *(con la 6b)* sp "Twenty-four hours ago a hand went a lot higher than that, because I took it there. Nobody in this room knows. Not Paul. Not [nome_compagno], smiling at us from the table."
+    - *(con la 6b)* sp "What I'm carrying round under this dress isn't shame. I keep checking. It's heat."
   - **Stay at the table.** Paul +1
     - s "I'm all right here. I want to listen to it."
     - n "Paul sits back down without any fuss. All through the song she can feel him not looking at her."
     - sp "I wanted to say yes. That's the bit I didn't expect."
+    - *(con `ep3_d38_daniel_tocco`)* sp "One man's hand is enough to think about this week. I can still feel exactly where it was."
 
 ### 6.6 Soli, la seconda volta · la presentazione e i numeri (incongruenza 3)
 - n "Paul turns the watch on his wrist again."
@@ -304,6 +359,10 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 - s "He sent you to the bar like a waiter."
 - c "He does that. I don't mind. It's just Paul."
 - sp "It's just Paul."
+- *(con `ep3_d38_daniel_tocco`)* n "In the dark [nome_compagno] fits himself against her back. His hand finds her stomach, and in his sleep it drifts up, and stops at her ribs."
+- *(con la 6b)* sp "There. Just there, and no further. Last night I didn't stop anybody. I didn't want to."
+- *(con la 6b e il ballo)* sp "I love him. I let Daniel touch my breast. I danced with a stranger in front of him, and he waved. I can't make those into one sentence."
+- *(con la 6b, senza ballo)* sp "I love him. I let Daniel touch my breast. Both of those are still true. I keep waiting for one of them to stop being."
 - menu, sp "I can still feel the song in my shoulders. I didn't choose that. I don't have to choose anything." **[nessun punto, solo flag `ep3_d39_pensiero`]**
   - **«It was a nice evening. That's all it was.»** → "niente"
     - sp "A nice evening. A man who likes my song. It happens to people. It's allowed to happen."
@@ -312,11 +371,15 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
   - **«I'm glad [nome_compagno] was there.»** → "josh"
     - n "She finds his hand under the covers. He's already half asleep. He squeezes back anyway."
     - sp "He was there. He was right there the whole time."
-- **[PROPOSTA] Retroscena: nessuno.** La decisione del 14/12 vieta retroscena che svelino il patto; non ne metterei neanche uno ambiguo.
+- **Retroscena: nessuno.** La decisione del 14/12 vieta retroscena che svelino il patto; nemmeno uno ambiguo.
 - Telefono: sessione a minuti 23:45–24:00 come le altre notti; **Paul non scrive il 39** (la chat comincia il 40).
 
 ## 7. Sera senza Paul · il romanzo e la presentazione (senza `paul_abilitato`)
-- n "A quiet Thursday. [nome_compagno] has the television on low. Sara has the laptop and the novel, and the novel is winning, for once."
+- n "A quiet Thursday. [nome_compagno] has the television on low. Sara has the laptop and the novel."
+- *(senza la 6b)* n "The novel is winning, for once."
+- *(con `ep3_d38_daniel_tocco`)* n "Chapter six. The woman in it is supposed to be at a railway station. She keeps ending up on a low sofa, with her hand round a man's wrist."
+- *(con la 6b)* sp "I can't write her doing anything else until I've written her doing that. And I can't write that with him on the sofa behind me."
+- *(con la 6b)* n "She writes it anyway, in a document called {i}notes 2{/i}. Three lines. His hand, over the silk, then under it, and her own hand deciding. She reads them back once and closes the file without saving, and then opens it again and saves it."
 - *(variante secondo il romanzo: usare le sessioni effettive del romanzo, decisione 09/12)*
 - n "She stops to look up a word and ends up, the way you do, on a bookshop's events page."
 - sp "Rebecca Grandeur. Wednesday. Here. In this city. And I'd have missed it."
@@ -327,11 +390,14 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 - s "Not on my own."
 - c "Take Joanie. Or somebody. Somebody who'll stay awake for the questions."
 - sp "Joanie. Or somebody. I've got until the weekend to decide who somebody is."
+- *(con `ep3_d38_daniel_tocco`)* sp "Daniel would know who Rebecca Grandeur is. He'd have a first edition. I'm not going to ask him. I'm going to think about asking him all week."
+- *(con la 6b, a letto)* n "[nome_compagno] puts his arm round her in the dark. His hand stops at her ribs, where it always stops."
+- *(con la 6b, a letto)* sp "Last night I didn't stop anybody. I didn't want to. I still don't."
 - Telefono: sessione 23:45–24:00.
 
 ---
 
-## CG e video **[PROPOSTA, elenco minimo]**
+## CG e video (elenco minimo)
 | Sigla | Contenuto | Note |
 |---|---|---|
 | d39_p1_locale | il wine bar dall'ingresso, trio sul palco, Paul di spalle al bancone | Sara e Josh in primo piano di spalle |
@@ -344,6 +410,10 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 | d39_p7_strada | Paul si volta una volta | |
 | d39_p8_letto | Sara e Josh a letto, lei sveglia | |
 | d39_m1_josh | colazione, Josh col pane imburrato | |
+| d39_m2_cucina | Josh abbraccia Sara da dietro al bancone, la mano sulle costole | solo 6b |
+| d39_d1_armadio | Sara davanti all'armadio aperto, la mano ferma sul maglione grigio, addosso la maglia nera a collo alto | solo 6b |
+| d39_d2_autobus | Sara in piedi sull'autobus, le braccia lungo i fianchi, un uomo in cappotto che guarda | solo 6b |
+| d39_d3_chat | il telefono di Sara: la chat di Daniel, il messaggio scritto e non inviato | solo 6b |
 | d39_t1_telefono | il volto di Sara al telefono | **unica CG della matrice** (riusabile) |
 | d39_r1_romanzo | Sara al portatile, Josh e la tv | ramo senza Paul |
 | d39_r2_presentazione | lo schermo con la pagina degli eventi | ramo senza Paul |
