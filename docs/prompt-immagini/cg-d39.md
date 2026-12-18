@@ -128,7 +128,7 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 ### 8/20 · `d39_d3_chat.webp` · il telefono di Sara: la chat di Daniel, il messaggio non inviato (solo 6b)
 Scena (codice): 13:00, pranzo, in redazione. L'ultima riga di Daniel resta in fondo alla chat; nella barra di scrittura c'è una riga non inviata: «I can still feel your hands.» Poi lei la cancella una lettera alla volta, «like taking off a ring». **Unica CG del giorno con testo leggibile** (come B1, B3 e H6 del 37: si toglie «No readable text» dall'apertura e si scrive il testo tra virgolette). Il viso di Sara non si vede, solo la mano e la manica del top senape; niente seno, niente persone.
 
-**Da decidere (Jody), prima di generare:** il messaggio di Daniel è firmato «DR» nel codice (giorno 38 e 39) e nelle schede, ma il vademecum lo chiama Daniel **Blake** (D1): le iniziali sarebbero DB. Non ho trovato nei documenti una spiegazione di «DR». Nel prompt ho lasciato «DR» come nel codice; se vuoi «DB» (o altro), lo cambio qui e, con la tua approvazione, nel codice e nelle schede.
+**Deciso da Jody il 18/12:** la firma resta «DR», come nel codice (giorni 38 e 39) e nelle schede. Il vademecum chiama Daniel Blake (D1); Jody conferma «DR» e non cambia nulla.
 
 **Controllo lettera per lettera:** i modelli sbagliano spesso il testo. Quando arriva, leggo le due frasi; se una lettera è sbagliata si rigenera, perché il gioco non sovrappone testo all'immagine.
 
