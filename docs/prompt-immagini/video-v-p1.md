@@ -69,3 +69,8 @@ Sara sorride/ride (mai costretta); le mani di Paul **non salgono sopra la vita**
 2. Estrazione dell'ultimo fotogramma nitido in `game/images/cg/ep3/d39_v_paul_ballo_fine.webp` (CG 18).
 3. Controlli: `ffprobe` su durata e formato; test Ren'Py non eseguibili qui (manca l'SDK), li segnalo. Nessuna modifica narrativa, quindi ledger e canone invariati.
 4. Aggiornamento di questo file e del progressivo del 39 con l'esito del V-P1 e della CG 18, poi commit e push.
+
+## Esiti
+
+### 0 · fotogramma di partenza `d39_v_paul_ballo_inizio.webp` ✅ (18/12)
+Salvato in `game/images/cg/ep3/d39_v_paul_ballo_inizio.webp` (1672×941); non è chiamato dal codice, serve solo come primo fotogramma dello spezzone 1. Controllo: Blue Hour (finestroni blu, scaffali di bottiglie con candele, mattoni con edera, tavolini, pavimento di legno lucido); Sara in piedi sul pavimento libero, abito vino al ginocchio con maniche lunghe e scollo rotondo alto, spalle appena alzate, sorriso incerto e arrossato, mano nella mano di Paul; Paul con chignon, barba piena, camicia bianca arrotolata aperta sul petto, orologio d'acciaio al polso sinistro, mano destra alzata a tenere la sua, l'altra aperta lungo il fianco, mezzo sorriso, occhi su di lei; Josh in fondo a destra, seduto sulla panca al tavolino con candela, bottiglia, due calici e pane, magro, occhiali, camicia verde salvia, mento sulla mano, sorride (F3 ok); tre persone, nessun altro cliente; nessun testo; il seno vestito, nessuna descrizione nuova (A4). Note minori, accettate: Sara guarda Paul e non il tavolo; Paul è molto più alto e massiccio di Josh (come da canone «spalle larghe», 183 cm); sul tavolo ci sono due calici invece di tre.
