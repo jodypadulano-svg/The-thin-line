@@ -242,7 +242,7 @@ Wine bar piccolo, mattoni, candele nelle bottiglie, un trio sul palco (pianofort
 - n "[nome_compagno] comes back with the bottle and three glasses held in one hand, like a man who's watched a lot of waiters and practised none of it."
 
 ### 6.5 La canzone e il ballo · video V-P1 (Q&A del 18/12)
-**[PROPOSTA d'incastro, da approvare]**: la canzone è **«Disturbing Perfection» di Patty Ivory**, traccia nove di *Life in Watercolor*, la canzone preferita di Sara (canone del 31: «Nobody likes this one… [nome_compagno] says it sounds like a dentist's waiting room»). Nel codice del 31 Daniel l'aveva saputa **da Josh** il 22: Paul la conosce allo stesso modo. Il giocatore attento può vedere che Josh è la fonte di entrambi; Sara no.
+**Incastro approvato da Jody il 18/12**: la canzone è **«Disturbing Perfection» di Patty Ivory**, traccia nove di *Life in Watercolor*, la canzone preferita di Sara (canone del 31: «Nobody likes this one… [nome_compagno] says it sounds like a dentist's waiting room»). Nel codice del 31 Daniel l'aveva saputa **da Josh** il 22: Paul la conosce allo stesso modo. Il giocatore attento può vedere che Josh è la fonte di entrambi; Sara no.
 - n "Between songs Paul goes up to the piano and says something to the pianist, who nods, and laughs, and looks over at their table."
 - n "A piano. Then the singer's voice, low and close, as if she'd pulled up a chair."
 - sp "No."
@@ -351,7 +351,7 @@ Più la scheda attore di **Paul** (regole §5).
 
 ## Domande aperte per Jody
 1. **[AUTORE] e [LUOGO] del 45**: nome dell'autore e della libreria (decisione 14/12: da definire). Servono già al 39.
-2. **Incastro della canzone** (§6.5): ok che sia «Disturbing Perfection», con l'eco di Daniel per chi l'ha vissuta?
+2. ~~Incastro della canzone~~ **Approvato (18/12):** «Disturbing Perfection», con l'eco di Daniel per chi l'ha vissuta.
 3. **Paul**: tennista, cognome Kerrigan, 183 cm, aspetto: ok?
 4. **Interest Paul** visibile da subito o nascosto fino al 40? E il riparto 17–25 della tabella.
 5. **Terrazzino e Barbara** il 39 (§3), **Howard dopo la notte** (§4), **risolutiva del 39** (§2).
