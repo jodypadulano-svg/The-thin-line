@@ -8,7 +8,8 @@ Ogni decisione presa con Jody, in poche righe. Regole d'uso in [regole-di-lavoro
 
 - **Richiesta di Jody:** scrivere la scena intima mancante `d38_joanie_racconto` (prima il gioco mostrava il segnaposto rosso NSFW). Scritta da Claude secondo il brief: `game/nsfw/d38_joanie_racconto.rpy`.
 - **Contenuto:** solo parole; Sara racconta il finale inventato con la persona scelta (`daniel`, `simon`, `ex`, `scala`) guardando Joanie, ride e se la gode; Joanie ascolta dalla «poltrona» della storia (canone G2). Nessuna delle due si tocca, niente è successo davvero, [nome_compagno] non si nomina. Una CG nuova, `d38_j3e_poltrona` (lotto 2, n. 16).
-- **Da confermare da Jody:** il testo è nel gioco; se una riga non va, Jody la corregge o la riscrive a mano.
+- **Approvata da Jody (18/12)** così com'è.
+- **Da valutare (Jody, 18/12):** che il rito possa ripetersi in futuro per chi ha dato il finale (`ep3_d38_joanie_finale == "dato"`), con Sara che osa di più e Joanie che si lascia andare di più. Idee proposte da Claude in chat, nessuna ancora approvata.
 
 ### CG per le scene su sfondo scuro (Jody, 18/12/2026)
 
