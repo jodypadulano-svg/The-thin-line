@@ -9,7 +9,7 @@ Le CG da fare dei lotti 1 e 2, in ordine cronologico di gioco, con un solo numer
 | 3 | ✅ | `d36_f4_respiro.webp` | 36 · spinning, NSFW: il fiato sul vetro | lotto 2 n. 3 |
 | 4 | ✅ | `d36_f5_cintura.webp` | 36 · spinning, NSFW: la mano alla cintura | lotto 2 n. 4 |
 | 5 | ✅ | `d36_f6_vetro.webp` | 36 · spinning, NSFW: la fronte sul vetro | lotto 2 n. 5 |
-| 6 | | `d36_f7_dopo.webp` | 36 · spinning, NSFW: dopo | lotto 2 n. 6 |
+| 6 | ✅ | `d36_f7_dopo.webp` | 36 · spinning, NSFW: dopo | lotto 2 n. 6 |
 | 7 | | `d38_d0_angolo.webp` | 38 · Daniel all'angolo della strada | lotto 2 n. 7 |
 | 8 | | `d38_d2b_pesce.webp` | 38 · il pesce di Victor | lotto 2 n. 8 |
 | 9 | | `d38_d5c_bivio.webp` | 38 · «Come home with me» al semaforo | lotto 2 n. 9 |

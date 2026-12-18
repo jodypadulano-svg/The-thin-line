@@ -29,7 +29,7 @@ Richiesta di Jody (18/12): dare una CG a ogni scena dell'episodio 3 che scorre s
 | 3 | ✅ | `d36_f4_respiro.webp` | 36 · spinning, NSFW: il fiato sul vetro | `ep3/d36_f3_sara_oblo.webp`, Sara |
 | 4 | ✅ | `d36_f5_cintura.webp` | 36 · spinning, NSFW: la mano alla cintura | `ep3/d36_f3_sara_oblo.webp`, Sara |
 | 5 | ✅ | `d36_f6_vetro.webp` | 36 · spinning, NSFW: la fronte sul vetro | `ep3/d36_f3_sara_oblo.webp`, Sara |
-| 6 | | `d36_f7_dopo.webp` | 36 · spinning, NSFW: dopo | `ep3/d36_f3_sara_oblo.webp`, Sara |
+| 6 | ✅ | `d36_f7_dopo.webp` | 36 · spinning, NSFW: dopo | `ep3/d36_f3_sara_oblo.webp`, Sara |
 | 7 | | `d38_d0_angolo.webp` | 38 · Daniel scende dall'auto all'angolo | `ep3/d38_d5_fotografia.webp` (auto), `riferimenti/abiti/daniel_top_pizzo_verde.webp`, Daniel, Sara |
 | 8 | | `d38_d2b_pesce.webp` | 38 · il gioco delle bugie, il pesce di Victor | `ep3/d38_d1_tavola.webp` (stanza, Eleanor, Victor), Daniel, Sara |
 | 9 | | `d38_d5c_bivio.webp` | 38 · «Come home with me» al semaforo | `ep3/d38_d5b_migliore.webp` (abitacolo), Daniel, Sara |
@@ -113,3 +113,4 @@ Richiesta di Jody (18/12): dare una CG a ogni scena dell'episodio 3 che scorre s
 - **4 `d36_f5_cintura`** (18/12): accettata. Stesso corridoio, cappotto beige e borsa a terra, mano sopra i pantaloni all'altezza del bacino. Sara sorride ma non si morde il labbro, guarda in basso più che verso l'oblò; camicetta con due bottoni aperti e scollatura, la mano libera sulla porta e non sullo stipite.
 - **5 `d36_f6_vetro`** (18/12): **provvisoria**. Posa giusta (patta aperta, mano dentro coperta, occhi chiusi, sorriso, fiato sul vetro); ma stile e luce staccano dalle altre tre (sfondo chiaro, tratto più schizzato, niente corridoio buio), formato 1344×768, la mano libera sulla cornice dell'oblò e non sullo stipite. Da rigenerare se Jody vuole.
 - **5 `d36_f6_vetro`, seconda versione** (18/12): accettata, sostituisce la provvisoria. Corridoio buio, lampada e luce blu come le altre; il riflesso di Sara nell'oblò; mano dentro i pantaloni coperta. Ancora 1344×768.
+- **6 `d36_f7_dopo`** (18/12): accettata. Testa indietro, occhi chiusi, sorriso, pantaloni ancora aperti, mano sulla pancia; appoggiata alla porta più che allo stipite; oblò poco appannato. 1344×768.
