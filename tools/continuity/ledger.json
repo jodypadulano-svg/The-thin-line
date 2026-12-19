@@ -3460,7 +3460,7 @@
           "source": "game/episodio3/ep3_giorno39.rpy (ep3_d39_mattina, ep3_d39_messaggio_josh)"
         },
         {
-          "fact": "Filo della tappa 6b (Jody, 18/12): colazione con la mano di Josh sulle costole, armadio (top a portafoglio scollato), autobus, la spillatrice in redazione, la chat di Daniel col messaggio scritto e cancellato, una riga da Howard durante la faccenda, il wine bar o il romanzo e il letto. Nessun punto aggiuntivo.",
+          "fact": "Filo della tappa 6b (Jody, 18/12): colazione con la mano di Josh sulle costole, armadio (top a portafoglio scollato), autobus, la spillatrice in redazione, la chat di Daniel alle 13:00 con bivio libero (Jody, 19/12): «Delete it.» cancella il messaggio, nessun effetto; «Send it.» lo manda (ep3_d39_frase_daniel_mandata, Corruption +1, Interest Daniel +1) e Daniel richiama subito: «Let it ring.» (nessun altro effetto) oppure la telefonata in bagno (ep3_d39_daniel_chiamata_risposta, Corruption +1 in più, quattro bivi interni, grado di cedimento 0-8 in ep3_d39_daniel_chiamata_grado, nessuna eco dopo), una riga da Howard durante la faccenda, il wine bar o il romanzo e il letto. Nessun altro punto.",
           "condition": "ep3_d38_daniel_tocco",
           "producer": "day-38",
           "consumers": [

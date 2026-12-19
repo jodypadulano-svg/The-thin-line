@@ -177,6 +177,11 @@ label ep3_d39_messaggio_josh:
                                ("josh", "Half eight. Wear the red one")), D39_ORA_JOSH)
     return
 
+## Quanto Sara si lascia andare nella telefonata del 13:00 (0-8, scheda giorno39-bivio-chat-daniel-2026-12-19.md).
+default d39_grado_chiamata = 0
+
+## 13:00, solo con la tappa 6b. Bivio libero (Jody, 19/12): «Send it.» manda la frase e Daniel richiama subito; in bagno
+## la telefonata ha quattro bivi interni. Effetti: mandarla Corruption +1 e Interest Daniel +1; rispondere Corruption +1 in più.
 label ep3_d39_chat_daniel:
     $ vai("redazione", "The newsroom — 1 p.m.")
     $ ambiente("redazione")
@@ -184,11 +189,138 @@ label ep3_d39_chat_daniel:
     n "At lunch she opens the chat with Daniel. His last message is still at the bottom, from the corner of her street."
     n "{i}Eleanor wants your number. I said she'd have to ask you. DR{/i}"
     n "She types {i}I can still feel your hands.{/i}"
-    n "She reads it. She deletes it one letter at a time, slowly, like taking off a ring."
-    sp "Not because it isn't true. Because he'd like reading it too much, and I'd like him liking it, and then where would I be."
-    n "He doesn't write either. She checks twice more before two o'clock, and is annoyed with herself both times."
-    sp "{i}Next time, Sara, I don't want you looking at the clock.{/i} I keep hearing it. He's already decided what next time is. I keep not saying no."
+    n "Her thumb hovers over the arrow."
+    menu:
+        "Send it.":
+            $ segna("ep3_d39_frase_daniel_mandata")
+            $ corruption(1, "Sara sent Daniel the line.")
+            $ interest("daniel", 1, "Sara sent Daniel the line.")
+            n "She sends it before she can improve it."
+            n "Two ticks. Before she has put the phone down on the desk, it's ringing. {i}Daniel.{/i}"
+            sp "He's ringing. At lunch. In a newsroom with glass walls."
+            menu:
+                "Take it to the ladies'.":
+                    $ segna("ep3_d39_daniel_chiamata_risposta")
+                    $ corruption(1, "Sara took Daniel's call in the ladies'.")
+                    call ep3_d39_chiamata_daniel
+                "Let it ring.":
+                    n "It rings six times. She watches the name on the screen go dark."
+                    n "A second later: {i}As you like. I heard it ring out. It sounded like someone sitting on her hands. DR{/i}"
+                    sp "Sitting on my hands. He isn't wrong. He's never wrong. That's the worst of it."
+                    n "She puts the phone face down on the desk and picks up a letter about the bins. She reads the first line four times."
+        "Delete it.":
+            n "She reads it. She deletes it one letter at a time, slowly, like taking off a ring."
+            sp "Not because it isn't true. Because he'd like reading it too much, and I'd like him liking it, and then where would I be."
+            n "He doesn't write either. She checks twice more before two o'clock, and is annoyed with herself both times."
+            sp "{i}Next time, Sara, I don't want you looking at the clock.{/i} I keep hearing it. He's already decided what next time is. I keep not saying no."
     $ via_cg()
+    return
+
+
+## La telefonata in bagno: quattro bivi, nessuno la interrompe; cambia quanto Sara si lascia andare (grado 0-8).
+label ep3_d39_chiamata_daniel:
+    $ d39_grado_chiamata = 0
+    n "She's inside with the tap running and the door locked before the fourth ring. She answers on the fifth, so as not to seem eager."
+    s "Hello."
+    da "Say it again."
+    menu:
+        "«Daniel, I'm at work.»":
+            s "Daniel, I'm at work."
+            da "I know where you are. Say it."
+            s "...I can still feel your hands."
+        "«I can still feel your hands.»":
+            $ d39_grado_chiamata += 1
+            s "I can still feel your hands."
+            da "Good. Again."
+            s "I can still feel your hands. All day. It's been all day."
+        "«I've thought about nothing else since last night.»":
+            $ d39_grado_chiamata += 2
+            s "I've thought about nothing else since last night."
+            da "Nothing?"
+            s "Nothing. I put the wrong sugar in Barbara's tea. I don't care."
+    da "Where?"
+    menu:
+        "«You know where.»":
+            s "You know where."
+            da "I'd like to hear you say it."
+            s "...Where you held me. Against the mirror."
+        "«Everywhere you touched me.»":
+            $ d39_grado_chiamata += 1
+            s "Everywhere you touched me."
+            da "Everywhere."
+            s "Everywhere. I keep stopping in corridors."
+        "«Everywhere. And I want it back.»":
+            $ d39_grado_chiamata += 2
+            s "Everywhere. And I want it back."
+            da "Do you."
+            s "God, yes. I'm not even pretending, am I."
+    n "The mirror over the basin answers for her: pink to the collar, and smiling like a fool. She stops trying to arrange her face."
+    da "Is the door locked?"
+    s "Yes."
+    da "Lean against it."
+    n "She leans. The tiles are cold through the thin mustard top. It doesn't help."
+    da "I've been thinking about it since the corner of your street. About how you went quiet, and then you didn't."
+    s "You said you didn't want me looking at the clock."
+    da "And have you?"
+    s "...Twice."
+    da "Only twice? Then I wasn't clear enough."
+    n "His voice is low, unhurried, entirely sure of itself. It does something to the back of her knees that has nothing to do with the cold."
+    da "Now. Your free hand."
+    menu:
+        "«Daniel, someone could walk in.»":
+            s "Daniel, someone could walk in."
+            da "Then you'd better be quiet."
+            n "It isn't a refusal, and they both know it. Her hand is already moving."
+        "«Tell me where.»":
+            $ d39_grado_chiamata += 1
+            s "Tell me where."
+            da "Lower. Slower than you want to. Slower."
+            n "She does as she's told, and it's the doing as she's told that undoes her."
+        "«It's already there.»":
+            $ d39_grado_chiamata += 2
+            s "It's already there."
+            da "Is it."
+            s "Since you rang. I didn't even think about it."
+            da "Then you don't need me to tell you anything."
+            s "I do. I need you to."
+    n "She's breathing through her nose, the way you do when someone might hear. Her other hand is flat on the cold sink. The tap goes on running, as if it were somebody's idea."
+    da "Listen to me. You're not going to hurry. You're going to take exactly as long as I tell you. And you're going to look at yourself while you do it."
+    n "She looks. Her mouth is open. Her eyes are bright and a little frightened and not frightened at all."
+    sp "I'm in the ladies' of a newspaper and I'm doing as he says. I'd laugh, if I had the breath."
+    da "Tell me how it feels."
+    s "...Like I'm going to come apart."
+    da "Not yet."
+    n "A long, slow minute. His voice never changes, which is the worst of it, and the best. She bites the inside of her wrist and a small sound gets out anyway."
+    da "There. That's what I wanted. That sound."
+    da "Now. When you're ready. Not before I say."
+    menu:
+        "«Daniel.»":
+            s "Daniel."
+        "«Please.»":
+            $ d39_grado_chiamata += 1
+            s "Please."
+            da "Please what?"
+            s "Please let me."
+            da "Go on."
+        "«I'm yours. Whatever you want.»":
+            $ d39_grado_chiamata += 2
+            s "I'm yours. Whatever you want."
+            da "I know."
+            n "He says it so gently that it tips her over."
+    n "She comes with her teeth in her wrist and her forehead against the cold tiles, shaking from the knees up, and for those few seconds there's nothing in the world but his voice and the tap."
+    n "When it's over she's laughing, silently, a hand over her mouth, tears at the corners of her eyes."
+    da "Good girl."
+    n "He doesn't say anything else for a moment. She can hear him smiling."
+    da "Go and eat something, Sara. And wash your face. You look like a woman who's had a very good lunch."
+    n "He hangs up first."
+    $ segna("ep3_d39_daniel_chiamata_grado", d39_grado_chiamata)
+    if d39_grado_chiamata <= 2:
+        sp "I should have said no. I didn't want to. I keep waiting to feel sorry, and it's very quiet in there."
+    elif d39_grado_chiamata <= 5:
+        sp "I did everything he said. Every single thing. And when he said it, I wanted to. That's the part I can't file."
+    else:
+        sp "I told him I was his, in the ladies', with the tap running. And I'm standing here looking at my own face in the mirror, and I'm not even sorry. I'm not hiding it from him any more. I'm not hiding it from me."
+    n "She washes her face. She looks at the clock. It's ten past one. She'll look at it again at two, and again at three, and she won't be annoyed with herself once."
     return
 
 

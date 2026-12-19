@@ -137,6 +137,7 @@ Jody, 18/12: **se Sara si è fatta toccare il seno da Daniel, è il tema central
 - n "He forgets the stapler."
 
 ### Il telefono · 13:00
+> **Modificato il 19/12 (Jody):** la scena ha ora un bivio «Send it. / Delete it.» e, se la manda, la telefonata di Daniel con quattro bivi interni. Testo e effetti: [giorno39-bivio-chat-daniel-2026-12-19.md](giorno39-bivio-chat-daniel-2026-12-19.md). Le righe qui sotto sono il ramo «Delete it.», invariato.
 - n "At lunch she opens the chat with Daniel. His last message is still at the bottom, from the corner of her street."
 - *(la riga della notte del 38)* "Eleanor wants your number. I said she'd have to ask you. DR"
 - n "She types {i}I can still feel your hands.{/i}"
