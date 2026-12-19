@@ -300,6 +300,17 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 **Da controllare quando arriva:** due sole persone; Joanie senza lentiggini, capelli dritti, due tazze, canta; Sara con maglione crema e jeans (non pigiama), capelli ondulati ramati, non ricci; unghie dei piedi rosse ben visibili; scarpa in mano o a metà; cucina piccola e calda; nessun testo leggibile.
 
+### 25/29 · `d39_d4_bagno_porta.webp` · la telefonata di Daniel: Sara appoggiata alla porta del bagno (solo 6b, se risponde)
+Scena (codice `ep3_d39_chiamata_daniel`): 13:00, il bagno delle donne della redazione; Sara entra, chiude a chiave, apre il rubinetto e risponde alla quinta squillo. Abiti: top senape a portafoglio e pantaloni da lavoro grigi (come in `d39_d2b_spillatrice`), niente cappotto. Sara è vestita, sorride senza riuscire a trattenersi; il suo seno non si descrive (A4). Luogo: bagno di piastrelle chiare con rubinetti d'ottone e specchio, come in `d27_d3_bagno` (senza il bowling).
+
+**Allega, in quest'ordine:** 1 luogo `game/images/cg/ep2/d27_d3_bagno.webp` (solo il bagno: piastrelle, rubinetti d'ottone, specchio con applique; ignora le due donne e il bowling); 2 abiti `game/images/cg/ep3/d39_d2b_spillatrice.webp` (solo il top senape; ignora il ragazzo e l'ufficio); 3 Sara `riferimenti/attori/Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg`; 4 Sara `riferimenti/attori/sara_acquerello_riferimento_v2_capelli_mossi.webp`.
+
+```
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. Full-bleed image, no torn paper edges. No readable text, watermarks, logos or UI. The newsroom ladies' room at lunchtime, pale tiles, brass taps and a mirror with wall lamps as in the first location reference, one tap running into the basin behind her, a locked cubicle-free door in the foreground. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, wearing the mustard wrap top of the second reference and grey work trousers, leans with her back against the closed door, three-quarter view, a smartphone pressed to her ear with one hand and the other hand flat on the door beside her. Her cheeks are flushed, her eyes are lowered and her lips are parted in a smile she cannot hold back, as if she is hearing something she should not enjoy so much. Warm, intimate, conspiratorial mood. Exactly one person.
+```
+
+**Da controllare quando arriva:** una sola persona, vestita (top senape + pantaloni grigi, niente cappotto); schiena contro la porta chiusa, telefono all'orecchio, rubinetto aperto sullo sfondo; viso rosso, sorriso trattenuto a fatica (non imbarazzo né tristezza); capelli ondulati ramati, non ricci; luogo come `d27_d3_bagno`; nessun testo leggibile; seno senza nuove descrizioni.
+
 ## Esiti
 
 ### 1/20 · `d39_m0_biglietto.webp` ✅ (18/12)
