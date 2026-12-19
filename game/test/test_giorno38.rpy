@@ -109,6 +109,8 @@ testsuite giorno38:
             "daniel_6b": ["«Yes. Tonight.»", "Stay at your desk.", "Save it for another day.", "Go home.",
                 "«At a dinner. He was rude about the wine.»", "«The soup.»", "«We could take a better one.»", "«Turn left.»", "Kiss him.",
                 "Don't stop him.\n{size=-8}{i}This changes things between Sara and Daniel. For good.{/i}{/size}",
+                ## V-D2: un bivio «It feels so wrong. / Let him.» dopo ciascuno dei quattro spezzoni.
+                "Let him.", "Let him.", "Let him.", "Let him.",
                 "«Just a walk. I couldn't settle.»"],
             "daniel_primo": ["«I'll think about it.»", "Stay at your desk.", "«Yes. Tonight.»", "Save it for another day.", "Go home.",
                 "«We're not together. We know each other through work.»", "«You weren't frightened.»", "«He'd say we look nice.»",
