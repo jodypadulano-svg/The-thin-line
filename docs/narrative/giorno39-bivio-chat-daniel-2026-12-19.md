@@ -119,6 +119,9 @@ Dopo il finale della telefonata, con grado 8, compare un bivio: «Does it make y
 ## Aggiunta del 19/12 · CG che mostrano chiaramente cosa fa
 **Richiesta di Jody (19/12):** nelle CG si deve vedere in modo inequivocabile che Sara si sta masturbando, nel ramo in cui accade. Aggiunte: CG 30 (specchio, mentre si tocca, mano dentro i pantaloni sbottonati) e CG 31 (il selfie). Limite: **nudo parziale ammesso da Jody**; io scrivo i prompt con pantaloni sbottonati o abbassati sui fianchi e la mano dentro, il top addosso o tirato giù, ma **senza descrivere i genitali** (e i generatori di immagini potrebbero rifiutare comunque).
 
+## Aggiunta del 19/12 · La chat nel cellulare
+**Richiesta di Jody (19/12):** nel telefono vanno tutte le cose della chat con Daniel prima e dopo la telefonata, compreso il selfie. Registrate in `chat_log["daniel"]` con `ep3_d38_chat` (ora accetta un terzo elemento, l'immagine), giorno 39: «I can still feel your hands.» di Sara (13:00, se la manda); con «Let it ring.» il messaggio di Daniel «As you like. I heard it ring out…» (13:02); dopo la telefonata il selfie di Sara con l'immagine `d39_d10_selfie` (13:12) e la risposta «I'll be keeping that. Don't wash it off. DR» (13:13). Nessuna riga per la chiamata (il telefono non ha un tipo di riga per le chiamate). Con «Delete it.» la chat non cambia. Test: asserzioni su `chat_log["daniel"]` in `game/test/test_giorno39.rpy`.
+
 ## Effetti riassunti
 | Percorso | Corruption | Interest Daniel | Flag |
 |---|---|---|---|

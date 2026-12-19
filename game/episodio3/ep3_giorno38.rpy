@@ -183,13 +183,14 @@ label ep3_d38:
 
 ## --- Una breve conversazione scritta: righe = ((chi, testo), …), un minuto l'una ---------------------------------
 
+## righe = ((chi, testo[, immagine]), ...): ogni messaggio un minuto dopo l'altro, a partire da «ora».
 label ep3_d38_chat(k, righe, ora):
     $ renpy.dynamic(telefono_minuti_ora=giorno * 1440 + ora, _riga_chat=0)
     $ chat_aperta = k
     show screen telefono_chat(k)
     while _riga_chat < len(righe):
         $ telefono_minuti_ora = giorno * 1440 + ora + _riga_chat
-        $ msg(righe[_riga_chat][0], righe[_riga_chat][1], premia_avvio=False)
+        $ msg(righe[_riga_chat][0], righe[_riga_chat][1], righe[_riga_chat][2] if len(righe[_riga_chat]) > 2 else None, premia_avvio=False)
         $ _riga_chat += 1
     hide screen telefono_chat
     $ chat_aperta = None

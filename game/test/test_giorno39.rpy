@@ -93,7 +93,12 @@ testsuite giorno39:
         assert eval bool(fatto("ep3_d39_frase_daniel_mandata")) == ramo.startswith("chat_")
         assert eval bool(fatto("ep3_d39_daniel_chiamata_risposta")) == (ramo in ("chat_bassa", "chat_alta", "chat_alta_tace"))
         assert eval (fatto("ep3_d39_daniel_chiamata_grado") or 0) == {"chat_alta": 8, "chat_alta_tace": 8}.get(ramo, 0)
-        assert eval ("It sounded like someone sitting on her hands" in _testo39) == (ramo == "chat_ring")
+        ## La chat con Daniel nel telefono (Jody, 19/12): prima e dopo la telefonata, il selfie compreso, con gli orari di D39_ORA_DANIEL.
+        $ _chat_d39 = chat_log.get("daniel", [])
+        $ _sara_d39 = [m for m in _chat_d39 if len(m) > 4 and m[4] == 39]
+        assert eval ("I can still feel your hands." in [m[1] for m in _sara_d39 if m[0] == "sara"]) == (ramo.startswith("chat_"))
+        assert eval any("sitting on her hands" in m[1] for m in _sara_d39 if m[0] == "daniel") == (ramo == "chat_ring")
+        assert eval ("sitting on her hands" in _testo39) == (ramo == "chat_ring")
         assert eval ("I should have said no. I didn't want to" in _testo39) == (ramo == "chat_bassa")
         assert eval ("I'm not hiding it from him any more" in _testo39) == (ramo in ("chat_alta", "chat_alta_tace"))
         assert eval ("like taking off a ring" in _testo39) == (ramo in ("romanzo_6b", "paul_6b"))
@@ -104,5 +109,7 @@ testsuite giorno39:
         ## Il selfie che Daniel chiede in cambio (chi risponde alla telefonata): flag, segreto (Suspicion +2), nessun altro effetto.
         assert eval bool(fatto("ep3_d39_daniel_selfie")) == (ramo in ("chat_bassa", "chat_alta", "chat_alta_tace"))
         assert eval ("ep3_d39_selfie_daniel" in segreti) == (ramo in ("chat_bassa", "chat_alta", "chat_alta_tace"))
-        assert eval ("Don't wash it off" in _testo39) == (ramo in ("chat_bassa", "chat_alta", "chat_alta_tace"))
+        assert eval ("Photo sent" in _testo39) == (ramo in ("chat_bassa", "chat_alta", "chat_alta_tace"))
+        assert eval any(m[2] == "images/cg/ep3/d39_d10_selfie.webp" and m[0] == "sara" and m[3] == 13 * 60 + 12 for m in _sara_d39) == (ramo in ("chat_bassa", "chat_alta", "chat_alta_tace"))
+        assert eval any(m[0] == "daniel" and "Don't wash it off" in m[1] and m[3] == 13 * 60 + 13 for m in _sara_d39) == (ramo in ("chat_bassa", "chat_alta", "chat_alta_tace"))
 

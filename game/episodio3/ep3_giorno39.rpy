@@ -199,6 +199,7 @@ label ep3_d39_chat_daniel:
             $ corruption(1, "Sara sent Daniel the line.")
             $ interest("daniel", 1, "Sara sent Daniel the line.")
             n "She sends it before she can improve it."
+            call ep3_d38_chat("daniel", (("sara", "I can still feel your hands."),), D39_ORA_DANIEL)
             n "Two ticks. Before she has put the phone down on the desk, it's ringing. {i}Daniel.{/i}"
             sp "He's ringing. At lunch. In a newsroom with glass walls."
             menu:
@@ -209,7 +210,8 @@ label ep3_d39_chat_daniel:
                 "Let it ring.":
                     $ cg("Sara at her newsroom desk at lunchtime sitting on her own hands, flushed and biting her lip, the phone ringing face up beside her mug", "images/cg/ep3/d39_d8_squillo.webp")
                     n "It rings six times. She watches the name on the screen go dark."
-                    n "A second later: {i}As you like. I heard it ring out. It sounded like someone sitting on her hands. DR{/i}"
+                    n "A second later the phone lights up again."
+                    call ep3_d38_chat("daniel", (("daniel", "As you like. I heard it ring out. It sounded like someone sitting on her hands. DR"),), D39_ORA_DANIEL + 2)
                     sp "Sitting on my hands. He isn't wrong. He's never wrong. That's the worst of it."
                     n "She puts the phone face down on the desk and picks up a letter about the bins. She reads the first line four times."
         "Delete it.":
@@ -351,8 +353,9 @@ label ep3_d39_selfie_daniel:
     sp "Look at the camera. Don't smile. Smile. He didn't say which."
     n "In the small square on the screen she hardly knows herself: lips parted, eyes half closed, pink from the collar to the hairline. The face of a woman who still has his voice in her ear."
     n "She takes it before she can think. She sends it before she can look at it."
-    n "{i}Photo sent.{/i}"
-    n "The answer takes forty seconds. {i}I'll be keeping that. Don't wash it off. DR{/i}"
+    call ep3_d38_chat("daniel", (("sara", "", "images/cg/ep3/d39_d10_selfie.webp"),), D39_ORA_DANIEL + 12)
+    n "{i}Photo sent.{/i} The answer takes forty seconds."
+    call ep3_d38_chat("daniel", (("daniel", "I'll be keeping that. Don't wash it off. DR"),), D39_ORA_DANIEL + 13)
     sp "I sent a man a photograph of my face, and a great deal of everything underneath it. And I didn't even ask what for."
     $ segna("ep3_d39_daniel_selfie")
     $ corruption(1, "Sara sent Daniel a selfie from her desk.")
