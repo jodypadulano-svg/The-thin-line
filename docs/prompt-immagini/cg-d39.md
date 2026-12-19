@@ -376,3 +376,14 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 ### 22/24 · `d39_h7_risveglio.webp` ✅ (19/12)
 Due sole persone. Sara sdraiata sul letto di Howard, occhi aperti verso il soffitto, capelli ondulati ramati e lentiggini, pigiama di seta avorio abbottonato fino al collo, coperta di lana a trecce addosso. Howard sulla porta con cardigan beige, camicia a quadri, velluto marrone, capelli pettinati, occhiali, tazza in mano, sorriso un po' di scusa. Camera con carta da parati a fiorellini, copriletto a fiori, comò, luce grigio-azzurra dell'alba. Note, non bloccanti: il tratto è più fitto e «a inchiostro» di altre CG (resa fredda e meno acquerellata); la crepa sul soffitto è una linea spezzata più che un fiume (si legge comunque); inquadratura grandangolare con leggera distorsione del soffitto.
 
+### 23/24 · `d39_h8_telefono.webp` · il telefono a faccia in giù sul comodino di Howard (ramo `ep3_d38_notte_howard`)
+Scena (codice `howard_prima_notte_risveglio`): primo piano del comodino alla luce grigia del mattino; il telefono di Sara è a faccia in giù sul legno, accanto a una vecchia sveglia. Nessun personaggio. Nessun testo leggibile (né sulla sveglia né sul libro).
+
+**Allega, in quest'ordine:** 1 comodino, sveglia, lampada, centrino `game/images/cg/ep3/d38_h5_flanella.webp` (solo il comodino a destra con sveglia, lampada e libri; ignora i personaggi); 2 comodino e luce `game/images/cg/ep3/d38_h6_addormentata.webp` (solo il comodino a sinistra con sveglia e centrino; ignora i personaggi).
+
+```
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, quiet lower edge for dialogue. Full-bleed image, no torn paper edges. No readable text, watermarks, logos or UI labels. Close-up of an old wooden bedside table in the bedroom of the references, early on a Thursday morning, cold grey light from a window out of frame. A modern smartphone lies face down on the dark wood, its plain back with a small camera lens facing up, slightly askew on a crocheted lace doily. Beside it stands an old brass alarm clock with a round white face, its hands and numbers too small and soft to read, and the edge of an old closed book with a worn spine. Behind them, softly blurred, the floral bedspread and the foot of the lamp. Shallow depth of field, the phone sharp in the foreground. Quiet, slightly uneasy mood, a sense that someone tried to reach her in the night. No people.
+```
+
+**Da controllare quando arriva:** nessuna persona; telefono moderno a faccia in giù (schermo non visibile, niente notifiche leggibili); sveglia antica senza ora leggibile; comodino e centrino uguali a quelli della camera di Howard; luce grigia; nessun testo.
+
