@@ -311,6 +311,17 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 **Da controllare quando arriva:** una sola persona, vestita (top senape + pantaloni grigi, niente cappotto); schiena contro la porta chiusa, telefono all'orecchio, rubinetto aperto sullo sfondo; viso rosso, sorriso trattenuto a fatica (non imbarazzo né tristezza); capelli ondulati ramati, non ricci; luogo come `d27_d3_bagno`; nessun testo leggibile; seno senza nuove descrizioni.
 
+### 26/29 · `d39_d5_bagno_specchio.webp` · la telefonata di Daniel: Sara si guarda nello specchio (solo 6b, se risponde)
+Scena (codice `ep3_d39_chiamata_daniel`, dopo il bivio B): «The mirror over the basin answers for her: pink to the collar, and smiling like a fool.» Poi, più avanti: «She looks. Her mouth is open. Her eyes are bright and a little frightened and not frightened at all.» Sara è vestita (top senape, pantaloni grigi), il telefono all'orecchio, una mano appoggiata al bordo di marmo del lavandino; si vede lei da dietro la spalla e il suo viso nello specchio. Niente nudo, nessuna nuova descrizione del seno (A4); il sorriso c'è (§7).
+
+**Allega, in quest'ordine:** 1 luogo e abiti `game/images/cg/ep3/d39_d4_bagno_porta.webp` (il bagno e il top senape; la posa è diversa); 2 Sara `riferimenti/attori/Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg`; 3 Sara `riferimenti/attori/sara_acquerello_riferimento_v2_capelli_mossi.webp`.
+
+```
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. Full-bleed image, no torn paper edges. No readable text, watermarks, logos or UI. The newsroom ladies' room of the first reference at lunchtime, pale pink tiles, brass taps with one tap running, a large gilt mirror with warm wall lamps. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, wearing the mustard wrap top and grey work trousers of the first reference, stands at the marble basin seen from slightly behind her shoulder, one hand gripping the edge of the marble, the other holding a smartphone to her ear. Her face is seen in the mirror in front of her: flushed pink to the collar, lips parted, eyes bright, a little startled and entirely delighted, a smile spreading that she is no longer trying to hide. Warm, charged, secret mood, quiet lower edge. Exactly one woman and her reflection.
+```
+
+**Da controllare quando arriva:** una sola donna più il suo riflesso; Sara vestita come nella 25; il viso nello specchio rosso e sorridente, bocca socchiusa; telefono all'orecchio, una mano sul marmo; rubinetto aperto; capelli ondulati ramati, non ricci; nessun testo; seno senza nuove descrizioni.
+
 ## Esiti
 
 ### 1/20 · `d39_m0_biglietto.webp` ✅ (18/12)
@@ -415,4 +426,7 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 ### 24/24 · `d39_h9_lasagna.webp` ✅ (19/12)
 Due sole persone, cucina uguale alla base (frigo, mensola, cappa, finestra a destra, porta a sinistra). Josh magro, occhiali neri, capelli ricci spettinati, camicia grigia con maniche arrotolate, calzini, occhi chiusi, si porta un pezzo di lasagna alla bocca con le dita. Sara sulla porta con maglione crema, jeans grigio-marrone, borsa marrone, capelli ondulati ramati, sorriso a occhi chiusi. Note, non bloccanti: la lasagna è in una pirofila di vetro con la stagnola sollevata (non «dalla stagnola» alla lettera); Sara porta stivali di cuoio (coerenti col giorno prima).
+
+### 25/29 · `d39_d4_bagno_porta.webp` ✅ (19/12)
+Una sola persona. Bagno di piastrelle rosa chiare con rubinetti d'ottone, specchio con applique, fiori; rubinetto aperto; porta chiusa con serratura d'ottone. Sara vestita (top senape a portafoglio, pantaloni grigi da lavoro, niente cappotto), schiena contro la porta, telefono all'orecchio, mano aperta sul legno, guance rosse, occhi abbassati, sorriso largo e luminoso, capelli ondulati ramati, lentiggini. Nota: il sorriso è più aperto che «trattenuto», ma funziona con la scena (Sara che non nasconde più nulla); la porta è di legno rossastro.
 
