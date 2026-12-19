@@ -37,7 +37,7 @@ Scheda: [giorno39-scheda-2026-12-18.md](../narrative/giorno39-scheda-2026-12-18.
 | 28 | ✅ | `d39_d7_bagno_ride.webp` | Telefonata: dopo, seduta per terra con la schiena contro la porta, ride in silenzio con la mano sulla bocca (inquadratura larga, diversa dalla 27) | solo 6b, rispondere |
 | 29 | ✅ | `d39_d8_squillo.webp` | «Let it ring»: il telefono si spegne, Sara seduta sulle mani | solo 6b, non rispondere |
 | 30 | ⏳ | `d39_d9_bagno_specchio_mano.webp` | Telefonata: appoggiata al lavandino, di fronte, si tocca (mano dentro i pantaloni aperti sul davanti, inequivocabile) | solo 6b, rispondere |
-| 31 | 🟡 | `d39_d10_selfie.webp` | Il selfie dalla scrivania: top tirato giù, seno molto in vista (non nudo), faccia sensuale | solo 6b, rispondere |
+| 31 | ✅ | `d39_d10_selfie.webp` | Il selfie dalla scrivania: top tirato giù, seno molto in vista (non nudo), faccia sensuale | solo 6b, rispondere |
 
 **Fuori elenco:** `d39_t1_telefono` (volto di Sara al telefono, «unica CG della matrice» della scheda) non è chiamata nel codice del 39 e non è in questo progressivo. Il video V-P1 (ballo) si progetta a parte, dopo le CG del wine bar.
 

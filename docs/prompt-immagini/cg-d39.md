@@ -497,6 +497,8 @@ Una sola persona, vestita, inquadratura larga: Sara seduta sul pavimento di pias
 ### 29/29 · `d39_d8_squillo.webp` ✅ (19/12)
 Una sola persona. Redazione vuota all'ora di pranzo, luce dorata dalla finestra; Sara seduta dritta alla scrivania con il top senape e pantaloni grigi, le mani infilate sotto le cosce (le braccia scendono dritte), sguardo basso sul telefono acceso a faccia in su accanto alla tazza (linee di vibrazione, nessun testo leggibile sullo schermo), un foglio, una matita e una busta sul piano; viso rosso, sorriso trattenuto, labbro morso. Capelli ondulati ramati, lentiggini. Nota, non bloccante: la poltrona è molto grande rispetto a lei, ma la scala regge.
 
-### 31/31 · `d39_d10_selfie.webp` 🟡 (19/12) · salvata, utilizzabile
+### 31/31 · `d39_d10_selfie.webp` ✅ (19/12, seconda versione) · era 🟡 nella prima
 Una sola persona, vero selfie (braccio teso verso la camera, leggermente dall'alto), redazione vuota sfocata con tazza, tastiera e foglio, luce dorata. Sara con il top senape tirato giù e una mano che ne tiene il bordo, seno molto in vista (non nudo), capelli ondulati ramati, lentiggini, occhi nocciola in camera. **Difetto lieve:** l'espressione è un sorriso sfrontato e complice a labbra chiuse, più «seduttiva» che «porca» (il prompt chiedeva labbra socchiuse e occhi mezzi chiusi). **Riga correttiva se Jody vuole rifarla:** «her lips parted and glossy, her tongue just touching her upper teeth, her eyelids lowered to half, her cheeks deeply flushed, mouth slightly open as if still catching her breath».
+
+**Seconda versione (19/12, Jody) ✅:** sostituisce la prima. Stesso selfie (braccio teso, redazione vuota sfocata, top senape tirato giù con una mano sul bordo, seno molto in vista, non nudo, capelli ondulati ramati, lentiggini) ma con l'espressione richiesta: bocca aperta e lucida, palpebre a metà, guance rosso intenso, sguardo in camera, come se avesse ancora il fiato corto. Nessun difetto da correggere.
 
