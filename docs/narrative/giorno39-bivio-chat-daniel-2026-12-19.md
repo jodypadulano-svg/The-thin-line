@@ -75,7 +75,7 @@ Quattro menu (A, B, C, D). **Nessuna opzione la fa uscire dalla chiamata**: camb
 - (1) «Tell me where.» → d "Lower. Slower than you want to. Slower." / n "She does as she's told, and it's the doing as she's told that undoes her." *(+1)*
 - (2) «It's already there.» → d "Is it." / s "Since you rang. I didn't even think about it." / d "Then you don't need me to tell you anything." / s "I do. I need you to." *(+2)*
 
-- n "She's breathing through her nose, the way you do when someone might hear. Her other hand is flat on the cold sink. The tap goes on running, as if it were somebody's idea."
+- n "She's breathing through her nose, the way you do when someone might hear. The phone is wedged between her shoulder and her ear; her other hand is flat on the cold sink. The tap goes on running, as if it were somebody's idea."
 - d "Listen to me. You're not going to hurry. You're going to take exactly as long as I tell you. And you're going to look at yourself while you do it."
 - n "She looks. Her mouth is open. Her eyes are bright and a little frightened and not frightened at all."
 - sp "I'm in the ladies' of a newspaper and I'm doing as he says. I'd laugh, if I had the breath."

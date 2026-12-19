@@ -32,7 +32,7 @@ Scheda: [giorno39-scheda-2026-12-18.md](../narrative/giorno39-scheda-2026-12-18.
 | 23/24 | ✅ | `d39_h8_telefono.webp` | Il telefono di Sara a faccia in giù sul comodino, accanto alla sveglia | da Howard |
 | 24/24 | ✅ | `d39_h9_lasagna.webp` | La cucina di casa, Josh mangia la lasagna dalla stagnola, Sara sulla porta | con Josh |
 | 25 | ✅ | `d39_d4_bagno_porta.webp` | Telefonata di Daniel: Sara appoggiata alla porta chiusa del bagno, rubinetto aperto | solo 6b, rispondere |
-| 26 | ⏳ | `d39_d5_bagno_specchio.webp` | Telefonata: Sara si guarda nello specchio, rossa, occhi lucidi | solo 6b, rispondere |
+| 26 | ✅ | `d39_d5_bagno_specchio.webp` | Telefonata: Sara si guarda nello specchio, rossa, occhi lucidi | solo 6b, rispondere |
 | 27 | ⏳ | `d39_d6_bagno_culmine.webp` | Telefonata: il culmine, fronte contro le piastrelle, il polso tra i denti (inquadratura sul viso, vestita) | solo 6b, rispondere |
 | 28 | ⏳ | `d39_d7_bagno_ride.webp` | Telefonata: dopo, ride in silenzio con la mano sulla bocca | solo 6b, rispondere |
 | 29 | ⏳ | `d39_d8_squillo.webp` | «Let it ring»: il telefono si spegne, Sara seduta sulle mani | solo 6b, non rispondere |

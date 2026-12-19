@@ -322,6 +322,17 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 **Da controllare quando arriva:** una sola donna più il suo riflesso; Sara vestita come nella 25; il viso nello specchio rosso e sorridente, bocca socchiusa; telefono all'orecchio, una mano sul marmo; rubinetto aperto; capelli ondulati ramati, non ricci; nessun testo; seno senza nuove descrizioni.
 
+### 27/29 · `d39_d6_bagno_culmine.webp` · la telefonata di Daniel: il culmine, inquadratura sul viso (solo 6b, se risponde)
+Scena (codice `ep3_d39_chiamata_daniel`): «She comes with her teeth in her wrist and her forehead against the cold tiles, shaking from the knees up, and for those few seconds there's nothing in the world but his voice and the tap.» **Inquadratura sul viso e sulla spalla:** Sara vestita (top senape), il telefono incastrato tra spalla e orecchio, una mano alzata alla bocca con il polso tra i denti, la fronte contro le piastrelle; l'altra mano e tutto il corpo sotto la spalla restano **fuori dal quadro**. Niente nudo, nessuna anatomia, nessuna nuova descrizione del seno (A4). Sara sorride (§7): l'angolo della bocca sul polso è un sorriso impotente, gli occhi sono chiusi, le guance rosse.
+
+**Allega, in quest'ordine:** 1 luogo e abiti `game/images/cg/ep3/d39_d5_bagno_specchio.webp` (piastrelle, luce, top senape; la posa è diversa); 2 Sara `riferimenti/attori/Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg`; 3 Sara `riferimenti/attori/sara_acquerello_riferimento_v2_capelli_mossi.webp`.
+
+```
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. Full-bleed image, no torn paper edges. No readable text, watermarks, logos or UI. Tight close-up, framed from the top of her head down to the middle of her chest, in the newsroom ladies' room of the first reference, pale pink tiles filling the background, warm lamplight, the sound of a running tap implied. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, wearing the mustard wrap top of the first reference, stands in profile with her forehead pressed against the cool tiles, a smartphone wedged between her shoulder and her ear, one hand raised to her mouth with the inside of her wrist held between her teeth. Her eyes are shut tight, her cheeks flushed deep pink, a few strands of hair stuck to her damp temple, and the corner of her mouth curves in a helpless, blissful smile around her wrist. Everything below her chest is outside the frame. Intense, intimate, secret mood. Exactly one person.
+```
+
+**Da controllare quando arriva:** una sola persona, solo viso e spalla (tutto sotto il petto fuori dal quadro); vestita con il top senape; fronte contro le piastrelle; telefono tra spalla e orecchio; polso alla bocca; occhi chiusi, guance rosse, sorriso impotente (non dolore, non disagio: §7); capelli ondulati ramati non ricci; nessun nudo, nessuna mano fuori posto visibile; nessun testo.
+
 ## Esiti
 
 ### 1/20 · `d39_m0_biglietto.webp` ✅ (18/12)
@@ -429,4 +440,7 @@ Due sole persone, cucina uguale alla base (frigo, mensola, cappa, finestra a des
 
 ### 25/29 · `d39_d4_bagno_porta.webp` ✅ (19/12)
 Una sola persona. Bagno di piastrelle rosa chiare con rubinetti d'ottone, specchio con applique, fiori; rubinetto aperto; porta chiusa con serratura d'ottone. Sara vestita (top senape a portafoglio, pantaloni grigi da lavoro, niente cappotto), schiena contro la porta, telefono all'orecchio, mano aperta sul legno, guance rosse, occhi abbassati, sorriso largo e luminoso, capelli ondulati ramati, lentiggini. Nota: il sorriso è più aperto che «trattenuto», ma funziona con la scena (Sara che non nasconde più nulla); la porta è di legno rossastro.
+
+### 26/29 · `d39_d5_bagno_specchio.webp` ✅ (19/12)
+Una sola donna più il riflesso. Sara vista da dietro la spalla al lavandino di marmo, rubinetto aperto, telefono all'orecchio, una mano sul bordo; nello specchio il viso rosso, lentigginoso, bocca aperta in una risata luminosa, occhi nocciola. Top senape a portafoglio (nel riflesso) e pantaloni grigi; capelli ondulati ramati. Note, non bloccanti: la geometria del riflesso non è perfetta (il corpo nello specchio è più vicino e più grande del dietro-spalla); la risata è più aperta del «sorriso» del prompt; il top visto da dietro sembra un maglioncino a manica lunga (coerente con un top a portafoglio).
 
