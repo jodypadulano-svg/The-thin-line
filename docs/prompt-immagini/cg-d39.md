@@ -355,6 +355,17 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 **Da controllare quando arriva:** una sola persona; Sara alla scrivania, vestita (top senape), con le mani visibilmente sotto le cosce (non in grembo, non sul tavolo); telefono acceso a faccia in su, nessun testo leggibile sullo schermo; tazza, lettera e buste sul piano; open space vuoto; viso rosso, sorriso trattenuto, labbro morso; capelli ondulati ramati; seno senza nuove descrizioni.
 
+### 30/31 · `d39_d9_bagno_specchio_mano.webp` · la telefonata di Daniel: allo specchio, mentre si tocca (solo 6b, se risponde)
+Scena (codice `ep3_d39_chiamata_daniel`, dopo il bivio C): «Her hand is already moving … She looks. Her mouth is open. Her eyes are bright and a little frightened and not frightened at all.» **Richiesta di Jody (19/12):** si deve vedere in modo inequivocabile che si sta masturbando; nudo parziale ammesso. **Come lo scrivo:** pantaloni sbottonati e abbassati sui fianchi, mano dentro, top ancora addosso (senape), nessun dettaglio anatomico; il §7 vale (sorride, è consenziente, si gode la cosa). **Avviso:** un generatore di immagini può rifiutare; in quel caso si prova con «hand inside her open trousers» e si lascia fuori il resto.
+
+**Allega, in quest'ordine:** 1 luogo e abiti `game/images/cg/ep3/d39_d5_bagno_specchio.webp` (bagno, specchio, top senape; la posa è diversa); 2 Sara `riferimenti/attori/Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg`; 3 Sara `riferimenti/attori/sara_acquerello_riferimento_v2_capelli_mossi.webp`.
+
+```
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. Full-bleed image, no torn paper edges. No readable text, watermarks, logos or UI. The newsroom ladies' room of the first reference, pale pink tiles, brass taps with one tap running, a large gilt mirror with warm wall lamps. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, stands at the marble basin seen from the side in three-quarter view, the mustard wrap top of the first reference still on, her grey work trousers unbuttoned and pushed down over her hips with the lace edge of her underwear showing, one hand slid inside her open waistband and clearly pleasuring herself, the other hand gripping the edge of the marble, a smartphone wedged between her shoulder and her ear. She is watching her own flushed face in the mirror: lips parted, eyes heavy-lidded and bright, a helpless delighted half smile. No genitals shown, the hand and the open trousers make the act unmistakable. Charged, secret, intensely intimate mood, quiet lower edge. Exactly one woman and her reflection.
+```
+
+**Da controllare quando arriva:** una sola donna più il riflesso; si capisce senza dubbio che si tocca (mano dentro i pantaloni aperti); top senape addosso; l'altra mano sul marmo; telefono tra spalla e orecchio; viso rosso, sorriso (non disagio, §7); capelli ondulati ramati, non ricci; nessun testo; luogo come la 26.
+
 ## Esiti
 
 ### 1/20 · `d39_m0_biglietto.webp` ✅ (18/12)

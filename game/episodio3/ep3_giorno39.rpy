@@ -286,6 +286,7 @@ label ep3_d39_chiamata_daniel:
             s "Since you rang. I didn't even think about it."
             da "Then you don't need me to tell you anything."
             s "I do. I need you to."
+    $ cg("Sara at the mirror over the basin, trousers unbuttoned, one hand down inside them, the other on the marble, her flushed face in the glass", "images/cg/ep3/d39_d9_bagno_specchio_mano.webp")
     n "She's breathing through her nose, the way you do when someone might hear. The phone is wedged between her shoulder and her ear; her other hand is flat on the cold sink. The tap goes on running, as if it were somebody's idea."
     da "Listen to me. You're not going to hurry. You're going to take exactly as long as I tell you. And you're going to look at yourself while you do it."
     n "She looks. Her mouth is open. Her eyes are bright and a little frightened and not frightened at all."
@@ -318,7 +319,11 @@ label ep3_d39_chiamata_daniel:
     n "He doesn't say anything else for a moment. She can hear him smiling."
     if d39_grado_chiamata == 8:
         call ep3_d39_chiamata_daniel_josh
-    da "Go and eat something, Sara. And wash your face. You look like a woman who's had a very good lunch."
+    da "That was a very good lunch. Now I want something in return."
+    s "Daniel..."
+    da "A photograph. From your desk. Your face exactly as it is now. Don't fix it."
+    s "People walk past my desk."
+    da "Then be quick. And look straight into the camera."
     n "He hangs up first."
     $ segna("ep3_d39_daniel_chiamata_grado", d39_grado_chiamata)
     if d39_grado_chiamata <= 2:
@@ -328,6 +333,25 @@ label ep3_d39_chiamata_daniel:
     else:
         sp "I told him I was his, in the ladies', with the tap running. And I'm standing here looking at my own face in the mirror, and I'm not even sorry. I'm not hiding it from him any more. I'm not hiding it from me."
     n "She washes her face. She looks at the clock. It's ten past one. She'll look at it again at two, and again at three, and she won't be annoyed with herself once."
+    call ep3_d39_selfie_daniel
+    return
+
+
+## Il selfie che Daniel chiede in cambio (Jody, 19/12): dalla scrivania, il seno molto in vista (top tirato giù, non nudo) e la
+## faccia di una donna che ha ancora la sua voce nell'orecchio. Corruption +1, Interest Daniel +1, segreto verso [nome_compagno].
+label ep3_d39_selfie_daniel:
+    $ cg("Sara's selfie from her desk: the mustard top pulled low, a great deal of her bust on show (not nude), lips parted, eyes half closed, flushed", "images/cg/ep3/d39_d10_selfie.webp")
+    n "The newsroom is nearly empty. She props the phone against the mug and pulls the thin mustard top down, one inch and then another, until it shows more of her than she has ever let a newsroom see."
+    sp "Look at the camera. Don't smile. Smile. He didn't say which."
+    n "In the small square on the screen she hardly knows herself: lips parted, eyes half closed, pink from the collar to the hairline. The face of a woman who still has his voice in her ear."
+    n "She takes it before she can think. She sends it before she can look at it."
+    n "{i}Photo sent.{/i}"
+    n "The answer takes forty seconds. {i}I'll be keeping that. Don't wash it off. DR{/i}"
+    sp "I sent a man a photograph of my face, and a great deal of everything underneath it. And I didn't even ask what for."
+    $ segna("ep3_d39_daniel_selfie")
+    $ corruption(1, "Sara sent Daniel a selfie from her desk.")
+    $ interest("daniel", 1, "Sara sent Daniel a selfie from her desk.")
+    $ segreto("ep3_d39_selfie_daniel", "Thursday the 39th: a photograph of herself, sent to Daniel from her desk.", sospetto=2)
     return
 
 

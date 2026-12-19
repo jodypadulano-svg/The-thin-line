@@ -113,13 +113,20 @@ Quattro menu (A, B, C, D). **Nessuna opzione la fa uscire dalla chiamata**: camb
 
 Dopo il finale della telefonata, con grado 8, compare un bivio: «Does it make you hard when I talk badly about [nome_compagno]?» / «Let it end there.». Se Sara chiede: Daniel conferma («Yes. It does. It makes me hard.»), lei lo dice apposta («He apologises before he kisses me», «He'd hold my coat while you took me home»), Daniel perde il filo («Wait. Give me a... moment.»), Sara è soddisfatta e sorride («Enormously.»), lui si riprende. Totale per chi ci arriva: Corruption +3 (mandare +1, rispondere +1, ramo +1).
 
+## Aggiunta del 19/12 · il selfie in cambio (dopo la telefonata)
+**Richiesta di Jody (19/12):** dopo la conversazione, se Sara è venuta (tutti i rami della telefonata in bagno), Daniel in cambio le chiede un selfie. Sara gli manda uno in cui si vede molto bene il seno (non nudo) e lei fa una faccia «porca». **Decisioni del Q&A:** lo scatta **dalla scrivania**; **Corruption +1, Interest Daniel +1** e **segreto** verso [nome_compagno] (Suspicion +2, flag `ep3_d39_daniel_selfie`, segreto `ep3_d39_selfie_daniel`). Nessuna scelta: Sara lo manda sempre. Testo nel codice (`ep3_d39_selfie_daniel`): Daniel chiede «A photograph. From your desk. Your face exactly as it is now. Don't fix it.»; Sara tira giù il top senape, si fotografa con le labbra socchiuse e gli occhi mezzi chiusi, manda; risposta dopo quaranta secondi: «I'll be keeping that. Don't wash it off. DR».
+
+## Aggiunta del 19/12 · CG che mostrano chiaramente cosa fa
+**Richiesta di Jody (19/12):** nelle CG si deve vedere in modo inequivocabile che Sara si sta masturbando, nel ramo in cui accade. Aggiunte: CG 30 (specchio, mentre si tocca, mano dentro i pantaloni sbottonati) e CG 31 (il selfie). Limite: **nudo parziale ammesso da Jody**; io scrivo i prompt con pantaloni sbottonati o abbassati sui fianchi e la mano dentro, il top addosso o tirato giù, ma **senza descrivere i genitali** (e i generatori di immagini potrebbero rifiutare comunque).
+
 ## Effetti riassunti
 | Percorso | Corruption | Interest Daniel | Flag |
 |---|---|---|---|
 | Delete it | 0 | 0 | nessuno |
 | Send it + Let it ring | +1 | +1 | `ep3_d39_frase_daniel_mandata` |
-| Send it + Take it to the ladies' (grado 8, ramo Josh) | +3 | +1 | + `ep3_d39_daniel_josh_parlato` |
-| Send it + Take it to the ladies' | +2 | +1 | `ep3_d39_frase_daniel_mandata`, `ep3_d39_daniel_chiamata_risposta`, `ep3_d39_daniel_chiamata_grado` (0-8) |
+| Send it + Take it to the ladies' (grado 8, ramo Josh, con selfie) | +4 | +2 | + `ep3_d39_daniel_josh_parlato`, `ep3_d39_daniel_selfie`; Suspicion +2 |
+| Send it + Take it to the ladies' (con selfie) | +3 | +2 | + `ep3_d39_daniel_selfie`; Suspicion +2 |
+| (vecchia riga, senza selfie) | +2 | +1 | `ep3_d39_frase_daniel_mandata`, `ep3_d39_daniel_chiamata_risposta`, `ep3_d39_daniel_chiamata_grado` (0-8) |
 
 ## Da fare dopo l'approvazione
 Codice in `game/episodio3/ep3_giorno39.rpy` (`ep3_d39_chat_daniel`); test nuovo in `game/test/test_giorno39.rpy` con i tre percorsi più due gradi della telefonata; ledger e `decisioni.md`; controlli Continuity Engine; `tools/test.sh giorno39` su Jodypad. Se la chat di Daniel nella sera del 39 deve riconoscere il messaggio o il grado: decisione nuova (oggi nessuna eco).
