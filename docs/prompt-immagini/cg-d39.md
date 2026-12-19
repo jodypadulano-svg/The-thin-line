@@ -366,6 +366,17 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 **Da controllare quando arriva:** una sola donna più il riflesso; si capisce senza dubbio che si tocca (mano dentro i pantaloni aperti); top senape addosso; l'altra mano sul marmo; telefono tra spalla e orecchio; viso rosso, sorriso (non disagio, §7); capelli ondulati ramati, non ricci; nessun testo; luogo come la 26.
 
+### 31/31 · `d39_d10_selfie.webp` · il selfie dalla scrivania (solo 6b, dopo la telefonata)
+Scena (codice `ep3_d39_selfie_daniel`): Sara appoggia il telefono alla tazza e si fotografa alla scrivania, con il top senape tirato giù più del solito, il seno molto in vista (**non nudo**), le labbra socchiuse e gli occhi mezzi chiusi: la faccia di una donna che ha ancora la voce di Daniel nell'orecchio. **Inquadratura da selfie** (fotocamera frontale, a distanza di braccio, leggermente dall'alto), non il telefono visto da fuori. Il §7 vale: sorride, in modo sfrontato e consenziente.
+
+**Allega, in quest'ordine:** 1 luogo e abiti `game/images/cg/ep3/d39_d8_squillo.webp` (la redazione, la scrivania, la tazza, il top senape; la posa è diversa); 2 Sara `riferimenti/attori/Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg`; 3 Sara `riferimenti/attori/sara_acquerello_riferimento_v2_capelli_mossi.webp`.
+
+```
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. Full-bleed image, no torn paper edges. No readable text, watermarks, logos or UI. A selfie taken with the front camera of a phone at arm's length, slightly from above, so the picture is filled by Sara leaning in toward the lens at her desk in the empty open-plan newsroom of the first reference, golden lunchtime light, the speckled mug and the blurred empty desks softly out of focus behind her. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, wearing the mustard wrap top of the first reference pulled down much lower than usual so that a great deal of her bust is on show, not nude, nothing bare below the neckline of the top, one shoulder tilted toward the camera. Her cheeks are flushed pink, her lips parted and glossy, her eyes heavy-lidded and looking straight into the lens with a bold, knowing, shameless smirk, a few strands of hair stuck to her temple, the unmistakable face of a woman who has just come. Warm, daring, secret mood. Exactly one person.
+```
+
+**Da controllare quando arriva:** una sola persona; inquadratura da selfie (viso e busto vicini all'obiettivo, leggermente dall'alto); top senape tirato giù, seno molto in vista, **non nudo**; labbra socchiuse, occhi mezzi chiusi che guardano nell'obiettivo, sorriso sfrontato (§7); capelli ondulati ramati, non ricci; sfondo redazione vuota sfocata con la tazza; nessun testo.
+
 ## Esiti
 
 ### 1/20 · `d39_m0_biglietto.webp` ✅ (18/12)
