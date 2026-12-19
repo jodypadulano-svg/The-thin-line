@@ -204,6 +204,7 @@ label ep3_d39_chat_daniel:
                     $ corruption(1, "Sara took Daniel's call in the ladies'.")
                     call ep3_d39_chiamata_daniel
                 "Let it ring.":
+                    $ cg("Sara at her newsroom desk at lunchtime sitting on her own hands, flushed and biting her lip, the phone ringing face up beside her mug", "images/cg/ep3/d39_d8_squillo.webp")
                     n "It rings six times. She watches the name on the screen go dark."
                     n "A second later: {i}As you like. I heard it ring out. It sounded like someone sitting on her hands. DR{/i}"
                     sp "Sitting on my hands. He isn't wrong. He's never wrong. That's the worst of it."
@@ -220,6 +221,7 @@ label ep3_d39_chat_daniel:
 ## La telefonata in bagno: quattro bivi, nessuno la interrompe; cambia quanto Sara si lascia andare (grado 0-8).
 label ep3_d39_chiamata_daniel:
     $ d39_grado_chiamata = 0
+    $ cg("The newsroom ladies' room: Sara leaning back against the locked door with the phone at her ear, the tap running, flushed and smiling", "images/cg/ep3/d39_d4_bagno_porta.webp")
     n "She's inside with the tap running and the door locked before the fourth ring. She answers on the fifth, so as not to seem eager."
     s "Hello."
     da "Say it again."
@@ -254,6 +256,7 @@ label ep3_d39_chiamata_daniel:
             s "Everywhere. And I want it back."
             da "Do you."
             s "God, yes. I'm not even pretending, am I."
+    $ cg("Sara at the basin seen over her shoulder, her flushed laughing face in the mirror, the phone at her ear", "images/cg/ep3/d39_d5_bagno_specchio.webp")
     n "The mirror over the basin answers for her: pink to the collar, and smiling like a fool. She stops trying to arrange her face."
     da "Is the door locked?"
     s "Yes."
@@ -307,7 +310,9 @@ label ep3_d39_chiamata_daniel:
             s "I'm yours. Whatever you want."
             da "I know."
             n "He says it so gently that it tips her over."
+    $ cg("Close-up of Sara in profile against the pink tiles, the phone wedged at her ear, a hand over her mouth, eyes shut, a helpless smile", "images/cg/ep3/d39_d6_bagno_culmine.webp")
     n "She comes with her teeth in her wrist and her forehead against the cold tiles, shaking from the knees up, and for those few seconds there's nothing in the world but his voice and the tap."
+    $ cg("Sara slid down to sit on the tiled floor with her back against the locked door, the phone in her lap, laughing silently behind her hand", "images/cg/ep3/d39_d7_bagno_ride.webp")
     n "When it's over she's laughing, silently, a hand over her mouth, tears at the corners of her eyes."
     da "Good girl."
     n "He doesn't say anything else for a moment. She can hear him smiling."
