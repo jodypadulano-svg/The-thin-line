@@ -27,9 +27,13 @@ Scheda: [giorno39-scheda-2026-12-18.md](../narrative/giorno39-scheda-2026-12-18.
 | 18/20 | ✅ | `d39_v_paul_ballo_fine.webp` | Ultimo fotogramma del video V-P1: **si estrae dal video con ffmpeg, non si genera**; piano in [video-v-p1.md](video-v-p1.md) | con Paul, se balla |
 | 19/20 | ✅ | `d39_p7_strada.webp` | La strada bagnata, Paul si volta | con Paul |
 | 20/20 | ✅ | `d39_p8_letto.webp` | A letto, Sara sveglia | tutti (notte) |
+| 21/24 | ⏳ | `d39_j8_cucina.webp` | La cucina di Joanie, Sara si infila le scarpe sulle unghie rosse | con Joanie |
+| 22/24 | ⏳ | `d39_h7_risveglio.webp` | Risveglio da Howard: Sara nel pigiama di seta avorio, Howard sulla porta con la tazza | da Howard |
+| 23/24 | ⏳ | `d39_h8_telefono.webp` | Il telefono di Sara a faccia in giù sul comodino, accanto alla sveglia | da Howard |
+| 24/24 | ⏳ | `d39_h9_lasagna.webp` | La cucina di casa, Josh mangia la lasagna dalla stagnola, Sara sulla porta | con Josh |
 
 **Fuori elenco:** `d39_t1_telefono` (volto di Sara al telefono, «unica CG della matrice» della scheda) non è chiamata nel codice del 39 e non è in questo progressivo. Il video V-P1 (ballo) si progetta a parte, dopo le CG del wine bar.
 
 **Stato:** **20 su 20 fatte** (1-20/20 ✅; la 17 accettata da Jody con un difetto noto: il pianista guarda Paul e non il tavolo, teste a contatto; la 19 sostituita il 18/12 con la seconda versione di Jody, senza neve; la 18 estratta il 19/12 dall'ultimo fotogramma del video corto V-P1, più morbida e «digitale» delle altre perché nasce da un video a 832×480 portato a 1672×941; la 11 accettata da Jody con la gonna sopra il ginocchio; la 3 rifatta il 18/12 con la riga corretta); scheda di Paul ✅ (scheda scritta, decisioni e didascalie allineate alla figura di Jody il 18/12). **Video V-P1:** fatte il 19/12 la versione corta (Corruption < 40, 43 s) e la versione lunga (Corruption ≥ 40, 62 s), vedi [video-v-p1.md](video-v-p1.md); test Ren'Py non eseguiti.
 
-**Fuori elenco, file mancante:** il codice chiama `ep3/d39_j8_cucina.webp` (cucina di Joanie, risveglio del 39, ramo `ep3_d38_notte_joanie`), che non esiste e non è nella lista.
+**Aggiunte il 19/12 (richiesta di Jody «ci sono delle cg mancanti»):** le CG 21-24 sono file chiamati dal codice del giovedì 39 fuori da `ep3_giorno39.rpy` (`terzi_appuntamenti.rpy`, `howard_prima_notte.rpy`) e finora mancanti: `d39_j8_cucina` (ramo Joanie), `d39_h7_risveglio`, `d39_h8_telefono`, `d39_h9_lasagna` (ramo Howard).

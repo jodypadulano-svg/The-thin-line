@@ -289,6 +289,17 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 **Da controllare quando arriva:** camera come nel riferimento (piumino a fiori blu, testata, comodino, specchio, armadio), **al buio** con la linea di luce di strada sul piumino; Sara su un fianco, **occhi aperti**, sveglia, espressione calma e pensierosa; Josh dietro di lei che dorme, **magro, spalle strette, non muscoloso** (F3), senza occhiali (sul comodino), braccio intorno alla vita; la mano è sulle costole/fianco, **mai sul seno** (A4); Sara vestita (maglia verde oliva); due persone; nessun testo.
 
+### 21/24 · `d39_j8_cucina.webp` · la cucina di Joanie, giovedì 7:10 (ramo `ep3_d38_notte_joanie`)
+Scena (codice `joanie_risveglio`, `game/percorsi/terzi_appuntamenti.rpy`): Joanie già in piedi canta con due tazze in mano e i capelli dritti sulla testa; Sara è seduta al tavolo e si infila le scarpe sopra le unghie dei piedi appena smaltate di rosso («Not Sorry»). Abiti di Sara: quelli del giorno prima (maglione di maglia color crema, jeans grigio-marrone, borsa marrone appoggiata alla sedia). Joanie: maglietta lunga e larga, senza lentiggini. Nessun testo leggibile.
+
+**Allega, in quest'ordine:** 1 Joanie `riferimenti/attori/joanie_acquerello_riferimento.webp`; 2 casa di Joanie (tessuti, legno, luce calda) `game/images/cg/ep3/d38_j2_smalto.webp` (solo l'ambiente e lo smalto rosso, ignora i personaggi); 3 abiti di Sara `game/images/cg/ep3/d38_j1_porta.webp` (solo i vestiti di Sara); 4 Sara `riferimenti/attori/Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg`; 5 Sara `riferimenti/attori/sara_acquerello_riferimento_v2_capelli_mossi.webp`.
+
+```
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. Full-bleed image, no torn paper edges. No readable text, watermarks, logos or UI. Joanie's small cosy kitchen early on a Thursday morning, warm worn wood and mismatched mugs, pale gold morning light through the window, in the same warm lived-in style as the second reference. Joanie, 27, exactly as in the first reference, no freckles, wearing an oversized t-shirt and bare feet, her hair standing straight up from sleep, stands by the counter in profile holding two steaming mugs, mouth open mid-song, cheerful and unselfconscious. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, sits at the small kitchen table wearing the same clothes as the third reference: cream knit sweater and grey-brown jeans, brown shoulder bag hanging on the chair. She is bent forward pulling a shoe onto one foot; the other foot is still bare and the toenails are freshly painted bright red. She is looking down at her toes with a small private smile. Warm, funny, sleepy mood. Exactly two people.
+```
+
+**Da controllare quando arriva:** due sole persone; Joanie senza lentiggini, capelli dritti, due tazze, canta; Sara con maglione crema e jeans (non pigiama), capelli ondulati ramati, non ricci; unghie dei piedi rosse ben visibili; scarpa in mano o a metà; cucina piccola e calda; nessun testo leggibile.
+
 ## Esiti
 
 ### 1/20 · `d39_m0_biglietto.webp` ✅ (18/12)
