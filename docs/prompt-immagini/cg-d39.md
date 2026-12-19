@@ -373,3 +373,6 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 **Da controllare quando arriva:** due sole persone; Sara sopra il copriletto, coperta addosso, occhi aperti verso il soffitto (non dorme), pigiama di seta avorio abbottonato, capelli ondulati ramati non ricci; crepa a fiume sul soffitto; Howard vestito (cardigan beige, camicia a quadri), pettinato, con la tazza, sulla porta; camera uguale alla 6 del 38; luce grigia.
 
+### 22/24 · `d39_h7_risveglio.webp` ✅ (19/12)
+Due sole persone. Sara sdraiata sul letto di Howard, occhi aperti verso il soffitto, capelli ondulati ramati e lentiggini, pigiama di seta avorio abbottonato fino al collo, coperta di lana a trecce addosso. Howard sulla porta con cardigan beige, camicia a quadri, velluto marrone, capelli pettinati, occhiali, tazza in mano, sorriso un po' di scusa. Camera con carta da parati a fiorellini, copriletto a fiori, comò, luce grigio-azzurra dell'alba. Note, non bloccanti: il tratto è più fitto e «a inchiostro» di altre CG (resa fredda e meno acquerellata); la crepa sul soffitto è una linea spezzata più che un fiume (si legge comunque); inquadratura grandangolare con leggera distorsione del soffitto.
+

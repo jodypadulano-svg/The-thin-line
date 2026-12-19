@@ -28,7 +28,7 @@ Scheda: [giorno39-scheda-2026-12-18.md](../narrative/giorno39-scheda-2026-12-18.
 | 19/20 | ✅ | `d39_p7_strada.webp` | La strada bagnata, Paul si volta | con Paul |
 | 20/20 | ✅ | `d39_p8_letto.webp` | A letto, Sara sveglia | tutti (notte) |
 | 21/24 | ✅ | `d39_j8_cucina.webp` | La cucina di Joanie, Sara si infila le scarpe sulle unghie rosse | con Joanie |
-| 22/24 | ⏳ | `d39_h7_risveglio.webp` | Risveglio da Howard: Sara nel pigiama di seta avorio, Howard sulla porta con la tazza | da Howard |
+| 22/24 | ✅ | `d39_h7_risveglio.webp` | Risveglio da Howard: Sara nel pigiama di seta avorio, Howard sulla porta con la tazza | da Howard |
 | 23/24 | ⏳ | `d39_h8_telefono.webp` | Il telefono di Sara a faccia in giù sul comodino, accanto alla sveglia | da Howard |
 | 24/24 | ⏳ | `d39_h9_lasagna.webp` | La cucina di casa, Josh mangia la lasagna dalla stagnola, Sara sulla porta | con Josh |
 
