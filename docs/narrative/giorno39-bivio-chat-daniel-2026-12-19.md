@@ -1,17 +1,19 @@
-# Giorno 39 · bivio della chat con Daniel (13:00) · bozza del 19/12/2026
+# Giorno 39 · bivio della chat con Daniel (13:00) · bozza v2 del 19/12/2026
 
-**Stato: struttura approvata da Jody nel Q&A del 19/12; dialoghi in bozza, da approvare prima di scrivere il codice.** Solo con `ep3_d38_daniel_tocco` (tappa 6b). Nessuna deroga al vademecum (D3: Daniel in controllo; A4: nessuna descrizione nuova del seno; regole di lavoro §7: Sara è consenziente, sorride, si gode la cosa).
+**Stato: struttura approvata da Jody nel Q&A del 19/12; dialoghi in bozza v2 (più lunga, più esplicita, con più bivi interni), da approvare prima di scrivere il codice.** Solo con `ep3_d38_daniel_tocco` (tappa 6b). Nessuna deroga al vademecum: D3 (Daniel in controllo), A4 (nessuna nuova descrizione del seno: nella telefonata non si descrive), regole di lavoro §7 (Sara consenziente, sorride, si gode la cosa; il fatto si nomina). Il registro (`decisioni.md`, «le svolte devono essere scelte e costruite gradualmente») è rispettato perché ogni passo è una scelta del giocatore; per questo Sara qui è **presa e non lo nasconde, ma non dice «ti amo»**: se Jody vuole spingere anche quello, va deciso a parte.
 
 ## Decisioni (Jody, 19/12)
-1. **Bivio libero** alle 13:00 per chi ha la 6b: «Send it.» / «Delete it.». Se cancella, resta la scena di oggi, parola per parola.
+1. **Bivio libero** alle 13:00: «Send it.» / «Delete it.». Se cancella, resta la scena di oggi, parola per parola.
 2. **Se la manda:** `ep3_d39_frase_daniel_mandata`, **Corruption +1** e **Interest Daniel +1**. Daniel **richiama subito**.
-3. **Seconda scelta alla chiamata:** rispondere (in bagno) o lasciar suonare.
-   - **Rispondere:** telefonata complice e sexy, Sara si eccita; **Corruption +1 in più** (+2 in totale). Flag `ep3_d39_daniel_chiamata_risposta`.
-   - **Lasciar suonare:** arriva subito un messaggio asciutto di Daniel; resta +1/+1.
-4. **Nessuna eco più tardi:** la scelta si esaurisce nella scena delle 13:00.
-5. **Immagine:** usa la CG già fatta `d39_d3_chat` (la frase non inviata, il pollice sul tasto) nel momento del bivio. La telefonata in bagno non ha una CG nuova, salvo diversa decisione di Jody.
+3. **Seconda scelta:** rispondere (in bagno) o lasciar suonare. Rispondere: **Corruption +1 in più** (+2 in totale). Lasciar suonare: messaggio asciutto di Daniel, restano +1/+1.
+4. **Nessuna eco più tardi.**
+5. **Nuovo (Jody, 19/12):** la telefonata ha **più bivi**; i percorsi vanno **sempre più verso una Sara succube, eccitata e che non nasconde più il proprio interesse per Daniel**; **più esplicita**, **più lunga**.
+6. **Immagine:** `d39_d3_chat` al momento del bivio; nessuna CG nuova per il bagno, salvo diversa decisione.
 
-## Testo (bozza)
+## Come funzionano i bivi nella telefonata
+Quattro menu (A, B, C, D). **Nessuna opzione la fa uscire dalla chiamata**: cambia **quanto si lascia andare, e quanto lo dice ad alta voce**. Ogni menu ha un'opzione «trattenuta» (0), una «cedevole» (1) e una «totale» (2). La somma dà il **grado** (da 0 a 8), che decide il commento finale di Sara e viene salvato nel flag `ep3_d39_daniel_chiamata_grado`. **Nessun valore in più** oltre al +1 Corruption di chi risponde (se Jody vuole che il grado alto pesi, lo dice).
+
+## Testo (bozza v2)
 
 ### Fino al bivio (come oggi)
 - n "At lunch she opens the chat with Daniel. His last message is still at the bottom, from the corner of her street."
@@ -32,54 +34,86 @@
 - sp "He's ringing. At lunch. In a newsroom with glass walls."
 - **menu:** «Take it to the ladies'.» / «Let it ring.»
 
-#### «Take it to the ladies'.» (Corruption +1 in più)
-- n "She's inside with the tap running and the door locked before the fourth ring. She answers on the fifth, so as not to seem eager."
-- s "Hello."
-- d "Say it again."
-- s "Daniel, I'm at work."
-- d "I know where you are. Say it."
-- s "...I can still feel your hands."
-- d "Where?"
-- n "She doesn't answer. She doesn't need to. The mirror over the basin answers for her: pink to the collar, and smiling like a fool."
-- d "I thought so. Is the door locked?"
-- s "Yes."
-- d "Good. Lean against it."
-- n "She leans against it. The tiles are cold through the thin mustard top. It doesn't help."
-- d "I've been thinking about it since the corner of your street. About how you went quiet, and then you didn't."
-- s "You said that you didn't want me looking at the clock."
-- d "And have you?"
-- s "...Twice."
-- d "Only twice? Then I wasn't clear enough."
-- n "His voice is low, unhurried, entirely sure of itself. It does something to the back of her knees that has nothing to do with the cold."
-- d "Tell me what you'd do, if I were there now. Not what I'd do. What you'd do."
-- s "I'd... I'd tell you to be careful. There's a cleaner on this floor."
-- d "You'd tell me to be careful."
-- s "And then I'd stop telling you anything."
-- n "He laughs, quietly, the way a man laughs when he's been given exactly what he wanted and isn't going to say so."
-- d "Go and eat something, Sara. And keep your free hand where it is."
-- s "It's on the sink."
-- d "Then leave it on the sink. For now."
-- n "He hangs up first. She stays where she is, against the door, until the tap runs cold over her wrists."
-- sp "I'm twenty-seven, I'm in a toilet, and I'm hot all over. And nobody in this building has the faintest idea."
-- n "She looks at herself in the mirror. She's still smiling. She doesn't try to stop."
-- *(flag `ep3_d39_daniel_chiamata_risposta`; Corruption +1)*
-
 #### «Let it ring.»
 - n "It rings six times. She watches the name on the screen go dark."
 - n "A second later: {i}As you like. I heard it ring out. It sounded like someone sitting on her hands. DR{/i}"
 - sp "Sitting on my hands. He isn't wrong. He's never wrong. That's the worst of it."
 - n "She puts the phone face down on the desk and picks up a letter about the bins. She reads the first line four times."
 
-### Chiusura comune (dopo uno dei tre rami, prima di `via_cg`)
-- «Delete it.»: invariata («She checks twice more…»).
-- «Send it.»: nessuna riga in più, la scena finisce qui.
+#### «Take it to the ladies'.» (Corruption +1 in più)
+- n "She's inside with the tap running and the door locked before the fourth ring. She answers on the fifth, so as not to seem eager."
+- s "Hello."
+- d "Say it again."
+
+**Menu A · «Say it again»**
+- (0) «Daniel, I'm at work.» → d "I know where you are. Say it." / s "...I can still feel your hands." *(grado +0)*
+- (1) «I can still feel your hands.» → d "Good. Again." / s "I can still feel your hands. All day. It's been all day." *(+1)*
+- (2) «I've thought about nothing else since last night.» → d "Nothing?" / s "Nothing. I put the wrong sugar in Barbara's tea. I don't care." *(+2)*
+
+- d "Where?"
+
+**Menu B · «Where?»**
+- (0) «You know where.» → d "I'd like to hear you say it." / s "...Where you held me. Against the mirror." *(+0)*
+- (1) «Everywhere you touched me.» → d "Everywhere." / s "Everywhere. I keep stopping in corridors." *(+1)*
+- (2) «Everywhere. And I want it back.» → d "Do you." / s "God, yes. I'm not even pretending, am I." *(+2)*
+
+- n "The mirror over the basin answers for her: pink to the collar, and smiling like a fool. She stops trying to arrange her face."
+- d "Is the door locked?"
+- s "Yes."
+- d "Lean against it."
+- n "She leans. The tiles are cold through the thin mustard top. It doesn't help."
+- d "I've been thinking about it since the corner of your street. About how you went quiet, and then you didn't."
+- s "You said you didn't want me looking at the clock."
+- d "And have you?"
+- s "...Twice."
+- d "Only twice? Then I wasn't clear enough."
+- n "His voice is low, unhurried, entirely sure of itself. It does something to the back of her knees that has nothing to do with the cold."
+- d "Now. Your free hand."
+
+**Menu C · «Your free hand»**
+- (0) «Daniel, someone could walk in.» → d "Then you'd better be quiet." / n "It isn't a refusal, and they both know it. Her hand is already moving." *(+0)*
+- (1) «Tell me where.» → d "Lower. Slower than you want to. Slower." / n "She does as she's told, and it's the doing as she's told that undoes her." *(+1)*
+- (2) «It's already there.» → d "Is it." / s "Since you rang. I didn't even think about it." / d "Then you don't need me to tell you anything." / s "I do. I need you to." *(+2)*
+
+- n "She's breathing through her nose, the way you do when someone might hear. Her other hand is flat on the cold sink. The tap goes on running, as if it were somebody's idea."
+- d "Listen to me. You're not going to hurry. You're going to take exactly as long as I tell you. And you're going to look at yourself while you do it."
+- n "She looks. Her mouth is open. Her eyes are bright and a little frightened and not frightened at all."
+- sp "I'm in the ladies' of a newspaper and I'm doing as he says. I'd laugh, if I had the breath."
+- d "Tell me how it feels."
+- s "...Like I'm going to come apart."
+- d "Not yet."
+- n "A long, slow minute. His voice never changes, which is the worst of it, and the best. She bites the inside of her wrist and a small sound gets out anyway."
+- d "There. That's what I wanted. That sound."
+- d "Now. When you're ready. Not before I say."
+
+**Menu D · «When you're ready»**
+- (0) «Daniel.» *(+0)* → just his name, shaky.
+- (1) «Please.» *(+1)* → d "Please what?" / s "Please let me." / d "Go on."
+- (2) «I'm yours. Whatever you want.» *(+2)* → d "I know." / n "He says it so gently that it tips her over."
+
+- n "She comes with her teeth in her wrist and her forehead against the cold tiles, shaking from the knees up, and for those few seconds there's nothing in the world but his voice and the tap."
+- n "When it's over she's laughing, silently, a hand over her mouth, tears at the corners of her eyes."
+- d "Good girl."
+- n "He doesn't say anything else for a moment. She can hear him smiling."
+- d "Go and eat something, Sara. And wash your face. You look like a woman who's had a very good lunch."
+- n "He hangs up first."
+
+**Finale secondo il grado** (flag `ep3_d39_daniel_chiamata_grado`, valori 0-8)
+- **Grado 0-2 (trattenuta):**
+  - sp "I should have said no. I didn't want to. I keep waiting to feel sorry, and it's very quiet in there."
+- **Grado 3-5 (cedevole):**
+  - sp "I did everything he said. Every single thing. And when he said it, I wanted to. That's the part I can't file."
+- **Grado 6-8 (totale):**
+  - sp "I told him I was his, in the ladies', with the tap running. And I'm standing here looking at my own face in the mirror, and I'm not even sorry. I'm not hiding it from him any more. I'm not hiding it from me."
+- (tutti) n "She washes her face. She looks at the clock. It's ten past one. She'll look at it again at two, and again at three, and she won't be annoyed with herself once."
+- *(flag `ep3_d39_daniel_chiamata_risposta`, `ep3_d39_daniel_chiamata_grado`; Corruption +1)*
 
 ## Effetti riassunti
 | Percorso | Corruption | Interest Daniel | Flag |
 |---|---|---|---|
 | Delete it | 0 | 0 | nessuno |
 | Send it + Let it ring | +1 | +1 | `ep3_d39_frase_daniel_mandata` |
-| Send it + Take it to the ladies' | +2 | +1 | `ep3_d39_frase_daniel_mandata`, `ep3_d39_daniel_chiamata_risposta` |
+| Send it + Take it to the ladies' | +2 | +1 | `ep3_d39_frase_daniel_mandata`, `ep3_d39_daniel_chiamata_risposta`, `ep3_d39_daniel_chiamata_grado` (0-8) |
 
 ## Da fare dopo l'approvazione
-Codice in `game/episodio3/ep3_giorno39.rpy` (`ep3_d39_chat_daniel`); ramo di test nuovo in `game/test/test_giorno39.rpy` (i tre percorsi); ledger e `decisioni.md`; controlli Continuity Engine; `tools/test.sh giorno39` su Jodypad. Se la chat di Daniel nella sera del 39 deve riconoscere il messaggio, serve una decisione nuova (oggi: nessuna eco).
+Codice in `game/episodio3/ep3_giorno39.rpy` (`ep3_d39_chat_daniel`); test nuovo in `game/test/test_giorno39.rpy` con i tre percorsi più due gradi della telefonata; ledger e `decisioni.md`; controlli Continuity Engine; `tools/test.sh giorno39` su Jodypad. Se la chat di Daniel nella sera del 39 deve riconoscere il messaggio o il grado: decisione nuova (oggi nessuna eco).
