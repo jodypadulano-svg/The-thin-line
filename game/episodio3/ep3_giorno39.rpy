@@ -286,7 +286,7 @@ label ep3_d39_chiamata_daniel:
             s "Since you rang. I didn't even think about it."
             da "Then you don't need me to tell you anything."
             s "I do. I need you to."
-    $ cg("Sara at the mirror over the basin, trousers unbuttoned, one hand down inside them, the other on the marble, her flushed face in the glass", "images/cg/ep3/d39_d9_bagno_specchio_mano.webp")
+    $ cg("Sara leaning back against the marble basin, trousers undone at the front, one hand down inside them, the other gripping the marble, looking straight ahead, flushed", "images/cg/ep3/d39_d9_bagno_specchio_mano.webp")
     n "She's breathing through her nose, the way you do when someone might hear. The phone is wedged between her shoulder and her ear; her other hand is flat on the cold sink. The tap goes on running, as if it were somebody's idea."
     da "Listen to me. You're not going to hurry. You're going to take exactly as long as I tell you. And you're going to look at yourself while you do it."
     n "She looks. Her mouth is open. Her eyes are bright and a little frightened and not frightened at all."
