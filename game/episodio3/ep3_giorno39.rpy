@@ -177,6 +177,9 @@ label ep3_d39_messaggio_josh:
                                ("josh", "Half eight. Wear the red one")), D39_ORA_JOSH)
     return
 
+## Tremore dello schermo al culmine della telefonata (Jody, 19/12): breve, poi si ferma da solo.
+define tremore_culmine = Move((0, 7), (0, -7), 0.06, bounce=True, repeat=True, delay=0.9)
+
 ## Quanto Sara si lascia andare nella telefonata del 13:00 (0-8, scheda giorno39-bivio-chat-daniel-2026-12-19.md).
 default d39_grado_chiamata = 0
 
@@ -311,7 +314,10 @@ label ep3_d39_chiamata_daniel:
             s "I'm yours. Whatever you want."
             da "I know."
             n "He says it so gently that it tips her over."
+    ## Il culmine (Jody, 19/12): il gemito di Sara (lo stesso del giorno 28) e lo schermo che trema.
+    $ suono("gemito_sara")
     $ cg("Close-up of Sara in profile against the pink tiles, the phone wedged at her ear, a hand over her mouth, eyes shut, a helpless smile", "images/cg/ep3/d39_d6_bagno_culmine.webp")
+    $ renpy.with_statement(tremore_culmine)
     n "She comes with her teeth in her wrist and her forehead against the cold tiles, shaking from the knees up, and for those few seconds there's nothing in the world but his voice and the tap."
     $ cg("Sara slid down to sit on the tiled floor with her back against the locked door, the phone in her lap, laughing silently behind her hand", "images/cg/ep3/d39_d7_bagno_ride.webp")
     n "When it's over she's laughing, silently, a hand over her mouth, tears at the corners of her eyes."

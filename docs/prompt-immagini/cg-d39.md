@@ -504,3 +504,8 @@ Una sola persona, vero selfie (braccio teso verso la camera, leggermente dall'al
 
 **Terza versione (19/12, scelta da Jody) ✅:** sostituisce la seconda. Stesso selfie, ma con la mano destra che tira giù il bordo del top (come nel testo: «pulls the thin mustard top down, one inch and then another»): seno ancora più in vista, il tessuto copre, nessun nudo. Espressione invariata (bocca aperta e lucida, palpebre a metà, guance rosso intenso). Nessun difetto da correggere.
 
+### 30/31 · `d39_d9_bagno_specchio_mano.webp` 🟡 (19/12) · salvata, da rifare se Jody vuole l'espressione giusta
+Una sola persona più il riflesso (di schiena, nello specchio). Sara **da davanti**, appoggiata con i fianchi al marmo, rubinetto aperto, applique, specchio dorato, fiori; top senape addosso, telefono tra spalla e orecchio, jeans grigi **aperti sul davanti** e abbassati, mutandine di pizzo bianche, **mano destra dentro le mutandine sul davanti**: si capisce senza dubbio che si tocca. La mano sinistra è sul marmo. Capelli ondulati ramati, lentiggini, guance rosse. Il file è stato portato da 1344×768 a 1672×941 (ingrandimento morbido).
+**Difetto:** l'espressione è **sofferente e quasi in lacrime** (sopracciglia corrucciate, occhi lucidi e tristi), mentre il §7 vuole che Sara **sorrida o rida** nelle scene erotiche, senza disagio. **Riga correttiva se Jody vuole rifarla:** «no worried, pained or tearful expression; her eyebrows relaxed and slightly raised, her eyes half closed in pleasure, a clear blissful smile on her parted lips, delighted and playful».
+Nota di Jody: al culmine della telefonata (CG 27) lo schermo trema e suona «gemito_sara» (lo stesso suono del giorno 28), `tremore_culmine` in `ep3_giorno39.rpy`.
+
