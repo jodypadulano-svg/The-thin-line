@@ -24,12 +24,12 @@ Scheda: [giorno39-scheda-2026-12-18.md](../narrative/giorno39-scheda-2026-12-18.
 | 15/20 | ✅ | `d39_p4_biscuit.webp` | Il telefono con la foto di Biscuit | con Paul |
 | 16/20 | ✅ | `d39_p6_soli.webp` | Sara e Paul soli, Josh lontano al bancone | con Paul |
 | 17/20 | ✅ | `d39_p5_pianista.webp` | Paul al pianoforte col pianista | con Paul |
-| 18/20 | ⬜ | `d39_v_paul_ballo_fine.webp` | Ultimo fotogramma del video V-P1: **si estrae dal video con ffmpeg, non si genera**; piano in [video-v-p1.md](video-v-p1.md) | con Paul, se balla |
+| 18/20 | ✅ | `d39_v_paul_ballo_fine.webp` | Ultimo fotogramma del video V-P1: **si estrae dal video con ffmpeg, non si genera**; piano in [video-v-p1.md](video-v-p1.md) | con Paul, se balla |
 | 19/20 | ✅ | `d39_p7_strada.webp` | La strada bagnata, Paul si volta | con Paul |
 | 20/20 | ✅ | `d39_p8_letto.webp` | A letto, Sara sveglia | tutti (notte) |
 
 **Fuori elenco:** `d39_t1_telefono` (volto di Sara al telefono, «unica CG della matrice» della scheda) non è chiamata nel codice del 39 e non è in questo progressivo. Il video V-P1 (ballo) si progetta a parte, dopo le CG del wine bar.
 
-**Stato:** 19 su 20 fatte (1-17/20, 19/20 e 20/20 ✅; resta solo la 18, ultimo fotogramma del video V-P1, da fare dopo il video; la 19 sostituita il 18/12 con la seconda versione di Jody, senza neve; la 17 accettata da Jody con un difetto noto: il pianista guarda Paul e non il tavolo, teste a contatto; la 18 si fa dopo il video V-P1; la 11 accettata da Jody con la gonna sopra il ginocchio; la 3 rifatta il 18/12 con la riga corretta); scheda di Paul ✅ (scheda scritta, decisioni e didascalie allineate alla figura di Jody il 18/12).
+**Stato:** **20 su 20 fatte** (1-20/20 ✅; la 17 accettata da Jody con un difetto noto: il pianista guarda Paul e non il tavolo, teste a contatto; la 19 sostituita il 18/12 con la seconda versione di Jody, senza neve; la 18 estratta il 19/12 dall'ultimo fotogramma del video corto V-P1, più morbida e «digitale» delle altre perché nasce da un video a 832×480 portato a 1672×941; la 11 accettata da Jody con la gonna sopra il ginocchio; la 3 rifatta il 18/12 con la riga corretta); scheda di Paul ✅ (scheda scritta, decisioni e didascalie allineate alla figura di Jody il 18/12). **Video V-P1:** versione corta (Corruption < 40) fatta il 19/12; **mancano gli spezzoni A, B e 6H della versione lunga** (Corruption ≥ 40), vedi [video-v-p1.md](video-v-p1.md).
 
 **Fuori elenco, file mancante:** il codice chiama `ep3/d39_j8_cucina.webp` (cucina di Joanie, risveglio del 39, ramo `ep3_d38_notte_joanie`), che non esiste e non è nella lista.

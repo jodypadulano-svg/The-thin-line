@@ -117,3 +117,12 @@ Starting from the supplied first frame. Paul lifts his arm and, still holding he
 ```
 
 **6 · Lo sguardo verso Josh, fermo finale (≈7 s)** (parte dall'ultimo fotogramma dello spezzone 5; prompt del piano originale: Paul alza gli occhi verso Josh una sola volta sopra la spalla di Sara e il video si ferma su un fotogramma nitido, senza dissolvenza; qui Paul è già rivolto verso la sala, quindi lo sguardo è naturale).
+
+### Spezzoni 5+6 · `riferimenti/video/d39_v_paul_ballo/spezzoni_5-6.mp4` ✅ (19/12)
+14,4 s, 832×480, con traccia audio (tolta). Controllo: mezzo giro sotto il braccio (capelli che girano, abito al ginocchio che si apre), poi ballo in presa classica (mani intrecciate, l'altra mano di Paul alla schiena/vita, mai più in alto), Sara a occhi chiusi con il sorriso, Paul sorridente verso la sala; Josh sempre in fondo con il mento sulla mano e il sorriso; tre persone, nessun testo. **Note:** lo sguardo di Paul verso Josh è un sorriso verso la camera e la sala (tra 8 e 10 s), non un'occhiata netta sopra la spalla di Sara: si legge ma è morbido; nell'ultimo fotogramma Paul guarda Sara; in alcuni fotogrammi il volto di Paul è più «liscio» e lo stile più digitale che acquerello (deriva di stile dei generatori di video, già vista nei video del 38).
+
+### Montaggio versione corta ✅ (19/12)
+`game/images/video/ep3/d39_v_paul_ballo.webm`: i tre file uniti (1-2, 3-4, 5-6), **senza audio**, ritagliati da 832×480 a 832×468 e portati a **1280×720** (lanczos), 24 fps, VP9, **43,1 s, 3,8 MB**. Nessuna dissolvenza finale (il gioco mostra subito la CG 18).
+**CG 18** `game/images/cg/ep3/d39_v_paul_ballo_fine.webp` (1672×941): ultimo fotogramma del video corto, ingrandito da 1280×720; Sara e Paul in primo piano che si guardano sorridendo, Josh in fondo a destra con il mento sulla mano. Un po' morbida (nasce da un video a risoluzione bassa); se si vuole più nitida si può rigenerare come CG statica sul fotogramma.
+**Da fare:** versione lunga (Corruption ≥ 40), spezzoni A, B e 6H, montaggio in `d39_v_paul_ballo_alto.webm`. Finché il file non esiste, il gioco salta il video per chi supera la soglia e mostra solo la CG 18. **Test Ren'Py non eseguiti** (manca l'SDK): da provare a mano la scelta tra i due video e la CG 18.
+
