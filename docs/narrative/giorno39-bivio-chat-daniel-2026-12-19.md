@@ -108,11 +108,17 @@ Quattro menu (A, B, C, D). **Nessuna opzione la fa uscire dalla chiamata**: camb
 - (tutti) n "She washes her face. She looks at the clock. It's ten past one. She'll look at it again at two, and again at three, and she won't be annoyed with herself once."
 - *(flag `ep3_d39_daniel_chiamata_risposta`, `ep3_d39_daniel_chiamata_grado`; Corruption +1)*
 
+## Aggiunta del 19/12 · ramo «Josh» (solo grado 8)
+**DEROGA A D3, REGOLA 0: approvata da Jody il 19/12, valida solo in questa scena** (D3: Daniel «non prova soggezione» e «si sente sempre in completo controllo»; qui, per la prima volta, perde un momento il filo perché si eccita troppo; nel resto della scena e del gioco D3 resta valida: lui si riprende subito, «Don't get used to it.»). Altre decisioni di Jody: compare **solo con grado 8**; le battute di Sara su Josh sono **solo sul carattere** (F2: sa solo dire sì, chiede il permesso, ubbidirebbe a Daniel), mai sul corpo; effetti **Corruption +1 e flag** `ep3_d39_daniel_josh_parlato`, nessun punto a Interest Daniel.
+
+Dopo il finale della telefonata, con grado 8, compare un bivio: «Does it make you hard when I talk badly about [nome_compagno]?» / «Let it end there.». Se Sara chiede: Daniel conferma («Yes. It does. It makes me hard.»), lei lo dice apposta («He apologises before he kisses me», «He'd hold my coat while you took me home»), Daniel perde il filo («Wait. Give me a... moment.»), Sara è soddisfatta e sorride («Enormously.»), lui si riprende. Totale per chi ci arriva: Corruption +3 (mandare +1, rispondere +1, ramo +1).
+
 ## Effetti riassunti
 | Percorso | Corruption | Interest Daniel | Flag |
 |---|---|---|---|
 | Delete it | 0 | 0 | nessuno |
 | Send it + Let it ring | +1 | +1 | `ep3_d39_frase_daniel_mandata` |
+| Send it + Take it to the ladies' (grado 8, ramo Josh) | +3 | +1 | + `ep3_d39_daniel_josh_parlato` |
 | Send it + Take it to the ladies' | +2 | +1 | `ep3_d39_frase_daniel_mandata`, `ep3_d39_daniel_chiamata_risposta`, `ep3_d39_daniel_chiamata_grado` (0-8) |
 
 ## Da fare dopo l'approvazione

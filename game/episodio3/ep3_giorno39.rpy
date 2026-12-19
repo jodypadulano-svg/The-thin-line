@@ -311,6 +311,8 @@ label ep3_d39_chiamata_daniel:
     n "When it's over she's laughing, silently, a hand over her mouth, tears at the corners of her eyes."
     da "Good girl."
     n "He doesn't say anything else for a moment. She can hear him smiling."
+    if d39_grado_chiamata == 8:
+        call ep3_d39_chiamata_daniel_josh
     da "Go and eat something, Sara. And wash your face. You look like a woman who's had a very good lunch."
     n "He hangs up first."
     $ segna("ep3_d39_daniel_chiamata_grado", d39_grado_chiamata)
@@ -321,6 +323,43 @@ label ep3_d39_chiamata_daniel:
     else:
         sp "I told him I was his, in the ladies', with the tap running. And I'm standing here looking at my own face in the mirror, and I'm not even sorry. I'm not hiding it from him any more. I'm not hiding it from me."
     n "She washes her face. She looks at the clock. It's ten past one. She'll look at it again at two, and again at three, and she won't be annoyed with herself once."
+    return
+
+
+## Solo con grado 8, la telefonata più corrotta (Jody, 19/12): Sara chiede a Daniel se gli diventa duro quando lei parla male
+## di [nome_compagno]; lui conferma e lei lo fa apposta, solo sul carattere (F2), mai sul corpo. DEROGA A D3 approvata da Jody
+## il 19/12, valida solo in questa scena: Daniel perde un momento il filo. Corruption +1 e flag; nessun altro effetto.
+label ep3_d39_chiamata_daniel_josh:
+    n "She ought to let him hang up. She stays where she is, her cheek on the cold tile, and something loose and bright and wicked comes up in her."
+    menu:
+        "«Does it make you hard when I talk badly about [nome_compagno]?»":
+            $ segna("ep3_d39_daniel_josh_parlato")
+            $ corruption(1, "Sara talked badly about her partner to turn Daniel on.")
+            s "Does it make you hard when I talk badly about [nome_compagno]?"
+            n "The line goes quiet. Not the quiet of a man who's been caught. The quiet of a man who's been told something he's wanted for a long time."
+            da "...Yes."
+            s "Say it properly."
+            da "Yes. It does. It makes me hard."
+            n "His voice comes out of him half a tone too high. She has never heard that before."
+            sp "I know exactly what I'm going to do. And I'm going to do it on purpose."
+            s "He apologises before he kisses me. Did you know? Every time. {i}Sorry, is this all right?{/i}"
+            da "Sara."
+            s "He asks permission to turn the light off. He thanks me afterwards, like I've held a door open for him."
+            da "...Sara, don't."
+            s "He's so good. He's so good it's unbearable. He'd do anything you told him. Anything. He'd hold my coat, Daniel. He'd hold my coat while you took me home."
+            n "A sound comes down the line that she has never heard from him: short, ragged, not in control of anything."
+            da "Wait."
+            s "Is that all it takes?"
+            da "Give me a... Sara. Give me a moment."
+            n "She hears him breathe. She hears him swallow. She hears, for the first time, Daniel Blake lose the thread of a sentence."
+            n "She puts a hand over her mouth, because she's smiling so hard it hurts."
+            sp "I did that. Nobody does that to him. And I did it in the ladies', with the tap running, in my work shoes."
+            da "...You're enjoying this."
+            s "Enormously."
+            da "Don't get used to it."
+            s "I'm going to get extremely used to it."
+        "Let it end there.":
+            n "She doesn't ask. Some things keep better unsaid, for another day."
     return
 
 
