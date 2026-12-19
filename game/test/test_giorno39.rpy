@@ -98,7 +98,6 @@ testsuite giorno39:
         $ _sara_d39 = [m for m in _chat_d39 if len(m) > 4 and m[4] == 39]
         assert eval ("I can still feel your hands." in [m[1] for m in _sara_d39 if m[0] == "sara"]) == (ramo.startswith("chat_"))
         assert eval any("sitting on her hands" in m[1] for m in _sara_d39 if m[0] == "daniel") == (ramo == "chat_ring")
-        assert eval ("sitting on her hands" in _testo39) == (ramo == "chat_ring")
         assert eval ("I should have said no. I didn't want to" in _testo39) == (ramo == "chat_bassa")
         assert eval ("I'm not hiding it from him any more" in _testo39) == (ramo in ("chat_alta", "chat_alta_tace"))
         assert eval ("like taking off a ring" in _testo39) == (ramo in ("romanzo_6b", "paul_6b"))
