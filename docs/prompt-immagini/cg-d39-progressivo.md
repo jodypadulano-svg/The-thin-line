@@ -33,8 +33,8 @@ Scheda: [giorno39-scheda-2026-12-18.md](../narrative/giorno39-scheda-2026-12-18.
 | 24/24 | ✅ | `d39_h9_lasagna.webp` | La cucina di casa, Josh mangia la lasagna dalla stagnola, Sara sulla porta | con Josh |
 | 25 | ✅ | `d39_d4_bagno_porta.webp` | Telefonata di Daniel: Sara appoggiata alla porta chiusa del bagno, rubinetto aperto | solo 6b, rispondere |
 | 26 | ✅ | `d39_d5_bagno_specchio.webp` | Telefonata: Sara si guarda nello specchio, rossa, occhi lucidi | solo 6b, rispondere |
-| 27 | ⏳ | `d39_d6_bagno_culmine.webp` | Telefonata: il culmine, fronte contro le piastrelle, il polso tra i denti (inquadratura sul viso, vestita) | solo 6b, rispondere |
-| 28 | ⏳ | `d39_d7_bagno_ride.webp` | Telefonata: dopo, ride in silenzio con la mano sulla bocca | solo 6b, rispondere |
+| 27 | ✅ | `d39_d6_bagno_culmine.webp` | Telefonata: il culmine, fronte contro le piastrelle, il polso tra i denti (inquadratura sul viso, vestita) | solo 6b, rispondere |
+| 28 | ⏳ | `d39_d7_bagno_ride.webp` | Telefonata: dopo, seduta per terra con la schiena contro la porta, ride in silenzio con la mano sulla bocca (inquadratura larga, diversa dalla 27) | solo 6b, rispondere |
 | 29 | ⏳ | `d39_d8_squillo.webp` | «Let it ring»: il telefono si spegne, Sara seduta sulle mani | solo 6b, non rispondere |
 
 **Fuori elenco:** `d39_t1_telefono` (volto di Sara al telefono, «unica CG della matrice» della scheda) non è chiamata nel codice del 39 e non è in questo progressivo. Il video V-P1 (ballo) si progetta a parte, dopo le CG del wine bar.

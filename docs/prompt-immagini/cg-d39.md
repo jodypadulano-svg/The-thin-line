@@ -333,6 +333,17 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 **Da controllare quando arriva:** una sola persona, solo viso e spalla (tutto sotto il petto fuori dal quadro); vestita con il top senape; fronte contro le piastrelle; telefono tra spalla e orecchio; polso alla bocca; occhi chiusi, guance rosse, sorriso impotente (non dolore, non disagio: §7); capelli ondulati ramati non ricci; nessun nudo, nessuna mano fuori posto visibile; nessun testo.
 
+### 28/29 · `d39_d7_bagno_ride.webp` · la telefonata di Daniel: dopo, ride in silenzio (solo 6b, se risponde)
+Scena (codice `ep3_d39_chiamata_daniel`): «When it's over she's laughing, silently, a hand over her mouth, tears at the corners of her eyes.» Serve anche, senza cambiarla, al ramo «Josh» (grado 8), che finisce con lei che «sorride così forte che le fa male». **Inquadratura larga, diversa dalla 27 (che è un primo piano):** Sara è scivolata a sedere sul pavimento di piastrelle con la schiena contro la porta chiusa, le ginocchia su, il telefono in grembo con la chiamata finita, una mano sulla bocca; ride in silenzio con gli occhi lucidi. Vestita (top senape, pantaloni grigi); niente nudo; il seno non si descrive (A4).
+
+**Allega, in quest'ordine:** 1 luogo e abiti `game/images/cg/ep3/d39_d4_bagno_porta.webp` (porta con serratura d'ottone, piastrelle, lavandino, top senape; la posa è diversa); 2 Sara `riferimenti/attori/Sara_ufficiale/Sara_character_sheet_ufficiale_v2.jpg`; 3 Sara `riferimenti/attori/sara_acquerello_riferimento_v2_capelli_mossi.webp`.
+
+```
+Soft watercolor and visible graphite pencil on textured paper, matching the supplied character and location references. Immersive illustrated visual novel scene, wide 16:9 landscape composition, natural anatomy and hands, quiet lower edge for dialogue. Full-bleed image, no torn paper edges. No readable text, watermarks, logos or UI. The newsroom ladies' room of the first reference, pale pink tiles, brass taps and wall lamps, the tap still running into the marble basin at the left of the frame, the closed wooden door with its small brass lock at the right. Sara, 27, softly wavy shoulder-length chestnut-brown hair with warm copper highlights exactly as in the character sheet, not curly, freckles, brown eyes, slim, large breasts, same large bust size as in the reference images, wearing the mustard wrap top and grey work trousers of the first reference, has slid down to sit on the tiled floor with her back against the closed door, knees drawn up, a smartphone lying dark in her lap. One hand is pressed over her mouth, her shoulders shake with silent laughter, her eyes are bright and wet at the corners, her cheeks flushed and a few strands of hair stuck to her temple. Wide shot showing the whole of her seated figure and the room, quiet lower edge. Warm, giddy, disbelieving, deeply satisfied mood. Exactly one person.
+```
+
+**Da controllare quando arriva:** una sola persona, vestita, seduta per terra con la schiena contro la porta chiusa; ginocchia su; telefono scuro in grembo; mano sulla bocca; risata silenziosa, occhi lucidi (non pianto triste); capelli ondulati ramati; rubinetto aperto sul lavandino; luogo come la 25; nessun testo; seno senza nuove descrizioni.
+
 ## Esiti
 
 ### 1/20 · `d39_m0_biglietto.webp` ✅ (18/12)
@@ -443,4 +454,7 @@ Una sola persona. Bagno di piastrelle rosa chiare con rubinetti d'ottone, specch
 
 ### 26/29 · `d39_d5_bagno_specchio.webp` ✅ (19/12)
 Una sola donna più il riflesso. Sara vista da dietro la spalla al lavandino di marmo, rubinetto aperto, telefono all'orecchio, una mano sul bordo; nello specchio il viso rosso, lentigginoso, bocca aperta in una risata luminosa, occhi nocciola. Top senape a portafoglio (nel riflesso) e pantaloni grigi; capelli ondulati ramati. Note, non bloccanti: la geometria del riflesso non è perfetta (il corpo nello specchio è più vicino e più grande del dietro-spalla); la risata è più aperta del «sorriso» del prompt; il top visto da dietro sembra un maglioncino a manica lunga (coerente con un top a portafoglio).
+
+### 27/29 · `d39_d6_bagno_culmine.webp` ✅ (19/12)
+Una sola persona, inquadratura stretta su viso e spalla (tutto sotto il petto fuori dal quadro, nessuna mano o corpo visibile). Sara di profilo contro le piastrelle rosa, applique d'ottone a sinistra, top senape, telefono incastrato tra spalla e orecchio, mano alzata alla bocca, occhi chiusi, guance rosse, lentiggini, capelli ondulati ramati spettinati, risata/sorriso impotente. Nessun nudo, nessuna anatomia, seno senza nuove descrizioni. Note, non bloccanti: la mano copre la bocca e il naso invece di tenere il polso tra i denti (si legge come una risata o un gemito soffocato, che va benissimo per il tono e per §7); la testa è vicina alle piastrelle ma la fronte non le tocca esattamente.
 
