@@ -13,15 +13,16 @@ label test_giorno39_fermo:
 
 testsuite giorno39:
     testcase giornata:
-        parameter ramo = ["romanzo", "romanzo_6b", "paul_min", "paul_max", "paul_6b", "paul_joanie", "howard_notte"]
+        parameter ramo = ["romanzo", "romanzo_6b", "paul_min", "paul_max", "paul_6b", "paul_basso", "paul_joanie", "howard_notte"]
         $ debug_azzera_stato()
         $ episodio = 3
         $ giorno = 38
         $ telefono_pilota = _test_telefono_chiudi
         $ BARBARA_CONVOCAZIONI["probabilita"] = 0.0
         python:
-            sara_corruption = 60
-            if ramo in ("paul_min", "paul_max", "paul_6b", "paul_joanie"):
+            ## «paul_basso»: Corruption sotto la soglia di Paul (40), quindi il ballo è la versione corta (Jody, 18/12).
+            sara_corruption = 20 if ramo == "paul_basso" else 60
+            if ramo in ("paul_min", "paul_max", "paul_6b", "paul_basso", "paul_joanie"):
                 segna("paul_abilitato")
             if ramo in ("romanzo_6b", "paul_6b"):
                 segna("daniel_tocco")
@@ -40,6 +41,8 @@ testsuite giorno39:
                          "«I liked it. I'm allowed to like things.»"],
             "paul_6b": ["Let it go.", "Let it go.", "Laugh.", "Tell him about the novel.", "Dance with Paul.", "Let it go.",
                         "«I'm glad [nome_compagno] was there.»"],
+            "paul_basso": ["Let it go.", "Let it go.", "Laugh.", "Tell him about the novel.", "Dance with Paul.", "Let it go.",
+                           "«I'm glad [nome_compagno] was there.»"],
             "paul_joanie": ["Let it go.", "Let it go.", "Laugh.", "Keep it vague.", "Stay at the table.", "Let it go.",
                             "«It was a nice evening. That's all it was.»"],
             "howard_notte": [],
@@ -54,10 +57,14 @@ testsuite giorno39:
         assert eval not _s39
         assert eval giorno == 39 and fascia_corrente == FASCE.index("notte") and not in_retroscena
         ## Interest Paul: minimo 17 tutto automatico, massimo 25 (Jody, 18/12). Nessuna Suspicion, nessun punto a Josh.
-        assert eval valore_interest("paul") == {"paul_min": 17, "paul_max": 25, "paul_6b": 25, "paul_joanie": 18}.get(ramo, 0)
+        assert eval valore_interest("paul") == {"paul_min": 17, "paul_max": 25, "paul_6b": 25, "paul_basso": 25, "paul_joanie": 18}.get(ramo, 0)
         assert eval percorso("paul").incontrato == ramo.startswith("paul")
-        assert eval sara_corruption - _c39[0] == (1 if ramo in ("paul_max", "paul_6b") else 0)
+        assert eval sara_corruption - _c39[0] == (1 if ramo in ("paul_max", "paul_6b", "paul_basso") else 0)
         assert eval josh_suspicion == _c39[2] and interest_josh == _c39[3]
+        ## Il ballo: la versione lunga (flag «audace» e quattro righe in più) solo con Corruption >= 40 (soglia di Paul).
+        assert eval bool(fatto("ep3_d39_paul_ballo")) == (ramo in ("paul_max", "paul_6b", "paul_basso"))
+        assert eval bool(fatto("ep3_d39_paul_ballo_audace")) == (ramo in ("paul_max", "paul_6b"))
+        assert eval ("I wasn't dancing with Paul" in _testo39) == (ramo in ("paul_max", "paul_6b"))
         assert eval (fatto("ep3_d39_paul_dubbi") or 0) == (3 if ramo == "paul_max" else 0)
         assert eval bool(fatto("ep3_d39_paul_numero")) == ramo.startswith("paul")
         ## Il contatto di Paul entra in rubrica il 40, quando la sua chat esiste.
