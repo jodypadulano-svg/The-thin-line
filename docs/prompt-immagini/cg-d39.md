@@ -502,3 +502,5 @@ Una sola persona, vero selfie (braccio teso verso la camera, leggermente dall'al
 
 **Seconda versione (19/12, Jody) ✅:** sostituisce la prima. Stesso selfie (braccio teso, redazione vuota sfocata, top senape tirato giù con una mano sul bordo, seno molto in vista, non nudo, capelli ondulati ramati, lentiggini) ma con l'espressione richiesta: bocca aperta e lucida, palpebre a metà, guance rosso intenso, sguardo in camera, come se avesse ancora il fiato corto. Nessun difetto da correggere.
 
+**Terza versione (19/12, scelta da Jody) ✅:** sostituisce la seconda. Stesso selfie, ma con la mano destra che tira giù il bordo del top (come nel testo: «pulls the thin mustard top down, one inch and then another»): seno ancora più in vista, il tessuto copre, nessun nudo. Espressione invariata (bocca aperta e lucida, palpebre a metà, guance rosso intenso). Nessun difetto da correggere.
+
