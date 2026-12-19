@@ -402,3 +402,6 @@ Soft watercolor and visible graphite pencil on textured paper, matching the supp
 
 **Da controllare quando arriva:** due sole persone; cucina uguale alla base (frigo, mensola, cappa, finestra a destra); Josh magro, occhiali neri, capelli spettinati, camicia, calzini, occhi chiusi, lasagna in stagnola mangiata con le dita (non muscoloso); Sara sulla porta con maglione crema, jeans e borsa, capelli ondulati ramati non ricci, sorriso; nessun testo leggibile.
 
+### 24/24 · `d39_h9_lasagna.webp` ✅ (19/12)
+Due sole persone, cucina uguale alla base (frigo, mensola, cappa, finestra a destra, porta a sinistra). Josh magro, occhiali neri, capelli ricci spettinati, camicia grigia con maniche arrotolate, calzini, occhi chiusi, si porta un pezzo di lasagna alla bocca con le dita. Sara sulla porta con maglione crema, jeans grigio-marrone, borsa marrone, capelli ondulati ramati, sorriso a occhi chiusi. Note, non bloccanti: la lasagna è in una pirofila di vetro con la stagnola sollevata (non «dalla stagnola» alla lettera); Sara porta stivali di cuoio (coerenti col giorno prima).
+
