@@ -44,7 +44,7 @@
 - d "I thought so. Is the door locked?"
 - s "Yes."
 - d "Good. Lean against it."
-- n "She leans against it. The tiles are cold through the cardigan. It doesn't help."
+- n "She leans against it. The tiles are cold through the thin mustard top. It doesn't help."
 - d "I've been thinking about it since the corner of your street. About how you went quiet, and then you didn't."
 - s "You said that you didn't want me looking at the clock."
 - d "And have you?"
